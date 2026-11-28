@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-11-28T18:00:57.047104+00:00",
+  "updated_at": "2026-11-28T18:05:21.681721+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-11-28T18:00:57.047104+00:00"
+      "checked_at": "2026-11-28T18:05:21.681721+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-11-28T18:00:57.047104+00:00"
+      "checked_at": "2026-11-28T18:05:21.681721+00:00"
     }
   },
   "items": [
+    {
+      "id": "585630843387f0c184bc",
+      "source": "BBC News",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T18:01:05+00:00"
+    },
+    {
+      "id": "2d5eaed68e73b714bbb2",
+      "source": "TGcom24",
+      "title": "Afghanistan, esplosione vicino a una scuola: 10 morti e 110 feriti",
+      "url": "https://www.tgcom24.mediaset.it/mondo/afghanistan-esplosione-vicino-scuola-morti-e-feriti_119528162-202602k.shtml",
+      "published": "2026-11-28T17:57:00+00:00"
+    },
     {
       "id": "3daaf2fe7e3afa8939b4",
       "source": "TGcom24",
       "title": "Scala di Milano, Cub proclama uno sciopero per il 4 e 7 dicembre",
       "url": "https://www.tgcom24.mediaset.it/cronaca/scala-milano-sciopero-cub-4-7-dicembre_119527303-202602k.shtml",
       "published": "2026-11-28T17:35:00+00:00"
-    },
-    {
-      "id": "585630843387f0c184bc",
-      "source": "BBC News",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T17:11:37+00:00"
     },
     {
       "id": "17ad17a142bfc5803cac",
