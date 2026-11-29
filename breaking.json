@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T09:10:31.666971+00:00",
+  "updated_at": "2026-11-29T09:15:32.080855+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-11-29T09:10:31.666971+00:00"
+      "checked_at": "2026-11-29T09:15:32.080855+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-11-29T09:10:31.666971+00:00"
+      "checked_at": "2026-11-29T09:15:32.080855+00:00"
     }
   },
   "items": [
@@ -19,11 +19,18 @@
       "published": "2026-11-29T09:02:00+00:00"
     },
     {
-      "id": "8dc0c04af95177c1d4aa",
+      "id": "6edc02937a0cc7360037",
+      "source": "BBC News",
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T08:54:45+00:00"
+    },
+    {
+      "id": "197bf0874c576d1a26cb",
       "source": "TGcom24",
       "title": "Napoli, 14enne muore dopo una cena in pizzeria: possibile reazione allergica",
       "url": "https://www.tgcom24.mediaset.it/cronaca/napoli-14enne-morta-cena-pizzeria-shock-anafilattico_119548387-202602k.shtml",
-      "published": "2026-11-29T08:58:00+00:00"
+      "published": "2026-11-29T08:29:00+00:00"
     },
     {
       "id": "7aac07da3305fe4adfca",
@@ -45,13 +52,6 @@
       "title": "Legge elettorale, La Russa: \"Mai ipotizzato una Corte costituzionale schierata\"",
       "url": "https://www.tgcom24.mediaset.it/politica/legge-elettorale-la-russa-non-ho-mai-ipotizzato-una-corte-costituzionale-schierata-e-la-sinistra-che-tenta-di-influenzar_119547330-202602k.shtml",
       "published": "2026-11-29T07:30:00+00:00"
-    },
-    {
-      "id": "02e2820ada68fce6e3d9",
-      "source": "BBC News",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T07:19:21+00:00"
     },
     {
       "id": "31b3d77c87fe6b0b4bc8",
