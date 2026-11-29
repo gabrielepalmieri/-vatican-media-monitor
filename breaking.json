@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-11-29T05:10:35.136350+00:00",
+  "updated_at": "2026-11-29T05:15:29.706191+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-11-29T05:10:35.136350+00:00"
+      "ok": true,
+      "checked_at": "2026-11-29T05:15:29.706191+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-11-29T05:10:35.136350+00:00"
+      "checked_at": "2026-11-29T05:15:29.706191+00:00"
     }
   },
   "items": [
+    {
+      "id": "bec12ef014ae325e6afe",
+      "source": "TGcom24",
+      "title": "Genova, perde il controllo della moto e finisce contro un albero: morto 45enne",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/genova-incidente-moto-morto-45enne_119543969-202602k.shtml",
+      "published": "2026-11-29T05:10:00+00:00"
+    },
     {
       "id": "02e2820ada68fce6e3d9",
       "source": "BBC News",
@@ -45,6 +52,13 @@
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T23:14:55+00:00"
+    },
+    {
+      "id": "df9d4e2b1e0f8b7f7953",
+      "source": "TGcom24",
+      "title": "Terremoto a Los Angeles, un aereo costretto a interrompere l'atterraggio",
+      "url": "https://www.tgcom24.mediaset.it/mondo/terremoto-los-angeles-usa_119529814-202602k.shtml",
+      "published": "2026-11-28T22:58:00+00:00"
     },
     {
       "id": "5e8d589bc1704d39bea0",
@@ -234,20 +248,6 @@
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T10:34:58+00:00"
-    },
-    {
-      "id": "fdf69f861af00cccbd21",
-      "source": "TGcom24",
-      "title": "Nordio all'Anm: \"Stiamo superando i dissidi, lavoriamo insieme\"",
-      "url": "https://www.tgcom24.mediaset.it/politica/carlo-nordio-anm-referendum_119509719-202602k.shtml",
-      "published": "2026-11-28T09:57:00+00:00"
-    },
-    {
-      "id": "913cb3d334fd17e07baa",
-      "source": "TGcom24",
-      "title": "Stretto di Hormuz, due petroliere sono esplose dopo aver urtato delle mine",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-28-novembre_119507250-202602k.shtml",
-      "published": "2026-11-28T09:30:00+00:00"
     },
     {
       "id": "dd794aa2486a0af6f868",
