@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-11-30T12:55:28.697895+00:00",
+  "updated_at": "2026-11-30T13:01:07.591522+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-11-30T12:55:28.697895+00:00"
+      "checked_at": "2026-11-30T13:01:07.591522+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-11-30T12:55:28.697895+00:00"
+      "checked_at": "2026-11-30T13:01:07.591522+00:00"
     }
   },
   "items": [
+    {
+      "id": "a1f6f6cecd7d404c9bc1",
+      "source": "BBC News",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T12:45:13+00:00"
+    },
     {
       "id": "ef01c9e426d35016c439",
       "source": "TGcom24",
@@ -220,13 +227,6 @@
       "title": "Bombola a gas per riscaldarsi, famiglia si intossica nel Trevigiano",
       "url": "https://www.tgcom24.mediaset.it/cronaca/treviso-bombola-intossicati-monossido_119599173-202602k.shtml",
       "published": "2026-11-30T05:03:00+00:00"
-    },
-    {
-      "id": "f58e8e577c0efa8dc7ab",
-      "source": "BBC News",
-      "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T03:06:39+00:00"
     },
     {
       "id": "855fb38996167a882803",
