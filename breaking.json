@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-01T21:10:31.396366+00:00",
+  "updated_at": "2026-12-01T21:15:34.642609+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-01T21:10:31.396366+00:00"
+      "checked_at": "2026-12-01T21:15:34.642609+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-01T21:10:31.396366+00:00"
+      "checked_at": "2026-12-01T21:15:34.642609+00:00"
     }
   },
   "items": [
+    {
+      "id": "d3a021ea4815f6912d9b",
+      "source": "BBC News",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T21:10:26+00:00"
+    },
+    {
+      "id": "11a49c000a1843951577",
+      "source": "TGcom24",
+      "title": "Regno Unito, pacco sospetto alla base intelligence Usa e Nato a Molesworth",
+      "url": "https://www.tgcom24.mediaset.it/mondo/pacco-sospetto-base-molesworth-londra-usa-nato_119658606-202602k.shtml",
+      "published": "2026-12-01T21:10:00+00:00"
+    },
     {
       "id": "d02f13cab601712a4db4",
       "source": "TGcom24",
@@ -31,13 +45,6 @@
       "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
       "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T19:24:34+00:00"
-    },
-    {
-      "id": "d3a021ea4815f6912d9b",
-      "source": "BBC News",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T19:04:12+00:00"
     },
     {
       "id": "7fcd0a1ea8ba79bebb12",
@@ -292,13 +299,6 @@
       "published": "2026-12-01T07:05:00+00:00"
     },
     {
-      "id": "ca0fa6950277c73d04ae",
-      "source": "TGcom24",
-      "title": "Garlasco, parla la madre di Stasi: \"Sono felicissima, ho pianto dalla gioia\"",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/garlasco-madre-stasi-felicissima_119637930-202602k.shtml",
-      "published": "2026-12-01T06:30:00+00:00"
-    },
-    {
       "id": "0d58dcef6b9b7d8d6595",
       "source": "BBC News",
       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
@@ -332,13 +332,6 @@
       "title": "Spain's likely new leader looks to his right as coalition looms",
       "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T15:36:37+00:00"
-    },
-    {
-      "id": "216dff6a40be52cd6d8e",
-      "source": "BBC News",
-      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T09:12:54+00:00"
     }
   ]
 }
