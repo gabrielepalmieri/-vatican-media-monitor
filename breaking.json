@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-01T23:05:24.813512+00:00",
+  "updated_at": "2026-12-01T23:10:31.591868+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-01T23:05:24.813512+00:00"
+      "ok": true,
+      "checked_at": "2026-12-01T23:10:31.591868+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-01T23:05:24.813512+00:00"
+      "checked_at": "2026-12-01T23:10:31.591868+00:00"
     }
   },
   "items": [
+    {
+      "id": "3bf378daffacef4f376b",
+      "source": "TGcom24",
+      "title": "Israele, in migliaia al corteo pro-Netanyahu: \"No al governo con gli arabi\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/israele-governo-eisenkot-netanyahu_119647559-202602k.shtml",
+      "published": "2026-12-01T23:07:00+00:00"
+    },
     {
       "id": "00e6bb378d70844f582b",
       "source": "TGcom24",
@@ -290,13 +297,6 @@
       "title": "Anthropic says it has found potential flaws in encryption technology",
       "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T08:40:34+00:00"
-    },
-    {
-      "id": "234158342851111a534b",
-      "source": "TGcom24",
-      "title": "Ricina, pulizie \"sospette\" in casa Di Vita a poche ore dai due decessi",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/ricina-gianni-di-vita-pulizie-casa_119638123-202602k.shtml",
-      "published": "2026-12-01T08:28:00+00:00"
     },
     {
       "id": "0d58dcef6b9b7d8d6595",
