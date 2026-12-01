@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-01T11:15:34.653178+00:00",
+  "updated_at": "2026-12-01T11:20:32.551055+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-01T11:15:34.653178+00:00"
+      "checked_at": "2026-12-01T11:20:32.551055+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-01T11:15:34.653178+00:00"
+      "checked_at": "2026-12-01T11:20:32.551055+00:00"
     }
   },
   "items": [
+    {
+      "id": "859fd4304bf48b055d35",
+      "source": "BBC News",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T11:19:10+00:00"
+    },
     {
       "id": "d77b26b405112294f730",
       "source": "TGcom24",
@@ -157,13 +164,6 @@
       "title": "Zelensky: \"Garanzie di sicurezza diventino parte integrante della fine della guerra\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-30-novembre_119601178-202602k.shtml",
       "published": "2026-12-01T05:00:00+00:00"
-    },
-    {
-      "id": "859fd4304bf48b055d35",
-      "source": "BBC News",
-      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T02:05:08+00:00"
     },
     {
       "id": "bc7d61a6d4d346e54562",
