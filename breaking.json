@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-01T10:40:38.076180+00:00",
+  "updated_at": "2026-12-01T10:45:33.986473+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-01T10:40:38.076180+00:00"
+      "checked_at": "2026-12-01T10:45:33.986473+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-01T10:40:38.076180+00:00"
+      "checked_at": "2026-12-01T10:45:33.986473+00:00"
     }
   },
   "items": [
+    {
+      "id": "0d69478490f6a486d851",
+      "source": "TGcom24",
+      "title": "Venezia, Tir cede all'improvviso: conducente muore schiacciato",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/venezia-conducente-tir-morto-schiacciato_119642592-202602k.shtml",
+      "published": "2026-12-01T10:40:00+00:00"
+    },
     {
       "id": "e0c025c731e785724a6a",
       "source": "BBC News",
@@ -56,7 +63,7 @@
     {
       "id": "385288f38d9a99a9d5bf",
       "source": "BBC News",
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "title": "Anthropic says it has found potential flaws in encryption technology",
       "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T08:40:34+00:00"
     },
@@ -297,13 +304,6 @@
       "title": "Spain's likely new leader looks to his right as coalition looms",
       "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-30T15:36:37+00:00"
-    },
-    {
-      "id": "320ebc6a4fbfeef01dac",
-      "source": "TGcom24",
-      "title": "Bilancio Ue, vertice Meloni-Merz: \"Distanti, ma remiamo nella stessa direzione\"",
-      "url": "https://www.tgcom24.mediaset.it/politica/italia-germania-bilancio-europeo_119618659-202602k.shtml",
-      "published": "2026-11-30T15:00:00+00:00"
     },
     {
       "id": "216dff6a40be52cd6d8e",
