@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-01T02:50:31.636603+00:00",
+  "updated_at": "2026-12-01T02:55:24.628070+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-01T02:50:31.636603+00:00"
+      "checked_at": "2026-12-01T02:55:24.628070+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-01T02:50:31.636603+00:00"
+      "checked_at": "2026-12-01T02:55:24.628070+00:00"
     }
   },
   "items": [
+    {
+      "id": "859fd4304bf48b055d35",
+      "source": "BBC News",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T02:05:08+00:00"
+    },
     {
       "id": "3f1469e0759531f203eb",
       "source": "BBC News",
@@ -199,13 +206,6 @@
       "title": "Bilancio Ue, vertice Meloni-Merz: \"Distanti, ma remiamo nella stessa direzione\"",
       "url": "https://www.tgcom24.mediaset.it/politica/italia-germania-bilancio-europeo_119618659-202602k.shtml",
       "published": "2026-11-30T15:00:00+00:00"
-    },
-    {
-      "id": "7b7af524fa6761d0e825",
-      "source": "BBC News",
-      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T14:28:39+00:00"
     },
     {
       "id": "3a87fa186c7c145e7a0a",
