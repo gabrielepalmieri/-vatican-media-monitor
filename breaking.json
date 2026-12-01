@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-01T09:45:33.163952+00:00",
+  "updated_at": "2026-12-01T09:50:32.460188+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-01T09:45:33.163952+00:00"
+      "checked_at": "2026-12-01T09:50:32.460188+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-01T09:45:33.163952+00:00"
+      "checked_at": "2026-12-01T09:50:32.460188+00:00"
     }
   },
   "items": [
+    {
+      "id": "486d2267cf1492b86d70",
+      "source": "BBC News",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T09:49:49+00:00"
+    },
     {
       "id": "934fcdebe870d616f226",
       "source": "TGcom24",
@@ -131,13 +138,6 @@
       "published": "2026-12-01T00:40:19+00:00"
     },
     {
-      "id": "486d2267cf1492b86d70",
-      "source": "BBC News",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T00:21:48+00:00"
-    },
-    {
       "id": "ca7916438273076167ca",
       "source": "TGcom24",
       "title": "Usa, giudice sospende la fucilazione del killer di Fort Hood",
@@ -157,6 +157,13 @@
       "title": "Terremoto di magnitudo 5.5 al largo delle coste del Guatemala",
       "url": "https://www.tgcom24.mediaset.it/mondo/terremoto-guatemala-messico_119633051-202602k.shtml",
       "published": "2026-11-30T22:28:00+00:00"
+    },
+    {
+      "id": "36a0b35fac1e2bd71e02",
+      "source": "BBC News",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T22:03:24+00:00"
     },
     {
       "id": "e8a90bb8841a8bba01f1",
