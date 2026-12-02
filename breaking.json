@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-02T12:45:38.266369+00:00",
+  "updated_at": "2026-12-02T12:50:31.558846+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-02T12:45:38.266369+00:00"
+      "checked_at": "2026-12-02T12:50:31.558846+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-02T12:45:38.266369+00:00"
+      "checked_at": "2026-12-02T12:50:31.558846+00:00"
     }
   },
   "items": [
+    {
+      "id": "8a62fbc4d4d367eab9cf",
+      "source": "BBC News",
+      "title": "Where will Warren Buffett's billions go?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T12:31:42+00:00"
+    },
     {
       "id": "49196a8e32ccb7350228",
       "source": "BBC News",
@@ -360,13 +367,6 @@
       "title": "How Nvidia became a money-making machine worth trillions",
       "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T10:22:28+00:00"
-    },
-    {
-      "id": "0d58dcef6b9b7d8d6595",
-      "source": "BBC News",
-      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T06:12:20+00:00"
     }
   ]
 }
