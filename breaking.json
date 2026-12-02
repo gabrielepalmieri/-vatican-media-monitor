@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-02T14:55:34.673395+00:00",
+  "updated_at": "2026-12-02T15:01:03.857815+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-02T14:55:34.673395+00:00"
+      "checked_at": "2026-12-02T15:01:03.857815+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-02T14:55:34.673395+00:00"
+      "checked_at": "2026-12-02T15:01:03.857815+00:00"
     }
   },
   "items": [
+    {
+      "id": "1308de0fb26d6478793a",
+      "source": "TGcom24",
+      "title": "Mosca: \"Droni ucraini coinvolti in attacco a Bengasi partiti dall'Albania\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-2-dicembre_119664796-202602k.shtml",
+      "published": "2026-12-02T15:00:00+00:00"
+    },
+    {
+      "id": "ea43f1aaa62e1c1da314",
+      "source": "BBC News",
+      "title": "South Africa police investigate after 122 bodies found in Cape Town",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T14:53:53+00:00"
+    },
     {
       "id": "29fecc1ae638b4d53458",
       "source": "BBC News",
@@ -334,13 +348,6 @@
       "published": "2026-12-01T19:05:05+00:00"
     },
     {
-      "id": "7fcd0a1ea8ba79bebb12",
-      "source": "TGcom24",
-      "title": "Il mercato dell'auto cresce per il 12esimo mese consecutivo: +5,2% a novembre",
-      "url": "https://www.tgcom24.mediaset.it/economia/il-mercato-dell-auto-italiano-cresce-per-il-dodicesimo-mese-5-2-a-novembre_119655329-202602k.shtml",
-      "published": "2026-12-01T18:54:00+00:00"
-    },
-    {
       "id": "6a8905d4b23d4ffbe609",
       "source": "BBC News",
       "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
@@ -367,13 +374,6 @@
       "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-01T13:46:27+00:00"
-    },
-    {
-      "id": "b1d6bccac3f6f80504a2",
-      "source": "BBC News",
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-01T10:22:28+00:00"
     }
   ]
 }
