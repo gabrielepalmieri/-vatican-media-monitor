@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-02T23:01:09.961256+00:00",
+  "updated_at": "2026-12-02T23:05:24.910080+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-02T23:01:09.961256+00:00"
+      "checked_at": "2026-12-02T23:05:24.910080+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-02T23:01:09.961256+00:00"
+      "checked_at": "2026-12-02T23:05:24.910080+00:00"
     }
   },
   "items": [
+    {
+      "id": "cb28f55b10f4d0f4e374",
+      "source": "BBC News",
+      "title": "US Supreme Court weighs state bans on assault-style rifles",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T23:01:50+00:00"
+    },
+    {
+      "id": "bddb570f18aca913286e",
+      "source": "TGcom24",
+      "title": "Usa, Corte d'appello dà il via libera alla fucilazione del killer di Fort Hood",
+      "url": "https://www.tgcom24.mediaset.it/mondo/usa-corte-appello-via-libera-fucilazione-killer-fort-hood_119687316-202602k.shtml",
+      "published": "2026-12-02T23:00:00+00:00"
+    },
     {
       "id": "d98761cd1709b02a8d18",
       "source": "TGcom24",
@@ -24,13 +38,6 @@
       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T22:23:32+00:00"
-    },
-    {
-      "id": "cb28f55b10f4d0f4e374",
-      "source": "BBC News",
-      "title": "US Supreme Court weighs state bans on assault-style rifles",
-      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T22:20:42+00:00"
     },
     {
       "id": "90ca990f7ada4a9a925f",
@@ -56,28 +63,28 @@
     {
       "id": "2096624f4e7e550e2148",
       "source": "TGcom24",
-      "title": "Strage di via D'Amelio, Dda Firenze e Caltanissetta procederanno insieme",
+      "title": "Strage di via D'Amelio, Dda di Firenze e Caltanissetta indagheranno assieme",
       "url": "https://www.tgcom24.mediaset.it/cronaca/strage-di-via-d-amelio-dda-firenze-e-caltanissetta-procederanno-insieme-sui-nuovi-elementi_119683252-202602k.shtml",
       "published": "2026-12-02T19:55:00+00:00"
     },
     {
       "id": "fc98780aa7f94d6b00b7",
       "source": "TGcom24",
-      "title": "Spagna, Sánchez si difende dalle accuse: \"Io oggetto d'indagine senza garanzie\"",
+      "title": "Spagna, Sánchez si difende dalle accuse: \"Su di me indagini senza garanzie\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/spagna-indagini-pedro-sanchez_119673712-202602k.shtml",
       "published": "2026-12-02T19:13:00+00:00"
     },
     {
       "id": "366055871a67c931db57",
       "source": "TGcom24",
-      "title": "Israele, Eisenkot: \"Netanyahu non vuole l'unità\"",
+      "title": "Israele, Eisenkot frena sul nuovo governo: \"Netanyahu non vuole unità\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-2-dicembre_119665230-202602k.shtml",
       "published": "2026-12-02T18:41:00+00:00"
     },
     {
       "id": "e70dec8e0716e6c1302a",
       "source": "TGcom24",
-      "title": "L'esercito israeliano espelle 5 soldati per le violenze in Cisgiordania",
+      "title": "Violenze in Cisgiordania, l'Idf espelle cinque soldati",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-2-dicembre_119665230-202602k.shtml",
       "published": "2026-12-02T18:02:00+00:00"
     },
@@ -98,7 +105,7 @@
     {
       "id": "aab9c2d4021d656cb5bc",
       "source": "TGcom24",
-      "title": "Garlasco, l'Arma dei carabinieri istituisce una commissione sull'operato dei Ris",
+      "title": "Garlasco, indagini interne dell'Arma dei carabinieri sull'operato del Ris",
       "url": "https://www.tgcom24.mediaset.it/cronaca/garlasco-commissione-arma-ris-parma_119678502-202602k.shtml",
       "published": "2026-12-02T17:29:00+00:00"
     },
@@ -112,7 +119,7 @@
     {
       "id": "31e5bfd03dc734b0f67a",
       "source": "TGcom24",
-      "title": "Raid russo con droni su Kiev: 14 morti e ambasciata tedesca danneggiata",
+      "title": "Droni russi su Kiev: 14 morti, danneggiata l'ambasciata tedesca",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-2-dicembre_119664796-202602k.shtml",
       "published": "2026-12-02T17:00:00+00:00"
     },
@@ -126,7 +133,7 @@
     {
       "id": "b6db2b84945ed5892556",
       "source": "TGcom24",
-      "title": "Crans-Montana, i feriti a Jessica Moretti: \"Sei scappata senza avvisarci del fuoco\"",
+      "title": "Crans-Montana, i feriti a Jessica Moretti: \"Sei fuggita senza avvisarci del fuoco\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/crans-montana-interrogatorio-jessica-moretti-norme-sicurezza_119669138-202602k.shtml",
       "published": "2026-12-02T16:31:00+00:00"
     },
@@ -297,13 +304,6 @@
       "title": "Israele, allarme terrorismo durante le feste di Hannukkah in tutto il mondo",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-2-dicembre_119665230-202602k.shtml",
       "published": "2026-12-02T09:14:00+00:00"
-    },
-    {
-      "id": "b271251f39d767247dd5",
-      "source": "TGcom24",
-      "title": "Antitrust, via libera con condizioni a Intesa all'acquisizione di Mps",
-      "url": "https://www.tgcom24.mediaset.it/economia/antitrust-autorizza-intesa-sanpaolo-acquisizione-mps_119667042-202602k.shtml",
-      "published": "2026-12-02T08:27:00+00:00"
     },
     {
       "id": "4fe15a1f2f4bd0e39cf4",
