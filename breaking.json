@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T08:50:37.157548+00:00",
+  "updated_at": "2026-12-02T08:55:31.461974+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-02T08:50:37.157548+00:00"
+      "checked_at": "2026-12-02T08:55:31.461974+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-02T08:50:37.157548+00:00"
+      "checked_at": "2026-12-02T08:55:31.461974+00:00"
     }
   },
   "items": [
@@ -26,11 +26,25 @@
       "published": "2026-12-02T08:23:26+00:00"
     },
     {
+      "id": "169250a8c2dc06572f7e",
+      "source": "BBC News",
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T07:54:45+00:00"
+    },
+    {
       "id": "e6b737260f144727655a",
       "source": "TGcom24",
       "title": "Cisgiordania, blitz Idf contro i coloni violenti: via 6 avamposti illegali",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-2-dicembre_119665230-202602k.shtml",
       "published": "2026-12-02T07:44:00+00:00"
+    },
+    {
+      "id": "f15724d1b19dc179b4ff",
+      "source": "BBC News",
+      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T07:19:41+00:00"
     },
     {
       "id": "7393efe72b4e286c7cc1",
