@@ -1,22 +1,36 @@
 {
-  "updated_at": "2026-12-03T23:01:05.915925+00:00",
+  "updated_at": "2026-12-03T23:05:24.693637+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-03T23:01:05.915925+00:00"
+      "checked_at": "2026-12-03T23:05:24.693637+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-03T23:01:05.915925+00:00"
+      "checked_at": "2026-12-03T23:05:24.693637+00:00"
     }
   },
   "items": [
+    {
+      "id": "84350fa580117a1cc6dc",
+      "source": "BBC News",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T23:02:31+00:00"
+    },
     {
       "id": "9318d0cf7c251d6e9a59",
       "source": "TGcom24",
       "title": "Uccise la fidanzata con 57 coltellate, biellese rimane ai domiciliari per obesità",
       "url": "https://www.tgcom24.mediaset.it/cronaca/dimitri-fricano-biella-domiciliari-obesita-femminicidio-erika-preti_119712137-202602k.shtml",
       "published": "2026-12-03T23:00:00+00:00"
+    },
+    {
+      "id": "d8b51801a2a761d8da42",
+      "source": "BBC News",
+      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T22:59:13+00:00"
     },
     {
       "id": "1b382cc18bdb3ac3dd72",
@@ -45,13 +59,6 @@
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T22:01:10+00:00"
-    },
-    {
-      "id": "84350fa580117a1cc6dc",
-      "source": "BBC News",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T21:35:35+00:00"
     },
     {
       "id": "c28e825a764198f3ff64",
@@ -409,13 +416,6 @@
       "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
       "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T14:53:53+00:00"
-    },
-    {
-      "id": "8a62fbc4d4d367eab9cf",
-      "source": "BBC News",
-      "title": "Where will Warren Buffett's billions go?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T13:11:25+00:00"
     }
   ]
 }
