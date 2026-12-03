@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-03T13:50:33.402840+00:00",
+  "updated_at": "2026-12-03T13:55:29.358769+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-03T13:50:33.402840+00:00"
+      "checked_at": "2026-12-03T13:55:29.358769+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-03T13:50:33.402840+00:00"
+      "checked_at": "2026-12-03T13:55:29.358769+00:00"
     }
   },
   "items": [
+    {
+      "id": "6d2f7f5312e809550a6e",
+      "source": "BBC News",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T13:53:45+00:00"
+    },
     {
       "id": "4fe9ffde0f416d1a5d80",
       "source": "TGcom24",
@@ -66,13 +73,6 @@
       "title": "Verona, maxi tamponamento tra 50 mezzi a causa di nebbia e ghiaccio: 12 feriti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/foto/verona-maxi-tamponamento-nebbia-feriti_119695174-202602k.shtml",
       "published": "2026-12-03T11:00:00+00:00"
-    },
-    {
-      "id": "6d2f7f5312e809550a6e",
-      "source": "BBC News",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T10:52:23+00:00"
     },
     {
       "id": "12949a7ea2791c8e0c3c",
@@ -374,13 +374,6 @@
       "title": "Watch: How Warren Buffett became a billionaire through investing",
       "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T04:49:26+00:00"
-    },
-    {
-      "id": "cf168f3777929b965210",
-      "source": "BBC News",
-      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T01:54:24+00:00"
     }
   ]
 }
