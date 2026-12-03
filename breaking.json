@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-03T12:20:33.329333+00:00",
+  "updated_at": "2026-12-03T12:25:24.245834+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-03T12:20:33.329333+00:00"
+      "checked_at": "2026-12-03T12:25:24.245834+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-03T12:20:33.329333+00:00"
+      "checked_at": "2026-12-03T12:25:24.245834+00:00"
     }
   },
   "items": [
+    {
+      "id": "f5d91f31c67fdcd441da",
+      "source": "BBC News",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T12:24:39+00:00"
+    },
     {
       "id": "ed9a095304eca4e67909",
       "source": "TGcom24",
       "title": "Truffe su Facebook e Instagram, la Ue accusa Meta: \"Non protegge gli utenti\"",
       "url": "https://www.tgcom24.mediaset.it/tgtech/ue-accusa-meta-truffe-facebook-instagram_119696386-202602k.shtml",
       "published": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "id": "f5d91f31c67fdcd441da",
-      "source": "BBC News",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T11:58:48+00:00"
     },
     {
       "id": "9fdf76b3a29477853d22",
@@ -388,13 +388,6 @@
       "title": "India wants a bigger parliament – but who wins, who loses?",
       "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T01:15:13+00:00"
-    },
-    {
-      "id": "f509ace61d4b05ddf16e",
-      "source": "BBC News",
-      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T00:23:36+00:00"
     }
   ]
 }
