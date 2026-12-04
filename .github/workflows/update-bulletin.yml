@@ -9,6 +9,10 @@ on:
   schedule:
     - cron: "7,22,37,52 * * * *"
 
+  workflow_run:
+    workflows: ["Update breaking news"]
+    types: [completed]
+
 permissions:
   contents: write
 
@@ -18,6 +22,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -25,6 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Refresh repository before collection
+        run: git pull --ff-only origin main
       - name: Collect official Bulletin and archive
         run: python fetch_bulletin.py
       - name: Save Bulletin indexes
