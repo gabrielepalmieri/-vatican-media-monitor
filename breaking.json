@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-04T04:25:21.753636+00:00",
+  "updated_at": "2026-12-04T04:30:46.792220+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-04T04:25:21.753636+00:00"
+      "checked_at": "2026-12-04T04:30:46.792220+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-04T04:25:21.753636+00:00"
+      "checked_at": "2026-12-04T04:30:46.792220+00:00"
     }
   },
   "items": [
+    {
+      "id": "0e2b4a8dbbd253ec7205",
+      "source": "BBC News",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T04:22:31+00:00"
+    },
     {
       "id": "aa7d15ba7209501f70ae",
       "source": "BBC News",
@@ -416,13 +423,6 @@
       "title": "Rubio warns Ukraine war risks spreading into other countries",
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-02T23:41:16+00:00"
-    },
-    {
-      "id": "6a7e7de4ddd19dde3cc1",
-      "source": "BBC News",
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T16:57:18+00:00"
     }
   ]
 }
