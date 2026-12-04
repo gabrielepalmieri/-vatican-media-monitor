@@ -66,7 +66,7 @@ def parse_cnn_article(page, url, author, listing_url, topic_for, valid_title, re
     return {'id':sha1((title.lower()+'cnn').encode()).hexdigest()[:16],
             'title':title, 'url':link, 'article_url':link, 'source':'CNN',
             'author':author, 'author_url':listing_url, 'author_verified':True,
-            'published':date.isoformat(), 'country':'Stati Uniti', 'language':'English',
+            'published':date.isoformat(), 'publisher_published':date.isoformat(), 'country':'Stati Uniti', 'language':'English',
             'topic':topic_for(title), 'kind':'news', 'cluster_size':1, 'origin':'direct',
             'direct_author_checked_at':now.isoformat()}
 

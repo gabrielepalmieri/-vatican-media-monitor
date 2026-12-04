@@ -199,7 +199,7 @@ def enrich_vaticanists(items, limit=48, now=None):
     print(f"Vaticanisti: {len(batch)} bylines checked; {sum(bool(x.get('vaticanist_ids')) for x in items)} articles matched", flush=True)
 
 
-def author_searches(now=None):
+def author_searches(now=None, primary_sources=None):
     """Rotate compact author searches; never treat a search match as a byline."""
     now = now or datetime.now(timezone.utc)
     groups = [ROSTER[i:i+5] for i in range(0, len(ROSTER), 5)]
@@ -210,3 +210,28 @@ def author_searches(now=None):
         names = ' OR '.join('"'+p['aliases'][-1]+'"' for p in group)
         for edition in [('Stati Uniti', 'English', 'en', 'US', 'US:en'), ('Italia', 'Italiano', 'it', 'IT', 'IT:it')]:
             yield f'({names}) {subjects} when:7d', edition
+
+    # Search the selected journalists on their own publishers, in the publisher's main edition.
+    editions={
+        'Italia':('Italia','Italiano','it','IT','IT:it'),
+        'Stati Uniti':('Stati Uniti','English','en','US','US:en'),
+        'Regno Unito':('Regno Unito','English','en','GB','GB:en'),
+        'Francia':('Francia','Français','fr','FR','FR:fr'),
+        'Germania':('Germania','Deutsch','de','DE','DE:de'),
+        'Spagna':('Spagna','Español','es','ES','ES:es'),
+        'America Latina':('America Latina','Español','es-419','MX','MX:es-419'),
+        'Brasile':('Brasile','Português','pt-BR','BR','BR:pt-419'),
+        'Portogallo':('Portogallo','Português','pt-PT','PT','PT:pt-150'),
+    }
+    for group in selected:
+        for person in group:
+            label=normalized(person['source'])
+            matches=[]
+            for country,name,aliases,domain in primary_sources or []:
+                names=[normalized(name)]+[normalized(a) for a in aliases]
+                score=max((1000+len(a) if label==a else len(a) if len(a)>=3 and a in label else 0 for a in names),default=0)
+                if score:matches.append((score,country,domain))
+            if not matches:continue
+            _,country,domain=max(matches,key=lambda x:x[0])
+            if country not in editions:continue
+            yield f'"{person["aliases"][-1]}" site:{domain} ({subjects}) when:7d', editions[country]

@@ -12,6 +12,7 @@ from xml.etree import ElementTree as ET
 from author_sources import AUTHOR_SOURCES, fetch_author_source
 from social_accounts import feed_account, profile_account, enrich_social_posts
 from vaticanist_authors import ROSTER, author_searches, enrich_vaticanists
+from original_versions import recover_original_versions
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "news.json"
@@ -426,7 +427,7 @@ def main() -> None:
         jobs.append((feed_url(dedicated,"pt-PT","PT","PT:pt-150"),"Portogallo","Português","news"))
     for country, language, source, url in DIRECT_FEEDS:
         jobs.append((url,country,language,"news",source))
-    for query, (country, language, hl, gl, ceid) in author_searches():
+    for query, (country, language, hl, gl, ceid) in author_searches(primary_sources=PRIORITY_SOURCES+AGENCY_SOURCES):
         jobs.append((feed_url(query,hl,gl,ceid),country,language,"news","",True))
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures=[pool.submit(fetch_author_source, config, fetch, topic_for, valid_title, RETENTION_DAYS) for config in AUTHOR_SOURCES]
@@ -445,6 +446,7 @@ def main() -> None:
         except (OSError, ValueError, KeyError, TypeError) as exc:
             print(f"Archivio precedente non utilizzabile: {exc}")
     enrich_vaticanists(items)
+    recover_original_versions(items, topic_for, valid_title, RETENTION_DAYS)
     enrich_social_posts(items, fetch)
     social_by_url={x["url"]:{"author":x["author"],"author_url":x.get("author_url", "")} for x in items if x.get("kind")=="social" and x.get("author")}
     unique={}
@@ -467,18 +469,21 @@ def main() -> None:
             unique[key]=x
         else:
             old=unique[key]
-            author_item=x if x.get("author") else old if old.get("author") else None
+            author_item=x if x.get("version_found_from") else old if old.get("version_found_from") else x if x.get("author") else old if old.get("author") else None
             direct_url=x["url"] if x.get("origin")=="direct" else old["url"] if old.get("origin")=="direct" else None
             if x["published"]>old["published"]: unique[key]=x
             if author_item:
                 unique[key]["author"]=author_item["author"]
                 unique[key]["author_url"]=author_item.get("author_url", "")
-            for field in ("article_url", "author_verified", "byline_checked_at", "vaticanist_ids", "vaticanist_names", "author_search", "direct_author_checked_at"):
+            for field in ("article_url", "author_verified", "byline_checked_at", "vaticanist_ids", "vaticanist_names", "author_search", "direct_author_checked_at", "publisher_published", "source_original_url", "original_captured", "version_found_from"):
                 if field in old or field in x:
                     unique[key][field] = x.get(field) or old.get(field)
             if direct_url:
                 unique[key]["url"]=direct_url
                 unique[key]["origin"]="direct"
+    for item in unique.values():
+        if item.get("publisher_published"):
+            item["published"] = item["publisher_published"]
     ordered=sorted(unique.values(),key=lambda x:x["published"],reverse=True)
     result=balanced_selection(ordered)
     cluster(result)

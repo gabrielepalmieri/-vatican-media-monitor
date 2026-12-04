@@ -6,6 +6,8 @@ on:
     paths:
       - "fetch_news.py"
       - "author_sources.py"
+      - "original_versions.py"
+      - "test_original_versions.py"
       - "test_author_sources.py"
       - "vaticanist_authors.py"
       - "vaticanists.json"
@@ -54,7 +56,7 @@ jobs:
           PY
           fi
       - name: Check article attribution
-        run: python -m unittest test_vaticanists test_author_sources
+        run: python -m unittest test_vaticanists test_author_sources test_original_versions
       - name: Update international news when due
         if: env.SKIP_RECOVERY != '1'
         run: python fetch_news.py
@@ -63,6 +65,7 @@ jobs:
           git config user.name "vatican-media-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
           git add news.json vaticanist_bylines.json
+          if [ -f original_versions.json ]; then git add original_versions.json; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update news feed"
           for attempt in 1 2 3 4; do
