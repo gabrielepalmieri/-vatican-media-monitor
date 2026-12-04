@@ -5,6 +5,8 @@ on:
   push:
     paths:
       - "fetch_news.py"
+      - "author_sources.py"
+      - "test_author_sources.py"
       - "vaticanist_authors.py"
       - "vaticanists.json"
       - "test_vaticanists.py"
@@ -52,7 +54,7 @@ jobs:
           PY
           fi
       - name: Check article attribution
-        run: python -m unittest test_vaticanists
+        run: python -m unittest test_vaticanists test_author_sources
       - name: Update international news when due
         if: env.SKIP_RECOVERY != '1'
         run: python fetch_news.py

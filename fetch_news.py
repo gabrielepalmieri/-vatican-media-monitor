@@ -110,6 +110,7 @@ DIRECT_TERMS = (
 # Testate interrogate anche con ricerche dedicate, per ridurre la dipendenza
 # dall'ordinamento generale di Google News. La dashboard ne mostra l'esito.
 PRIORITY_SOURCES = [
+    ("Stati Uniti", "CNN", ["cnn", "cnn.com"], "www.cnn.com"),
     ("Italia", "Domani", ["domani", "editorialedomani.it"], "editorialedomani.it"),
     ("Italia", "Il Tempo", ["il tempo", "iltempo.it"], "iltempo.it"),
     ("Italia", "Il Giornale", ["il giornale", "ilgiornale.it"], "ilgiornale.it"),
@@ -223,6 +224,7 @@ def valid_title(title: str) -> bool:
 def topic_for(title: str) -> str:
     low = title.lower()
     for topic, words in TOPICS.items():
+        if topic == "Pace e diplomazia" and re.search(r"\b(?:west bank|cisgiordania|ribera occidental|westjordanland)\b", low): return topic
         if any(w in low for w in words) or (topic == "Finanze" and re.search(r"\bior\b", low)): return topic
     return "Attualità"
 
@@ -471,7 +473,7 @@ def main() -> None:
             if author_item:
                 unique[key]["author"]=author_item["author"]
                 unique[key]["author_url"]=author_item.get("author_url", "")
-            for field in ("article_url", "author_verified", "byline_checked_at", "vaticanist_ids", "vaticanist_names", "author_search"):
+            for field in ("article_url", "author_verified", "byline_checked_at", "vaticanist_ids", "vaticanist_names", "author_search", "direct_author_checked_at"):
                 if field in old or field in x:
                     unique[key][field] = x.get(field) or old.get(field)
             if direct_url:
