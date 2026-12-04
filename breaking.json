@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-04T12:30:51.628510+00:00",
+  "updated_at": "2026-12-04T12:35:23.910322+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-04T12:30:51.628510+00:00"
+      "checked_at": "2026-12-04T12:35:23.910322+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-04T12:30:51.628510+00:00"
+      "checked_at": "2026-12-04T12:35:23.910322+00:00"
     }
   },
   "items": [
+    {
+      "id": "327c2d18cdc9f34111fa",
+      "source": "TGcom24",
+      "title": "Garlasco, perquisito il tenente colonnello del Ris dei carabinieri Marino",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/garlasco-perquisito-tenente-carabinieri-alberto-marino_119727671-202602k.shtml",
+      "published": "2026-12-04T12:35:00+00:00"
+    },
     {
       "id": "aa7d15ba7209501f70ae",
       "source": "BBC News",
@@ -320,13 +327,6 @@
       "published": "2026-12-03T16:46:35+00:00"
     },
     {
-      "id": "f288b94f30dd4a1b2e61",
-      "source": "TGcom24",
-      "title": "Mozambico, decapitati due cristiani a Cabo Delgado",
-      "url": "https://www.tgcom24.mediaset.it/mondo/mozambico-decapitati-due-cristiani_119706223-202602k.shtml",
-      "published": "2026-12-03T16:38:00+00:00"
-    },
-    {
       "id": "2375d9cb397f9021ed3f",
       "source": "BBC News",
       "title": "What we know about the Senegal migrant boat tragedy",
@@ -416,20 +416,6 @@
       "title": "Afghans face deportation from US despite fears for their safety",
       "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T03:32:31+00:00"
-    },
-    {
-      "id": "82f3edf317340e6e047e",
-      "source": "BBC News",
-      "title": "Malawi motorists spend days in queues as shortages drive up prices",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:31:39+00:00"
-    },
-    {
-      "id": "2541ecb530a26e0777c9",
-      "source": "BBC News",
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:31:07+00:00"
     }
   ]
 }
