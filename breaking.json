@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-04T14:35:23.851452+00:00",
+  "updated_at": "2026-12-04T14:40:37.522951+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-04T14:35:23.851452+00:00"
+      "checked_at": "2026-12-04T14:40:37.522951+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-04T14:35:23.851452+00:00"
+      "checked_at": "2026-12-04T14:40:37.522951+00:00"
     }
   },
   "items": [
+    {
+      "id": "4674177a34cb9da589fa",
+      "source": "BBC News",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T14:36:12+00:00"
+    },
     {
       "id": "3267b84be86b2e0534ee",
       "source": "TGcom24",
@@ -26,13 +33,6 @@
       "published": "2026-12-04T14:19:25+00:00"
     },
     {
-      "id": "4674177a34cb9da589fa",
-      "source": "BBC News",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T14:12:33+00:00"
-    },
-    {
       "id": "26ca39b04762026fe013",
       "source": "TGcom24",
       "title": "Istat: il carrello della spesa è più scarno, ma costa quasi uguale",
@@ -42,7 +42,7 @@
     {
       "id": "518e914f8f4eb33359cd",
       "source": "BBC News",
-      "title": "More infant remains recovered at former mother-and-babies home",
+      "title": "More infant remains recovered at former mother-and-baby home",
       "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T13:37:02+00:00"
     },
