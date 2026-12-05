@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T07:01:02.244200+00:00",
+  "updated_at": "2026-12-05T07:05:22.377197+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T07:01:02.244200+00:00"
+      "checked_at": "2026-12-05T07:05:22.377197+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T07:01:02.244200+00:00"
+      "checked_at": "2026-12-05T07:05:22.377197+00:00"
     }
   },
   "items": [
@@ -19,11 +19,25 @@
       "published": "2026-12-05T06:57:02+00:00"
     },
     {
+      "id": "334b9dc5e4e0d92e9f05",
+      "source": "BBC News",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:56:25+00:00"
+    },
+    {
       "id": "b59c0978938fc8a72fd2",
       "source": "TGcom24",
       "title": "Ucraina, nuovi raid russi su Kiev: esplosioni nella capitale",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-5-dicembre_119750067-202602k.shtml",
       "published": "2026-12-05T06:30:00+00:00"
+    },
+    {
+      "id": "18a528f1819ee20da2e8",
+      "source": "BBC News",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:05:38+00:00"
     },
     {
       "id": "a5d8ab45cd2fe4d94bb2",
@@ -285,13 +299,6 @@
       "published": "2026-12-04T15:36:00+00:00"
     },
     {
-      "id": "781aaad0ecfac1cf7137",
-      "source": "BBC News",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T14:52:51+00:00"
-    },
-    {
       "id": "3267b84be86b2e0534ee",
       "source": "TGcom24",
       "title": "Israele, Netanyahu: \"No a un nuovo governo con nemici dello Stato\"",
@@ -346,13 +353,6 @@
       "title": "The Taliban didn't ban the use of women's names - but it's complicated",
       "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T22:59:13+00:00"
-    },
-    {
-      "id": "f7506eaf56efcfd6269f",
-      "source": "BBC News",
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T22:57:43+00:00"
     }
   ]
 }
