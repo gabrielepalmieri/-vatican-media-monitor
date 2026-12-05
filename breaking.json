@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-05T09:30:49.017296+00:00",
+  "updated_at": "2026-12-05T09:35:22.411097+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T09:30:49.017296+00:00"
+      "checked_at": "2026-12-05T09:35:22.411097+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T09:30:49.017296+00:00"
+      "checked_at": "2026-12-05T09:35:22.411097+00:00"
     }
   },
   "items": [
+    {
+      "id": "3de4302f2c51afc5ff5b",
+      "source": "TGcom24",
+      "title": "Cybersicurezza, Acn: \"Rafforzare sistemi digitali protetti da crittografia\"",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/acn-cybersicurezza-rafforzare-sistemi-digitali_119754222-202602k.shtml",
+      "published": "2026-12-05T09:30:00+00:00"
+    },
     {
       "id": "7a2d1b3510f0b2523ed3",
       "source": "BBC News",
@@ -38,6 +45,13 @@
       "title": "Garlasco, difesa Stasi: \"Colpo letale su Chiara Poggi sferrato un'ora dopo il primo\"",
       "url": "https://www.tgcom24.mediaset.it/cronaca/delitto-garlasco-alberto-stasi-chiara-poggi-orario-morte_119752672-202602k.shtml",
       "published": "2026-12-05T08:16:00+00:00"
+    },
+    {
+      "id": "f26b14039b7f2581c8f2",
+      "source": "BBC News",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:10:36+00:00"
     },
     {
       "id": "bd183a7f4136bfbe3b5c",
@@ -313,13 +327,6 @@
       "published": "2026-12-04T17:02:00+00:00"
     },
     {
-      "id": "d88025a75d26e57149be",
-      "source": "BBC News",
-      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T16:52:39+00:00"
-    },
-    {
       "id": "443cd737291f3a2ebaaf",
       "source": "TGcom24",
       "title": "Hong Kong, l'ex marito di Abby Choi condannato all'ergastolo",
@@ -360,13 +367,6 @@
       "title": "Istat: il carrello della spesa è più scarno, ma costa quasi uguale",
       "url": "https://www.tgcom24.mediaset.it/economia/spesa-alimentare-carrello-italiani-comprano-meno_119730372-202602k.shtml",
       "published": "2026-12-04T14:00:00+00:00"
-    },
-    {
-      "id": "25a21475bedd35d7bc9e",
-      "source": "TGcom24",
-      "title": "Torino, 5 condanne per il crollo della gru che costò la vita a 3 operai",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/crollo-gru-torino-cinque-condanne-morte-tre-operai_119727461-202602k.shtml",
-      "published": "2026-12-04T13:10:00+00:00"
     }
   ]
 }
