@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-05T19:01:01.024029+00:00",
+  "updated_at": "2026-12-05T19:05:21.397397+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T19:01:01.024029+00:00"
+      "checked_at": "2026-12-05T19:05:21.397397+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T19:01:01.024029+00:00"
+      "checked_at": "2026-12-05T19:05:21.397397+00:00"
     }
   },
   "items": [
+    {
+      "id": "dd22f8db795e362d0bcf",
+      "source": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T19:04:15+00:00"
+    },
     {
       "id": "5870899a9962de5511f7",
       "source": "BBC News",
@@ -108,13 +115,6 @@
       "title": "Ucraina, Zelensky: \"Attacco brutale a Zaporizhzhia, 5 feriti tra cui due bambini\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-5-dicembre_119750067-202602k.shtml",
       "published": "2026-12-05T12:35:00+00:00"
-    },
-    {
-      "id": "dd22f8db795e362d0bcf",
-      "source": "BBC News",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T12:28:39+00:00"
     },
     {
       "id": "3950b2ce304df504cbc9",
@@ -248,13 +248,6 @@
       "title": "Iran, caccia Usa precipita vicino Hormuz: pilota salvato da nave-drone americana",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-5-dicembre_119749853-202602k.shtml",
       "published": "2026-12-05T05:30:00+00:00"
-    },
-    {
-      "id": "c5fd06dba3edf4f31ceb",
-      "source": "TGcom24",
-      "title": "Medio Oriente, Board of Peace: \"Forza internazionale a Gaza entro due mesi\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/board-of-peace-forza-internazionale-gaza-israele-spiegamento_119748938-202602k.shtml",
-      "published": "2026-12-05T05:00:00+00:00"
     },
     {
       "id": "711763ea1b4b37458ece",
