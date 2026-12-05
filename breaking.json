@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T09:10:32.333245+00:00",
+  "updated_at": "2026-12-05T09:15:30.969725+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T09:10:32.333245+00:00"
+      "checked_at": "2026-12-05T09:15:30.969725+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T09:10:32.333245+00:00"
+      "checked_at": "2026-12-05T09:15:30.969725+00:00"
     }
   },
   "items": [
@@ -80,6 +80,13 @@
       "title": "Highway tunnel fire in China kills 26, state media reports",
       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T06:05:38+00:00"
+    },
+    {
+      "id": "3003910a9a37fe5f94cf",
+      "source": "BBC News",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:02:51+00:00"
     },
     {
       "id": "a5d8ab45cd2fe4d94bb2",
@@ -360,13 +367,6 @@
       "title": "Torino, 5 condanne per il crollo della gru che costò la vita a 3 operai",
       "url": "https://www.tgcom24.mediaset.it/cronaca/crollo-gru-torino-cinque-condanne-morte-tre-operai_119727461-202602k.shtml",
       "published": "2026-12-04T13:10:00+00:00"
-    },
-    {
-      "id": "d8b51801a2a761d8da42",
-      "source": "BBC News",
-      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T22:59:13+00:00"
     }
   ]
 }
