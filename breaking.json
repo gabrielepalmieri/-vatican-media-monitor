@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-05T06:45:31.485841+00:00",
+  "updated_at": "2026-12-05T06:50:33.893600+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T06:45:31.485841+00:00"
+      "checked_at": "2026-12-05T06:50:33.893600+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T06:45:31.485841+00:00"
+      "checked_at": "2026-12-05T06:50:33.893600+00:00"
     }
   },
   "items": [
+    {
+      "id": "cf70d12151c294c0d6da",
+      "source": "BBC News",
+      "title": "Regulate AI worldwide or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:46:26+00:00"
+    },
     {
       "id": "b59c0978938fc8a72fd2",
       "source": "TGcom24",
       "title": "Ucraina, nuovi raid russi su Kiev: esplosioni nella capitale",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-5-dicembre_119750067-202602k.shtml",
       "published": "2026-12-05T06:30:00+00:00"
-    },
-    {
-      "id": "cf70d12151c294c0d6da",
-      "source": "BBC News",
-      "title": "Anthropic investor calls for global AI regulations or risk extinction",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:01:17+00:00"
     },
     {
       "id": "a5d8ab45cd2fe4d94bb2",
@@ -353,13 +353,6 @@
       "title": "What we learned from Jensen Huang's tense Senate hearing",
       "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-03T22:57:43+00:00"
-    },
-    {
-      "id": "984d2cebdbe337be07d8",
-      "source": "BBC News",
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T18:48:17+00:00"
     }
   ]
 }
