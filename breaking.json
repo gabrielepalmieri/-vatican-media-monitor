@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-05T09:50:30.967056+00:00",
+  "updated_at": "2026-12-05T09:55:24.577955+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T09:50:30.967056+00:00"
+      "checked_at": "2026-12-05T09:55:24.577955+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T09:50:30.967056+00:00"
+      "checked_at": "2026-12-05T09:55:24.577955+00:00"
     }
   },
   "items": [
+    {
+      "id": "52b8e8910603c40ed344",
+      "source": "TGcom24",
+      "title": "Lampedusa, sbarcano 40 migranti: un uomo muore in ospedale",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/migranti-sbarco-lampedusa-morto-libia_119756819-202602k.shtml",
+      "published": "2026-12-05T09:50:00+00:00"
+    },
     {
       "id": "3de4302f2c51afc5ff5b",
       "source": "TGcom24",
@@ -360,13 +367,6 @@
       "title": "What we know about deadly accident at Russian nuclear centre",
       "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-04T14:19:25+00:00"
-    },
-    {
-      "id": "26ca39b04762026fe013",
-      "source": "TGcom24",
-      "title": "Istat: il carrello della spesa è più scarno, ma costa quasi uguale",
-      "url": "https://www.tgcom24.mediaset.it/economia/spesa-alimentare-carrello-italiani-comprano-meno_119730372-202602k.shtml",
-      "published": "2026-12-04T14:00:00+00:00"
     }
   ]
 }
