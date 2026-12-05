@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-05T20:40:28.531800+00:00",
+  "updated_at": "2026-12-05T20:45:30.477000+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T20:40:28.531800+00:00"
+      "checked_at": "2026-12-05T20:45:30.477000+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T20:40:28.531800+00:00"
+      "checked_at": "2026-12-05T20:45:30.477000+00:00"
     }
   },
   "items": [
+    {
+      "id": "a1add7a4d1009bcc1759",
+      "source": "BBC News",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:41:14+00:00"
+    },
     {
       "id": "f26b14039b7f2581c8f2",
       "source": "BBC News",
@@ -31,13 +38,6 @@
       "title": "Pozzuoli, 25enne torna per il funerale dell'amico e muore in un incidente",
       "url": "https://www.tgcom24.mediaset.it/cronaca/pozzuoli-25enne-muore-funerale-amico_119782419-202602k.shtml",
       "published": "2026-12-05T20:15:00+00:00"
-    },
-    {
-      "id": "a1add7a4d1009bcc1759",
-      "source": "BBC News",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:08:19+00:00"
     },
     {
       "id": "6845b17c529d7eb473b7",
