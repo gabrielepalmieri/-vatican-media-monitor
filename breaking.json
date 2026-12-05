@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-05T18:55:21.701968+00:00",
+  "updated_at": "2026-12-05T19:01:01.024029+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-05T18:55:21.701968+00:00"
+      "checked_at": "2026-12-05T19:01:01.024029+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-05T18:55:21.701968+00:00"
+      "checked_at": "2026-12-05T19:01:01.024029+00:00"
     }
   },
   "items": [
+    {
+      "id": "5870899a9962de5511f7",
+      "source": "BBC News",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:55:01+00:00"
+    },
     {
       "id": "0fdf7f092550f866cba7",
       "source": "TGcom24",
@@ -129,13 +136,6 @@
       "title": "Cosenza, ritrovata la 15enne scomparsa insieme al fidanzato",
       "url": "https://www.tgcom24.mediaset.it/cronaca/cosenza-15enne-scomparsa_119758120-202602k.shtml",
       "published": "2026-12-05T11:00:00+00:00"
-    },
-    {
-      "id": "cf70d12151c294c0d6da",
-      "source": "BBC News",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T10:59:40+00:00"
     },
     {
       "id": "f95411f9e247f1b76b9e",
