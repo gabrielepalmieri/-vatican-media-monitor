@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-06T18:55:25.197479+00:00",
+  "updated_at": "2026-12-06T19:00:58.429680+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-06T18:55:25.197479+00:00"
+      "checked_at": "2026-12-06T19:00:58.429680+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-06T18:55:25.197479+00:00"
+      "checked_at": "2026-12-06T19:00:58.429680+00:00"
     }
   },
   "items": [
+    {
+      "id": "e0fda6105b1f4dd65560",
+      "source": "BBC News",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T18:53:33+00:00"
+    },
     {
       "id": "fa193042603258c3b4ab",
       "source": "BBC News",
@@ -332,13 +339,6 @@
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T08:54:40+00:00"
-    },
-    {
-      "id": "334b9dc5e4e0d92e9f05",
-      "source": "BBC News",
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:56:25+00:00"
     }
   ]
 }
