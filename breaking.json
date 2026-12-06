@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-06T04:55:23.878781+00:00",
+  "updated_at": "2026-12-06T05:00:57.287549+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-06T04:55:23.878781+00:00"
+      "ok": true,
+      "checked_at": "2026-12-06T05:00:57.287549+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-06T04:55:23.878781+00:00"
+      "checked_at": "2026-12-06T05:00:57.287549+00:00"
     }
   },
   "items": [
+    {
+      "id": "cdc320fcb09249cc95b5",
+      "source": "TGcom24",
+      "title": "Trump: \"L'esecuzione del killer di Fort Hood un atto di giustizia\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/usa-il-killer-di-fort-hood-giustiziato-per-fucilazione-_119780256-202602k.shtml",
+      "published": "2026-12-06T05:00:00+00:00"
+    },
     {
       "id": "f26b14039b7f2581c8f2",
       "source": "BBC News",
@@ -24,6 +31,13 @@
       "title": "Watch: What we know about attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T22:59:01+00:00"
+    },
+    {
+      "id": "003170aea5154ae1f0d8",
+      "source": "TGcom24",
+      "title": "Frontale tra due auto nel Cremonese, un morto e un ferito grave",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/frontale-auto-cremonese-un-morto-un-ferito-grave_119788271-202602k.shtml",
+      "published": "2026-12-05T22:59:00+00:00"
     },
     {
       "id": "055627c0db1b9d31bff0",
@@ -220,20 +234,6 @@
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T08:54:40+00:00"
-    },
-    {
-      "id": "6c19213cd2a773cd930a",
-      "source": "TGcom24",
-      "title": "Natale, Confcommercio: in calo budget per i regali, spesa media di 209 euro",
-      "url": "https://www.tgcom24.mediaset.it/tgcomlab/trend/natale-2026-tredicesime-regali_119754216-202602k.shtml",
-      "published": "2026-12-05T08:50:00+00:00"
-    },
-    {
-      "id": "dc46a6b31ec5362f035f",
-      "source": "TGcom24",
-      "title": "Garlasco, difesa Stasi: \"Colpo letale su Chiara Poggi sferrato un'ora dopo il primo\"",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/delitto-garlasco-alberto-stasi-chiara-poggi-orario-morte_119752672-202602k.shtml",
-      "published": "2026-12-05T08:16:00+00:00"
     },
     {
       "id": "334b9dc5e4e0d92e9f05",
