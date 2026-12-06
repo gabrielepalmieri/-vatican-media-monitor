@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-06T12:15:34.071431+00:00",
+  "updated_at": "2026-12-06T12:20:40.316148+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-06T12:15:34.071431+00:00"
+      "checked_at": "2026-12-06T12:20:40.316148+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-06T12:15:34.071431+00:00"
+      "checked_at": "2026-12-06T12:20:40.316148+00:00"
     }
   },
   "items": [
+    {
+      "id": "1b156dd02ac369b6f4ea",
+      "source": "BBC News",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T12:17:02+00:00"
+    },
     {
       "id": "00621201f546d972f484",
       "source": "TGcom24",
@@ -52,13 +59,6 @@
       "title": "Grosseto, 20 persone in ospedale per intossicazione da monossido di carbonio",
       "url": "https://www.tgcom24.mediaset.it/cronaca/monossido-di-carbonio-intossicazione-grosseto-esalazioni-ospedale_119799968-202602k.shtml",
       "published": "2026-12-06T09:32:00+00:00"
-    },
-    {
-      "id": "1b156dd02ac369b6f4ea",
-      "source": "BBC News",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T09:08:08+00:00"
     },
     {
       "id": "47722a59301e31eb0b38",
