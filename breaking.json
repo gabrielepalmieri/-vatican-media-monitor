@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T07:01:02.413802+00:00",
+  "updated_at": "2026-12-07T07:05:22.712200+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-07T07:01:02.413802+00:00"
+      "checked_at": "2026-12-07T07:05:22.712200+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-07T07:01:02.413802+00:00"
+      "checked_at": "2026-12-07T07:05:22.712200+00:00"
     }
   },
   "items": [
@@ -38,13 +38,6 @@
       "title": "'They hate you,' Zelensky warns UK about Russia",
       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-07T05:49:18+00:00"
-    },
-    {
-      "id": "34e7466d28bb25f0dd99",
-      "source": "TGcom24",
-      "title": "Usa, raid contro presunta imbarcazione di narcotrafficanti nel Mar dei Caraibi: due morti",
-      "url": "https://www.tgcom24.mediaset.it/mondo/usa-mar-caraibi-blitz-narcotraffico-droga-imbarcazione_119842522-202602k.shtml",
-      "published": "2026-12-07T05:30:00+00:00"
     },
     {
       "id": "d910440d0ccceba31f27",
@@ -285,6 +278,13 @@
       "published": "2026-12-06T12:36:00+00:00"
     },
     {
+      "id": "232f2cd8fb7e0d8fd9c3",
+      "source": "TGcom24",
+      "title": "Caserta, sequestrato maxi-allevamento di bovini da latte: \"Amianto su tettoie\"",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/caserta-sequestro-maxi-allenamento_119805831-202602k.shtml",
+      "published": "2026-12-06T11:35:00+00:00"
+    },
+    {
       "id": "e1617ffdd1dc466df798",
       "source": "BBC News",
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
@@ -346,13 +346,6 @@
       "title": "Greece tax site temporarily taken offline over cyber-attack",
       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T20:16:36+00:00"
-    },
-    {
-      "id": "dd22f8db795e362d0bcf",
-      "source": "BBC News",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T19:04:15+00:00"
     }
   ]
 }
