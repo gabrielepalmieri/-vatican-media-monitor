@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T08:05:25.818560+00:00",
+  "updated_at": "2026-12-07T08:10:31.764925+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-07T08:05:25.818560+00:00"
+      "checked_at": "2026-12-07T08:10:31.764925+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-07T08:05:25.818560+00:00"
+      "checked_at": "2026-12-07T08:10:31.764925+00:00"
     }
   },
   "items": [
@@ -33,11 +33,25 @@
       "published": "2026-12-07T07:39:15+00:00"
     },
     {
+      "id": "5bbf29e6b13f565466f5",
+      "source": "BBC News",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T07:27:16+00:00"
+    },
+    {
       "id": "3f363fbe406a6520c0d0",
       "source": "TGcom24",
       "title": "Zelensky: \"Meloni amica intima, ma se vedremo navi russe in acque neutrali reagiremo\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-7-dicembre_119843116-202602k.shtml",
       "published": "2026-12-07T07:20:00+00:00"
+    },
+    {
+      "id": "db2c835d06d0b726bb20",
+      "source": "BBC News",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T07:11:13+00:00"
     },
     {
       "id": "5d1c9d339a6e885b6141",
@@ -339,13 +353,6 @@
       "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
       "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-05T20:46:13+00:00"
-    },
-    {
-      "id": "33c7382d6767c5b5e177",
-      "source": "BBC News",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:16:36+00:00"
     }
   ]
 }
