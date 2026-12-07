@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-07T10:55:23.638212+00:00",
+  "updated_at": "2026-12-07T11:01:10.924886+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-07T10:55:23.638212+00:00"
+      "checked_at": "2026-12-07T11:01:10.924886+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-07T10:55:23.638212+00:00"
+      "checked_at": "2026-12-07T11:01:10.924886+00:00"
     }
   },
   "items": [
+    {
+      "id": "b7e9e1d3a9d24eadf96a",
+      "source": "TGcom24",
+      "title": "Israele, media: Eisenkot notifica a capo del Parlamento di aver formato il governo",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-7-dicembre_119842579-202602k.shtml",
+      "published": "2026-12-07T10:57:00+00:00"
+    },
     {
       "id": "5d3562794691f431e946",
       "source": "BBC News",
@@ -360,13 +367,6 @@
       "title": "I let an AI agent organise my life and it became weirdly protective of me",
       "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-06T00:28:18+00:00"
-    },
-    {
-      "id": "7d71d31fdf00d393f6d6",
-      "source": "BBC News",
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T22:59:01+00:00"
     }
   ]
 }
