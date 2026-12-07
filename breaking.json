@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-07T05:01:07.636392+00:00",
+  "updated_at": "2026-12-07T05:05:25.848168+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-07T05:01:07.636392+00:00"
+      "ok": true,
+      "checked_at": "2026-12-07T05:05:25.848168+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-07T05:01:07.636392+00:00"
+      "checked_at": "2026-12-07T05:05:25.848168+00:00"
     }
   },
   "items": [
+    {
+      "id": "d910440d0ccceba31f27",
+      "source": "TGcom24",
+      "title": "Incidenti, Asaps: \"223 ciclisti morti sulle strade italiane da inizio anno\"",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/asaps-ciclisti-morti-strade-italiane_119841709-202602k.shtml",
+      "published": "2026-12-07T05:02:00+00:00"
+    },
     {
       "id": "9affa7bd50a7d60ef5cb",
       "source": "BBC News",
@@ -276,13 +283,6 @@
       "title": "Zelensky conferma: \"Non sono stato invitato dagli Usa al vertice del G20\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-6-dicembre_119792314-202602k.shtml",
       "published": "2026-12-06T10:01:00+00:00"
-    },
-    {
-      "id": "1da901538c395843e969",
-      "source": "TGcom24",
-      "title": "Grosseto, 20 persone in ospedale per intossicazione da monossido di carbonio",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/monossido-di-carbonio-intossicazione-grosseto-esalazioni-ospedale_119799968-202602k.shtml",
-      "published": "2026-12-06T09:32:00+00:00"
     },
     {
       "id": "47722a59301e31eb0b38",
