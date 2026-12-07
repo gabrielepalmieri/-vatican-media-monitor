@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-07T07:40:33.554322+00:00",
+  "updated_at": "2026-12-07T07:45:34.168281+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-07T07:40:33.554322+00:00"
+      "checked_at": "2026-12-07T07:45:34.168281+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-07T07:40:33.554322+00:00"
+      "checked_at": "2026-12-07T07:45:34.168281+00:00"
     }
   },
   "items": [
+    {
+      "id": "87fefa5eed6a5cafd124",
+      "source": "BBC News",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T07:41:57+00:00"
+    },
     {
       "id": "5fe5e6687f05aa24a40f",
       "source": "BBC News",
@@ -47,13 +54,6 @@
       "published": "2026-12-07T06:00:00+00:00"
     },
     {
-      "id": "87fefa5eed6a5cafd124",
-      "source": "BBC News",
-      "title": "'They hate you,' Zelensky warns UK about Russia",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T05:49:18+00:00"
-    },
-    {
       "id": "d910440d0ccceba31f27",
       "source": "TGcom24",
       "title": "Incidenti, Asaps: \"223 ciclisti morti sulle strade italiane da inizio anno\"",
@@ -70,7 +70,7 @@
     {
       "id": "81bcdaaaf4f55e40f04e",
       "source": "BBC News",
-      "title": "Eisenkot says he is ready to form Israeli government",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
       "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-07T01:32:32+00:00"
     },
