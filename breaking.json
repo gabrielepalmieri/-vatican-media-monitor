@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-08T12:25:24.762320+00:00",
+  "updated_at": "2026-12-08T12:30:56.212899+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-08T12:25:24.762320+00:00"
+      "checked_at": "2026-12-08T12:30:56.212899+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-08T12:25:24.762320+00:00"
+      "checked_at": "2026-12-08T12:30:56.212899+00:00"
     }
   },
   "items": [
+    {
+      "id": "7582fbf34ba964db5f2d",
+      "source": "BBC News",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T12:29:47+00:00"
+    },
     {
       "id": "02746d8a012acd224a04",
       "source": "BBC News",
@@ -24,13 +31,6 @@
       "title": "Bologna, trovato morto l'88enne disperso da sabato sull'Appennino",
       "url": "https://www.tgcom24.mediaset.it/cronaca/bologna-trovato-morto-disperso-appennino_119892366-202602k.shtml",
       "published": "2026-12-08T12:12:00+00:00"
-    },
-    {
-      "id": "7582fbf34ba964db5f2d",
-      "source": "BBC News",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T12:00:20+00:00"
     },
     {
       "id": "002f011043d04a56aa00",
@@ -311,13 +311,6 @@
       "title": "What do Australian teenagers think of the social media ban one year on?",
       "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-07T11:51:28+00:00"
-    },
-    {
-      "id": "4619ffefd264d5520804",
-      "source": "BBC News",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T00:28:13+00:00"
     }
   ]
 }
