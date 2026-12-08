@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-08T09:01:06.423503+00:00",
+  "updated_at": "2026-12-08T09:05:29.662347+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-08T09:01:06.423503+00:00"
+      "checked_at": "2026-12-08T09:05:29.662347+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-08T09:01:06.423503+00:00"
+      "checked_at": "2026-12-08T09:05:29.662347+00:00"
     }
   },
   "items": [
+    {
+      "id": "f6a9633f15b9c6fe0ee9",
+      "source": "BBC News",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T09:05:02+00:00"
+    },
     {
       "id": "cc682b2bc9f8de7e5e03",
       "source": "TGcom24",
@@ -101,13 +108,6 @@
       "title": "Investe e uccide un ciclista a Ferrara, poi scappa: 57enne individuato e denunciato",
       "url": "https://www.tgcom24.mediaset.it/cronaca/ferrara-investe-uccide-ciclista-fuga-denunciato_119872397-202602k.shtml",
       "published": "2026-12-08T05:01:00+00:00"
-    },
-    {
-      "id": "f6a9633f15b9c6fe0ee9",
-      "source": "BBC News",
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T05:00:20+00:00"
     },
     {
       "id": "eed10946515d1e53a3d1",
