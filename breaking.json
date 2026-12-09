@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-09T09:40:33.421534+00:00",
+  "updated_at": "2026-12-09T09:45:33.496116+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-09T09:40:33.421534+00:00"
+      "checked_at": "2026-12-09T09:45:33.496116+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-09T09:40:33.421534+00:00"
+      "checked_at": "2026-12-09T09:45:33.496116+00:00"
     }
   },
   "items": [
+    {
+      "id": "b2a989dc5f0e15f6c567",
+      "source": "TGcom24",
+      "title": "Attacco Houthi su Riad, 13 persone ferite nella torre Kingdom Center",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-9-dicembre_119918028-202602k.shtml",
+      "published": "2026-12-09T09:41:00+00:00"
+    },
     {
       "id": "4c265a621acfc42be400",
       "source": "TGcom24",
@@ -250,13 +257,6 @@
       "published": "2026-12-08T15:00:00+00:00"
     },
     {
-      "id": "3bd60828cb75ca0729bc",
-      "source": "TGcom24",
-      "title": "Germania, Merz: \"L'elezione di Siegmund in Sassonia-Anhalt è svolta epocale\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/germania-siegmund-presidente-sassonia-anhalt_119893507-202602k.shtml",
-      "published": "2026-12-08T14:21:00+00:00"
-    },
-    {
       "id": "472f8ddd78903644e604",
       "source": "BBC News",
       "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
@@ -332,13 +332,6 @@
       "title": "Indigenous deaths in custody jump to record level in Australia",
       "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T02:28:45+00:00"
-    },
-    {
-      "id": "dda1cdbee12fbb008c2b",
-      "source": "BBC News",
-      "title": "Nasa publishes first images of the Universe from new space telescope",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T21:42:06+00:00"
     }
   ]
 }
