@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T09:50:34.620439+00:00",
+  "updated_at": "2026-12-09T09:55:22.537987+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-09T09:50:34.620439+00:00"
+      "checked_at": "2026-12-09T09:55:22.537987+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-09T09:50:34.620439+00:00"
+      "checked_at": "2026-12-09T09:55:22.537987+00:00"
     }
   },
   "items": [
@@ -19,9 +19,16 @@
       "published": "2026-12-09T09:41:00+00:00"
     },
     {
+      "id": "e87f0a778745c2f2f7dd",
+      "source": "BBC News",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T09:31:05+00:00"
+    },
+    {
       "id": "4c265a621acfc42be400",
       "source": "TGcom24",
-      "title": "Pacco sospetto davanti a un liceo di Vicenza, chiamati gli artificieri",
+      "title": "Pacco sospetto davanti a un liceo di Vicenza, allarme rientrato: era vuoto",
       "url": "https://www.tgcom24.mediaset.it/cronaca/vicenza-pacco-bomba-liceo-lioy_119922719-202602k.shtml",
       "published": "2026-12-09T08:57:00+00:00"
     },
@@ -131,6 +138,20 @@
       "published": "2026-12-08T22:39:00+00:00"
     },
     {
+      "id": "9ca677adc877754c271e",
+      "source": "BBC News",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T22:09:55+00:00"
+    },
+    {
+      "id": "c3fcaaa4104638f9ab9a",
+      "source": "BBC News",
+      "title": "What AOC's Senate run could mean for her political future",
+      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T21:24:03+00:00"
+    },
+    {
       "id": "8b311aa2bbf76365df0c",
       "source": "TGcom24",
       "title": "Libano, a Beirut violenti scontri tra sostenitori di Hezbollah ed esercito",
@@ -227,6 +248,13 @@
       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
       "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T16:42:33+00:00"
+    },
+    {
+      "id": "15f715e632260d576ae0",
+      "source": "BBC News",
+      "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:34:44+00:00"
     },
     {
       "id": "2c9f96b262fc499b411f",
@@ -332,6 +360,13 @@
       "title": "Indigenous deaths in custody jump to record level in Australia",
       "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T02:28:45+00:00"
+    },
+    {
+      "id": "54bafe9b97171fedfadc",
+      "source": "BBC News",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T02:05:35+00:00"
     }
   ]
 }
