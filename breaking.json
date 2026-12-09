@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-09T08:55:23.642667+00:00",
+  "updated_at": "2026-12-09T09:01:03.283067+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-09T08:55:23.642667+00:00"
+      "checked_at": "2026-12-09T09:01:03.283067+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-09T08:55:23.642667+00:00"
+      "checked_at": "2026-12-09T09:01:03.283067+00:00"
     }
   },
   "items": [
+    {
+      "id": "4c265a621acfc42be400",
+      "source": "TGcom24",
+      "title": "Pacco sospetto davanti a un liceo di Vicenza, chiamati gli artificieri",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/vicenza-pacco-bomba-liceo-lioy_119922719-202602k.shtml",
+      "published": "2026-12-09T08:57:00+00:00"
+    },
     {
       "id": "225dd33c03d154e1c5ed",
       "source": "TGcom24",
@@ -250,13 +257,6 @@
       "published": "2026-12-08T14:21:00+00:00"
     },
     {
-      "id": "8cb162ba1eaa41c8acf6",
-      "source": "TGcom24",
-      "title": "Lecco, ossa trafugate e corona rubata: profanato il santuario di San Girolamo",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/lecco-profanato-santuario-san-girolamo_119896957-202602k.shtml",
-      "published": "2026-12-08T13:36:00+00:00"
-    },
-    {
       "id": "472f8ddd78903644e604",
       "source": "BBC News",
       "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
@@ -346,13 +346,6 @@
       "title": "Snubs and surprises from this year's Golden Globe nominations",
       "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-07T21:19:41+00:00"
-    },
-    {
-      "id": "d5204d9d3f652a0484a9",
-      "source": "BBC News",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T20:59:09+00:00"
     }
   ]
 }
