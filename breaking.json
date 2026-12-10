@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T09:01:03.240607+00:00",
+  "updated_at": "2026-12-10T09:05:24.767699+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-10T09:01:03.240607+00:00"
+      "checked_at": "2026-12-10T09:05:24.767699+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-10T09:01:03.240607+00:00"
+      "checked_at": "2026-12-10T09:05:24.767699+00:00"
     }
   },
   "items": [
@@ -47,11 +47,25 @@
       "published": "2026-12-10T07:11:00+00:00"
     },
     {
+      "id": "e6b935edce2395629bb6",
+      "source": "BBC News",
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T07:08:53+00:00"
+    },
+    {
       "id": "b8d685b6563972bdcb96",
       "source": "TGcom24",
       "title": "Reggio Calabria, autobus di linea si ribalta sulla A2: cinque feriti gravi",
       "url": "https://www.tgcom24.mediaset.it/cronaca/reggio-calabria-autobus-ribaltato-a2-villa-san-giovanni-ferito_119962388-202602k.shtml",
       "published": "2026-12-10T06:41:00+00:00"
+    },
+    {
+      "id": "ae1d9d2673e9fe180e2c",
+      "source": "BBC News",
+      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T06:07:39+00:00"
     },
     {
       "id": "d717131a72e3a2c96a6d",
