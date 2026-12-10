@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-10T10:10:31.345095+00:00",
+  "updated_at": "2026-12-10T10:15:34.015940+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-10T10:10:31.345095+00:00"
+      "checked_at": "2026-12-10T10:15:34.015940+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-10T10:10:31.345095+00:00"
+      "checked_at": "2026-12-10T10:15:34.015940+00:00"
     }
   },
   "items": [
+    {
+      "id": "9b9e179a90150034e52e",
+      "source": "BBC News",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T10:10:25+00:00"
+    },
     {
       "id": "eec5f2378f4dbb3133d3",
       "source": "TGcom24",
@@ -24,13 +31,6 @@
       "title": "Elephants join search for Indian tiger on the loose for six days",
       "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10T09:53:36+00:00"
-    },
-    {
-      "id": "9b9e179a90150034e52e",
-      "source": "BBC News",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T09:49:13+00:00"
     },
     {
       "id": "734166a1ba51c2b66c13",
@@ -164,6 +164,13 @@
       "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
       "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10T00:28:17+00:00"
+    },
+    {
+      "id": "2959794a7bc792c62b71",
+      "source": "BBC News",
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T00:27:48+00:00"
     },
     {
       "id": "1a38151a367dfa45f8c0",
