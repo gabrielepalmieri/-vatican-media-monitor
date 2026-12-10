@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-10T11:05:25.290959+00:00",
+  "updated_at": "2026-12-10T11:10:32.884201+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-10T11:05:25.290959+00:00"
+      "checked_at": "2026-12-10T11:10:32.884201+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-10T11:05:25.290959+00:00"
+      "checked_at": "2026-12-10T11:10:32.884201+00:00"
     }
   },
   "items": [
+    {
+      "id": "c33bc3cd432db94c87e3",
+      "source": "TGcom24",
+      "title": "Putin: \"Ombrello nucleare francese? Dilettanti, quello americano è insostituibile\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-10-dicembre_119965073-202602k.shtml",
+      "published": "2026-12-10T11:04:00+00:00"
+    },
+    {
+      "id": "eb1bcde22a1fef69617e",
+      "source": "BBC News",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T10:55:51+00:00"
+    },
     {
       "id": "e85583c3e07749f66948",
       "source": "BBC News",
@@ -306,13 +320,6 @@
       "published": "2026-12-09T16:55:04+00:00"
     },
     {
-      "id": "dcc780c9e8aa90c201b2",
-      "source": "TGcom24",
-      "title": "Suicidio Paolo Mendico, indagate la preside e due docenti",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/latina-mendico-suicidio-bullismo-indagati-docenti_119941000-202602k.shtml",
-      "published": "2026-12-09T16:21:00+00:00"
-    },
-    {
       "id": "fd917f9d8d59f11a6bbb",
       "source": "BBC News",
       "title": "Elephant grave offers rare glimpse into life of early humans",
@@ -374,13 +381,6 @@
       "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
       "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-09T09:31:05+00:00"
-    },
-    {
-      "id": "cc19d81bb4a8c2d5a0fc",
-      "source": "BBC News",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T02:54:35+00:00"
     }
   ]
 }
