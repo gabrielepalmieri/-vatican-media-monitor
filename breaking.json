@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-10T09:20:40.660087+00:00",
+  "updated_at": "2026-12-10T09:25:29.924841+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-10T09:20:40.660087+00:00"
+      "checked_at": "2026-12-10T09:25:29.924841+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-10T09:20:40.660087+00:00"
+      "checked_at": "2026-12-10T09:25:29.924841+00:00"
     }
   },
   "items": [
+    {
+      "id": "900b093d2241d7329d4d",
+      "source": "TGcom24",
+      "title": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
+      "url": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
+      "published": "2026-12-10T08:30:00+00:00"
+    },
     {
       "id": "c266d912965242509a7a",
       "source": "TGcom24",
@@ -292,13 +299,6 @@
       "published": "2026-12-09T14:30:00+00:00"
     },
     {
-      "id": "d7a165906251a925df91",
-      "source": "TGcom24",
-      "title": "Operaio precipita per 5 metri nel cantiere di CityLife a Milano: morto",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/milano-citylife-incidente-lavoro_119936770-202602k.shtml",
-      "published": "2026-12-09T14:15:00+00:00"
-    },
-    {
       "id": "3c06567ca76dd4dd83fb",
       "source": "BBC News",
       "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
@@ -360,13 +360,6 @@
       "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
       "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-08T22:09:55+00:00"
-    },
-    {
-      "id": "c3fcaaa4104638f9ab9a",
-      "source": "BBC News",
-      "title": "What AOC's Senate run could mean for her political future",
-      "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T21:24:03+00:00"
     }
   ]
 }
