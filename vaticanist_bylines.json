@@ -184,11 +184,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-04T09:31:07.890217+00:00"
   },
-  "https://www.irishexaminer.com/world/arid-41945901.html": {
-    "author": "Joshua McElwee",
-    "article_url": "https://www.irishexaminer.com/world/arid-41945901.html",
-    "author_verified": true
-  },
   "https://www.vaticannews.va/it/vaticano/news/2026-12/rimossi-da-sinodi-patriarchi-antiochia-siri-e-cilicia-armeni.html": {
     "author": "Vatican News",
     "article_url": "https://www.vaticannews.va/it/vaticano/news/2026-12/rimossi-da-sinodi-patriarchi-antiochia-siri-e-cilicia-armeni.html",
@@ -214,7 +209,10 @@
     "byline_checked_at": "2026-12-04T12:01:22.929878+00:00"
   },
   "https://www.vaticannews.va/it/papa/news/2026-12/intervista-nunzio-peru-viaggio-papa-leone-xiv.html": {
-    "byline_checked_at": "2026-12-08T12:50:59.867216+00:00"
+    "author": "Vatican News",
+    "article_url": "https://www.vaticannews.va/it/papa/news/2026-12/intervista-nunzio-peru-viaggio-papa-leone-xiv.html",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
   "https://www.vaticannews.va/it/chiesa/news/2026-12/mozambico-vescovo-dolore-uccisione-chiesa.html": {
     "author": "Vatican News",
@@ -510,12 +508,6 @@
   },
   "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fbDY1aFh4V0ZGTUJycHZkT3ZNU2VPcVpra2czanlNQVY4NkhYS0VXbFctSjRud0trQm44eHBQNzdCTEhoM3lj?oc=5": {
     "byline_checked_at": "2026-12-06T07:01:18.962298+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQm1ZMjBHb0ZrZHV1ZExPRTYxZDhUdURYTXhaZHFSM2NOWEJjZjM3WXV3emxvUHI2dWVIMVRtWmxuSUZZZVUxanRSQXRNTXZfQzJjYWlJaFB4UC03eUcwd1NDbEprMEdoQ2xkX1VlNnV0em1venVaMjBaOFpUSEFCc3gxZkg5aEVaTDJ6LWM4MHVmOEtGOUZzWU0yUjBBRldBMWh2a01BTXdOYS1RN1lUTlU0VlJVZ9IBuwFBVV95cUxQcmZCbUhBSjk1QzQwN3IzRnhFQm5xRWRBcjdBcXd1SExoaG9iblFJdzBmYmdhbm5kUHp5THdHYWNhMG9ZRWU1OFRmWkh0ZFlRMF8wUDliRnpKYjBrdEFESDJKWkZQMzVWUkFyNzlJZVctbEdEWnl2U1dfZWhsQmpQNHkwaHNLVWlTSlNRMWR4bXN0Q1J0VDhfbjc0aW1XM2o2OFBoLWxzUV9CRk1TUl9mclZ0S1A3VjhSX000?oc=5": {
-    "author": "Francesco Olivo",
-    "article_url": "https://www.lavanguardia.com/cultura/20261206/11701686/magnifico-1492-tesoros-lorenzo-medici-vuelven-florencia.html",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-06T08:01:14.253142+00:00"
   },
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCQTRUUGZWZXhFZ1NUT3FEc2dQaHhSazZTT19BcEJ2cXhoVkxBeWY3UEdNN3FSLXdlRE11eGV4eG1VakZRNk1qMXEzS3l1TWFIckJuclJpZ2t5Z3RHbnZsUDBac3NaVjFaTExkVGdiQWE?oc=5": {
     "byline_checked_at": "2026-12-06T08:31:07.466849+00:00"
@@ -972,12 +964,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-07T19:50:54.603848+00:00"
   },
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOczlzUTlJWEExb04yMDNaNWdaa2JwcmZIQ0hkbF9ZajVXdGhkRFJYMjdDeXVjc0o2Qkd3ckw5VG5HUEN0VmkwVnJaaXBabzBqNTNabTIwYWVBMjRsdWQzdnA0ZV9MQWVUdjByYUc4RFRwYWNxMWstajVlMUZUaFZqWkJ6SUxBYXdjTHhqbkxJWGVRRmVId0pTQkoyVlNtblNvNWFTZFZreW1ZYjNwS25LVmFyeXFJbm9VcTN6Rzc1cENmX0piZFppNjJRRzRFTVNOTW1aVEFuRDBOMFRCYmtXN9IB5gFBVV95cUxPdWhZOG9PZk55UW1ndkh4SnlvTWZVR2ZMUWQydXYtV0dCOUpzdjAxMHVacm9CRndkRXh1UlcyVXlnalViU3NxTlZabTRlbWYwVktVMmExWUN1WlJ2STBkUUg5SmdEcG5TY2NHT0xLWW8tc2VhZHA3Zy1MVnVIOHpfeU1hLVBXSkRVWUkwSG1VMjh2WnhMWUJNTWItUm9iWW5ua2owMHJnX3NmcUFSdWM5U2ZuN1pXOUR4bnV6bGhTQ0lfVk1GRmtIVHlVYmlibUVDU0hyZmkwb2tlMnhNNnZ1ZWVZZWNIQQ?oc=5": {
-    "author": "Osiel González Hernández",
-    "article_url": "https://www.informador.mx/jalisco/jalisco-envia-comitiva-a-ciudad-del-vaticano-para-invitar-al-papa-leon-xiv-a-visitar-el-estado-20261207-0114.html",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-07T20:01:22.180383+00:00"
-  },
   "https://www.ilmessaggero.it/en/navigating_the_challenges_of_gaza_s_future-9936760.html": {
     "author": "Franca Giansoldati",
     "article_url": "https://www.ilmessaggero.it/en/navigating_the_challenges_of_gaza_s_future-9936760.html",
@@ -1140,9 +1126,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-07T23:40:51.825098+00:00"
   },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE05TDRhYTNkdnRSSE1FVjJLakRuenUzV1htQ0Y3WFQwd3ZGTE9Ja3FyUGpHUy01Vmp0dzNwbTlQbFRjSjJnakJhLW5pUWFhR3ZINmpIc2ZDblNXZFNGVXZwbDlnQWZ4QzBsc1FsV2ludTU3TW9RRHc?oc=5": {
-    "byline_checked_at": "2026-12-07T23:50:51.294852+00:00"
-  },
   "https://news.google.com/rss/articles/CBMioAJBVV95cUxNT3VDUnBoNXhqV01iOEFFNGdZampmb1dmMXVTcTdQMktzMzN0SEhJUkZrVHRPaElWaEJJUEE0UGpZQ0JEVU1xd00zNEtZRkZ0Nmdjbi1xdHBveUR3aUItX3NtSnd1SlQ5OGdTdk4yVWZraktjd25PaVg1b19wTXdscW5GYlpCbzFXVjhWcnJFUWNDLU5GRlNpTEp5b2NyVWJveE5rZUFQWGdTLVpfSjBzU3lRYnIyMVp5UFFpaklFRjV1Wk5iWDNjUkdCbEV4UjJlOVdpYnBnbHVlYlFsbDFJVjZqVHQ5eXI5VHZVRHZJMUNPMHFVajI1OElEaTdXdnZKMjdRZlRfNm1ROVdidUplTktGNnlIekJXMjZRZUJvZknSAaACQVVfeXFMTU91Q1JwaDV4aldNYjhBRTRnWWpqZm9XZjF1U3E3UDJLczMzdEhISVJGa1R0T2hJVmhCSVBBNFBqWUNCRFVNcXdNMzRLWUZGdDZnY24tcXRwb3lEd2lCLV9zbUp3dUpUOThnU3ZOMlVma2pLY3duT2lYNW9fcE13bHFuRmJaQm8xV1Y4VnJyRVFjQy1ORkZTaUxKeW9jclVib3hOa2VBUFhnUy1aX0owc1N5UWJyMjFaeVBRaWpJRUY1dVpOYlgzY1JHQmxFeFIyZTlXaWJwZ2x1ZWJRbGwxSVY2alR0OXlyOVR2VUR2STFDTzBxVWoyNThJRGk3V3Z2SjI3UWZUXzZtUTlXYnVKZU5LRjZ5SHpCVzI2UWVCb2ZJ?oc=5": {
     "author": "Pedro González",
     "article_url": "https://www.cope.es/emisoras/andalucia/malaga-provincia/malaga/deportes-cope-malaga/noticias/6-1-asi-te-contamos-humillante-derrota-malaga-sevilla-llevarse-delante-funes-20261207_3489690.amp.html",
@@ -1221,19 +1204,10 @@
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTEzTUxOZTFPclJwdWFYUWpzVTlXVWV2dTZhRDBFTFVHQ3ZOaklmaUdGMGtrY3J4VHM3aC1kQU5tUEg2UDdTQ0NQb1NGUkFkYVgwRTZBVGRJQWNyeEJnTVJ6RnJXa2YzWUxMZUVCaXhNSzVaTEZQTDN0QzFGNmY5Zk5oN0p5UE14SFE?oc=5": {
     "byline_checked_at": "2026-12-08T07:31:05.886165+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdE1tZVJtSmpwS09lT1BnQTV4TGhCenBGTWVuYVhGMEotYlVXS3V4QkZrcl9Zc0IxRzQyUjBSa3B6NWI0LUdaMXp4T3hubS1teTNHZWpNZUktbE1FQU43S2hXRHA2TmhCWFZ0bGRSYW5mY0pWSmZiR1FYcy1DVzZkQVAzMzg2aWtMU3JmTTg3ZEZWNExWUDVibHI3THNrQTJ3MW5yM2hqaUE5c2R2cFNRNG9iWllBVmtPTXJKdndLY1k?oc=5": {
-    "byline_checked_at": "2026-12-08T07:31:05.886165+00:00"
-  },
   "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Gb0xZLVYwTXZDZUIxV0U1UklTcWctaHNCbmJwSnhnRlBVak1EbFRhNmdhclA1Rk1FandCOG9mV205T0lZUnlCQw?oc=5": {
     "byline_checked_at": "2026-12-08T07:40:51.961200+00:00"
   },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSQllSWWs0QkJIZk5XMzZDdGNJXzhjd1d4OFM5N2MzenQ2TTZmamhFVFl4bTdLQlZESF91MWRtR01mMnM0N0s5S1d6ZjRySGY4bWc?oc=5": {
-    "byline_checked_at": "2026-12-08T08:01:24.682339+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUVpwMm05UGZkT2tOQmo0VHhaZUJrV2JKTjJtVzlObFo1MWNrMnRpLUd1SERQbUY3ak1qaWJlUUJ1WVpXckt5aGFEVDhGRFpVOTd1N1JScVVvOHdRRFNVRDRvcEU4bkJvQ0djUmpxZWRQTmctczIwWkpMLWRqZVpSMzBrcmZwaHUxeHhrcWVhUk42WTdpOWprQTg4WGJGMnN1Nkpnamx5MVJUNUk1R19DVWNSd1VSa1VIQldNUUxZc0s?oc=5": {
-    "author": "La-Croix.com, Fanny Magdelaine",
-    "article_url": "https://www.la-croix.com/culture/a-lille-une-statue-miraculeuse-de-la-vierge-retrouvee-67-ans-apres-sa-disparition-20261208",
-    "author_verified": true,
     "byline_checked_at": "2026-12-08T08:01:24.682339+00:00"
   },
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWQ3ZERvX1BNeVdFb0ZhS2ZYT3FPaUdSNEc3WlNfcHBvb1l6Y2dHRHIzczY4MTU1a1owRFFydDhuYXhRV3hubnFoWk44Umhldjc0YjZvdGZlakNTUWl6UmdoQVFmT0NhcFJVWTJ1aUR2VTRHNVdQVkZwUGhWdm1ORkpyMXN4YzlVcXItYm1CU3lSVW44T1o5WkNhRDJ6YlJqVXNBMkNUYmZiOW5tYnBiR3B0U3QxLXVYQWxRdlI4cmQwZw?oc=5": {
@@ -1320,12 +1294,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-08T08:50:57.677911+00:00"
   },
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFFPbzQ4ck1fVEhBS1hKTW1Ed0lPUVNibzljaWZDeVQ5V0cwc1JTVXY3M2xVMlBsMDMtLVNIMU9lanRCTENQOHNScE9MZjhUSXo2WDdjVUd3czktZFFaV09nQXNxUlpRRGdOWHNZWExXMkh3cTZhOEp1Nk1MblMzMVhLX2lHMWRCbVpXTnZUeGtFQ0ZhQlF5WGZ6UTNmOHo2d1p4bEZtRnZNMGJBd2tVQVR1NXQ1SHlWZFFIbUdCRVZ4RmRTblMxbjJWbUtJQVBtYUF3cFJERktJUdIB9AFBVV95cUxOWWRRSDZ4cFVzS3A4RHpZOVFXb0RjWklld2RoanI0YjhXRVJnTDN3T3dLaTRBbGNVdlFTNWRfLTJLRTl4T3dFdFROb0t6QVRlWWRPdzB2NHZFUnpaY2ZYU2pBcE1FV3FadlZPLVNabmQ1SHEtRHFzLVdRdW93X19UWnZBT1B6aVBIREdjZnpHOGVvSGtZNnhadjQ4ZXA4b1JZdlBFU3JWUWlnZjRndm43MDJnMHNvNF9FRkR1cWctdFZ2NG0taTNVMjdZaFcyeTZVbnh1aXhQTkQzT0l6d254N0Rjd2kyOHVpbndjelNoR1lwT0ZL?oc=5": {
-    "author": "INFOBAE",
-    "article_url": "https://www.infobae.com/sociedad/2026/12/07/como-sera-el-cronograma-de-misas-y-actividades-en-la-basilica-de-lujan-este-martes-8-de-diciembre/",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-08T08:50:57.677911+00:00"
-  },
   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBZ0lvY3pyYl91TTczdTlsTDBURWZVOFBFRXhnNTJVR0E2SkE0R1ptdGtyNFFvN0k5eG41NmRlY285MnNieUZGNjYwdjRwbXN4cHZtemlyOF9IcjU3NzE4Z2NoTFBSLThad3RfYmJwcUpjaG1P?oc=5": {
     "byline_checked_at": "2026-12-08T09:01:24.727914+00:00"
   },
@@ -1353,25 +1321,10 @@
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjFraTRFSlREV1NBbHJHN3lHc2wwYU1aenN1VmhMVnVZWDZzSm9Yb01oYVVTeGtPakgyVGhDOWM4WUZ1Q1NqNWZJcl9fRnVTV0VENEZVUk9IM0V4ci1VUnNiZndLb2NaLWc4OE5fQTJqTHZJSDhtdVFFRGVFbm1wa0g1b2lEdFRiMlNIdVRKOFpxeXBvUTcwWFBRWjhJb01j?oc=5": {
     "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
   },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekdtYmNTSmFZUUxTQkk2WjR6alRITlBDeVQxN3ZDNjZIRk1vOVVKY0VFMDlNbmszYWREVkR2cE1fZ0ZpUHVKekI0NXlQOUFYTDc2VnNkNEI2TXZfTmtFbjk2MW53YzVVUTZtZjM1S2tCS0xjekFlT2dTR1E5MTVoSWlNeVpvWWVKdFlWczdTLVloR1NpdkxTOA?oc=5": {
-    "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
-  },
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDBrdmU2WWVQN05Ja1JSRmF5T2t4VW5CbEJPelNVY2tHZ1R4VHJua1c5Nl85d0VSRVZqSkZJaHR3TEIzWFdfNjI2UXkxUWdSWkJDakVycGt0SU90eHNPVHpjclhwdFlBZVJJbmNvWklHc0ZSNXFycUlMMGwtZWVzbndJbkNxMHVabVBMMExreDZCazJzRm5QaEYwTEZUQ2llZ2U0?oc=5": {
     "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0FrbTRERW02N19OVlBMUVUySFVrV2lrRmlOa3BHZlNtV2VlWlVUcF8wV0NSTU91dFRyWWZXakdVUllYUkNGVktkNTI1Zld3Mk5DZDJ6dTBRVW5LRVZKT0lNZk5wbWw1b3VmTlFwa3NMQW0zNUdBem9UZDMyeHJOcjRzY3k0NUpjOTg0UXQ4dDZQbERQYUk3MWg3NlE3eEVQbXc?oc=5": {
-    "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1JWYWFrU3pXc1NYMWZHX0Q5bmtqdGx1cERKNDB6SEhCNjQyQURWQjRQZHNybjVWY1dUeHNTeDNrVUtUc3VXU0xhaGhBazJwMnJzdVR3S0RWaEhuMWxMRXBJZ3hQSEUwX0QwY0tFX1VUTnhKWkpwNVQtV1BrbG5feFFHUTVuQjBQYjFnNHUySQ?oc=5": {
-    "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
-  },
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS3h4RjZ3enpBSlhrSXRZdGYyNkxsZWlIX0hEcEFmbGpDTnliWTRkaEx0VV9hb3picGtsU1ZaNWJwWjRkZU1mdS1lbU93SFZLd1RZSWdYc1Jhd3ZQSnlGZnVBMTRwdkpiMng0WWh0MW43Rm84aHd5enFFSm5XWHAxRklvandLbTFnZkpRaw?oc=5": {
-    "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0dlVzdWeG9wWE54Y2VYSFRZVU9PbTl2RHduX3lod3dFcjhRcVUybVNhUnNsQ2ROY2hldUhQNkh0N2xWYlR4Tm1ZU1psR2RZbDBtcHdEMGFaanRadDBjQ2FqZGo2ellFOFhGX3IyZjZEVjhDQ3hJUjRMUUJPMWc0b01GZXowZXpQWHROanpxeVRfMlpTR0xyREFoZWJ1eTV6dmE0TnZ3QXRwT1Ny?oc=5": {
-    "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmpVVjBJWDVld0NNZnJBQnVad0tQQnBxc3Q0RExNSDcwVUZ1bHhZcUFnWExWMUZmTEJLUEJWbHRHOWxHZHpteGMxenBmUFZDT2xfaUtUcjZSX1NpNTViYzNqcXI5SkJ1R0xGbVd4UWd6MHE3a0w0NG45WlJZODBGVjFoQ1NCY3YwY2g5ODMtRXl3VXNUVFZPRWxFMmxpbFc3bmh4eg?oc=5": {
     "byline_checked_at": "2026-12-08T09:20:51.988534+00:00"
   },
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xeGtmcU81QkdFWVIzTnBMckFFa21LYVU4aC1yZ3dqb2FvV1Z2RGhRVm1rcU5VZ3c2WjZwNnZnQ2lVYWRoYTJfNjRudTdlemF2aHdieU5EdDNOTjJyc2h3VWhQX2t3V2gzanFTNg?oc=5": {
@@ -1732,9 +1685,6 @@
     "byline_checked_at": "2026-12-08T10:40:48.556832+00:00"
   },
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ2dzR1NiWnphWHNHTTliQ3MwdTJYUGY2OHk5aFRwYldxY1RQNlJ3aFlmNHZKNGhkSGlFUFFaN29ZaE1lLVFYenFpMUZoY1NvQ3BzaUpGdi02TVFxaTVqN1A2M1A2SnhzaENyS3ZHMldVTnd0UVM1eVBoSEtpY05JWmZOdG9kSF95ZlFiR1dMUnBnODZjcTBxdkZtYXpPVnpQdVZhUm1kUktkeWpaeTFUem1R?oc=5": {
-    "byline_checked_at": "2026-12-08T10:40:48.556832+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxWklRU1pMX0VGRGk1WGlXQjRRd2pXYUxnY3lzM01nQjBjbnVNNnFDNmUtdThsVTVGTGZ2blJjakhBRF9ic2J4Rk5DMmJpTGRITVpJZ0N0bE5fSGVGS3czSkxMRHZweUdUS3c?oc=5": {
     "byline_checked_at": "2026-12-08T10:40:48.556832+00:00"
   },
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOElJakFId3FqWlBUdzMxaTVmWlZ3T2dTU1lNYmY4U2tMakVvMUhHTThyWE1vM3JzbUJEV1JtM3IzOEY0bllhZ2hDVWswNngyMHNsNjl3YW5HTTFEUDUyQ2EzeDlhMDBPaE1NUXF5MGs0VjJQQjJOVk9HVVJLVnp5OEFzTEVlU2dKZWEwaVg5eW9NdEZndHVhTWthejNxOTF3aXctYUxfSGV4MFpSNTVlRTNrcGVPOVM1U2FrMUR6RTFJeVJIVURtcTJWX1JTZ092Q1JZ0gHTAUFVX3lxTE04SUlqQUh3cWpaUFR3MzFpNWZaVndPZ1NTWU1iZjhTa0xqRW8xSEdNOHJYTW8zcnNtQkRXUm0zcjM4RjRuWWFnaENVazA2eDIwc2w2OXdhbkdNMURQNTJDYTN4OWEwME9oTU1RcXkwazRWMlBCMk5WT0dVUktWenk4QXNMRWVTZ0plYTBpWDl5b010Rmd0dWFNa2F6M3E5MXdpdy1hTF9IZXgwWlI1NWVFM2twZU85UzVTYWsxRHpFMUl5UkhVRG1xMlZfUlNnT3ZDUlk?oc=5": {
@@ -2625,9 +2575,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-08T13:21:03.195573+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmJ2SmlXS0g0RmJHRl9lSmxmUi1SX1kxaENBQlBNWTFORW5FRmY2NTBRY2NxS2M3N25WbjlONXNONGZSUkg2ZTR0M0pMSTc4UWd4NGRUS2tud19jWkUyNGpBSnlzNUhwUUpFOVFRTU1rdG1jN3hiV2gxQkVuQ3QxdWtNMldtVTRXUDFhR2E2NVprcTJrMVZkU0JqRlJzS0JyOWlMUWZ4aFpzWVJqYllJSy0zRkFKVGF3cWFDSXJpQ2o1UdIBxwFBVV95cUxQV0NOTFJqOTNieWJrTkJOd1AxSWsxWUlvSEhWRkEtVzR3Zjl2QjBCZUtWMmxhbG9xUm1Sd1NGTmVTWTNQcDFwbWxGMkhVUTVBNnFKQ0JjNGprajFnRmVId2VmZzgyaUFrSkZMeW5SRkFzbzJOeTVqVU5QZWZPREtKbkVUV3BPSHhxcU9FSlg5TDdpZ2V1WVMwQzN1MGpGblNFbXFFUGhvZzRTRkhJT1pDTmVReENaTEJVNk42Y2E5SC1hX3hyNnRV?oc=5": {
-    "byline_checked_at": "2026-12-08T13:21:03.195573+00:00"
-  },
   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNnZyeEhMLXNsUEJCWHMtSmdOYXdGSVJwaW5VaEtjSE5BVFF5Ny14NEN2Tm9sWl9WcWVHY3UyS1d5VVNRUGZhRUhmczFEQVY5WXd1VDQxN1lUUVZrUGRNVVFBeGNQQWREZ3lOYm5wUElVLTFPdk9rcnBweUdFNVQyN3pEOURlSkQ3RTctYW43ZGR5V2phaWxpRldVbV9yLXdMZTFDcGM3LUo3VUlSLWF0dUNLTEkzM3h4TUFnWXJoVmhPUzJYQmFESFRERUF0TUhvSmdtc1A0Z3MtdEpmeWw3aEhIOXl3cUV5OEtXU1RQTHptSm9hYmU3aDlBTQ?oc=5": {
     "byline_checked_at": "2026-12-08T13:31:08.990624+00:00"
   },
@@ -3070,9 +3017,6 @@
     "byline_checked_at": "2026-12-08T14:40:56.013356+00:00"
   },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTVY1cVhJVV9QbDJNVmNCSW1yVXh5ZFc1MjZTS0lySEN5VWlkcDN5eE1wYVV4VUZHMjdhYXFJcHh4b05XUF93WndqY0QxMTZkZVFHdnVUQ3ZVLUxXSUVZSXNHZ014eTBFQU5hd01YMlBjU041SVNONWF0LVJDNVNmR1Rwb00teThhbTBvenJLdkV6V05sSWo3SXBHZldoRlBNczJuenF1dmVzZw?oc=5": {
-    "byline_checked_at": "2026-12-08T14:40:56.013356+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTjhHQTRxM1dBTWRZUEpXQUdWMFoySWYwVm5xWjVBV0xWSE8zWTZDLWdTbGhFOEZjQmgwLTFoUG5MZXFJWGdJby15MEN6dHpvTFdPcmR1dlJ1bWszT1o5ekEtNlFSQWtheDU1NDNkTVVra0c5R0F5OE9yYTc1OEFxdXRadFIybHNpTWduSFlFMFc4OU9RVk11Qi1teG50Vk5ELWpSbzgwdXBzNFNpS2gzLTlFS2Z5NFIzenpiazIzYXFPUm9rQ0F3a0tn?oc=5": {
     "byline_checked_at": "2026-12-08T14:40:56.013356+00:00"
   },
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6TlNvaUNpYUVYR0pUNlVldTNKdFF0S1pudmV0WGEyckJyQXdRNkduSlpPZy1iUXFyRlNhTzY4TTNDalRkeUg1VVhLWGJkNnAzOEpLZ29mVXUwZzdDT0ZMYnpjeURkNS1iV1lmMXVR?oc=5": {
@@ -4281,12 +4225,6 @@
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWR2THZRZzdrbXlkcDdqZ1VHNVI3SGlEV2JadnBnX3hMaWFaTGRDV2N4ZlI3bU05TndfYnp0Zmp5d01IQ2kwaGRaSWdpS0hCTEtsVWRTRDVWZUMzMUxXT0xqYjN1RHk0X0ZRR3BOdWhjNDlYbkp1Zzh3SF84NG9XS2p1QVJfY0Z0alMzSU4tZTRXZw?oc=5": {
     "byline_checked_at": "2026-12-08T17:40:50.382074+00:00"
   },
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazA1WFlKVmNOSE9QdlN3ZlF6MHZCbk90NHlUWmY2OFZ6SjRCV2JQSVlSakNydkdCVTFvUUtqVGFZSmpncmY1YkVqb21zcm5ZQlM1Q1dLUW9zR0tFMjdPRUE0c2NwTjE2VUd4YnItamhiVXF6TWxfcDJOSDBSNFpaZGpZd0Nzcl8tV3NRblNRN0hsUWtZNWJreUNadzJtRGlGQmxtQnRfTUNaaUtHWXFQQ3E5d2JGdnh1S3dhdXVwMlRKZ3N5NkwtQzZLaktscmPSAeMBQVVfeXFMUFlIdVkxUjc1WmpJcmM4MWQ1bVlFOXBlenZ1alZ0STNUNHAtd1RFRFV5T1NCR2c5ZjRTdEtsa29ONE1xQm9qZTRDNnFYb1F5MFRIRTE0SkZLeFNGSjBUX3BYVDFubnpJclh5UTZDVWlmSGlSLUU3SzJSb0NMdUtGeEhQcmZJaURzelBlSVJlckRwRnItOUtydUx4NUQ0Q3ZyNm1oYWgzelBlMVhPdXg0clUtSHNwV0laQUYzaUlNX0ZCSjFoeFlEREN5bnJnUF9oYjJOVmZhX2hYREtoTncyak40REU?oc=5": {
-    "author": "TN",
-    "article_url": "https://tn.com.ar/clima/alertas/2026/12/08/clima-en-ciudad-autonoma-de-buenos-aires-hoy-martes-8-de-diciembre-cielo-cubierto-y-calido/",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-08T17:40:50.382074+00:00"
-  },
   "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcUZzRnVkaGNGUmhlVWZfa1J3eXpjOUVIeElEWGo2OWpLUUdURmVSbXFUQjNFcGFCQTlTemtPUHExa2pRQmhkdjlxdDVUcWw0V1lCeU9ZQTVQVlpCNXhIZGRjQzBCME1GdTBLdVp4cFFmN2kzdFk4YnY4VGlZZVNUeWdja05LM3lWcnVYSzZ3dV9JMXlwdVBtbW1hdVpzMWdEU0JaLXR6ZWRyYjRvM29hS0YwYUhLNHJaWVhUb0IzR3pHYm50ZDdvVkhveE9raGlWUlh0MHVvbkRKdGFmZWN6WTE1VEEtYWZoemw2UnowaWxBMHh2T2tfQ1VGMnY5LVRaRXBsOUxKX0tyQUNPeVZneEZB?oc=5": {
     "author": "RFI Fulfulde",
     "article_url": "https://www.rfi.fr/ff/taskaramji/on-tottaama-konngol/20261208-gambie-caggal-nde-adama-barrow-he%C9%93i-poolgu-happu-tata%C9%93u-ko-hol%C9%97e-e-golle-yaccoraa%C9%97e-buri-mo-e-teeraade?PcNCvtcnHj",
@@ -4353,9 +4291,6 @@
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc0xMRzlMZDNvRVhfTHNuZExKRDRfSVVwRjlaeV90bEVyeFRMOXBCWVgyajFqVWNCbkl3QVlqZU1wRTU1NkRreTlldlcwRHdlMnRjTVhwYy1jX21vdXplTHlQM3JzOXg3dDJIYmRxWXZLQjBQYzJVN0daS3FidVFjc0pQQzZPZEdEeTZEN1dFVllHTkFsaUR2WXYzV3FuVWY3WFkwZXozSm9wN2htRDlyVWFLbW1GQQ?oc=5": {
     "byline_checked_at": "2026-12-08T18:01:25.862190+00:00"
   },
-  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeVFBQ3lFMzFuelphSnFpdlQ0Q2xtTFBwR0twRnJ5b1ZsUWFVQmN1UW1mUkZxWUtZdTB3eXJVSTZsOWxHRzJ5SjJ1cVltUV91SEFVSlotWG4wYlVham5XdEFJWGw5MVlzR2NsM3VGOXJjcG1tSnN3ekg1OTBfbXQzak4zX0NBYmlac1BoRGI4WmlJWEQxaXNlMnBxZUxhUmc1Z1NkTUxVT3p5MFA2N25lOV8yT0g0WWFzUzBiRGNEb3lsaVNSNG9RY3dDd20wUkxiNG9yNjJHLUfSAd4BQVVfeXFMTlpRSWpRVjJTN1prclVIQ01IemFXYUtRdllxYU5wbDJ0LS1PblppWnhRaGZyaEpVaFV3ZVRTdC0weU9aTVY1aEJ3SDQyOGJJUU5CNjF2V1lhckszb2xsbGhaVEEyeGpWcmhkaDN4dURqZ2Q5ZEc0OVJOOXpYeGpxMWdFSXVtOXlMLVhXaDdFR1dLaVZzeERrLWJWa0tnU1A0a2sweGFhQjRhVS1LWmttdWRrakthN1gxcWlSR2U1TmNwSjZZV3NpY2Vlbm1nbWVTaXhWUm8tUFdETG9XeUN3?oc=5": {
-    "byline_checked_at": "2026-12-08T18:01:25.862190+00:00"
-  },
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFJVNFhFRkppQ2FzR2gtNW5CbHYwU0lkeFZaSHZQcGRqSkxocWtlb0tFMENTQ245NzVYUDlGY3hZYXViWXRIbTZxc0h3QzRZMndRUDk4dnlLeWhNUmttUzNmVmk1NTRNeXk2djh5WDRZY2d5amR2bm5takxMZmN3U215UnlldTFqT29TVHIwcWdIX014ZW9sVllWZExoeGY2cHdMX29KV3Jtd0o5?oc=5": {
     "author": "ABC",
     "article_url": "https://www.abc.es/deportes/futbol/liga-francesa/2026-2027/estadisticas-jugadores/tarjetas-amarillas-sd.html",
@@ -4387,12 +4322,6 @@
     "byline_checked_at": "2026-12-08T18:01:25.862190+00:00"
   },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM0lya2YxbnB4OVRDc05YejRycHJpUndhb1cyN1djd00xVC1PdEVBbkQ4bDgxVWU1VFgydnN0dHRJN2lGeXVsLWR2ajU0U05GMVo4SmUxXzcxVlE0VEJzVnI5VjlDNHVxY1UtT3RQbU1OUTloZG5SRHZueWxtREdjV3N1QVBkeWs?oc=5": {
-    "byline_checked_at": "2026-12-08T18:01:25.862190+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWUJReHdGeW5odWFWSUFmc0hTTkc2c1hjWDBJazRPS3hDUlcxX3E3Qlpwa3NTSW9FQzJ5RGJORlR0SXBFcWdtVDFSZUJiV0dpTzNRTm91S0llV0RScXZDUk9DX0l0clFTODVVUFNyVlk1d3RTY0Q1bzJlbzFENktRMnB4Y1A5a3F3S0QtaHgxT1ZNb1hXbWfSAbABQVVfeXFMT3JuWG5SWkVyUC1FRzlyZXoyUkVhdFAtYVppYkVjbkZ3bTJ6TXdWMFZ6MU1zaXNNcmRtWkFPQTNxVjhyQ2F6dnY4MUVqeVdOVkFtclpBNGI0dkVXWHVSYXBwem5WdEhReTB4Ukl0SW5BS1pCU0w1MUVqWlhDbzUwMm51b3lvTW83OHVXYkdXRXc2LThXb21KTVp6RklxVHdqcjdHM0NmRl9yUjNZa2o2cTQ?oc=5": {
-    "author": "Newsroom Infobae",
-    "article_url": "https://www.infobae.com/america/agencias/2026/12/08/martes-8-de-diciembre-de-2026-0800-gmt/",
-    "author_verified": true,
     "byline_checked_at": "2026-12-08T18:01:25.862190+00:00"
   },
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd25ZZnI4clZwVTV3ejE4TFFreEZ4VnNpNTNxMnpyYVRETmhIZzdZek9KSlU2eXFOUTRvcnlmTXBGUnRWNFBUbTkzUDRqQnF2ZDE4VmdFRldOUHZud3BPZmNLdEFfUDdORXRoUl80X29kMHlxbzFheGkxbHBlSWl3c1FweU84bHNvZVZJRFpxbWYyYjlkcDhsRGlPeTZoYVl3S05aWnRRVmkxeVF0MHB2cFR0UUxUclhhanE2NWd0eGJiVjA?oc=5": {
@@ -4735,18 +4664,6 @@
     "byline_checked_at": "2026-12-08T18:40:52.228893+00:00"
   },
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQjB1WXJTWmlrcG5LZmxpM1FJT01BZnV0UnU2WTNaVVB6ZmtSbXA0QWhOMnRxNXdmNnIzSGVoZ0duQkM0U2xJa25FVFdrTHAtVHRoZEJqTzlfaTZNTVhCcEZ3aEMzNjkwdzRyOFNBem5JaHhkNGhTQ1VXT2I1NVhYTGtmQXJhMFNMNjNFTE14R0Q?oc=5": {
-    "byline_checked_at": "2026-12-08T18:40:52.228893+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDBZS0N4b0pWS0RURnZ5REhWaFQ2M1piVEtCTGpCeGRiTnY1cWxkcGNpbG93TEhhbzNLZTFodzQwbnVmSlp1VVRma0tvMFNneEY1Ri1VQVM4Qi1oRU5LT011U01tWnIteTNfNkNZSTJka0JqQUd2Y2xEa2pEeGhESm4zR3YwdE40bk1iUWdsUjhKekxGRF9hXzhTZUF0cktzekFjc3c3WjFjMk04UjNJOEtwRHBTSGdveDhSMExadEt3Ni1qOENISGF5WXc2cENZUFIw?oc=5": {
-    "author": "Manuela Perrone",
-    "article_url": "https://www.ilsole24ore.com/art/riforma-ets-si-commissione-ambiente-all-europarlamento-contrari-conservatori-e-popolari-italiani-AJOsHveC",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-08T18:40:52.228893+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUzREanQwUlJtUFhYVHVYOFFTc29VYWNpRGRMdWtiWmZkdnFkWVN5a3g1enVCa3lNMmxQd0Z2UGhaem5iUTdURWxlb1RfRlA2NVprUDNQSjJEbWpDOXU0ZDNfSjNTbi1US1BTMUZud2t6Q1ctMm1DTjF1TkJMVHE3ZzQwOC1aWjBhNHhMMU1aSW5LdERJdUY2RVRjdy0ycmxlVUIxamhRbWZ1TzY4dUN4QVpjUHpLY0hZSmc?oc=5": {
-    "author": "Il Sole 24 ORE",
-    "article_url": "https://stream24.ilsole24ore.com/video/italia/spazio-meraviglia-universo-prime-immagini-nuovo-telescopio-nasa/AJE4wKfC",
-    "author_verified": true,
     "byline_checked_at": "2026-12-08T18:40:52.228893+00:00"
   },
   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2oxN1NXN2kxazVDRE1zUTdZcC1MSldaUE5ZRFd0X25scDJMUGU5cVhwM1A0RWRRamlHbFNEa2EyTGEzcFdfQWJSZnJlNW5HLTlKWDhhdWNPcjY0V2VTMTJmY3BjT3EwYXUxeXNMY24tN0o5V1NnT2dhdVhZajlqMi1lWElDMEhQQjFrNjJQeWhIMFRwLUpDbjRLX3F1djR4THZUZm1RRjNoVkJSLTlZejRRdUl4azdqQXFQdnBTVTJWRC1HMEJsQ3IxakhIM2JNQUNXWUs1MnBFS001Z2I1M09kWmNoczFyektta1F30gGIAkFVX3lxTFBqdFl4aEs1VW8yMUlIcVJXZGVPSEU0WVpISVFvVEIwRG9jMmJIc2s4T3kxUmRCN0RKZkt3WDA0cmx5VVNTbExGeU14M3dGUGdOTGNzbzhUSUxrTDdQZmdueEhyamJaYmNOdWVJMFhFTGRIQklmbjN6QlNEdS1VVG5kYmtJODI0d3YxbU5xRDJqZ3RrUk04Q2QwNHdXdVhDd0k0QkpudWktRE9WV1N1eTduT1FHZUhzOFVRTV8xU1pXYzVncFB2M1AzZTg5NnNDaGFZUXR5TlROaVVoS3ZSZlFQLUk2SlhLbVhhX0pnZEtBQUVBb1VNY2hOTDNILW1wTGx3Wm1jalNqdg?oc=5": {
@@ -5277,12 +5194,6 @@
     "byline_checked_at": "2026-12-08T18:31:15.881411+00:00"
   },
   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuRnZ4MElET0xURlFJTTFJRlRCMV91SlNqZWxGT3NzZTYwS1VqUUprNk1lZW9jTGxkSGVGOUZqWXhEVHFkT09rNW9PdWdscVI5Tm5PSG9qSlFjX19FREFuZGpzU2JJMEZoc3c1SENRVU82aW01a0ZtblktVzY?oc=5": {
-    "byline_checked_at": "2026-12-08T20:01:22.966732+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQjRFSHBQVFVCc1RFeHNOUlY1V1JteE1DX21Ed05LempRd2dJYXc2ejNHemJOcHdWTlRGV3VNUzdoazRHUExHZmdQV2ZkNFZIWFgzb0EyRjBGZFBkOFRoVTk4SXZNWHhVZzBYZ3ZqQ1hZUzZSa1RpajFLaDMzSjZuaERXeVQtUVQtb1ZPZVZQMXc4bWxHWTlzQW44dlhaTjg1SGdKbnpZUmd0VFIwc2NkNWpEZjR2MUY3X2EzRF83cTXSAdsBQVVfeXFMT05EYVdwOTZCWi1QWkdnb2VNMUVuRk5rbHVXTm1CNXd4TTRMZXV4Wk9WRmIwX3NkbkwzTEgxRGJsbUVwSEZlYmFzclQ0N08xYmpKSFRmVHIxcmk3V2RGa2tFd0FlSXlubmJpdjNBekExMWhySnFrYmNXT1JIREs4UC1maWlMZUJLZUMyZmZsb0xweUhIanhMU2FvcmFETkwtVFp3dFFYNjFCM0J5b0M2N0ZCeVdGN0tidy1Idl9BWUN1enNxdmliYWNBd1JQM0c3WEdYUEQxOWh2OUtv?oc=5": {
-    "author": "Cinthia Salvador",
-    "article_url": "https://www.infobae.com/mexico/2026/12/08/calendario-de-peregrinaciones-a-la-basilica-de-guadalupe-por-el-dia-de-la-virgen/",
-    "author_verified": true,
     "byline_checked_at": "2026-12-08T20:01:22.966732+00:00"
   },
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVjVwb0Zya0xpeXlyOWZuREk2bzVTNnlvV2NYaE1id0d5czlaY0VOR1JBX3BzWk1Bc25YNm13MjF2WnJTakxVZ01IcTFlQjMwbjN5T29JWmIzbnhFXzhlMEpVRWx6OTc4U0NRRXZuYzhuSVM4Y2JPbmU1M3Z5c3htczBPbWVUTlN4djhzbHIyTnJZWjVoSHBDbjFDcW1aSlZoWFVoc2hjSk1CTGV1TkZQXzduY2M0T0tGODVaay1DanFsQ2RMbElIN1h1dUhJdTdJaG9hdU9BZmdURlYxSDdIX1FyZw?oc=5": {
@@ -6832,9 +6743,6 @@
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdmtiRWRNbS1LRG1hUjRpWk5CdXpER21oUHBBclVmVlNLY2NvYzlzRF9sSnM1c0YtX3ZaWHpmaEFRZzU0RmhGVkFReHJtbmI5eG1kRUh4Mi1YdHE4NU1jS01WSjFtMXdDalFWYU9mejBRSnc3eWpnNWlxTk5CQWkzbThsUERyRl9fRWhteExlaFdpS0dMbndCaQ?oc=5": {
     "byline_checked_at": "2026-12-09T06:01:23.010447+00:00"
   },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYk81Qm9hR1pUdXdGVWF0WXJ5SVZCbGw0cHRkYkdCVlFDT1BvTzAtQmVMb1E5VmswTFVuM3VFN1ZjVXNXblBxV0FxVDBXdjNoQ0hJTG9nRm50X1ZtelhDYzA3bmxJWlVHMGxDOFk5ZlZ4TDJITzh2RTd5ZWc3WjRxaUk5SGRMak0xckVaeTR3SFNCTU5IbEZ6MzZLZTdiMVRvdC1KbXpNbW0yaGFx?oc=5": {
-    "byline_checked_at": "2026-12-09T06:01:23.010447+00:00"
-  },
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tXzdIMjI4YWh6ZHhqcnRhMklqeVhXNlZSSDdJUzE3TmVieVEwYkdmVmx6TFVMYmZPNWJsYXliOTY5Zm9ETHcybUEwMnloV1F0d180Vjk3UlRoTFZScDZIUmNkT0FVUlAzamJJdUs0TzA2cVVjY0Nv0gF3QVVfeXFMT0tndnhOcy0xY3BWZS0zbFhtUzRsRHhocWxrZEJoM2U3V25vRVpJZm9FU3loZUZublVCblZpQ25ELTJEMm43eC1YcEpNaUJlZlRFV2pEbWtRbGs3TGZJMlJ4a2dXR2ZoSW9GbmZIRk9iTC1vVnVYbkU?oc=5": {
     "byline_checked_at": "2026-12-09T06:20:59.127789+00:00"
   },
@@ -7240,12 +7148,6 @@
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGk3TDhuMmRnNlBKT0NzM3UyS1lOVmRXbXhhNE9vaExaOWgtdEk2TkhuZjQ1dkMyZDkwb1hCbnhrZUo1VFNIbDh2WXJ6ZWR1dGkwUHN4OGJTYWNKeU94by03c0JreEYtMmpTZG1aczVCbGIzRzIwb3dmYWdwek9rdDZaem1SeGwtMnZ4aVNnZ3hHeGx6NzJmai1wZWJEcGN2STQtOUNVYnZRdTNEWU5IRGdfTjRrakNFMUJQM19qQXRZa1Z0a0NRRzVDRGxHMXZ5Vy00N3liRWQ5OVM2?oc=5": {
     "author": "Chiara Pelizzoni",
     "article_url": "https://www.famigliacristiana.it/cultura-e-spettacoli/cinema-serie-tv-streaming/nanni-moretti-succedera-questa-notte-amore-madre-figlia-t5tdypoz",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-09T08:31:12.137088+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkw4Tnp2RnRyeTBBWDlrU1pKM1pHVXg1a052bEpFM0I3aXptdU82eVpKYmxfUE9JeHlnbC1ZZmxMQUZzalJPNlpmUzlVZmdaRFd1Vm81eGEtMkFRNEx2aTN4OGdQZ085bUVVQldCTVVUZkllWF8yV2s0VzRmeURZSDlYbnhzOXNpc1dxX2poYlFnaGNDX24zV0cwN2VXTVpmVl9EWWFCeGdDbzZ6ZWRSZUt1TXpNREloZmI3SG9HX3JkSjZoVkJDSHVvXzI?oc=5": {
-    "author": "Chris Power",
-    "article_url": "https://www.theguardian.com/books/2026/dec/08/arendal-by-karl-ove-knausgard-review-a-tantalising-addition-to-the-morning-star-series",
     "author_verified": true,
     "byline_checked_at": "2026-12-09T08:31:12.137088+00:00"
   },
@@ -9060,12 +8962,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-09T12:50:53.116221+00:00"
   },
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcVVQdWhpSDRuczdNQ1U2b0dzTnNxN0VYYmdNWmg0bVlxVWVGZnVEWHB1bElGeVlxYjZWdjZpSVotRnRGWWUyWGZfZ0d4NVRwOThBbV85RmR4RG9WZVpaRUZKcHQwVS1IOXNlSkliQmR0Tm8tMEluOTB6aEhtY3djSlJpY3JhQU5heVlKTElXQ3ZYZHdKQWhuVk9ac3VjbFhNZnF5bXZrazlrMVBrekNNUmFsdnNXbG1wX2ZZWThDSkRVVmowTF9ENUxZU3VKc0tyc0NQTDZDd3l4dzctSnctYQ?oc=5": {
-    "author": "Marta Musso",
-    "article_url": "https://www.repubblica.it/salute/dossier/labrevolution/2026/12/09/news/sclerosi_multipla_l_attivita_fisica_riduce_il_rischio_di_ricadute-425782397/",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-09T12:50:53.116221+00:00"
-  },
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSEphT3NsUjlOcEZCMmNXb19EbHFVTklRZElrS2ppcFUtS2Y4bzV2TURsN3dKT1AwdnB0bXZXUE1BMTU0bEoyb3A2SmlBMnlVbVI3ZmdzVGJEa1hYSDlmNk4zQmdxVG9KY29HM1BJdWhpSk8zS1Y1WG9Lb0ZxbXdZS2ozeFkwX0pGLWFLTWhrOGlFbDhXclBUcXk3V3ktTXR5Tkk5bWNDN0Nhby1YUE4w0gGvAUFVX3lxTE9ISmFPc2xSOU5wRkIyY1dvX0RscVVOSVFkSWtLamlwVS1LZjhvNXZNRGw3d0pPUDB2cHRtdldQTUExNTRsSjJvcDZKaUEyeVVtUjdmZ3NUYkRrWFhIOWY2TjNCZ3FUb0pjb0czUEl1aGlKTzNLVjVYb0tvRnFtd1lLajN4WTBfSkYtYUtNaGs4aUVsOFdyUFRxeTdXeS1NdHlOSTltY0M3Q2FvLVhQTjA?oc=5": {
     "byline_checked_at": "2026-12-09T12:50:53.116221+00:00"
   },
@@ -10874,12 +10770,6 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0hJc2pEblFrUU9qT3VSN1dCSFdadkVpdlR2MmhfWGJ5bm1DeG5hZmk2T1pXWF9tNFZ1by13MzBYNTVMZERSRXV3YURqOTMtOHFvVTFXMHFma2ROY0pwN0dvMVJSaWFaRjA5bmdYZU1MYmZ6cEg5VXFUbFJQWWxXVkRoY3pPbEZ1NUpaQS1KWUZSQkIxNG1rXzhKWXZPNEs2NlNlUW5VWE84TlVvZ1N6bWljZGIzaTRuNVFtVi1tNA?oc=5": {
     "byline_checked_at": "2026-12-09T16:01:32.896466+00:00"
   },
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRE1ZWlo3NlhlX01MME1TekUzS3UwT0l4VF9lR3ptVTBrUmtRX2FtcXlESFlrZE95T3ZlelE1NWZIVXM1eFBDb0toeS1NdE1LVWIteGVVOHFqMlZNOGstMmN0VWlrS2xyRHBKeDFtRi15US1td3loYW5FelphcURpNzVkd05idlpkSl93SFZBa0JHMngxVTljSmQyLUpUWW5SMUJCVzNTT3F6eW82YXFQdjFyQm9LOUFrX3Q2czlSNHBscHNUT3BTWDVObm1DMFFrN3RMSjFB?oc=5": {
-    "author": "Emiliano Pretto",
-    "article_url": "https://roma.repubblica.it/cronaca/2026/12/09/news/cinema_america_trastevere_riapertura_raccolta_fondi_carlo_verdone_renzo_piano-425782379/",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-09T16:01:32.896466+00:00"
-  },
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcEhqRmwxVmpvS1lXd0NISFA5Mjd3WVdUbjJsYjlsYkJpV2xwQVJHVVE3ckNFZ3NhV1pyM0pBRkFtS3owMUFTSjNYUE9yUVczU3BxZF80ZDRDVWQwQUdhRUZxZzlmNzdZaTZzR2t0YUVSYVgxeXhHWlZaWTU1SjBtMUxteXMtb0pXTjRwb3ZGckhUR0lRNU1QODNkRUQtRGJiV19ZUkhPcUtsYkRZQzBhY3VFVlA?oc=5": {
     "author": "Redazione FC",
     "article_url": "https://www.famigliacristiana.it/societa-valori/ambiente/nuovo-indice-onu-rapporto-natura-italia-35-posto-ifwbj9tu",
@@ -11332,9 +11222,6 @@
   "https://news.google.com/rss/articles/CBMiywFBVV95cUxOczBBcExZLTd3T1o3UHl2RVFhQy1DTWJfSTllSnBKSVpsVlNLdUtUM2xyVkFUQ3MtZFlJSkVXYVJ5Zm50OGtoMWFLcW42bm5KZFBUNFlDZ1AyRG1hQmphVXZMb0R4R3doZDUwaENtM0h1bkxiR2pqVzgzNXBkMnY5aVRreC1ENGcxT0t0eTRiSVJxaEpGUkloZDVOTl9RRmVMaGJYU0JNN3JHQ1VINHUyNmlwY0RxbDgwNUJzb09BcWRQd3B6MllvdmRoTdIB3wFBVV95cUxNODhBVGdXY2gzakswU1h3RHN5RnY0RUJxaTY4UzlsZE1ha0tyVDBqeDVjUmwwN0NONUlRSDh2dUZhNTR4SkwxTTR4Qkx6WHlwVEJVdnVEVm54ek5Nbi1SaFdKMFB4Nm5pOXZRNkU2MlJRTVM1SDd2ekRjb2htNEJ0VFNzT1lZN1NJSEcwUFpYX3pKSUVncGZqUlVHMUxMY01BS1h1YV9RbVNpczhSazk1RndVZTlKLWppNEhTQ1piT2RKRm1kbUNoaF9rc2VyNGhiSmFxRjZwakk2UzhXMnlN?oc=5": {
     "byline_checked_at": "2026-12-09T16:55:29.909747+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0VHF6UDNrb2dCd05Oa1hoaTlmdWt3TE1rUHR0WGt4WE44T25sQzlDLV8xd3oycUo0aGhrYldmNHhFYTNuWDFXQ0F4OUxoNkdMWU8wOUlXVG96SzQ?oc=5": {
-    "byline_checked_at": "2026-12-09T16:55:29.909747+00:00"
-  },
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DbFdkek5uaV8wWlkzUy1rWkJaa0tSZ1hrWVVRMG9Gb2pWSklVbHVja2ZjOGdoY1VrWXppbmVMX2hNUEJObTViUXNuU2FBbTJYT2xDVWFVMDRtdWxYejFRY292cXNCM3c?oc=5": {
     "byline_checked_at": "2026-12-09T16:55:29.909747+00:00"
   },
@@ -11516,12 +11403,6 @@
     "byline_checked_at": "2026-12-09T17:01:25.210638+00:00"
   },
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOENPLVJWQ2RCWWVsT29FZm9Ca1FPR3Vtd2dGVW02ZTlHVWc5NTlYUENFTlhjUENNOWJqZkRDdXFlQ2RRZFZMQWVxSGk1aGlvLXBEZHVuZlB5dF9weHc5RlZEZk1mR1hHci1DQU9SQTl6TFdJa3BFNVh3MktlMGcxbzlMNWREeElFc2RlQkpEMUhfU0EtdTRXdWlZaWhoYjBiQm16SGJRYTUtUzF1c3V3VHk4Zm1aaVVsMzlVYUNwSXdDMURILVdvMjd6WV9scERTQ2M2UDhaNmNicy11b1F5UVduSdIB6AFBVV95cUxOdXFlM0RmOEpRbHdMQkxsSlFjUWlfbzdWdHpzV0V1eDdMTElLSk1GWl9zclZuV3V5NUJBdXhLU2VoTnNIMHhMa1ZzcXIyUzNPNTNsbFlBb2ttSVEwamlZdGRDWVl4ZHZsMjd1R1VmQnZpNWJ4cm9XUC1QRU93UmZZNmZVUmxUUUtqbXpFWVdvcFcybU1LUWxhLWxWd2x2d3EtMjhkd1hZX2ZfOGVJVWVhSTZiNTEtbThiU2dQMG45U25BT3N5a2VveWtzZFZDVFBmMnluTmZDVnRzV05nenhfMTh4WlMxbzNm?oc=5": {
-    "byline_checked_at": "2026-12-09T17:01:25.210638+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa3I2RWQtYUFTTUV4VVMtRDJjeDZxX1ZJVUNQblhUZXpPeFZDOWVwRTllVlFPdTI0SXVyazBIUFhNZGVvRnRLaTRpMDdBb0d6VHZORmtOc2psb3czTmJmazdINnFlZVMydklVUWdkNVU2Q1VFb2ZIUWtRdnRCNkhma3ZWdXpBWVRZZzE0RWF4NTE0azJRWmpyRTdpczEzb203clZfZnJFNW1wZHVkbHFGRlpMQzVneXlkbHFsd2VsSHFBcjFqVGZ5OHo4UmJPVzVJ?oc=5": {
-    "author": "Irene Carmina",
-    "article_url": "https://palermo.repubblica.it/societa/2026/12/09/news/ficarra_e_picone_la_notte_delle_fragole_botteghino_campioni_di_incassi-425782383/",
-    "author_verified": true,
     "byline_checked_at": "2026-12-09T17:01:25.210638+00:00"
   },
   "https://www.vaticannews.va/it/papa/news/2026-12/vescovi-croazia-slovenia-visita-papa-leone-xiv.html": {
@@ -12975,12 +12856,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-09T20:20:56.769509+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1AzamVaLWktSjZqSXhhd1R3MnRvNTZVN25XeXdsQXFqUWNGMEVralV2Q1pBalVDS3huckRmR2pfaTJ4NXJONjQwQWYwLUJWbV94Ml9rUVFJSmNLbVVGUHVhUzBETXBOTGhDNkp1TmNpRzJxaWJnMGZ3SWhHeGtPVlJBMDVyeEtJbmRqNERNeUJRSFZIb1U3UWhIWnM5N1B6RmQzaDBLeTFNQdIBqgFBVV95cUxPX1AzamVaLWktSjZqSXhhd1R3MnRvNTZVN25XeXdsQXFqUWNGMEVralV2Q1pBalVDS3huckRmR2pfaTJ4NXJONjQwQWYwLUJWbV94Ml9rUVFJSmNLbVVGUHVhUzBETXBOTGhDNkp1TmNpRzJxaWJnMGZ3SWhHeGtPVlJBMDVyeEtJbmRqNERNeUJRSFZIb1U3UWhIWnM5N1B6RmQzaDBLeTFNQQ?oc=5": {
-    "author": "Martin Scheuch",
-    "article_url": "https://www.religiondigital.org/america/no-quitaron-sonrisa-lucido-testimonio-sodalicio_1_1476270.amp.html",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-09T20:20:56.769509+00:00"
-  },
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbmFmS29OZG1pZEoyT3ZhbFhoVF9oWVhDS1NENkFaejhqZGxQN1ZHWWNiN0hxVjJQMWRaSjNkM1lvTHBGSC03QUh3bTZjQ25ISEZraUk4UFV4NWdMV1QwV0Jzdi14YjdxMXlpblkyXzB5UEEwN1hQU3VwUnpPQW1PN3E4b1FCS3hHRGE0MUVZeHh3blFRMWpyRGtfY09DbWY0SXVubURfd1ZvYzhhUWtzU0JvN0ZOazQ4MmRWVnNTZ0N3ZVZqQVZFc0p4RWpwcmlmdUxxVTZaNHJJQTVyY1ZV0gHaAUFVX3lxTFBxbzJ0UGl4Sk94TVRTUm1GdVh4bjUzTDJFbnFoQ0xzRDA5R1F1YU96Tjl1c084SzNSMTJfOTh3Y19oS1RtQUl1QU9NZm90R21wUmhqYzEyU3BDQlZvNms1M3ItaThydjVFcU9ZLW90d1ZHY3FtQ3pqYnB0bV83NmRZVFZ0M2hZMHdmcUo0RTROVzkxblhZQjg1RWFhWnpLalg1c24wdzJUYUJNdThFcGJQOHBkQUh6NzB5R1pCNjZJY29UMTNnUVQwWTg5QV9RUVZ3cTRPT1R0UU13?oc=5": {
     "author": "Redazione Web",
     "article_url": "https://www.ilmessaggero.it/video/invista/richetti_azione_da_noi_proposta_elettorale_chiara_europeismo_sostegno_all_ucraina_e_riforme-9941205.html",
@@ -13312,9 +13187,6 @@
     "byline_checked_at": "2026-12-09T21:01:21.082762+00:00"
   },
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazU5OUdGazJROWZmNEpvRXBjNVl5VjMxdUtpSG5MdFgwRkZVMXhGalk0N0N6ek9OZDZUVHZJQTdDU2g5eDhhYUlaVmJDSnpsXzNja1FOekdsT0FYNVc3RGM1WEVNYTZrQ0dDVFJHX29rTWVNY09GcjlaRGRmQUJvWGxuZDA0ZEtv?oc=5": {
-    "byline_checked_at": "2026-12-09T21:01:21.082762+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxONW1fcHRMeGlZUXVpTlJ1eTBSNGZPRW5neXVqWVNtSmNqMTRiaHB5YXlxRUJTMUkza1V1T1BtUWFaNUhqXzJKQk9KTkdrTmZGMmZKM04zSTNmLXc5OEVpS0ZqSlIxWkFSLTB2OFJDbTZVYjlvTFE0dFBPQWoyZ19DWVNpelA3SGlSLVlSZThmMU94N2gyWVZvOUJn?oc=5": {
     "byline_checked_at": "2026-12-09T21:01:21.082762+00:00"
   },
   "https://news.google.com/rss/articles/CBMigAJBVV95cUxPVFQ1RlFrRzhLRkdYc0NiTnJJMnB1VUtQN3FkSlB2Ui1uRHFtZDJTbHI3RzZ1WG95U2JFUm05NkZsc0lBOHp4S0txVnVkSm1kZmZ1bVNQanZBVjBVTWxGaHBIbkxGMXFJdC1fN0lMQ2FUdWJEZ1ZSTXR6c0xHVm5MNlNzb0tKdUFEbEpxX3dnWFktVlZabDdwTmRzZ0toZ3ZkQ2RPLWVSNE9XOTlibF9LVUxBS1o2bHZkQjBiY2x0R2Y1TFFPYVpCR1hwRVlTdjdsOUtMazRvYmdlQXEyRDlFTl96enVtUWVqWFFpMlozSG5qZm9wT2RMRG9QVXU2OFo50gGbAkFVX3lxTE13VFNnWVdSZEl0X0RSdnVhMUg3V2hYZk5id3NnX20xcWlIM0hLNFpJQkVRN1l5SEpCSHA0MTZXX0FQWkJyZ2k4RmU3dDk0SEQ3Z0VObHJpZnJCQV9EaDJjVFlWUVdreWl5QmJncWlJd0dDaGVmazVpem9TRk9zalFmcXRDN280V0lDNVduQ0llX3E1M0FvYzVwLW9TNnVPZFhJZVBrOUF5RFc2Y0x5RFA0MVlmSWhGaGlWV2RiZUxBb09OZjJDdEZGNnpmNDlyakctWklMTlNwSS1LeERfQl9yQXRSYzhISWl6R20xSEUwSlhJUVFlQTNRSUdHUER6T3BMVTFtdkJ6R21nY2kwRW9OaGNUSDNRWldRZDg?oc=5": {
@@ -14150,9 +14022,6 @@
     "byline_checked_at": "2026-12-09T23:20:52.964070+00:00"
   },
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWdZUTdLcUJ4X1ZPYnJzMjBsZTZ5YTZFSnhJTHhnQXVnOTdRN01zNXdLcUZONnNmblBxaGswZW9sQTZobzlza2VZTnI2Um8zaGhnT2lsUkdrSFZHNTlLdmZRemNxNlRoZEdNdHVYeGxBU09IdjVYNDU0bENIWkpCRVF0VU44ZDBzNnlMZTJwU216ejU0UHdXOWJNMkFzZ3k4ZHc?oc=5": {
-    "byline_checked_at": "2026-12-09T23:20:52.964070+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEdxdVVfWTJ1ejgycHZzaFlfSnBjaDlSQi1TVjlHWnRwbXVGbWo3OHhMWExfY2ZiQkZ5cWs1eV84OHNmb293ZjlfSXItQ2t2VkdOQndhMDdWZlpWRGo1NkdZdnFFU25MYktVWjBIWHVIM2h1cV80NHo4anlCakhramxCSE5sX3NVZEZ2OUNkOTJ4aDhqRF90SEx2VEt6YVBud3RqQnA0a254ZVpLWUlVZWZDUW9xNV9hdUZKM01CTUVmWnlWbkx5YVprUW1LclotSkQxT1ZDTV92MF9C?oc=5": {
     "byline_checked_at": "2026-12-09T23:20:52.964070+00:00"
   },
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSU1SV3BOMTdPQVpoNl9BbjFaSExJRVpnaG5SZHJyNjkzMWVHdlNoNHhFSC1ub0dlX3JiemJ4Xy1YeWtmcl8zRHdhcEZxSUk0Y3JHTmZBMHNNaFpTWEc3YUxUV215NlJVV3JQWldwMkhyczl5WHZMTlNDcVBQMGc0UjFzcWJaaTF6elN6aHk3SGhmaE5BMmdZQ2tZeVFWT1JLYkEwQW5YUFk?oc=5": {
@@ -16830,9 +16699,6 @@
   "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaTNSM0dGOU1jUWdHckc2VllIdDhqRzgyZWc0Sm5fa2xRNUdhOGlDYXBXZHdBbmhZUjBvNUxrX1gzVUhjVlphbU56QjFCWFRRLVIyNzA4Unh5NDNSSzV3em5CZWpzc21GbThKOHRXYlViY3ZGWWFNZEhHbkpDbWNYTnZBZWhjdHVkWW80b05qWUpJVW5FSEhDQkJtTTVVMTBhOUJXZnFCWHIzQnptNmdtaFRVbEhaWE1aQnYxMEllZVgzcG54S3pzbXF1clNpQnNZZU5JWklxU2M0dlp4NjhROXJ4OF9WRDc0LURVU2JsaDNIWGExRWZTRVk1Z0Njd0p5VEVJLXBuYzLSAY4CQVVfeXFMT1pyRjRFdWEwR1Mzdmk0cW93ZTZxN2ROUEtScGhkbjFEXzlPSmJPZ242Z29uRHJid1lYVmpzcjZoc3FyUnVOUWpjVFVFUjNONXZ4MUU5LVdVdUsta0pfR3J2NjE0Q0NBSl8zVXZiZVpxVnJVNzIwc2gtTmRib2V3RnJSbkJqLTljNVpWOWJtZFBRQm9zclpLZlNwU2NFbEdkWFc3OWowTEM3NGY2ZnZxMTRWektMTnlLZjlEeWd5MW9zYTZPcVUxSmRIZUtmUTdPWXM4bV9PbGVrb3hQV29RTjBtOVJKTkZyZS1JY242RUR2UHZpUVZER1lMVVpsSk45bWtEeEFzZk5ycGNUVmhR?oc=5": {
     "byline_checked_at": "2026-12-10T08:31:10.120000+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rVFRaLWhTN2tDSk4weE5XVUdRNWJHWDVKbjhfUk9oRkEtcHJERUNRWDEtaXo2Ql9IRnA4eXd5TGoxUDZTQjMxMnUwb1RlZXVMazktRVFzazE5WFU?oc=5": {
-    "byline_checked_at": "2026-12-10T08:31:10.120000+00:00"
-  },
   "https://www.vaticannews.va/it/vaticano/news/2026-12/cena-poveri-san-pietro-elemosineria-basilica-parrocchia.html": {
     "author": "Vatican News",
     "article_url": "https://www.vaticannews.va/it/vaticano/news/2026-12/cena-poveri-san-pietro-elemosineria-basilica-parrocchia.html",
@@ -17014,12 +16880,6 @@
     "byline_checked_at": "2026-12-10T09:01:22.606272+00:00"
   },
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTHpfa055Y2NPZzhyRURVUE9UUW5rdWYwY0tLOTJnU2pCU0V3bU9EZGRpSWdVMG5RXzJqNm1FTzhVa0hhTnE2TFBacC1sb2ZiTjFHb2t6c2pqejBFWXlXV2h3ZXloM2lSa2xBYzI1c3REeTdMQl9XWGM2Y1lYeno5a3RUX0daQzRWQi1IUWJiNkpDTFg4b2MyTE5yaUlNRGkwUUFSZWJUYmQ0Q3hyQUkydm1HcThPcWhMUTRFMGRpbUMzU2dZWC1fTXpUZUxodnh5TUwzOVdYQV96RnFP?oc=5": {
-    "byline_checked_at": "2026-12-10T09:01:22.606272+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT3ptb0ZBNWZIcHJVclp4ODVBTjc4MUlPU1VicThwbkNvWHpqSlBtdHZmZWIyQXd3UDNaa2FqUXBJQlpyNjZZdUR0SFBheE9Jcng5Q2pJdWFSVDBVTDhtMC1WYTM1ZlBxUFgwWEJSQk5qN0ZXNDhLVnc3NlhEWDBqRl9QOFFhbVduMENWMVZYa1pmTmRTdms3Rkl6VUE0eWpseWMwTThQTDk?oc=5": {
-    "byline_checked_at": "2026-12-10T09:01:22.606272+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT1hPZ2NURHhyTVFsSFRTMWdxT2FEYmdKRmNSd21HekdHRi1CMXZONExhLUM5UVczeVpZYTFIdktQVkVLOXRLbmo0MDJOeFIzLXgxSjBzUFZxYkhlaVpFQWVjSXVweXE5QlJWdFk1MGJpeFh0cjBMVnhaME42ZmpGdUh2bkdWZUhNNHAzS2NCVW5UWUMtY2FDZVVEVjdKWE5wOGJDRjV3cVRGN3M?oc=5": {
     "byline_checked_at": "2026-12-10T09:01:22.606272+00:00"
   },
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjBOVE5WR3prOXhMWWVKaWk2YXQxdGt1N1dNZUZQSnA4WjBkWmdYcWRSNXRxTDgxREp1a1FqNzBZMVdkRGVueE1VMjFvTTVNMExxWmtwSEpHVXpCWURURTdzV0xoTTBGR3JPcmJqZExVY3lQQ1RZUl9feFBaaUZMcFY0LXZWMDdWQkFzT3l6UVgzMHdxcUc4aWR3azJrejRhMG94a3h5Tzh3S3hqaEVVcHllUHlWZm8?oc=5": {
@@ -17593,9 +17453,6 @@
     "byline_checked_at": "2026-12-10T10:01:29.827365+00:00"
   },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTJXNklpcnpXOEFNLUFvMXhJdjRBUnBPRTRzRVFnRmozeGdyWTk4ZEYyeDZCYjNIZ29oX0xGMnJrdW91d1llM0M3SzVoQVU4MEdEazA0TG13WFVGRGJUOTNVZFZtNDlYN0VSX2N0ODBpMEJUdVRpczFGNnpTTG1LTUpXRUVHb1Njb3BWU3RrM2dfT1VMN1RHanlEWlhXM3lET3VPVXhRQldOb00?oc=5": {
-    "byline_checked_at": "2026-12-10T10:01:29.827365+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1F5Y0JQU2w3cjUxZkU2Y2lKNnlOQmtQSWlCbUg2bVRacHRwVEZiNFNTeExQcURVckFKRnloeGNXYXBYN0R0QzNaQVA1Y2VqRjB2Q20tSG4yeHkybkRsMUlFcERreTRHVmE3bWhHRkJLdTFQTGYyYmxwbG9HX0dvanFqanpEYWgzaVBRZ1RfSmJBRWIySFE1RE1Qc1BqdHEwaHZ4eTh1Ulh3cFNJ0gGsAUFVX3lxTE13UXljQlBTbDdyNTFmRTZjaUo2eU5Ca1BJaUJtSDZtVFpwdHBURmI0U1N4TFBxRFVyQUpGeWh4Y1dhcFg3RHRDM1pBUDVjZWpGMHZDbS1IbjJ4eTJuRGwxSUVwRGt5NEdWYTdtaEdGQkt1MVBMZjJibHBsb0dfR29qcWpqekRhaDNpUFFnVF9KYkFFYjJIUTVETVBzUGp0cTBodnh5OHVSWHdwU0k?oc=5": {
     "byline_checked_at": "2026-12-10T10:01:29.827365+00:00"
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQcFFzNEw3UjkyVF9RME5rSHhtTnk1anRJaE5pMEwzM29VZnRISG1zT1UyU1pQZ0FUZ01UV01NSEtERmdPYlJWTjdkc09lLVpLQkFzbHJ1RTU4Ym1oMEdIUC01ajRpR2VpNXd6THAzaTJublhHTTQtam9OOVJhRFlUVXlUQ3g5bG9aTndOekxjU3ljX0JEaUVBVi1PQ0Zwdw?oc=5": {
@@ -18180,12 +18037,6 @@
   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN3JQY0pBUkdZUmZKNXNJbEdxc1hkTUttdTRjdG5ZWjZYa1lzOG5KNmVKRkFldGFpMDUtTjBDeF8tMk1lN0FISXJCcGh4dXJTNWlxZ25acjhmbXNXakhLVjgyc2Z1djFia0hUVGlGY0VxN2p5bUl4MFZIZmc2VzB0bFQyTG92Sms1bUtSTDU2aWl6V3BpTTZIODZZVjQ2WVAtZy05NlRkY2VpSU85U2RwdHBTUmN6SFlqb2JQSUhMNmpVREZGYkI4MUZFM3dfZFVXQkJfa0x3?oc=5": {
     "byline_checked_at": "2026-12-10T11:01:22.692365+00:00"
   },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOG1feU5qU05EWXo5U01MTGRseUE4T1pCMGNndkxTSWplUlBtRXVkdVM5eWNicWNfMXZOV1RjeHIwUW9vV2dsQUdySU1TMXlkc3NGRmw1LXNFOXBXbFYwRkZWaEJjVUxmOUlHZm9YaU9tSlBWeUJGSVVJVXJreEphcXNURVpsNFR3TW9RRGhZRVFTdGxxSXc?oc=5": {
-    "author": "La-Croix.com",
-    "article_url": "https://www.la-croix.com/religion/commentaire-de-l-evangile-du-mercredi-9-decembre-20261203",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-10T11:01:22.692365+00:00"
-  },
   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeDB2a0hJNDkwWlBFRDBqVVZXSTFrR0RDVFlzWGdIR2kyTDNielRHOTZxZmNscXViWVlxdGhQTEp1VTYxNFJ5TzdaRTZyRXZHOXRrN09NdVVia0R6ckRRcDdNOXVvcjlzbGhYdGhZN3hEeXFyZmtST1oxWWRBTWpRNHZaUV9TV0JKTUZCNS1xWGw0UGFuaW0zSFFTX0RlQzNGVkZ0d1ZzY3dLaUVnZWpLSlZ5ZjhUaGEtbVB6OUlURnhCaDBuZnhJNFZhYUEzRzZET0hxcGFLR0M2QlpTelpsMmR5dlo?oc=5": {
     "byline_checked_at": "2026-12-10T11:01:22.692365+00:00"
   },
@@ -18594,12 +18445,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
   },
-  "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY2hBNW9zVEZ3U3h0ajJHNGRKRmYtRmhiSjNiUjBsalBnb3dGeU5lMzVGV1I1Z245V0FLdjN4ai14ODZUQ3ZBcXhtTVhCSDBGRDYzZ1NMdVpGNU1DSGFZZHZvb3BNTWJxSkNfcjhwWDFnVW8yeWRHSU1JcW13b1NMbm56bUhsa3U2bC1ROU8tUGVCYnhaV2F1WGMyd2ZKckxJSFdvWWFIYzM0cDJGMWZDV1owNmhMdmFtbEsxWXpxSVR3QmtWTEpUMElQcC1weWxla1dUMzhXMGU5ajRMYTlVUlpwOUFyZ3ZTNmRKa0pLUjJjWmlWNG8xeHRkbGh4X3dja3dOcdIBigJBVV95cUxOZVNfVE1NX2lpYU1Ycm1XMmotM1VVcGpfX213Sl92dUdvUjM0ZHFNcm1ndFlUR0YzX1Q1RFMtaGdaZS1FRHF1dU41Y2duMGlHT01NMzJQYjFEbmw5YldPWE9NUlE5YU1ua3JsQjRlOXhfTXg1VVRqVmNCN3hZa3lxNWFSblVpakdKNnJuYUNPUGFsZktOeWxUT1V6Zk9hUkpuZ0phV2h6ZzJsNmh1Nl9uYk83TC1OVzNlajRMOFc0RENWX2dVaVBKLUlvTEVFUFNhaGliWHNpZFVmdXd1Ylpsc2ZVYkJRQWtkaGh3QkFOLWZHRl9UM2RHOTFKbDJSeExqaXBrS2JKYUFIZw?oc=5": {
-    "author": "Agenzia ANSA",
-    "article_url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/zelensky-in-testa-alla-classifica-di-politico-2027-e-il-bastione-delleuropa_372b5b8f-b304-411e-ad15-6a69545ca5d4.html",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
-  },
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXhMeW9rRmdjaFJaVTZFTE5tWGNRNmVuRGVWUWdQUWI2dGM5dWZ5Sm9jM1I2ck9sZTdPS250TXA4RjVPcEpIRDlHYmJYdTA0d19WQmpCR19xQmxINHVkeG95MDVKVW5vZ1RHdFE0ZTlVaWptTEljcXpyQldDdDJJS2pOX0xvU3BmOE5scWpvS1FJbjBiZDNPVm9jUjVZMFBLWTJ5SU15dU5rSy1KVHNFaDhjano?oc=5": {
     "author": "Alberto Crespi",
     "article_url": "https://www.repubblica.it/spettacoli/cinema/2026/12/10/news/atreju_cinema_meloni_vannacci_cinepanettoni-425785078/",
@@ -18657,12 +18502,6 @@
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWhFRjgtWDFsMFVSWWZDbVo4d1FXdnJPM3VCZnVQbUxKVWhmampuUkFjMF9jb0FhaE9ubmtmSTkwQl8yalBnMFZ1YV9FUmd1ZW8wLU1MSVJZaFJ4WjlDQlVBQVU0a2U4Q3MtQ29jbGtzQ05kNXJJN0EwY3RxdTI0RWRvQkFnNVVMLWpKcnJjTnVkSEhQTU1PMmhORTJyc28?oc=5": {
     "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
   },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVnpuMXEzZWtKd2tVSHNCWGlLOEJsNDhja3lhNEhoMktOUlROOERoR1FxZTJ4dlVyQjlXVktFM3gwaG55bWFxTVYyRVY3aGdMZ3dSd3g5cDRPclNXMDVzRmpfMGtESUo5eU9Kb3lQOVc0d1VrMFlQbWxyWlBMazRkQ2RQMFhQemo5VGp0OXQ1d2xOQkJubS1RQ2QyczI4UEd5b2ZaN0lB0gGrAUFVX3lxTE9KN2hhdmxNNnppdk9aa2VybTVSUjF0aENVZlAySEUzU2VLcjg2TEJBWDNLeERiYmVSX2tmQjY3UmxyeFlmNnRmZWlfc0RpSWdTdW1oaUNsX3JGaGRyS1A1czI2RkdrSWFsWGdzMTF1ek5YWE9jbzEyczdHVl9mX2R0WlI3UVdrTGgzV0dYLTZ1WkZrSEd5dWRzcEtPbXd3akZaZmZCbGp4NUdqNA?oc=5": {
-    "author": "Andrea Pira",
-    "article_url": "https://www.ilmessaggero.it/economia/condono_paletti_governo_tasse_dimezzate_ai_neoassunti-9941433.html",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
-  },
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM1FyZ00yQXF4VzJuR3hSVDF6LVBRSGFtS245czNfWTFyZnJVQ3VlbC1WcTdHTDZVanBoYkFKSTQ3NTV4R1NtbHByamVFc202VEhHYjdfVWFta2s3aGt1SFVrcGRJaGFBQWluMWx5WTBnZ2k2NnZ2ZTB4aVFzSk4wRkpzeDFPUE9nWHk3Y25SQ0swWkIwb2hsX1RqVjNLa3c2dmExSWVIVUpEQ05DbllPbTZtQzctdjJfby0xSjRWS1FrMkVUWWRmeTJ3aTA2b3hYQWlVdzh2UU9xQ0t0TmdjTF9R0gHiAUFVX3lxTE0zUXJnTTJBcXhXMm5HeFJUMXotUFFIYW1LbjlzM19ZMXJmclVDdWVsLVZxN0dMNlVqcGhiQUpJNDc1NXhHU21scHJqZUVzbTZUSEdiN19VYW1razdoa3VIVWtwZEloYUFBaW4xbHlZMGdnaTY2dnZlMHhpUXNKTjBGSnN4MU9QT2dYeTdjblJDSzBaQjBvaGxfVGpWM0trdzZ2YTFJZUhVSkRDTkNuWU9tNm1DNy12Ml9vLTFKNFZLUWsyRVRZZGZ5MndpMDZveFhBaVV3OHZRT3FDS3ROZ2NMX1E?oc=5": {
     "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
   },
@@ -18675,12 +18514,6 @@
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0NzQ3BuZVplQ091TFRfXzJZTkR3Z3FORDExMEpNbTdTVThyYkxSSWdkTGc2VUJjaVB3akpUbjVCbkVMeHBqR2VNY1dZZGdRcl9vUTFuS3JxZktQR3Nlakk3RGloS0hLcHpwYXVxcThURXlZTUlkTnZVaFg5MU1KS2V5eUhncmdkSC1DTEg1M0ZyRzBmamQ1SDB3?oc=5": {
     "author": "Marco Lombardo",
     "article_url": "https://www.ilgiornale.it/news/attualita/sinner-vince-pure-sul-web-e-il-piu-cercato-su-google/",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmVLcVFCRXZBcVZLNzJiX3Jjd1dqNzdlMjNwbWlkbURsSTdzVkNxX2I2elNUck9IWllsTW1DcVVXWFdjM09IZG8wczBDUHZZS1lWdmx5dGZ6V1poNzNMV3Y0NUFZTWlNRnN0aGRiaE93MGpkbmVQa3Z5SkhXT3gxVzZDWDVBaThuUnRnY3V0Nm5MNWdKX1ktQ3FDQzI4djRseUVQa0wwejNHa1RZRVhyWmRLcWJJNU1TQkhMM1dxWDRrSXNiblN3U0dkYkVSS3NmVmFj0gHYAUFVX3lxTE1xeFRiTVRWbVIwTHd6S2FPbWJRRHdDRVhlWFEtaTZqbXRSb3dTRzZ4cnpYUm9ualRmMDNfWWdCWnhVNmkxYk5Rc3c2VXRwWTFqRkZMUW5CcjR0Mk00RlpkQ3Flcy14NWhET0EtRWlzUDhIUGM0WUJyR1pabkRIdGdLWGNoMGVWNzBDanFMX3lHdlA2cERGMVVIZlRtR190bW9ZZlV4X25iT3BRdEF6Ym1fOHBLZTFyRFVWNHpCOUN6UEt6NEk1d2xEVzJLZHJUQ2NWRHAtcVF2Tw?oc=5": {
-    "author": "Gabriele Crispo",
-    "article_url": "https://www.ilmessaggero.it/schede/meteo_giuliacci_natale_freddo_vortice_polare_escursione_termica_previsioni_ultime_notizie-9940615.html",
     "author_verified": true,
     "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
   },
@@ -19167,12 +19000,6 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-10T10:50:56.949375+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSWRPTHZaSzY0UnlLYXBacmFjOWNTN2FLZ1JWWmFjbGFPLWIxejZwVVJBQ0hnQXNEbWlUdTAzWVZJN3B4MHBJRmJ2UWRMYzVodUpRNXJoQTJjM2ZkcDhoanVmM3MxSF9idDg5WHNqNWVnTlZzZ0JEZDdBNG95ZDc0UkVwaWh3TkJ5TlRuWVozb2dJbVRuUHVEY01HTkVrekZGNGJyWTNuYlE5ZGV3djRnWGRUby1iSUw30gG4AUFVX3lxTE1JZE9MdlpLNjRSeUthcFpyYWM5Y1M3YUtnUlZaYWNsYU8tYjF6NnBVUkFDSGdBc0RtaVR1MDNZVkk3cHgwcElGYnZRZExjNWh1SlE1cmhBMmMzZmRwOGhqdWYzczFIX2J0ODlYc2o1ZWdOVnNnQkRkN0E0b3lkNzRSRXBpaHdOQnlOVG5ZWjNvZ0ltVG5QdURjTUdORWt6RkY0YnJZM25iUTlkZXd2NGdYZFRvLWJJTDc?oc=5": {
-    "author": "Nacho Serrano",
-    "article_url": "https://www.abc.es/espana/madrid/abrapalabra-brilli-brilli-iluminan-navidad-casa-encendida-20261208182148-nt_amp.html",
-    "author_verified": true,
-    "byline_checked_at": "2026-12-08T19:01:24.485159+00:00"
-  },
   "https://www.vaticannews.va/en/vatican-city/news/2026-12/amoris-laetitia-meeting-final-report-accompanying-families.html": {
     "author": "Vatican News",
     "article_url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/amoris-laetitia-meeting-final-report-accompanying-families.html",
@@ -19551,12 +19378,6 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXE3NWRiOUxZamx5RkFYTC1wX0FWWThxMzR1Wmd5bmxaRXZtN3ItdzRadkE3RnNsVGNzYkZ3dnA2Y3BjVjlLMUhDTGlHNGxvUV96bFNnSWxaQ2ZuQkd3U0RnNGliSzU4Y0J0MENoZTVUX3BWMnNpZkYyZ2RHeWpHVC1UWDJVa1R4d0ZlRUMycVFYai1jRU5nb2NlYnhvc3JtWm5JWDNhMG9QT3dMWmlIT1FJVEluZzdwTGhRallrV18zeEhsN2M4?oc=5": {
     "byline_checked_at": "2026-12-10T12:40:56.995548+00:00"
   },
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnB0ZjljOUZKQ3JPZmJMVVFhZTZ5Z3h5bzhBYTBTSFM1X3BtNDAyWEtqU0JoVHJOQmpndzdPRDVhLS1rWjRWa3cwTEtnVnphSFVjN2h2Z3RyNFpKUlEyNmJsblRncFpoV2lVNWFVT1FkUVhfYkJrU3IwVlllZVpTQTNjOFJNbm53SmN0UFZUeGk3bnNGd3d1Z1RfQUZwQQ?oc=5": {
-    "byline_checked_at": "2026-12-10T12:40:56.995548+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVduSWphbWlrXzZsQ0xUN1hxUW1XNDJnQlRmR3JjSFNzb1dMVzV3UElCTHE3dHh5UHpOTVloS2xEbnZoWHZrTU1iX2o4RTZXOEFfMzV6Umx2Tl8yOEd6MFRYZjBWNHAzaXJnbXA3S1dScW9QWWZfaU5vR2Q0R01wQVFR?oc=5": {
-    "byline_checked_at": "2026-12-10T12:40:56.995548+00:00"
-  },
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQXpwOG9JQk5fQ1B2bkpaRXpjbzhudzFMVlNCQ1VFaXlBMnpXNkM0MXNtSG43cjVMSlk0R0s3R24xNE5PYXloaFR1RzZ5UVRaVXRjSDRYV08zOThaMGRJeUhscGJ4cy1BcFFzeDh0MWVvdmFOdEFOSnRHS0JtOUNkTi1oejFYQlpwS3hBRnBXUU50andYQ1I3Z3I4Qm1oSDcy?oc=5": {
     "author": "Marta Bravi",
     "article_url": "https://www.ilgiornale.it/news/attualita/salone-del-mobile-numeri-da-record-secondo-solo-ai-giochi/",
@@ -19590,208 +19411,241 @@
     "author_verified": true,
     "byline_checked_at": "2026-12-10T02:10:55.895445+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMDRka19CSTdhUXFMcGE2aWd3aHcyQjdQc01GQ0ZZRmdhS3NmYVpfMHhrX2NYUmJzUEt4eVV6OUpwTWpsREROZS1NM2ItYmVqckxPNzltS3YxNWQ2TTNlVXBaZXRlQ2xBTjRKZ1REV2xQREZtQzlWRnFoeVg5Y3ZhWmlHT3JkSDdLLVpBVGhXQ1FuZDdJTWtTNGFPRlF1SEJaLVJ5Qm5NVWdKWkxkblgtMnRYeEIzenlkTmxuX1ZkZ3dMVTdmbkt3Q3JKb0JLNDJpWFpDcTd0eWc5UXIteVhUTzI3b0pKb096R1dSRERXWGdnbFI0c25vYmc0NzhJaEhEcmfSAYICQVVfeXFMTjA0ZGtfQkk3YVFxTHBhNmlnd2h3MkI3UHNNRkNGWUZnYUtzZmFaXzB4a19jWFJic1BLeHlVejlKcE1qbERETmUtTTNiLWJlanJMTzc5bUt2MTVkNk0zZVVwWmV0ZUNsQU40SmdURFdsUERGbUM5VkZxaHlYOWN2YVppR09yZEg3Sy1aQVRoV0NRbmQ3SU1rUzRhT0ZRdUhCWi1SeUJuTVVnSlpMZG5YLTJ0WHhCM3p5ZE5sbl9WZGd3TFU3Zm5Ld0NySm9CSzQyaVhaQ3E3dHlnOVFyLXlYVE8yN29KSm9PekdXUkREV1hnZ2xSNHNub2JnNDc4SWhIRHJn?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEI4U09KVF9EcUUtbnJGZnNBMWIxOXJrR2hrbVI2Y3ZXMzZab2RIME93SC02NjBFMVRwZ3JaRmZwUU1wTkZaYWdZaFpuSTMyZGFVdVZfRHZDOHIydG9xWHVVLVhyai1CTXJ3eFZvclVudVZtTUFpSVJ3c052UC00LWRJZXpXSkgtQmpwR09SakRQN0dlVzR1UEMtc3E2aTFaUXc?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc0IxLUdVVThZNXJwMkJxN2NNTlpMd2pIX1FDbkE3cHZPSGY4ejZyanZvTllEWmFCeTdIX0t3NnZKUldUN1ZITkxjRHJ3RVdfVjZUdkZtWTctcGhTVG11OXpDLWhlUGpoWUo5aHRlQWU0YWp4MEJabmVJV1JuOFo1c2tnYVg0a3dOd3g4Q0tKTi14MnVJbFFLb3l4dEZZNmZhb1AwUklDQ2l0OUhiYkRJODlHOGJTZElRN21QOERNLVBkelp6Y0E?oc=5": {
-    "author": "Heather Law",
-    "article_url": "https://www.cnn.com/2026/11/09/world/video/pope-leo-buenos-aires-biggest-mass-of-papacy-2-5-million-crowd-intl-christopher-lamb",
+  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTnFBZEFfY3EzZnVnVV9NTVR4NW9zTFFLWmc1bnRmdTNfSXhvYjVUeHE0bkNULUotY1ozbkdJZHQzUXBlLWw1RllIanJsWDFXZzZ5b20yNGVUT2R2VE9GUDdqcHlKbnNaSlBaMFZWNUtPWDhybURsN1R5MFVEZ1JwU0tuMkFXVk9fdVhtcTNWUmxjSmZKc0didTJoRng4UHQ0SWlTVHhCVW1lSkZqWlFRZE9hVHg4U25nWGlDRkNOYmpsb1JROGJZZGJ1alptaHRBaWVGMUpHa2ZqaFFfM2xKcThXMU1SdDhDVmpTemVWVE1pRUQ0RGxSWlZQVdIBgAJBVV95cUxPZUxCSThEend2UlhrQWVaUEpBbVh6ZHE3NTVfcVB4OGVMREgxWllNUFFURk5UOERkOHE4cnlIdFFISG1vY2lGcnpHYjBfMmZZWWZQMnl2RGJkZjRMM09EczhONVJDYUFMSi1mREg0MlRwR0NoUU5mOFhDUFVlUGRfYUltYXVPOEFJVENQSWdobk5vdFA2VU9pZzN0SzJMcHFQZlM0TlQtb3BNaEJfYkFpR0VqUkFRWVBJOUQxU3p0Z3dsMmE5NDFwRnhLam1mS3UtMXJzNHVOZEhNT2hIWHF1aGdjd1BnNkxLZHNKcFpZZTdnVDhOMHRLZ3RQOEhpXzQ5?oc=5": {
+    "author": "Agenzia ANSA",
+    "article_url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/zelensky-in-testa-alla-classifica-di-politico-2027-e-il-bastione-delleuropa_372b5b8f-b304-411e-ad15-6a69545ca5d4.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T11:40:50.786604+00:00"
   },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVFDaUgzVzJpTWthamZaQWV1ek1PS2tXcmJRYUs5dnVfMm9VSG51X0RhQVlLdk5vNnlBblVFS0dBcmhBakx6RmVLNHFrMUo1UjVJUTIxcG9nY2lxTjAyWUNZQ0g5dUZtRGhtM1FQaGRxUE9VeWZMU1Z0Tlo3ejhsX2RCa2o1dlFqbVlRVkZiUTUxMGNiRlF4c3pRSFZ0X1pyemxoWC0zalVVQ0ZZSzdleW9WOTJhX1E?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPN2xCZ2ktWkRVbHFfOE5PdGQwZEc1QjQ1bGtMaG96SE9HMGp0N1VNVGp2QXF4RjRtNnJFdi10TjE0eE9LREZyMGxvUmZKNzhDNjRWVnA0bXBsQ3lRc0RQaHVlWXE1QkFCQW81UEhMaUN4TTd6VVhidWRVeXNTNVNLR2pTamtUUklNT0Z0UlpyZk81TjJCemFnOXE2RDdydw?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZklkS0FnU3RqNDJxMjlQMkF0T3NfVE1nNFZ1SmxVUy1CczlFZlB3VzA4cFFYdHQ5RkdkaGdjZDIyQWw1N1RESzkta0lDVEhGc0dWZGtOWklZSURDdU5OMzZQNXRSa3lsV1owcXdRcDRSdDVMNnRzdjloOElwdGVIcXd3eDdDV1dLY3hJS09manNuUXdwb0E?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLXhwa0w3QWNrNWFSSmVhVG9Ba1F3aGdTQUY5M3ZaaENQdDhzQUFRSzNWMmxHZ0N0cUNZSk1kU3NOcXNHbmk2T3BBdDRSUkxQMkhvRE92Rk1uWEdYR1ZUTXVjbHNCaDM1ZnQ1RWdHZERSVFFJV0UtNlJ4V2xqSEM3TlhZSnVWZw?oc=5": {
-    "author": "Magdalena Wolinska-Riedi",
-    "article_url": "https://ewtn.it/2026/10/26/giovanni-paolo-ii-e-i-giovani-alle-radici-della-gmg/",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXNGN0RGV2VpZ2VyVms3SzVvaGc0TndCQjI3TnQwT0hTT0p5UUU5MGs4dWdCaFI3ZndYbGxweFBJVDdaYzhPZzVtV05ZM1J3cE9zQzRqMUNRaWtZYzNPY25WS2ZhZWpqZERoLXU1eWhTcy1DVzZhdE1TZ2pHQzU0bEpVbjlpaFZpSldwOU9YbUpyTFkwcmVlN0hYYmdYY0xjUnN5UNIBqgFBVV95cUxPX1AzamVaLWktSjZqSXhhd1R3MnRvNTZVN25XeXdsQXFqUWNGMEVralV2Q1pBalVDS3huckRmR2pfaTJ4NXJONjQwQWYwLUJWbV94Ml9rUVFJSmNLbVVGUHVhUzBETXBOTGhDNkp1TmNpRzJxaWJnMGZ3SWhHeGtPVlJBMDVyeEtJbmRqNERNeUJRSFZIb1U3UWhIWnM5N1B6RmQzaDBLeTFNQQ?oc=5": {
+    "author": "Martin Scheuch",
+    "article_url": "https://www.religiondigital.org/america/no-quitaron-sonrisa-lucido-testimonio-sodalicio_1_1476270.amp.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-09T20:20:56.769509+00:00"
   },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlNRX2IzdEFFNFFNbEVDdjNBMFZWWTlXNGN6aW5fRFpMY0VKTVlRTURsTDFILVd5eFdQaExvTTR0dy1ySklncHNPSHQzcEVTODE2VVFhcEVsUzRqdFlqUkpSTUgxeGp0aksxcDBfT3VNRHQ1RXpXXzZ0ZGRSdnZxWFZ2TnVKOEs3NGhQUjk3QVN6TTVKZTFlY0xoRkpNMzc3UU1mdWJ3?oc=5": {
-    "author": "Heather Law",
-    "article_url": "https://www.cnn.com/2026/10/13/world/video/pope-leo-diagnosed-lung-cancer-vatican-intl-christopher-lamb",
+  "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX3U5VWluU3hGdVFYVkVpeFV3a0NtdVlMRHRPYnRhVmFtVVUxWVVYcDJXOWV4cGxuWmp3QjV1TXEyTnRfNDNZR1hXQjZrYzhoRTJZS3M3cF9xaVJDaU9jcTRMbHRtLUttNzlmY3oyelVrU24zSVdaRG5lWmtzcmVkaVVuczJUV09mbm0zVTNib202SzNraUFON2tVOEEyYjdSV25JSEV3NV9HM1RWRjZzSVQ5OFJyVExQbUVhWm8xNHhwOFphZjRaSGZkdEd2Qk9CcGY5b3pockZuWldMQmZEZnZQWnJIVS1rVEd1Sl9WWERNRzRWQ2JnWmhPaU5mUFBM0gGAAkFVX3lxTE5fdTlVaW5TeEZ1UVhWRWl4VXdrQ211WUxEdE9idGFWYW1VVTFZVVhwMlc5ZXhwbG5aandCNXVNcTJOdF80M1lHWFdCNmtjOGhFMllLczdwX3FpUkNpT2NxNExsdG0tS203OWZjejJ6VWtTbjNJV1pEbmVaa3NyZWRpVW5zMlRXT2ZubTNVM2JvbTZLM2tpQU43a1U4QTJiN1JXbklIRXc1X0czVFZGNnNJVDk4UnJUTFBtRWFabzE0eHA4WmFmNFpIZmR0R3ZCT0JwZjlvemhyRm5aV0xCZkRmdlBackhVLWtUR3VKX1ZYRE1HNFZDYmdaaE9pTmZQUEw?oc=5": {
+    "author": "Cadena SER",
+    "article_url": "https://cadenaser.com/andalucia/2026/12/08/el-papa-leon-xiv-respalda-el-tratado-sobre-gibraltar-en-una-audiencia-privada-con-fabian-picardo-radio-algeciras/?outputType=amp",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-08T12:31:12.877644+00:00"
   },
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWVpnY2Z5ZGdQdHc0aHI1YjQySXRrdFY1RjNreWlvWWxUWG5Nb0pVc3ZqaWM3RWNSN3dKVTc3R2l1akZ0X0ZjMlhnX1M2TEZJZGFZX0ZBd1dVb0pBTVlpQUF5SkZ2YUZzNnUxU196M19BdV8zMnVOUDJ2OWQ4anZlZDNHMC1MelFQT3F0ZUhKVTNNcVRLRmFYYUlTSDZIZy04MWxPTW1QVE5USENoUTR3bDFBTXRiLWstNExMStIBZkFVX3lxTE9vZms5V2pud1FRd21fX0hrRzRqay1oQVVqaEJTWnJLTl9rdzUzSXpxUHRQZGVMVllZanNEejJFcHBjanJxd2ZPSk9EN0FCT1BIaVVjbUFQNUhSeXJqMTBRTDZ0MzN4QQ?oc=5": {
-    "author": "Alessandro Tallarida",
-    "article_url": "https://www.tgcom24.mediaset.it/2026/video/papa-leone-al-gemelli-chi-lo-seguira-durante-l-operazione_117620046-02k.shtml",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUmlxVUdZR3dMRWxRdVAzSEdUQkJDM183Z3VQRjBFQ0hLOGZkWDJKMXh0TUt0RXo2WU9tLV9kejl0bzhOcEdITGdPNEZHX1ZnczEwWVJQMS1zOGVqWl9jUXloTjc5bWdKMGVlX0dOT2hnbzNmc3czbENFLXFMZmJ5NzV0MXhmaFhNNWtKSGtZam02YXpPOUNjXzd4QXRCQW85TkhZRmFSRk9UbUdIMG1EVk01M0owUFlqVjhKZTRtazA?oc=5": {
+    "author": "Maria Sorbi",
+    "article_url": "https://www.ilgiornale.it/news/attualita/giancarlo-cerveri-armi-inni-trap-e-individualismo-oggi-la-violenza-e-normalizzata/",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hUEhXNHNoczhUQ1ZtZjdwRU5sVTgwWGl3VUhPTFJiTjRtWnoySUM1dWFvUHVKME9heGktSEJnTkVDa053TE12LVgzV0M3cUhGNkc0cGtzWXlsWTl0Q19hRTQ4Y19BV0JjVmExNFdkdi0wTjNMbnVSeW1yOUpEZw?oc=5": {
-    "author": "Luca Arnau",
-    "article_url": "https://www.lacapitalenews.it/attualita/papa-leone-punge-trump-dal-cielo/",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE85TzdVNmdqV0laQ19zZFNlLUg3QlpYa1FWSElGUmg2NWtWZ3ZlYVZua0taXzRWaUJoeUh1STlFbHUwYjROdDV1dzFWYUY5Y0p5b3NFVGlSWVpkLWE1YklreXl5V0FGRXRjZ2x0SlVOTVjSAXZBVV95cUxOMDRfN0dOTDR3eTBydkZHSndCcWlLRTVuVFR5M1BfcVlCZk5wcUpTdFJIM2QtbEVoT2lvNEtEbk0wNFN3MDFFZS0tby1JTHU4amJsTERHajcwMUVQT0lSbWZ3ZGZ4dmZQMUJ1Qjk3UlhvTGtxVjlB?oc=5": {
+    "author": "Redazione Cerco il Tuo volto",
+    "article_url": "https://www.cercoiltuovolto.it/segreto-mio-figlio-carlo-acutis/",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNG1mYXJvYjNjZ0Y1eTM3cmN5WHJRS2tfRm1LYTkyS3RUNXAxQzJ6RW9HcEYzZDVmUEViME81TXgxZFZxZnhsX2hpZUlsX3dlc3RzU0hZOUZrbkxhcEd5bzRUanZwSXdiZ2RXVVNvTjdNTmJibHp1aFNtQUhxWTZfaTd3MlpjNm9reXlqdzdHZWxfOGJ6ODhKZHVqM2ZXYnBlWTF6NGx0dnJIeHBZYTZfY3QzQ19Nck1hRVRHa09Lb3dFTmNuLUJYbWI2NFJrQ0pWQnNjRkZCNGhQdw?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkpVZm84aGpJek9sNmRXc2VvZUlqeEdBUXBDSzBIQzJGRlZzcnBFMXlVbTlUNXgzQUc3VnpYVjZ0UnF2MEhXczF5bV94S3dNdGx5c0xXMUFPX09qdmx5SnFxV211NlBqRkpoMmRUbFp3YlEzUGxVMFFQcUFzSi1NaDZfQ2hHYk9oLWZLcWFJZHg2RmpyN19JbDZxWjgyQVVuTkNpNFpUWTE3UQ?oc=5": {
-    "author": "Ishmael Adibuah",
-    "article_url": "https://www.ewtnnews.com/world/europe/ewtn-news-magdalena-wolinska-riedi-crowned-as-polish-speech-champion",
+  "https://www.vaticannews.va/en/pope/news/2026-12/pope-jurists-legal-systems-human-dignity-truth-charity-safeguard.html": {
+    "author": "Vatican News",
+    "article_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-jurists-legal-systems-human-dignity-truth-charity-safeguard.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMGdNRzNRSWpYN1B0WDNvX0xxallIeS1ya0VWNHU5ZmNMbU91c2ZpSXNCSUV1RUpFRkplMjNqOWthSXYza3V3NTNjWDRZb1hqeFVrVWJWejByaXJfc2txaE1PckU1VjVPSFp6QkZiNmRvVkF5UTVYZVlKSFgtSW1SWWxlYlFfenpEMWFINTAxX1VCSnlIY2NwZk5YVDhKSDRKVkF6dk9IY0lVZXJWNVp4WkpYRkxMak9TOTdGZjdtOA?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdVhXNnFldlNWSG8tRVZiWXdmeU1CbjVxa3d6dmJKOTE4NVZFQ0JRb2xyNC1BWVR0aFVzejdRQ011NHRSRDhwNW0zWUNFNnFyOFZaSk5MSXg5UXd5MkxQeXE0eTBrNEIybElxQm91dHByMnBmT3dhTVBhTnhGcXJ2R2V6Q0EzN3Q0OUtpa2lQbWVfdTNGTEl3bG5hUVlnXzB3c1BNQUZJY3pZWXNLX1Q1MWhfYTBoRks0alVVWjZTYkp4d2hQei1Db0dxc1Q4S1ZKazE1eDVPOTM2S25iRURCbkZlemRyWFpya3Q2ZlFVM3diVVdPNVdzZtIB_gFBVV95cUxNVlZOQkcxU1ROcWJKV2pHNmhyVnYyNUpkUXpxenBFSXdnNEpoNDlYT1JhMGJWNEdER3dRSGJxWGNsR216eUVPaTFqRnZ2NjZ5Vy1PQTFfVEJoellKS1FEZEpYX09xRWJUeDdmQmNaWThVb09PcjRyNmctaHlPOWl6alNxWTJldjBNSDkydWlzT0diS1ktSUF5c2ZZVGFGOFhzWjVDM0JMZm9TaGtpbDM1cXF6eVJ0R2tzM1Q4STdTZGs1ZTlWVGJEMDc5SXdQMUxRZjVPWWpHODNSWm5CSFNQY0VqOVYwcmtaRkdJNThKMTN5NTZ4ZEp4NWlrMjFvUQ?oc=5": {
-    "author": "Francesco Rossi",
-    "article_url": "https://www.rainews.it/tgr/emiliaromagna/articoli/2026/08/prevalgano-il-dialogo-e-la-diplomazia-il-forte-messaggio-del-papa-1890e1f3-df86-4194-9642-3edcf9496790.html",
+  "https://www.vaticannews.va/en/pope/news/2026-12/pope-urges-bishops-to-put-families-at-the-heart-of-pastoral.html": {
+    "author": "Vatican News",
+    "article_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urges-bishops-to-put-families-at-the-heart-of-pastoral.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb3hlOGRaM1ZCM0NzQVZTb2lSOG5qcUd5V1hvZzB2MzhoU0o5dzBBb1NJa1pKcU51Ny1pSkxnVW13N0JXUE9qbmpyc2pYU2JBQm5vTUJRNHJxQkt3NFhRdDFuaDRxcExpXzczYVdYRXptSXRrYkx1Ym5uYk1KNGx2eDUwbVdCeVFSUTd1Wkx3VTBtcTYyXzh5azVR?oc=5": {
-    "author": "Media Update",
-    "article_url": "https://www.mediaupdate.co.za/media/162620/cnn-appoints-stefano-pozzebon-as-rome-correspondent",
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSzFDU25UN0FydHhXNmtOdUswN0tNRmI4M1ZGSTdneFZyRkwxWFRKYlJGVjRJY0ZLVlBFY19seTdCa2ZtclhJcDJhU0VvbXV2VTdFRzVqZ2NRRkJHNnV2dWJHM0l3U3BuVEgwMGR0MU40cEVkeWtqMXlueTgyZlNvVTZpQ3A3eVFqZjFRZ09yc0gycWZPTDlaUFhfdTZVMl85LW5SV0hWVXVjLTNVLVlZSVFJOXJuUzlsR1ZFclZ2ZzduOUZZaHlCa2JR?oc=5": {
+    "author": "La Rédaction de Famille Chrétienne (avec l'AFP)",
+    "article_url": "https://www.famillechretienne.fr/64469/article/deux-mineurs-mis-en-examen-pour-lagression-dun-groupe-de-jeunes-catholiques-traites",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlBFMmhORWg3RFk0dnoyN3o2OWVEYktHbUhTdHB6azdDOHpsMkJ1U2k0YmVZZFBaQ3JvZW1WZUFacm11LXg3aEwxNjlqUmhQVks2NXhubDE5dzk2czRhbEpjaHMwOHRXM3FZUGdudUtwemJKTE9lMTBWOVFkQ1dsWGFNanJWM3NrWnlaWGxQTlhWLThaeVE?oc=5": {
-    "author": "Anita Sulentic",
-    "article_url": "https://catholicoutlook.org/american-hope-what-pope-leo-xiv-means-for-the-church-and-world/",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZTdiSFRrRnBUQmFMWUhJRUtGRk1kbzZESkpPZHU4OFc0X0tlSXhwWFhkdl9NQm1WRFJpS0NkT1dfVHFCb1puUWE4d1hvSDZFSnhzZFFEd0xPS0RqeDZzbXFLWFRWSVdsUF9HbzVrUzFXSzJfdV9XbThoZV8yZVdxTHcxb1BQZ24zbmNkYy1yVF9iZURUdVE?oc=5": {
+    "author": "DOMRADIO.DE",
+    "article_url": "https://www.domradio.de/artikel/bamberger-kirchenprovinz-bekommt-gemeinsames-kirchengericht",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWtDMVR6U0NDQmFfcVUtTzlTRi1aQ25CZlAxbHVwX0d0Vm1Fb0Vmal9UWkhxbVVTY0RhcHhfRkQ1ODBxRndxZjZvUldzRm1xWHZDSWdrRlNmQUZJR1YybVhCWWxfSkZNR3VyQXdBYWctNDFfSEZBd2RKMVlqOHd4RXZYRF9sNkx2aE1YQkJSV1BFeEgzd1pibHU3cDd1R2JPNTg3UlpTMlV6ZWJOZXJ1STZnQjNfcmdaUDEtNm1qZW5nRk5lalAxUXRCa25Ndw?oc=5": {
-    "author": "Eamon Maher",
-    "article_url": "https://www.irishtimes.com/culture/books/review/2026/06/13/american-hope-by-christopher-lamb-is-leo-the-right-pope-at-the-right-time/",
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbXc4SmpscWtYRWxWYVY2SDBUelA2ZHhZcFVMVTJyV0NQSVBzVHFqVV9kUjc0LWFOQ3ZkY3E4cjZ5MkFreUxxUHhieUkxLTl6WU5wQ18yWlVGaHUzcTd3SVVMdGtiZlMxSmZSdVJzUFdfUlJhTmJNdlBDZXJYcy1qcDVfb1hMNkRVZFZIQlZPZUp1Y0h3b2Y5cHVQU0I3WGlVYjJ6dWRwMGFjeURwWHdCSXVhWjhsSUI5RmNCQUV4eUt3NFE2TjBBT3EyeW1sZkFVUVo4MW5pQzkwbmJx?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnNYX0ZDaF9wdGFFblF2RHhOa1dLWmhDS0NuSGdkQ3hIcDNPcHhPX3FVYVNTdlNNRjJ5eENWQU1nQnRJLVN5V1h4WmV1eFRTQUVORlp0ci1MTHdKSkpwS1RvdXpRT285OGFpNy1LeUl4c2M2MDRFcHY2aG1nOFBlNUVpYzNORU1L?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDNUT3RWdm41NXZGbThnblpjdkRzSVk4dVJNNkxDaGtEdWxJVjhpc3dpZE80UWpCZFY1MXhwdFZKY2tuaUFWTHkzanFaaFpLWjNSVWFTbWVkcm1lZnhCd3FYVWg3ZlctclhJYUMwRW1rNldSZzIxVTRfRm1DZW5OZnUxc2JRaEcyOUNBalFqdWxWTXdaM3pqcE9SQ2tmV294a055Q1FicXA?oc=5": {
+    "author": "a cura della redazione Esteri",
+    "article_url": "https://www.repubblica.it/esteri/2026/12/10/news/dario_amodei_anthropic_time_persona_anno_2026-425785429/",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVGZubFJXcVZiS20tbXNsSFA1MTl2dWtPMHRPOGZSRXNRU2JBWGF5UGtiRnVvWFpyVUJhdGJMa2dmYUM0UGpwbFRKYl9QOHQ4SlNpM242eXpuRFA3M2RSM1VpNllmam9GUkQtQkdWUURvYnlub3pvVTdMQnhKMUk3R0x1LTdrNnJ5OERkS2xpQU00VzBQdkxFSUFma2I1N1JEbkg4UEIzV0FIUDF5?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk1MNlJDNnNWSDdmQ0g1VFNleUdIS1JvUWJTX3Izc0Q3YjRCTU16SVM1Vi1qSEY5ZUJkck1QZGd5T2hFaG5wRzYwcUtDT1NCRzRGdXJuVjBTRkdaWU9mR25EVnp5THc1MHJnUHlaY1dQUUdpZlRodzVDdmRKb0NpcE00bTJFRnNQYmhPSDNwNGpNS0h6SkQ0?oc=5": {
-    "author": "Salvatore D'Angelo",
-    "article_url": "https://www.insiemenews.it/2026/05/21/andrea-rustichelli-a-nocera-per-il-premio-euanghelion/",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDJNUkl3QzVDUzJqOGRJc2pNYWhGSkVJVzIyekg3aWtKMUlDNXRjU2ZjcVBsaWw0OXdMNUJXUGg1MDlDVHFIYm9EbmhqeExXQ0FDcFk0U1RidGlRb2JkT1ROTTJmdjZBVmdRYm5TYUpweTBpZ3hxU2FQTUFHYzFGUk52UDR4ZDJxRVMxMHo2TmU4RVdLWmJyYXNjYkN3YkktQ2s4WU5qVUpxNGlrWGpmaEFKbVo5VHBS?oc=5": {
+    "author": "Vatican News",
+    "article_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-jurists-legal-systems-human-dignity-truth-charity-safeguard.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wQVlxWEk2eWpyX1NSRmdSUXBXaW0wSTNrRUszQzdtbzV1M3lnOEJYa1N2cE5MWk5BbFRlQ0J4b3BlNTJ4X2hfejRsd3Fram00Z29qLQ?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVJNWnp4NWtKbVNtNTZJN3owNXl1Wk5kV1FiR0dzUUQ0UkIzVEVFSE45WU1Ocmw3MGo0aDlOdFpTUXhTbmQzLUh0NHEzRjlobnYxU0E2MlljMENVR1h6YUcyOVB2TWNOVFFqaVRFNVZhVWt1VDVqS0FUbl9BZVpVRGZRSkVvUQ?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDFpLUp3Xy1DVWdHQW4xWTI2aTdaYnptUDl6YWd1Z19rV3dRWEV4UFIxcFV1V2pzWmJUVjBhUmlIVXZUTWFQVWJQUWhob0FDRENYelJKeVV2ZXpKT0FRaVhKSUo2NW5mQ3Zfc0wwdTMzZFNxTGZrRTF0Q2NzQWRpN1lLY0FtTy1QZ1hNazRyVjRnelVsM0hzal9jaUxUS2pmODV3N08zUWpYMXpOd205UmJMZHFzQzM5TkxrUDB0YkU5cW5jTUQ4VThpSjRtZw?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT25pMjU5emQwVk5HcEk2bTgwdVlHSVZsRmJQWWt2c2p6OUYtdThPWndNZ3MtSVl3bjhTQTQ3eXMxc01PNk95NGRSVDIwYUJwdmZwZEdNOVpPRWxRaUVTQl9UTEJRU3ZTR18zdVFySXJfNGlJQXFqbjhZWDRfanJiR3BEUQ?oc=5": {
-    "author": "Christopher Hale",
-    "article_url": "https://www.thelettersfromleo.com/p/a-lion-who-knows-when-to-roar-christopher",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42M3Y2WnZvSmd6YVJFaFBKZzJqU1JXOTF1a0xLZk9yR3BxeEtQLURXWWxqc3ZVeHRYYkhTNTF1VGM2N3k1anlXVDBGYW5PZzZQM2NDSUxTMUJITlNUc2c?oc=5": {
+    "author": "ZUK.eus",
+    "article_url": "https://zuk.eus/pastores-labastida-vaticano-2026/",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVWZaT3FUOHgxREJuZWVHQUhHUzhXaFJYTEM4ZHdjM2dTdEhMdzNHanYyZUZtOGFSWWtyQVMzckQxQlJvWjV1UkpYZkJqY0pta1hXVUJSNmdBaG5MS0NnLWtzZ2tJeDItSjU0VUtGU2VheUdHTGwyNVJDLUkzY2dlcE1DbGpzUFctbkktb0RfczFmZVk?oc=5": {
-    "author": "Robert Nebel",
-    "article_url": "https://www.cnn.com/2026/03/31/world/video/pope-leo-doorstop-christopher-lamb-digvid-vrtc",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSFladWdXYU9feE9BbEVxS3VTUmFyUlF4aVgxTWtrT3NvdUlxcXRJaWU3NjZkbzI5RXlmVUdFNWZOWlJxeTZnTHFpWkNhX2FZazd5RThnRUVEQzVVYkxJVmZKVkFxbWI2VlY4Z1VxVzJMc1o5cHlsbzcyUDFPSWg3UUV1UU1HSlhlcVhTRm9rYzRyaElPZDZkREFGMFZwZG9mc3V5aWU2SFFDcl8wMGRNRDdoWQ?oc=5": {
+    "author": "Rome Reports",
+    "article_url": "https://www.romereports.com/2026/12/10/un-derbi-roma-lazio-dentro-del-vaticano-no-hay-victoria-sin-respeto-mutuo/",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFhheUhYQXFPSXZFVUZfMm5fdzlfWHk5VlhqZWJ6dmlpOHZfTDRvbHU1S08ycFltZEo1X0NtQW5zN2dEenFrRjAwZFA3UGVrRThsSG1SYndsVXB0b25pSEw2MTdnWGp6UXhwWTlYTzNDRE9BVE56TTZvUUIwUlVCT3ZPZTB1SWdXY3JqbmRyejZEV0ZDR0xPRS1XX25BRndxa2NWbUx6a04yeDd6Umc?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDJBNXE1eGhIMXJRWVVjbXdXQWlTem5keFYzTkVLOVhXWWk0NjU5Y09rZndFQ1Y5dndPdmZmQnR3bVZXTUkxYndRdFY1SVYtUlE1NUtsSldhSjU3anBENlFxSzV5Mm9rS3MzNEw2Sk1uSTVaeFdpSldYSHctYXJGUEYyZGxiOEpLVmlsb3ZhMFl6NjNuSnVKWU42VQ?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVkZTNnV5aHE4bVpURDlXWmtpV3ZkQWJ6VndMbXdDMUNQVW5CX0NmbDQ5MVNKWTRZZDVTblFTQndSSm9ES2s2RXFzTERGajZucEhpNmNBT3NnUjVzR2EtVXhXNDdRQjg4TldUZ0I3djNiSGx0cDNyd2ZTNC16aHZSelY1aHZoMkQxWDRtOVUyQzBSY2lhUjQwc2p5Q2w?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVpJRWllT2ZiQXBqOVBsYUU5TUJfc0hxWmhoSmhJNDllYkZGSHppbVZqRkM1Z29La2xWZmtsd2hubU1Za2pBcWJJcUN0d1lCMFc5VTVBNk9iTE4teVNYelV6Vms3eHN0Q2RhamtJSTc1VXVoT28tTGlIbWhhM25scTNYZGtGUnFhdlFkUVU1djBkaGM5LVhGRjd0Z1ktNnNka3hFVFExUmtTSEtfdDFHXzhR?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzVyRFBWdmlSV0tYcmtUcWRfQWlYX25JckFfcklFWVY4aFRqLWVTT1Y5Q3dSLXczUEc4NmVBWXpLVi1QYVowc01Ec1pHOV9Yd2psc3UzSEJTLWRuNmVNYVhJZ3NfVXRJSkdGY3NwODNnM3BSUUNNYmxIWWlxY3dMakpSdGhodzV1ajV3U1llYThPMV9JNy1EMkFKM3ZrQ3F2aVZfRS02c0lGWWMxaTZzRUJR?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDA0Tzg2TFhJNV9ScG5lS3Z4VlFodWRFLW9LSTNwZWpaZVZxWXU1b3FZaGxBREhqU0RkUmtOdGVydHRGVVFMQkg2SDlfbU9fOHFySWo5Y29vaUM4M0VzRFN2bVM4cDBJemRLLU1NNjluMWZOUThYM3VBa21uVkMwVw?oc=5": {
-    "author": "Christopher Lamb",
-    "article_url": "https://www.cnn.com/2026/03/14/world/leo-first-american-pope-book-lamb-intl",
+  "https://news.google.com/rss/articles/CBMinAJBVV95cUxQOUpSLWlwdnhvUXJOQ3N0elI1aE1ldF9xejYtcGhQLWJDQTBTRE9vdW8tTkFqejhPY1VENi1Td0sxMEg3ZEdEOWIyeTJBRm5SbDRDak5uUHRveTNlMUd3ZEhjNUh5R2tNekU2OEZFR0lJSDgxN3JoZUVaVXNNTnJVWnV0VDlUZTFySXgzUjNmYmpNNmZPbmc5N0VRdk9jd0dfODRDS2FEVTZ1OUVUVjdnUE5aU2k2dGo5dnpxOW1wZEpfR1d3ZHZqNVZwMnR4NmRJampmZUdDTWNKMjlra2xleE5xdy1qNGRBeXoxSmJmV1ROQ2dyOS1jRjdFb2dPbWhIWDg0dTczckdSNENVYzlmTDNxTWdJVnJISGp0SNIBogJBVV95cUxPOFFKU09xdk9Lb2Z5Z3JEcC1yN3o1TEdBcXNGNktncU9qaGdYc3haRUZWSFBhQzFwRHFQOW5PSGdXTGtsYjRHVnVERDlMT0IxS2JBRW5adk0zVW0zUEd6SFROd1BJNG9zLV9USlYyd0ZMT0g4VTk2SjdVaXRyeENmTVBiSWdST1VpVjRNUUg2bEwyNWZrT0YyWkl6M2dmTldVYkp6SldtdjdxZjVPR3hvcjgwcjgwTnhnZU0xTTMwaXFJaUFBNWFtX1hsOGFUTHdRRGlwM2lKNldDcktDR1lEbkJkeEI5Rk81N3dFS3ZqMEg1Z0loYi1nTkJNcWV3QzA5TGk3Ry1Sd1VpaVZpeFVYcXlKUmRmZEw1eDZtWnJXQy1KQQ?oc=5": {
+    "author": "Valentina Balsserri e Ilaria Sacchettoni",
+    "article_url": "https://roma.corriere.it/notizie/cronaca/26_dicembre_10/famiglia-nel-bosco-l-istanza-urgente-di-pillon-i-tre-figli-passino-il-natale-con-mamma-e-papa-22a973e2-2faf-4ae2-9df8-a381b6ce0xlk.shtml",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWVfcUlmU29hYmUyV1lndXp4RDFESXU0cm56NTBzbzJVOHlXX2l1WGdKZWNTZ1VoNE80ZkxaTTVYVUxTTEV0TXdBQU1sVG9uN000MTZSRlotY1BRVmhfN0xnVWcyNW0tMHRBbWRaT2MxM0FZZ1Y5LTEwdDhFOVM3TlQ4R24tLTlSSkVTTW9lRFA1YWhRXzJNOEtqUWJLclhnVWRGY1JfOA?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFZMRWd0Nko0WXdMT1g1UzZ6VlVEN0lrOWxxZXoxaEhQYVRQZ1JldWlMZ1ctRmM3UWRSWHI5Mkpiai1aczdmaUN3akZYdG1HYXJCd3JUYXlDbkFtZUx5RUJDZWJyR1hRejJXSG00bnNSanlUdkVJVUlTcVdJbUJ5VGVrNjBvUk9hRjhJMFgwSmdxZVdYUzhBbW43TVg1VTd2eEd4OXpzSjNicVNybXJzZllFVG5FajVkRk42RWwwN3N2aWVWcXZsV2xKRWF4VkVo?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80WmpYMnNXUng2UWJ5QmMyR3VjR0gxS1FUTk85TzVPZlNPTTFXVnhSbXNSaWdPSjg0ZHdxVHBqY0c4dGRPaTZrWHVrdl9NRV94dkhRSlVJeUR1V2dJeDlvMlNmcw?oc=5": {
-    "author": "Magdalena Wolinska-Riedi",
-    "article_url": "https://ewtnvatican.com/articles/the-popes-theologian",
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE8yOVBDZGJOdW1hNmtVZmZRWnhvVmF4cWlSREcxV2lWSVFOLXdqcWJKelg5T0FkU2ZZZHFqaDUwRGNvTmJYMmZoR3oyQXMzVEV6azVRaTkwZXVKWV9Nay1GU2VRTHdOTGxaU1I0NGxqOV9TUQ?oc=5": {
+    "author": "Luke Coppen",
+    "article_url": "https://www.pillarcatholic.com/p/starting-seven-december-10-2026",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX1ZUbXBmbjlHTjYtOGdDWjY5dHdrZGg1bXBULUdHOU81RUFOZzdjS05NQ2toMFdHQlhpZ1JIZmE0ZGNTZGVUN3VzWlo3Z1g3T0g0dlR4aFkzcDhoRW1CQVJNWVgxVVF6N3ptZVVLeGowWVdKbUFsaUtSdDdOTk5CdXlaOFdLNHRy?oc=5": {
-    "author": "Magdalena Wolinska-Riedi",
-    "article_url": "https://ewtnvatican.com/articles/where-psychology-meets-the-sacraments-confession",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0g3Z2JpLWNFUldMcWlPUmRXaGpUOWFld3o3SG81UDdEUm5fSVJhN3pibTRWTlB6Uk1nMjBnZDA2RF9HUmtIWFdUX3VIRGYyM3pxQ0doRDJ2VEVidjdJYk5YaGkxbzhxczJHeFpsZW93cjlTMjNnRkxhbjFPYkF1eTJxM0J5V1J4R2RtNldTMDNyc3NWMzhiY05n?oc=5": {
+    "author": "Rich Booth",
+    "article_url": "https://www.independent.co.uk/news/world/europe/putin-trump-rubio-russia-ukraine-b3100382.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01bV9hUXRtWmRrSVRHRW1tRWZXb3JLdnhfNl9YSHpJV2tFNndxbDlDSHpKZ0lxeXVhdG5DN2sxQ3hwSnBoYUx6d0wzbzVka0pOQ1Q0?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9rVmprTWJUWWVSd3EzUnZGcVotOWoxY0FRQlFxdUJiUG55OE8yZVVNbG1JaW9xU2Vmb0FLMk0zRkwyZ19jTnRfVTRoMC1RdEM4V09FaVYwSzBNWVljdTRmbVlqMXBEcG0tRDBJRWF0VHZTdTVncVBkLUJkckRJd1doNllUWTRfd2VxLUNScTZwWjJ3azBWd0VIQzBXU3R0Tkw5V0dEYTI?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxONzh3X1hLQ2RSS2dER0dpelBLYUNrT0Z0OE41Z2trUF9kRUVrQ2l5cHpRVlFIYlRyNDJLblh4SWRPUGZtcGIxcUlsVk5TWXN3S1dhN3E4aE1Zak9pLW5YSlpubE1wVE1KNVBBT2otOTlsc3RyZGpIVXdUSTlvWHcyaGFNWEI0b0tibTJtUjJnWGpGOGNM?oc=5": {
-    "author": "Magdalena Wolinska-Riedi",
-    "article_url": "https://ewtn.it/2026/02/14/confessione-e-psicologia-cosa-puo-dare-luna-che-laltra-non-puo/",
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ3daMmVsZ2JrRjlab1hUUHV1YUZLdjZJc0VXN1h1ODM2WFhsTFhCdlJDempRbFFHY18zLUR0Tmx3ZVl2YkpCbXlvd1hkOHhiNkhxTXVCRHNvZVl5ZXloUXJOcWVGR3B6UldieF9FYllzVC1FZWFGamcyOFcyQUVndWxVeDN2YlF4a3NpZjFsWVNMdFBrVHNyTnBxS2d1TnowUTVack4zUlJXVkFtR0Z6REt4T21LeHlvX2lhRTdyN3DSAcYBQVVfeXFMTVExR2hxeEFSLV9LSGNJdlZLQkM4cUM5NUhqR3ZUTHdwYmZrV2RrZ3h0cVhIT3R0NnMyc0NEWUhGeEQycVMzT3g5dnUwZjZwXzhWNmVGc0Y4ZmRMeUp3TmxqWHA2el9xRWRJOUkwVzNiNnEwRGhxY29mbmlHb1paNF9SUER0UlpWMi10MFBWMXk2N0QwNlNMOTVTMlY5ZklGcmpFZEtBeUlsbkVPOWtoX3BudUxLOHZ1bEpxb2RkaVdFWFg0UUF3?oc=5": {
+    "author": "Julio Hurtado",
+    "article_url": "https://www.lavanguardia.com/cultura/20261210/11705036/supersubmarina-anuncia-regreso-escenarios-unica-noche-historica.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMDFIZUhIWDlFNFhqcGt0MFUzbUdGNkllbkpFOU53WGVEUHMxaGw0UHVNLUpXYXRvV1p4bjY3SDFqemlPYU5xbW4xQVdZY3pfTjFQNmdEaHJfTU9ibHVFUTR5NFpodmVVNUZwN1V4cnlCR0NoeEM2c29fbjRiNUtpZzhVNjNaekJJOUR6MDFWWnZqdjF3ZGszUXhzNlhaREpRRE5CMjhJbHU1NDVSQWNFdXl0bF8?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRDVUSXFpVnlRUnhEZVJOU2h1dktZN0FhcUhEVW5XYlM2SUNMVUctM3MzaUxrZDhaekJyQWdGZnUzaVFpY2tYVHNBbFVfMnJMZlVjck94RE15ckQ5VXdOUFFFQlBPWTBoZEc1blM5SVBlZFBfRlBnNTVodFZUVlpiQ3M1OENOZjRWSzJvdXZzbw?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYkFIRmtKV0gxOGduTWRnNjZpYTVOZXlfeHo1Zk02ZDRaVkM3bWRBWjRzRFo4TEZRTmEtS2VqMU13YzRKNl9sSGtFaVpMQnNxaTIydGRkU2JzRF9xRHJkQ3o4MnZEaE5jNkcxbmR1S1BESG81bkpDaFJpMUI0cGhpNHlEOS1uRVE2Q0FlMVRxQk5OMk41bDlWNTN4czk2aV9SdGhaREFvZko3VW1HMHVkYWItUG8zUkViSWNGakdvYzRnaHgwT1dHMWk1cjhIQjc3YmRxNVF6bzNVU3Q1eTZOYg?oc=5": {
-    "author": "Eduardo Berdejo",
-    "article_url": "https://ewtn.it/2025/12/03/i-fatti-piu-importanti-e-che-non-abbiamo-visto-in-tv-successi-durante-il-viaggio-apostolico-di-papa-leone-xiv-in-libano/",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTI5d0FiSEo5eTBQMlQ4eWJyTTZXdXVRUnFUNnhDQV9jZTdzVkV0RWdpMklfT3IyU2VQblpldzBxb2dlMEQxMzgyODRHOGxvdHdvS290enNTOWs3Tm8ydlUwUWdyWlI4MVU2bVdYbWFNT2stNXh6Y1JUWFNOWVduQ2NSM3pwVm9PU1lWSXpCRkJ0dw?oc=5": {
+    "author": "Nuria Santesteban Silanes",
+    "article_url": "https://efe.com/economia/2026-12-10/luis-planas-defendera-pesca-espanola-negociacion-ue/",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TUU13R1ZaaVk5T1RiU2lESExUR3lvTmw3ZGxyLW4wbWN1am5fMTZIZHJsazZSX3lES1dzWXBDc1dobGh0eUtSSVRLc3cxNll4R285UFhaV01CbzhQY0VITDAtQW9Tck9rZVdzdVpWSk5WbUZZQ3c4?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTDVUOUY3aEgyTi1TS19IX2lGWmZfVkdObXAteVFvaGsxYjJTV1ZEWDZnNW5lLTdPTEhDWGRBNHRPMjQ4Y1R3cXBxSkRSSExoZkZOVzZQQzRMdnBxRkRqYmJGbW9NY0hMdFl0NmRwdzR4ZkF6Y2hxbXRMczQydWxiSWVZbTZxQXhCaXdtOGxLMXRLczFVNG1YMmJIX3JiX1ZmNEw2UkRMWkFOWnNWYUsxSUlQUjhVNkhzbzkxajFvbzNMM0hobVZ4U09XUVVoZV94eUVCTXJjTEk1ekdaaWZTMTk2eV9QazNtc3IyUlR3?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnMycFRlalFxamh1c1BSRWZtdlVHclo4RWJ6RWQ3eEhoeDJBX2duZzdKRmdla3loY1p4TXVOTU9yNFJyZVl3OVpyU180d3BOSDRWYW9FbFBvNU9hWHZzNGRxSVplT1UtTzlXeE95MTlWOFVXZGEtRmRtT2taVFBWbnVkNE5YVTdFN3hwc0c5QW50RXl5cDVxNFcxWjU0WTd6b21OYzlzUWtTUGV4REhFSWlqaDR5QVdrXzdNbnFCLTdzM0E?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjZWd1h1RDk3Qnk5QmlQSUh5b3Q1U1hBazVsbUhFWmhpenFDTDR0T01NbUNJZk40R0hDYmNjNnZiODh6c1UweTlxTFRRb2N0MWJVcWtSQmc3d1ppUHdUR05RVExrZWh6OXNZRDFLc25FeTFfWlFKV29VYl8zck9GM0xWSzZtWDY3aWZuNE5UaUp1TG1kLV9z?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1ZZVUtidU5aeUNHdmR4Q1B4Vl9fZEhYZ3MwNGNrYmRBdGRiN0FLT1ctMGxFUEwxZ19pcFRSd0xESmNsRlZpS1NJZk1TVVhCZkFzeFZSWm0zY0p4MDlYa1pUdGJLTUhwdTRwTFdZYURqYWJEV1hSSXVlWmQtWXpLODcyWjlILXpJbWVOV3JLU2JLX3owSFhEQ2o5X1plczhpT2xucGFBeXQ5MmM?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZEMzQkFLNEVPSVI1YVhUaERhaHRtZldZWG5VVFdMT3g0bWRFdjhMdXd5dGJhVWJNTEt2TDJza1ZpT1FtcFd2WVRYV0ltXzZZMnlDVUNEVkZaOVRhMFdnMzczUnVscGhTQUIxR1h4WW5fNngtMll3QXBCRTFXVnp3X01tUUZoR0NqUTlfRWx3VDdCdW1qQ1M5MkZGZk5Oc3lrbEZSa2hIZHVyMFc3dWwycXMtMUhYUjFJX3hTV1cwUmF4RmlpcUYyZjNWdzRIZWsyVDhCNU9rcElmbzFKWjJfSQ?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk1fRDdDNGYyX2pZRmp0V0JRVWpkM1JLam5iVG5qSHpSRkhVSWNMeW1YWDh4MEFyRG1jSHJ6WHpldFFlVTlQdjdiZmZGSk9wQTZHOFNuM0VuU1duZEt0cHc5SUtnamtMX0ZyRVp6bUJLUC1oY3RfTHVfejI3Rl9GdlZEUDhKOEx1THlGQXJjUE00c3VhZmtaZzNtcw?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEpwVjkzeHZjS3JEVzhxd255dEQ1cEZkZko4SzludXRvdmV4ZlNUcVhsNDZUX2lORFlCUmttMnBLVk1SRkxJb3NMWExlTWo1NFMydmEtWVRkNTh1X3YxN0JualpidkZ0TUlSZF9XTVUtV3lMcWw0MzZVRlpYSWVCZXU4N3RKLVNGc1Vrdm54LUx5ZFlpLVcw?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
-  },
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGFUSVgtb1BKWDdsNFRmRGhSSkFNUGRFVlI0b1BLNlZCa2VIenVYX2xtZUhOZk5Pc3dtTktXcjlFY2tGQVFod3ZqYU5mcXg4Q0lJSjZrTmZnOTBMYlMyNmZoQlZZWUJLWUxaSGZYcXZ5WkFDX19ad2RvaFVFa09jU1FPTVE?oc=5": {
-    "author": "Christopher Lamb",
-    "article_url": "https://www.cnn.com/2025/05/11/europe/pope-leo-catholic-church-whats-next-intl",
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaXhmbFRudE91d0xLZHdDRmQyZTB1bTZkR25lckJieTRabl9LaGJYWHVVNXZObHpjLXJsY1N2d3dVUlZmQ1FFdTdHRnNlRFRvRWc3LU1JV2xITUN6YlpQTVpGdzc3WHJNdmdRaDdBeGdSLWRId1k2Tml2NjZway1WeHRyVEI3ZFRqT19ROU53ajE4QlIwT19DYmtXWVdLMFZySEgxUFZKSUxEYUdJbXNmNzZmVnhYVW1OTlZoYWg5dTFGRVFORTNSTlFfdHBFeEJQRGdxZ25lR3NZYTNEbFUzX3VR0gHnAUFVX3lxTE50Qjc3YWI2czZkOXZhaDlnVFQ1SzQ2bXlpS0pyOW50b3hPSlBxRkVQWnRCLXpSWGdENW95NUNsNTAyQjZfVzg4TkpGNW11OGQzMVppM19pSkgzbHowcW9Iem8xMUV6ZTdmanA2YWJ4Q1NMOG1JUzhYNGh6MXNJRWFuZDlMRWxueFJUSTNhdEpiamtnVV8wZGRXQm1nU1l2aHM3d2pQcUctbU9hRktDU0FENGtDYVdGRFZZazkwdkZDbUc4bmx2bFJOcE13N0s0ZEl3bGthcjd3d3hOVHgzZUpyOTIzN1ByNA?oc=5": {
+    "author": "Agenzia ANSA",
+    "article_url": "https://www.ansa.it/english/news/2026/12/10/cops-search-site-of-ex-bar-where-second-vatican-girl-last-seen_4ffa8983-6570-4159-9bed-e5912c5c7ef8.html",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVnJRRUladTh6cnZJUkJmSzZucXlIV3VxR2FOQ2NMSjRmS3J2aWRTelNHV29KdVl5VkhIT3RPYWJaOEg0aXNBU0otbUpHbFlRUTZfMEpzbzIyMkJySmh3UmhOVWZnZGlxWW13QXA4eTk4R2E3WDYtVGNZUU9sbnNLdC1QUXdwaXdUSmNEMW9vWGVCdnZxY0UxbGhR?oc=5": {
-    "author": "John General",
-    "article_url": "https://www.cnn.com/2025/05/11/world/video/pope-leo-first-sunday-address-christopher-lamb-vrtc",
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTEVtaklEVl91SFpzVGU4cnBqUFFqZGF4SklzZFlqbTRXS24wa1BHOHRQR1llUzQxaFNRRUhKNlZpQ3MxTHRiQmhpM3FGZmJIZXh6MUVicDgyZlVvcUpReHM1d1o4a0V4WWwtYjN5Q2pwR2xMdDlZR0R1S2Q5RmFxTm1GY2VSN0NsdUR1V1ZKRl9DUmw5MFVTNUNqNkZxZzlObTJJZGhVU1BIbzE1YmZCTGUwMXRHOWpxRE5jQkhKcF9lVmZUOFVEQVZUNVQwOHJhRjBpU05pMzFVVVRONm5GLVd0dXhFOUJrTkJoMy1uT2FGRXM0YjVCR3pBYkFMYU1IUGlSQdIBigJBVV95cUxQbXlodFhhX2VRWjZfSlo1RFE1bUpGN3o1TkNoNTNOTmd1UGkzQVUyZjFab2ljU0g4V0ltdlFyN3p5TXhxSm5wWVZBN1A1Tndwc1ExZUdvc21qQXNDc2ZDNmM3bFlzNXc1bzhNVTVPNjBoOUdVT3ZwdEZDNnVseU5lZWhLRUhpS2pVRV9pNUs1cHJXOW4yVnJfMFp2dVp5MkQ4TkdzU0FvRVpoWE5iNUVuZjZEc1pucWw5cllNaWlpM0pSNC1MSF9nTThMWjhhYTNWSEJoWDRkRWlzYUJ5TWRobEFYUG9NSGJTcWxBYzNjcWxqWWxkeERWOG53a2xVb1NHdElucGFZWHlHUQ?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTlRtUzlOVTh1RkMxSjQ4X0ZGdThILU1OZjlidlRQNU1SMDFnb2YyYjJJd2l6WDhXY0xmb0lyTzFCdmxweHVHT3ZZb0FtbHJPaW9zUWNqeXRVc0tIdUZGU0JLQW9wY1VnMmlCcEZVLS16ak1WemI2R0xYR0ZFRHBzN09uTncwSU9mMUdQQkFmaGpxNHdteFVYQXJhdV9TSjFGck10bkRtVHFzZWh0UDhaVk03d2RhQ095VVlCWENpTmZieEpBV1HSAcsBQVVfeXFMTjZDMjJBSnc2RmdwV2NjUUotWnBlU1JFdkVkaG1wUUtCUWQzclNGN3owbzRlenpMdmhrQlY2WnZYYjlHWDN4dmRZeEMxN2M4NWFCczRIVVpJaWI5QUJIMmlSQVQ3OU9sTTV3OTdfY2xWSlVGZW4yWnF4ajlrdUJFN0Nzb2xTZDZCWEJxeUZqNGR5djN3QTJlVEotTE5UWkNZSmcyaF9kVV8wTDZ6dWlXVWwxcHY1UldGUm9WV2FBbFZhOWJURFFOVjlBWVE?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUVKQWZrOWxDdUxJdlNxZ1RmdGRtTVFtZXZfWXZXUmVZcnM5TVRFdG9SUE80NUg5Ym84VVpiR0Y1V1o2cDJFUVBjd2pJSTllbWVJeWlXVlJGc0QtN3RKSjN0Yko0VmVYUV9aZHlFSkxHUUJQSGVjY2ZfVlZ5blFPcEdpZi1VaUVpMzM2YXF5ZFpKRmNRcnV4bnN6Wkh2dDBVZjdHdDNfUW9nVl93ekM2aGZHbXZpUlpJY3hodlI5X3d2UVZ4dk1rbWZWSlFsRzgwWTQ4QnZLWdIB3AFBVV95cUxQNFRtengzaHl4UVNzVW1mZEpwRXFvU1R3ZzFsSEJOX3NZQmxjMEpEb09zRDB3clRkRU5QazJVdTFUZXdsUGYwOVlJcVRLTW54WmtNRU44Z2I0U1NMcXNlb2o5UW1SSGZ6aVA5UkZlZy1hMWp2MURiT25jeWl5aDc5cFgzeW4xVzhqRVp4cFdtVzVKN0FZWmZVdmRMaDY1c3k5ZE1tblFsbC0wNUdhcTlab05EWnEwdkVyOXJMU2xxWVIyZUlzZFF1TE9GTldrSkZzbW5CUVNqRDJTZ3JK?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdEs3eS1reU9lTkh4TF9OWmlpZm1iN1RwbTYzS2FNWExnSDF0U3NZS1JvaXJuREt3dzZ4VzlJTGJhdTF6N2NVUFNuNWd3SWpXaEhaNkhRNW12VUVtUVlTajR6NzVmN3dHX3ZkZ1pZcWxXT3F1VUJFQ2tBTkR4UkdpR0dyaHRaSFhnWFVBNTFtM1IzT2FwWTFoV05oWlhERkpCYmtKbmxMSmI5ZWxtRW1xNzJJY2dtZ3FqRUhuYm9VVHhobVZWUWRRMFNGdnZtWGJwZnVISmFOQ1pBdy1o?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFNSS1N0SWh4dnNNUXI5aG1nMVlaS0QtWTFVSGhyUDRodExXRFFCUjc5QU1lSVRTMkFqdGZYcjBJd2NxakpBYjBZaWdBWmpfeE9Zd011SFdabjZ1cnhzTDM3QVl3TG9iUmZjc0V6ellWUE9SQk1DYS1acWFfYklmSmFaZ1pMRmg2aUJhcmxLWFZJTkNNUDJUVk03WURERHM?oc=5": {
+    "author": "Giuseppe Caffulli",
+    "article_url": "https://www.avvenire.it/agora/cultura/torna-alla-luce-lacquedotto-del-tempio-di-gerusalemme_116959",
     "author_verified": true,
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYlBUNG5BTGlsZmF1VU9UWXhSU1l2akdWWUo0cGpqOTR3alFjRFRzd2ZLaU1JcWZ2NERodkl4dmhMLUZHNS11UWF5M3podE0xTlJFSUxNYzRyTG82NGNaOWVHZGtqZWpIUURKLTdhT2E3dUhiR0J5SkcyeWt3aDZMMWczelJkb0ZjZFE1ZmNrbGkwaE9ycGdPbEZrT1gxMXdncmFveUx0T09YUQ?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZWxtWng2R1YwVWpnem1JaWN4VHVSMk8wOXBCa1QyTk9TeUJhSFZWQTlnSXNnN1psX2UtZmFLTGNmT2N3c0M0NVJfRUFCRGJnMGRsZG1VeUhybDdfLTZhd0d1N21HT2NsR01ZVXFkSXpVdVNmV1IwamtYbUhSM1Q4YWxwZXpaekJiVlhsUXFfbE92c0VDOTc1Z3BhdFRJS1NsRW1RUTVPSGQ1aHpSNjhDZmp1RVZYdlE?oc=5": {
+    "author": "Vatican News",
+    "article_url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cultura-vida-documento-sexualidade-humana-verdade-significado.html",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQME5kbDhNR3VqRkFQY2IwMUduVTFhU2RUUC1wM1FOUGRBRmRlYm9VRmRTLXNXaFhsNlU5TkE4TEtnUnZ2RzJpckpHcXktRTZjWjV1eEd4S0kwWWN6NjFBbnctY191ZzVTbkZkQlFNbFVpaWJ1b09sWkJKTlVlQjdVSGhmaFRMcUZ2?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaEdQOG44S0g0T2R6WXJLRWlhZENvcWEzeVFaYkU3VUpLYnJPdFk0ajBRMnROQTlzZ2ZNMENuVHBxVExCbkQtOWNMdF9oTVdaOVBVUXJzYU5GbVR6T2thSlRaQjNiQVdBUzdlOEpkd0ZlOHpVT2NNN1B1MVYyQklXR0tlYjdXdmd0NXBMTWVlVTJsX21LSXBxUWRxSGVvM2JLVm9qR0FWR1E0d1FHalQzQ0pERnoxMHpRX05iNmdJRGlQWHdCQ2hmemt5SmhkTHRjUWVGWk5DemFPbW4zdWFocWZiTDk0TURRTDhURnVyaktaZw?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjdpbWFycDlkY0ZDaE5OYzN1dHhXdzRQX1RpTmpxZGtHdW1wODFaWFFXby1zV29IeHRmRFNBRFJKQlFWWkNYTmwyX2NvbnNiSXVIOEJHX0dSaHItR1ptRlE5WWpwemxkYjgxb3lCSHNsY1NBLUNVQUhKVURjWXlXam1kNVg2MjNYbVFiQzhYTTNKMHVmQW02aEVpcFBDYkl0WlV6YkxLUmI0NEEwWXlQUjdn?oc=5": {
-    "byline_checked_at": "2026-12-10T12:50:56.507051+00:00"
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFp5YS11eEhOTUg4eE83dkRWcno3VlhZRUlFQm5WQXFqS3R0VXFTNFNPMDhyZXpiOXBka2Y5U0pCT3VLWHZrVmJTWTItZjZIOXRoTXRWNUl2SlVKM0xOa0tiMF9aUnpVUWo3NHR1YnA0ZWhoX1J5VklGUlpZbEtqU1V0akZ1MWxjamNyNnk3clktUWpSSllFTy11ZkwwdzJ6Q2U0X2l6LTlpcnJHYWt6MXdCSGhuMGRZ?oc=5": {
+    "author": "Rosario Di Raimondo",
+    "article_url": "https://milano.repubblica.it/cronaca/2026/12/10/news/park_towers_conferma_sequestro_costruttori_sismabonus-425785149/",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUkJiNWx6NzB0MDRfMTFYRDVxTHhZU1lWcFk3LVQyVFJDV0x2a0dOQUhFVGpFZ3pKVE03Ujc0YnYyeXBpZ0VvVjJfR3Q0RndOcjZXN0RLbGt1S1JzbVVPVUE4OGlqLV9QbHRHN2dSSUZVU1RyM29TZjBReTRiSlNucE01eUN3X2tzNzJndWQtdG9Xb1NnSVZTOU9ONThPMUw1enBUZ21CRDB1TzV0dHhNMC1sd0FGNk02dFNr?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTB6V09EZWlkMWczU1hOM0MwRFlxRkVFYXhZZlI4TU56cEdrZDQtRHZ6bkRieXJ6cFd1Ulc5N0hMVklFQy03bHBncHBVVFRBQUFJNW5ZbS1kQlJRNjFGS3d5VkRBdk10bEw1SThBbTdTc29PSGNfdjczNHdwWEMzY2stbkNyR3RGYVJjQkJPTk9COHVGRkxHMVVEb0V3S3MwYS1hSDhtcnZaMjJWdEs2ZGJ3?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaE12NFI0aHRmUVdoVnZBNms5V0lvM0Z3aUMyY3ZyZ3hXSEpFVVMxSU5sUkFmak9yLWM2Q1hoQkVxVE9kVHp0UG5fTmtydUFsellSMnp2MG56amx0dU5rTW1VWUZST1FLbngxOU5zak56eGtsZ1VRTXZ4TTJjSDItRTlPalFNZENI?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjlhMTVuSDVoUndpTURoZVdVYy1DX3RnSmdEQ3dEMW5ENlJpLTB0dWJSWWRybHNIZ3Q0NDJMMEFYeUZkeVoxZFlxTi1iMHVEd0dHZ3VUOUxTeFByVzhMVmgxRVA1dGQtbUR1cnU2S2d2SVBneWt6eTM0cXd3UFA1VUdheEtWQmkzRlNJcDNYaDdKOElnc0xvV2FxRW1XUDhoMUJ3X1FweXBmNkVjVDIxakRZbFdPM2Jy?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWtFQWoxbjFsOHp0YXJ1X0hOdmRfeGowdHJkdFlzTzlqMUVDSDgwN0VZdzNyZUVseVcwcEExZ2V4ZTZwcTJOandIX000eU54YTctQl9fLVpvUFpTODBMcjVtdWVUdW9kY0p0NFdUQUMxZ1pFWXY0a1hKOC1wWE9hWmJObVV4ZDEtNWxlclQ0ejBvc2JKZzNmX2JwX0RqZ1nSAZ8BQVVfeXFMTTVrRUFqMW4xbDh6dGFydV9ITnZkX3hqMHRyZHRZc085ajFFQ0g4MDdFWXczcmVFbHlXMHBBMWdleGU2cHEyTmp3SF9NNHlOeGE3LUJfXy1ab1BaUzgwTHI1bXVlVHVvZGNKdDRXVEFDMWdaRVl2NGtYSjgtcFhPYVpiTm1VeGQxLTVsZXJUNHowb3NiSmczZl9icF9EamdZ?oc=5": {
+    "author": "Federica Venni",
+    "article_url": "https://milano.repubblica.it/cronaca/2026/12/10/news/musei_biglietti_milano_rincari-425784518/amp/",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSnlxWnFNeHk1Qk51RHJmLUNTYjRNZFRrYlVXTmFHSzg5bUdyYUtDVkotc3JOTExKRk5PQXlJU3FPSWpNY3ZLTHlKbG5ubWczUTJwWE96VFFrS2k5akxVNGk4TzdoUmQwaVdIRVJkUmMxazFUc3V2cWFNZVBqa1Jjc0o1TGRybGFoTllBUlB2S05IQQ?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdVpfc3VLLW4xdnpRZ1lWVjFSMTdhZDR2UWZSa3lEMUxMYjFJZFFseU9icU0zMVZfUno2QXJDOWhxdVNaOHRhR2tCREVCaXdkODEwdFp2UHFOel94a2M2MFMzdnRSUk40NFd3aFM5TkI0dDlIOGJnaWJ1OWxHaE9Ecm4wNmxIdmQxUXc?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOUQxNlplejEyU2hYN0ZtTVdKMllZZkZ6QTZBQ3RUUkpMMzdVSlZxRlBzWUw5U20tVlgwUVBicWRwNHlpNTVvZHRwbk9IbV9RYXdNMWhFYjBsOXd0M2RoM3dZMWFhLUE5ZHBTLU55Wmc2QURBLS12LWY4cHNaUHNrQTI3VWxpOFcwRE9fbWQ4SUg0dWZtb3pDWTF3ZUptSy1ZeWZ6M2NpYkRXTmJxUmJkS2JURlB0LUlrZ3NMZW45M3llWkNT?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZExoU3FGVTVxUTkxaThJUkRHT3lJVXM1YnY0dXBiZlJMN3ZPTUM5SG5yazVIMFZLNENoM0VGRTFtM29hV1BTaThOWVpkRFExZVNvTkVNUFBIMzhmcU9rdzBnc1RfenVNa0RWWHc1c1BQanB3enpIeGdHd1hKTmxtbnFsaEs3YU9BYXZwU0hKY05hb3U3YjVXNFFJeUc1TE95M3c?oc=5": {
+    "author": "Marina de Ghantuz Cubbe",
+    "article_url": "https://roma.repubblica.it/cronaca/2026/12/10/news/emergenza_gelo_campidoglio_posti_letto-425784397/",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUTlZQm1GUkFyamJOalNOaUJPVWxmNF94MUdWUkdsZzBjTXp4bWtEbFJ6V2VwcUFvSm9yaFZUWHZmRzBvNmthcGhpdmF5YUJ1ai1DeXU1WVJUYVFuaG1GMk80dGVUUlVzY1BVeXpWUDJMdlhKMlNyQ2t2bnl3SFhqRHVZU20yU1F0NW5xRDFsRUdsTmtTUzFjRk5B0gGfAUFVX3lxTE50UXBpcGhfSkpSd0p3NzZSMWFONTI5SWV1azVEbF9wUHY2dEgweFM2X0ZZOTQ2b0M2NnF1UkdSQjN5M240dmdpZnVEM19wUTlxWEtlSHdKRnozSjAyWU02Z0dVNVRGQ1dZVXBOY053WHYxR2ZmbldJcGtlRzczTmNUYmJTb1VxVGUyUjhoa3R0eDJaeTFLSkE0SmoyUGlqUQ?oc=5": {
+    "author": "Pierfederico Pernarella",
+    "article_url": "https://www.ilmessaggero.it/frosinone/ponte_frosinone_gaeta_progetto_645mila_euro-9939532.html",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMitgJBVV95cUxONjJWWk04VkZLV0pSTGhhUFpJQ0ZoNVQ1M3JTRE02VTY5VTZLd182MVZtQW5Tb09Oc1ltZlYxb0JmQmJWSFBndnQ0elkyM1lnSTJoQkV3RXh5V3BUNi1SY2FUbVZhdXhzeUxBdlNaRDk4Z0ppS0tpVVVXbjVqcmM5Qm1jWEhiV05fSkdrWXJJTnVCVHlWOFljX0tFM2tpa0VsMHpBaURTemhjbG9FOVNsVVZiNWhOMW5NZG1qSVhuWHZyUjBfeWM5aGN4YXp2MGduN2s4Q19rQWRyZFFPQUNYN1hwdjhQTXZwM0VNSXdVd2lkS2xvbTJ5cExsSFN4dHdkaXZsVkt1S0Rsa1dHZ1YtT3F0R1pYWXR4VnNWMWVNMHNCbDdtRTk3WUZyME12MHRkc2w3WUJn?oc=5": {
+    "author": "Corriere TV",
+    "article_url": "https://video.corriere.it/roma/nogravity-theatre-e-boosta-la-prima-di-avantgarde-al-teatro-olimpico-corpi-disegnano-in-aria-oniriche-visioni-su-sonorita-elettroniche-dal-vivo/0ffb39c8-9889-4aa4-b72b-a6e977f59xlk",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3JRT0JRdmR2RXJhRmFDUGZmVmw0U0dzdU9iU3BJRXV2VldUNXBfdDRvTU5NcXMxNV9uVk1LNHY3SGsxNnl3WWRBeV83b3pmb2ZEcUkyNUhJVVNpcVpqRnJ6Tzd4cHhVU29UYnVyRzRjS3V1d09VRGpobjBrSnlqUWE4eF9DejY0cjA1SV8tRGtPeXN0YTFPWnM4cURzMkhIbEt1SlZqalDSAa4BQVVfeXFMTml0dFFuVlhPX083U0hQT1djQURHdXRiRm0zVFVqQ3U2YWJseUFNbVhqM0hjWFB6ODNpN3VvQjNSc1MtWUR0MThDbnZfVFF5N2c2U1JJeFhKUmpGWFZzV3pGRE9HYmFSWTMtWVV0YXhnY0Z0RDYzQ1JxVk03SXdSek1QRVluU3FtT2xoQUdxM0txU3E5UW52MUdrcF9uWkI0ckh0ZFFOWk9uYlExa05B?oc=5": {
+    "author": "Mateo González Alonso",
+    "article_url": "https://www.vidanuevadigital.com/2026/12/10/iglesia-anglicana-llega-record-diocesis-esperan-nuevo-obispo/",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXREa3BUQ0xjXzRMNzZOZ3BtdUI5RFBYQnpjbUhob2Y5OF9OY0p5NlVuV1A1bkliOXVkbHlMNGR2bV95d2tpLUtKNWEwbkpWbXFNV0NKU2g4M0RpaldwT2F2VmlhaUZocEdEeGt2WkdKQ3I5V3RicDktZUhRcUxwUl9KQmdZLXBrbEJGYV9OVlhpVDRLcHB3NzBBQkhUc3gteTd2aUVleEducUhBLXk0US1iSmE?oc=5": {
+    "author": "Fabrizio Lorenzi",
+    "article_url": "https://milano.repubblica.it/cronaca/2026/12/10/news/basket_olimpia_oggi_partita_eurolega_bayern_armani-425784194/",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1FGSFVrX2paaHFxUmVyTE1WTmVSakxHZHlzWnFQeUdzanVUeDhQYkZXMkxrLXUtNE5PQnd3ZXVaZmR1ZlUyLTQzWWljTHRMUW1xRDJZSC02SHE4b09iVktzWktZY2RkV1pNcFl0RHdReWdOWVZJbTE3RDZ3LXBuU1ZwYVlrRDRkRzhvd3NLTGIzazhXcVpYTHBEdG5FLWxZWUtnV0QwSFk4c0E2ZGNPMHhYdWlSNl9UblE?oc=5": {
+    "author": "Annachiara Valle",
+    "article_url": "https://www.famigliacristiana.it/papa/divorzi-omosessuali-coppie-senza-figli-chiesa-fragilita-amoris-laetitia-nk9wwb46",
+    "author_verified": true,
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcmpEZlJQMnd4ZDkyUXItdWRWcEcySXFqemt1T1ZlSXRJUEV5ZVMyNXF3RFBKLXJXVUxTSVNGNjF4WE9TYUhhZ1lCb2Z3SVptUkZLQkh4UmhTN3RWMG02ZVpwUFl6eXdJS3BoZWRvYVBseFR1YTBZTTVzQUxCT0FMVl9GVmlZNHR3RVlDZUt6RkQ2cnJQdXc1WnUtYVdQcFdyV2haWkxvNUpiWWgxYm9YOHd4bGpqRUgtLXkxS2Ryc3pBVVJsbkE?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWFmdUpPdjNLZzY3UDFSY00wRS00cFAzVkJoaU1lNlVwZndITGU4aXBjUVB4UmdIaHM5SHhvUjRyTEJ6b0ZHTEpmZDhVNVdvQVY5V3Q1OXBqLXN1OC1ZZmJWUlhIYkpXX2hCaVJRN0dyeXg0Z2tTbVZ1UTdPcXE5U3BTTVFaTWdCNzdpbklfdlgyUlpLMVFvR0M2b1ZTUQ?oc=5": {
+    "byline_checked_at": "2026-12-10T13:01:58.620583+00:00"
   }
 }
