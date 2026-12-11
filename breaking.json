@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-11T12:15:35.347368+00:00",
+  "updated_at": "2026-12-11T12:20:33.066337+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-11T12:15:35.347368+00:00"
+      "checked_at": "2026-12-11T12:20:33.066337+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-11T12:15:35.347368+00:00"
+      "checked_at": "2026-12-11T12:20:33.066337+00:00"
     }
   },
   "items": [
+    {
+      "id": "cb29a17e961b21f9f9a4",
+      "source": "BBC News",
+      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T12:07:21+00:00"
+    },
     {
       "id": "461e48d6a4b15dfcebd5",
       "source": "BBC News",
@@ -40,6 +47,13 @@
       "published": "2026-12-11T11:15:53+00:00"
     },
     {
+      "id": "e4872650b09b76f9b7e7",
+      "source": "BBC News",
+      "title": "Internet-famous monkey Punch dies aged one",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T10:55:51+00:00"
+    },
+    {
       "id": "1b52e7da87adcc1bd2cb",
       "source": "TGcom24",
       "title": "Ex Ilva, sindacati convocati a Palazzo Chigi il 17 dicembre",
@@ -56,7 +70,7 @@
     {
       "id": "79a08d5b7f95f88159a2",
       "source": "BBC News",
-      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
       "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T09:45:23+00:00"
     },
@@ -152,13 +166,6 @@
       "published": "2026-12-11T04:17:38+00:00"
     },
     {
-      "id": "00f97763d5b105e784a7",
-      "source": "BBC News",
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T03:11:04+00:00"
-    },
-    {
       "id": "6b3778246bf2258f9cee",
       "source": "BBC News",
       "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
@@ -199,6 +206,13 @@
       "title": "Mark Zuckerberg, l'annuncio su Instagram: sarà di nuovo papà",
       "url": "https://www.tgcom24.mediaset.it/mondo/mark-zuckerberg-sara-di-nuovo-papa_119993450-202602k.shtml",
       "published": "2026-12-10T22:30:00+00:00"
+    },
+    {
+      "id": "d37d6d2715dabb473417",
+      "source": "BBC News",
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T22:23:13+00:00"
     },
     {
       "id": "b930908ea99306db1cbf",
@@ -250,20 +264,6 @@
       "published": "2026-12-10T20:25:00+00:00"
     },
     {
-      "id": "3a83f19d98211b497e28",
-      "source": "BBC News",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T19:28:58+00:00"
-    },
-    {
-      "id": "6c96d9c99b39359e48b9",
-      "source": "BBC News",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T19:23:11+00:00"
-    },
-    {
       "id": "5b7d377dd7dc373ccfbe",
       "source": "TGcom24",
       "title": "Conte replica alla Meloni: \"Diffama gratuitamente Scarpinato\". Bagarre in Aula",
@@ -299,13 +299,6 @@
       "published": "2026-12-10T17:57:00+00:00"
     },
     {
-      "id": "e3072a0ebcee52f73e4f",
-      "source": "BBC News",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T17:31:39+00:00"
-    },
-    {
       "id": "13218ea9a58975bbd702",
       "source": "BBC News",
       "title": "How much crime is there on the New York City subway?",
@@ -327,60 +320,11 @@
       "published": "2026-12-10T16:12:12+00:00"
     },
     {
-      "id": "074d8e3f8f4a1074a63e",
-      "source": "BBC News",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T16:09:02+00:00"
-    },
-    {
       "id": "e9ea5c834398aebae2b4",
       "source": "TGcom24",
       "title": "Omicidio Argint, confessa un 21enne. Il movente legato allo spaccio",
       "url": "https://www.tgcom24.mediaset.it/cronaca/milano-sedicenne-ucciso-21enne-confessa_119982505-202602k.shtml",
       "published": "2026-12-10T16:00:00+00:00"
-    },
-    {
-      "id": "eb1bcde22a1fef69617e",
-      "source": "BBC News",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T15:21:37+00:00"
-    },
-    {
-      "id": "b4fabbb1adb49884490a",
-      "source": "BBC News",
-      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T13:44:50+00:00"
-    },
-    {
-      "id": "62529255638e6ed4840e",
-      "source": "BBC News",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T11:25:53+00:00"
-    },
-    {
-      "id": "2942a3c133e768f1b7fb",
-      "source": "BBC News",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T11:20:41+00:00"
-    },
-    {
-      "id": "5d58a35a451f60919ed0",
-      "source": "BBC News",
-      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T11:18:16+00:00"
-    },
-    {
-      "id": "1a38151a367dfa45f8c0",
-      "source": "BBC News",
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T00:27:23+00:00"
     }
   ]
 }
