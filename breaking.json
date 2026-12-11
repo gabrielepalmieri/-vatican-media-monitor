@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-11T15:15:36.800235+00:00",
+  "updated_at": "2026-12-11T15:20:32.791909+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-11T15:15:36.800235+00:00"
+      "checked_at": "2026-12-11T15:20:32.791909+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-11T15:15:36.800235+00:00"
+      "checked_at": "2026-12-11T15:20:32.791909+00:00"
     }
   },
   "items": [
+    {
+      "id": "3d081a79712cdd1d6087",
+      "source": "BBC News",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T15:11:21+00:00"
+    },
+    {
+      "id": "a9ab4096b1bf02e12b0c",
+      "source": "BBC News",
+      "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T14:55:06+00:00"
+    },
     {
       "id": "96b82477213078ee287b",
       "source": "TGcom24",
@@ -215,6 +229,13 @@
       "published": "2026-12-11T00:57:03+00:00"
     },
     {
+      "id": "37820f3d223699c86368",
+      "source": "BBC News",
+      "title": "What to know about the new US ban on popular hemp products",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:50:27+00:00"
+    },
+    {
       "id": "8b5ff66e29b950850d80",
       "source": "BBC News",
       "title": "India-Bangladesh water treaty set to expire with no deal in sight",
@@ -318,20 +339,6 @@
       "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
       "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10T18:01:01+00:00"
-    },
-    {
-      "id": "13218ea9a58975bbd702",
-      "source": "BBC News",
-      "title": "How much crime is there on the New York City subway?",
-      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T16:46:44+00:00"
-    },
-    {
-      "id": "bb4184594df76ece2662",
-      "source": "BBC News",
-      "title": "What can Germany's far-right AfD do with its new power in east?",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T16:12:12+00:00"
     }
   ]
 }
