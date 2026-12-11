@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-12-11T12:30:49.727654+00:00",
+  "updated_at": "2026-12-11T12:35:22.743049+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-11T12:30:49.727654+00:00"
+      "checked_at": "2026-12-11T12:35:22.743049+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-11T12:30:49.727654+00:00"
+      "checked_at": "2026-12-11T12:35:22.743049+00:00"
     }
   },
   "items": [
+    {
+      "id": "e4872650b09b76f9b7e7",
+      "source": "BBC News",
+      "title": "Internet-famous monkey Punch dies aged one",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T12:32:25+00:00"
+    },
+    {
+      "id": "cb29a17e961b21f9f9a4",
+      "source": "BBC News",
+      "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T12:31:29+00:00"
+    },
     {
       "id": "062e5493453a5a1d393c",
       "source": "TGcom24",
       "title": "Bonelli avverte Conte: \"Senza un accordo sul programma le primarie non si fanno\"",
       "url": "https://www.tgcom24.mediaset.it/politica/bonelli-centrosinistra-primarie-conte_120009336-202602k.shtml",
       "published": "2026-12-11T12:22:00+00:00"
-    },
-    {
-      "id": "cb29a17e961b21f9f9a4",
-      "source": "BBC News",
-      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T12:07:21+00:00"
     },
     {
       "id": "461e48d6a4b15dfcebd5",
@@ -52,13 +59,6 @@
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T11:15:53+00:00"
-    },
-    {
-      "id": "e4872650b09b76f9b7e7",
-      "source": "BBC News",
-      "title": "Internet-famous monkey Punch dies aged one",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T10:55:51+00:00"
     },
     {
       "id": "1b52e7da87adcc1bd2cb",
