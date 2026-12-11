@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-11T05:05:23.256029+00:00",
+  "updated_at": "2026-12-11T05:10:29.978199+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-11T05:05:23.256029+00:00"
+      "ok": true,
+      "checked_at": "2026-12-11T05:10:29.978199+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-11T05:05:23.256029+00:00"
+      "checked_at": "2026-12-11T05:10:29.978199+00:00"
     }
   },
   "items": [
+    {
+      "id": "6cbc44a11be5e20f4625",
+      "source": "TGcom24",
+      "title": "La Francia dice basta al sesso come \"dovere coniugale\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/francia-stop-sesso-dovere-coniugale_119995054-202602k.shtml",
+      "published": "2026-12-11T05:02:00+00:00"
+    },
     {
       "id": "9f00e6d76b63a3622f57",
       "source": "BBC News",
@@ -73,6 +80,13 @@
       "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
       "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10T23:43:05+00:00"
+    },
+    {
+      "id": "18c0e9bb6a80f07fd83b",
+      "source": "TGcom24",
+      "title": "L'Autorità palestinese auspica che Eisenkot sia \"partner sincero\" per la pace",
+      "url": "https://www.tgcom24.mediaset.it/mondo/israele-ministri-eisenkot-governo_119983164-202602k.shtml",
+      "published": "2026-12-10T22:59:00+00:00"
     },
     {
       "id": "c0cf8782814ddcc581b2",
@@ -332,20 +346,6 @@
       "title": "Meloni alla Camera: \"Libia non entri nella guerra tra Russia-Ucraina\"",
       "url": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
       "published": "2026-12-10T09:00:00+00:00"
-    },
-    {
-      "id": "900b093d2241d7329d4d",
-      "source": "TGcom24",
-      "title": "Meloni alla Camera: \"La proposta sul bilancio Ue è irricevibile\"",
-      "url": "https://www.tgcom24.mediaset.it/politica/meloni-camera-consiglio-europeo-bilancio-ue_119967564-202602k.shtml",
-      "published": "2026-12-10T08:30:00+00:00"
-    },
-    {
-      "id": "c266d912965242509a7a",
-      "source": "TGcom24",
-      "title": "Napoli, incendio in casa: morta carbonizzata una bambina di 10 anni",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/secondigliano-napoli-incendio-morta-bambina_119966500-202602k.shtml",
-      "published": "2026-12-10T08:05:00+00:00"
     },
     {
       "id": "ae1d9d2673e9fe180e2c",
