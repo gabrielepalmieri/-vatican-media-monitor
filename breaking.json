@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T06:25:25.024920+00:00",
+  "updated_at": "2026-12-11T06:30:47.343268+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-11T06:25:25.024920+00:00"
+      "checked_at": "2026-12-11T06:30:47.343268+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-11T06:25:25.024920+00:00"
+      "checked_at": "2026-12-11T06:30:47.343268+00:00"
     }
   },
   "items": [
@@ -17,6 +17,13 @@
       "title": "Medio Oriente, Teheran festeggia la sconfitta di Netanyahu",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-11-dicembre_119998028-202602k.shtml",
       "published": "2026-12-11T06:05:00+00:00"
+    },
+    {
+      "id": "6d8db24f25b583a3e55f",
+      "source": "BBC News",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T06:03:06+00:00"
     },
     {
       "id": "437da49203977e01dd7b",
@@ -66,6 +73,13 @@
       "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
       "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T03:11:04+00:00"
+    },
+    {
+      "id": "be161a0cde349acb9bc7",
+      "source": "BBC News",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T02:42:20+00:00"
     },
     {
       "id": "6b3778246bf2258f9cee",
@@ -150,13 +164,6 @@
       "title": "Omicidio Argint: fermato 21enne che ha confessato, indagato anche un coetaneo",
       "url": "https://www.tgcom24.mediaset.it/cronaca/milano-sedicenne-ucciso-21enne-confessa_119982505-202602k.shtml",
       "published": "2026-12-10T20:25:00+00:00"
-    },
-    {
-      "id": "a8c2023adce15a68b3db",
-      "source": "BBC News",
-      "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T20:21:05+00:00"
     },
     {
       "id": "3a83f19d98211b497e28",
@@ -320,20 +327,6 @@
       "published": "2026-12-10T11:04:00+00:00"
     },
     {
-      "id": "e85583c3e07749f66948",
-      "source": "BBC News",
-      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T10:18:59+00:00"
-    },
-    {
-      "id": "9b9e179a90150034e52e",
-      "source": "BBC News",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T10:10:25+00:00"
-    },
-    {
       "id": "eec5f2378f4dbb3133d3",
       "source": "TGcom24",
       "title": "Roma, ispezioni del Ris nel bar dove Mirella Gregori fu vista l'ultima volta",
@@ -341,46 +334,11 @@
       "published": "2026-12-10T10:03:00+00:00"
     },
     {
-      "id": "6a5d540ca05716d22d29",
-      "source": "BBC News",
-      "title": "Elephants join search for Indian tiger on the loose for six days",
-      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T09:53:36+00:00"
-    },
-    {
-      "id": "ae1d9d2673e9fe180e2c",
-      "source": "BBC News",
-      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T06:07:39+00:00"
-    },
-    {
       "id": "1a38151a367dfa45f8c0",
       "source": "BBC News",
       "title": "Why this super El Niño is raising new questions about our changing climate",
       "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-10T00:27:23+00:00"
-    },
-    {
-      "id": "620fdcf20489747ac921",
-      "source": "BBC News",
-      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T23:05:22+00:00"
-    },
-    {
-      "id": "583a4489cd88acbb5017",
-      "source": "BBC News",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T21:02:37+00:00"
-    },
-    {
-      "id": "bc5fcb0146791fdcfe0b",
-      "source": "BBC News",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-09T19:25:51+00:00"
     }
   ]
 }
