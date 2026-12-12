@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-12T11:10:29.334008+00:00",
+  "updated_at": "2026-12-12T11:15:38.650800+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-12T11:10:29.334008+00:00"
+      "checked_at": "2026-12-12T11:15:38.650800+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-12T11:10:29.334008+00:00"
+      "checked_at": "2026-12-12T11:15:38.650800+00:00"
     }
   },
   "items": [
+    {
+      "id": "82d640bd830e69bcd6c2",
+      "source": "BBC News",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T11:14:55+00:00"
+    },
     {
       "id": "bec123173845e906e468",
       "source": "TGcom24",
@@ -73,13 +80,6 @@
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-12T07:42:08+00:00"
-    },
-    {
-      "id": "82d640bd830e69bcd6c2",
-      "source": "BBC News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T07:37:42+00:00"
     },
     {
       "id": "8fd5cae25ad2454adab3",
