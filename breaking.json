@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-12T00:35:25.544574+00:00",
+  "updated_at": "2026-12-12T00:40:31.037454+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-12T00:35:25.544574+00:00"
+      "checked_at": "2026-12-12T00:40:31.037454+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-12T00:35:25.544574+00:00"
+      "checked_at": "2026-12-12T00:40:31.037454+00:00"
     }
   },
   "items": [
+    {
+      "id": "59314575f15ecc792c63",
+      "source": "BBC News",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T23:53:09+00:00"
+    },
     {
       "id": "d3fe855c088141636819",
       "source": "TGcom24",
@@ -227,13 +234,6 @@
       "title": "Germania, Cdu espelle Mike Mohring dopo il suo passaggio all'AfD",
       "url": "https://www.tgcom24.mediaset.it/mondo/germania-cdu-espulsione-mike-mohring_120007076-202602k.shtml",
       "published": "2026-12-11T11:20:00+00:00"
-    },
-    {
-      "id": "be161a0cde349acb9bc7",
-      "source": "BBC News",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T11:15:53+00:00"
     },
     {
       "id": "1b52e7da87adcc1bd2cb",
