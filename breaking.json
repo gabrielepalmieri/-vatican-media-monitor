@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-12T21:40:29.239121+00:00",
+  "updated_at": "2026-12-12T21:45:31.235227+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-12T21:40:29.239121+00:00"
+      "checked_at": "2026-12-12T21:45:31.235227+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-12T21:40:29.239121+00:00"
+      "checked_at": "2026-12-12T21:45:31.235227+00:00"
     }
   },
   "items": [
+    {
+      "id": "7dcbc59b130f5b27bd93",
+      "source": "TGcom24",
+      "title": "A Tel Aviv sfilano due cortei: uno pro Eisenkot, l'altro per Netanyahu",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-12-dicembre_120058208-202602k.shtml",
+      "published": "2026-12-12T21:15:00+00:00"
+    },
     {
       "id": "edcb02ca559e5f568da9",
       "source": "BBC News",
@@ -229,20 +236,6 @@
       "published": "2026-12-12T09:58:00+00:00"
     },
     {
-      "id": "5160e9d487305a2cacd8",
-      "source": "TGcom24",
-      "title": "Cuneo, 20enne muore accoltellato durante una rissa",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/cuneo-20enne-muore-accoltellato_120033280-202602k.shtml",
-      "published": "2026-12-12T09:29:00+00:00"
-    },
-    {
-      "id": "f0da3c34f32dba45ec2a",
-      "source": "TGcom24",
-      "title": "Bollette, Cgia: nel 2026 rincarate di 367 euro a famiglia",
-      "url": "https://www.tgcom24.mediaset.it/economia/bollette-2026-rincaro-spesa-a-famiglia_120032937-202602k.shtml",
-      "published": "2026-12-12T09:07:00+00:00"
-    },
-    {
       "id": "4550ba45e83191849abe",
       "source": "BBC News",
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
@@ -346,13 +339,6 @@
       "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
       "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T12:32:25+00:00"
-    },
-    {
-      "id": "79a08d5b7f95f88159a2",
-      "source": "BBC News",
-      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T09:45:23+00:00"
     }
   ]
 }
