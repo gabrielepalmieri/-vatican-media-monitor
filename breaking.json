@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-12T11:40:29.373180+00:00",
+  "updated_at": "2026-12-12T11:45:32.302948+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-12T11:40:29.373180+00:00"
+      "checked_at": "2026-12-12T11:45:32.302948+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-12T11:40:29.373180+00:00"
+      "checked_at": "2026-12-12T11:45:32.302948+00:00"
     }
   },
   "items": [
+    {
+      "id": "c4c9732e244d3c4fe2c9",
+      "source": "TGcom24",
+      "title": "Modena, 12enne presa a calci e pugni da tre coetanee: ricoverata",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/modena-12enne-picchiata-scuolabus-ragazzine-bullismo_120037234-202602k.shtml",
+      "published": "2026-12-12T11:45:00+00:00"
+    },
     {
       "id": "44cf0a67e094bea5adc5",
       "source": "BBC News",
@@ -264,13 +271,6 @@
       "published": "2026-12-11T18:20:00+00:00"
     },
     {
-      "id": "d2d4e2e734036e7c0382",
-      "source": "TGcom24",
-      "title": "Ucraina, Trump: \"Putin ha accettato una tregua per le festività\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-11-dicembre_119998607-202602k.shtml",
-      "published": "2026-12-11T17:55:00+00:00"
-    },
-    {
       "id": "668fcacb4f902663b892",
       "source": "BBC News",
       "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
@@ -346,13 +346,6 @@
       "title": "India-Bangladesh water treaty set to expire with no deal in sight",
       "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T00:42:04+00:00"
-    },
-    {
-      "id": "4374aff1059b2303a852",
-      "source": "BBC News",
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T23:43:05+00:00"
     }
   ]
 }
