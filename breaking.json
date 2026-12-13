@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-13T16:35:23.039410+00:00",
+  "updated_at": "2026-12-13T16:40:33.895497+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-13T16:35:23.039410+00:00"
+      "checked_at": "2026-12-13T16:40:33.895497+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-13T16:35:23.039410+00:00"
+      "checked_at": "2026-12-13T16:40:33.895497+00:00"
     }
   },
   "items": [
@@ -17,6 +17,13 @@
       "title": "Ventenni aggrediti a Milano, fermato un coetaneo per tentato omicidio",
       "url": "https://www.tgcom24.mediaset.it/cronaca/milano-bicocca-accoltellamento_120073674-202602k.shtml",
       "published": "2026-12-13T16:16:00+00:00"
+    },
+    {
+      "id": "119a66768c042a0a93ff",
+      "source": "BBC News",
+      "title": "Television actor Lee Majors dies aged 87",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T16:07:33+00:00"
     },
     {
       "id": "417ce6822ad612e75445",
@@ -257,13 +264,6 @@
       "published": "2026-12-12T19:03:04+00:00"
     },
     {
-      "id": "db75406545b45db0d03a",
-      "source": "BBC News",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T18:35:31+00:00"
-    },
-    {
       "id": "59314575f15ecc792c63",
       "source": "BBC News",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -292,25 +292,11 @@
       "published": "2026-12-12T11:33:13+00:00"
     },
     {
-      "id": "82d640bd830e69bcd6c2",
-      "source": "BBC News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T11:14:55+00:00"
-    },
-    {
       "id": "4550ba45e83191849abe",
       "source": "BBC News",
       "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-12T07:42:08+00:00"
-    },
-    {
-      "id": "9bca0a952499e9519725",
-      "source": "BBC News",
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T06:02:14+00:00"
     }
   ]
 }
