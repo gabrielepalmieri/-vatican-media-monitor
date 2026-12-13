@@ -1,20 +1,27 @@
 {
-  "updated_at": "2026-12-13T05:45:29.255288+00:00",
+  "updated_at": "2026-12-13T05:50:36.542008+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-13T05:45:29.255288+00:00"
+      "checked_at": "2026-12-13T05:50:36.542008+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-13T05:45:29.255288+00:00"
+      "checked_at": "2026-12-13T05:50:36.542008+00:00"
     }
   },
   "items": [
     {
+      "id": "f3acea179151aa79f39a",
+      "source": "TGcom24",
+      "title": "Il Giappone vuol rivedere la definizione di \"anziano\": \"Soglia oltre i 65 anni\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/giappone-anziani-65-anni_120066490-202602k.shtml",
+      "published": "2026-12-13T05:38:00+00:00"
+    },
+    {
       "id": "70006491f0868621106a",
       "source": "TGcom24",
-      "title": "Ucraina, Trump: \"Zelensky deve trovare un accordo, Putin è più propenso a farlo\"",
+      "title": "Ucraina, Trump: \"Zelensky trovi un accordo, Putin è più propenso a farlo\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-13-dicembre_120066271-202602k.shtml",
       "published": "2026-12-13T05:19:00+00:00"
     },
@@ -243,13 +250,6 @@
       "published": "2026-12-12T11:33:13+00:00"
     },
     {
-      "id": "8c6401dde194985240a3",
-      "source": "TGcom24",
-      "title": "Belgrado, esplosioni nella fabbrica: intelligence militare smentisce ipotesi sabotaggio",
-      "url": "https://www.tgcom24.mediaset.it/mondo/deflagrazione-fabbrica-belgrado-esplosivi-feriti_120030347-202602k.shtml",
-      "published": "2026-12-12T11:18:00+00:00"
-    },
-    {
       "id": "82d640bd830e69bcd6c2",
       "source": "BBC News",
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -311,13 +311,6 @@
       "title": "Eritreans flee to the mountains as military call-up intensifies",
       "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-11T18:56:18+00:00"
-    },
-    {
-      "id": "668fcacb4f902663b892",
-      "source": "BBC News",
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T17:48:41+00:00"
     }
   ]
 }
