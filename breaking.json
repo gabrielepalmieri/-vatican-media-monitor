@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-14T04:55:28.137627+00:00",
+  "updated_at": "2026-12-14T05:01:05.263098+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-14T04:55:28.137627+00:00"
+      "ok": true,
+      "checked_at": "2026-12-14T05:01:05.263098+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-14T04:55:28.137627+00:00"
+      "checked_at": "2026-12-14T05:01:05.263098+00:00"
     }
   },
   "items": [
+    {
+      "id": "b3d0ef5a0e292aec77de",
+      "source": "TGcom24",
+      "title": "Pisa, scontro auto-camper: muoiono un bambino e la nonna",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/pisa-incidente-stradale-due-morti-frontale-camper-auto_120115204-202602k.shtml",
+      "published": "2026-12-14T05:00:00+00:00"
+    },
     {
       "id": "ced927d0b1c09bbc91ed",
       "source": "BBC News",
@@ -220,13 +227,6 @@
       "title": "Donna caduta dal balcone a San Severo, compagno indagato per omicidio",
       "url": "https://www.tgcom24.mediaset.it/cronaca/san-severo-foggia-donna-cade-balcone-morta-ipotesi-femminicidio_120071516-202602k.shtml",
       "published": "2026-12-13T09:25:00+00:00"
-    },
-    {
-      "id": "029c2b607bcbac2b239c",
-      "source": "TGcom24",
-      "title": "Bolzano, bimbo di 18 mesi muore soffocato da una nocciola",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/bolzano-bambino-18-mesi-morto-nocciola_120070267-202602k.shtml",
-      "published": "2026-12-13T08:41:00+00:00"
     },
     {
       "id": "1d162c67a3d8f24bafff",
