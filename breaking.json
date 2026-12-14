@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-14T12:01:01.541539+00:00",
+  "updated_at": "2026-12-14T12:05:24.694008+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-14T12:01:01.541539+00:00"
+      "checked_at": "2026-12-14T12:05:24.694008+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-14T12:01:01.541539+00:00"
+      "checked_at": "2026-12-14T12:05:24.694008+00:00"
     }
   },
   "items": [
+    {
+      "id": "fdfb60782412ca3e43bf",
+      "source": "TGcom24",
+      "title": "Ucraina, da Ue nuove sanzioni contro la Russia",
+      "url": "https://www.tgcom24.mediaset.it/mondo/g20-guerra-russia-ucraina-14-dicembre_120116009-202602k.shtml",
+      "published": "2026-12-14T12:00:00+00:00"
+    },
     {
       "id": "e1198fad5a77080fbfa8",
       "source": "TGcom24",
@@ -285,13 +292,6 @@
       "published": "2026-12-13T17:10:00+00:00"
     },
     {
-      "id": "19590ebdbb63cfdac44c",
-      "source": "TGcom24",
-      "title": "Ventenni aggrediti a Milano, fermato un coetaneo per tentato omicidio",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/milano-bicocca-accoltellamento_120073674-202602k.shtml",
-      "published": "2026-12-13T16:16:00+00:00"
-    },
-    {
       "id": "4b0e42002de11a605ffa",
       "source": "BBC News",
       "title": "Smoke rises from site of Serbia blast as cause remains unclear",
@@ -304,13 +304,6 @@
       "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
       "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T00:27:57+00:00"
-    },
-    {
-      "id": "7463c1b819b20205288c",
-      "source": "BBC News",
-      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T00:02:27+00:00"
     }
   ]
 }
