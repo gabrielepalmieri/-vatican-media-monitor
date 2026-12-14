@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-14T07:01:05.889605+00:00",
+  "updated_at": "2026-12-14T07:05:23.843444+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-14T07:01:05.889605+00:00"
+      "checked_at": "2026-12-14T07:05:23.843444+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-14T07:01:05.889605+00:00"
+      "checked_at": "2026-12-14T07:05:23.843444+00:00"
     }
   },
   "items": [
+    {
+      "id": "cd4f46a172b799f15577",
+      "source": "TGcom24",
+      "title": "Conte-Schlein, un vertice per chiarirsi su programma e prospettive",
+      "url": "https://www.tgcom24.mediaset.it/politica/conte-schlein-un-vertice-per-chiarirsi-su-programma-e-prospettive_120116737-202602k.shtml",
+      "published": "2026-12-14T07:00:00+00:00"
+    },
     {
       "id": "1b7504b06b4a2037d810",
       "source": "TGcom24",
@@ -229,13 +236,6 @@
       "published": "2026-12-13T11:33:40+00:00"
     },
     {
-      "id": "fbb7fc2e661531831aa9",
-      "source": "TGcom24",
-      "title": "Ventenni aggrediti a Milano, uno accoltellato è grave: scena ripresa su TikTok",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/milano-bicocca-accoltellamento_120073674-202602k.shtml",
-      "published": "2026-12-13T11:09:00+00:00"
-    },
-    {
       "id": "4b0e42002de11a605ffa",
       "source": "BBC News",
       "title": "Smoke rises from site of Serbia blast as cause remains unclear",
@@ -297,13 +297,6 @@
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-12T19:36:43+00:00"
-    },
-    {
-      "id": "556ce2210c14fb77b1c9",
-      "source": "BBC News",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T19:03:04+00:00"
     }
   ]
 }
