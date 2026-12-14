@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T10:55:23.064049+00:00",
+  "updated_at": "2026-12-14T11:01:04.361793+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-14T10:55:23.064049+00:00"
+      "checked_at": "2026-12-14T11:01:04.361793+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-14T10:55:23.064049+00:00"
+      "checked_at": "2026-12-14T11:01:04.361793+00:00"
     }
   },
   "items": [
@@ -33,11 +33,25 @@
       "published": "2026-12-14T10:00:36+00:00"
     },
     {
+      "id": "64ad5bb89dc4ab46bd59",
+      "source": "BBC News",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T09:52:15+00:00"
+    },
+    {
       "id": "36e4a5a9b6e486885a05",
       "source": "BBC News",
       "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-14T09:43:56+00:00"
+    },
+    {
+      "id": "ce380ec1a92ca5ccff78",
+      "source": "BBC News",
+      "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T09:27:11+00:00"
     },
     {
       "id": "c85741565a264326a6c0",
@@ -290,13 +304,6 @@
       "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
       "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-13T00:02:27+00:00"
-    },
-    {
-      "id": "38ca229869616d953b24",
-      "source": "BBC News",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T22:59:55+00:00"
     }
   ]
 }
