@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-14T23:15:31.345171+00:00",
+  "updated_at": "2026-12-14T23:20:29.972239+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-14T23:15:31.345171+00:00"
+      "ok": true,
+      "checked_at": "2026-12-14T23:20:29.972239+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-14T23:15:31.345171+00:00"
+      "checked_at": "2026-12-14T23:20:29.972239+00:00"
     }
   },
   "items": [
+    {
+      "id": "3179955811581eff5d90",
+      "source": "TGcom24",
+      "title": "Gerusalemme, incendio in un grattacielo: otto persone in ospedale",
+      "url": "https://www.tgcom24.mediaset.it/mondo/gerusalemme-incendio-in-un-grattacielo-otto-persone-in-ospedale_120151795-202602k.shtml",
+      "published": "2026-12-14T23:18:00+00:00"
+    },
     {
       "id": "09f04e68a1526c31148c",
       "source": "BBC News",
@@ -262,13 +269,6 @@
       "title": "Roma, misura cautelare per Massimo Carminati: estorsioni di stampo mafioso",
       "url": "https://www.tgcom24.mediaset.it/cronaca/roma-carminati-misura-cautelare-futuro-nazionale_120121008-202602k.shtml",
       "published": "2026-12-14T09:03:00+00:00"
-    },
-    {
-      "id": "00cedf13e30b1785cb1f",
-      "source": "TGcom24",
-      "title": "Israele, Tajani all'omologo Lapid: \"Accelerare sul piano di pace per Gaza\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-14-dicembre_120116337-202602k.shtml",
-      "published": "2026-12-14T08:37:00+00:00"
     },
     {
       "id": "f8a1558befcb39d43899",
