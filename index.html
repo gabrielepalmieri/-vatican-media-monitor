@@ -102,7 +102,7 @@
     function criticalSignal(item){
       if(item.kind!=='news')return null;
       const title=String(item.title||'').toLowerCase().replace(/\bpap[àá](?![\p{L}])/gu,'genitore').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-      const target=/(?:\b(?:papa|pope|pape|papst|pontifice|pontiff|prevost|leone\s*xiv|leon\s*xiv|leo\s*xiv|vatican\w*|vatikan\w*|santa\s+sede|holy\s+see|saint[-\s]siege|curia\s+romana|roman\s+curia|parolin|segretari[oa]\s+di\s+stato|secretar(?:y\s+of\s+state|io\s+de\s+estado)|dicaster\w*|pontificia\s+accademia|pontifical\s+academy|chiesa\s+cattolica|iglesia\s+catolica|catholic\s+church|eglise\s+catholique)\b)/;
+      const target=/(?:\b(?:papa|pope|pape|papst|pontifice|pontiff|prevost|leone\s*xiv|leon\s*xiv|leo\s*xiv|vatican\w*|vatikan\w*|santa\s+sede|holy\s+see|saint[-\s]siege|curia\s+romana|roman\s+curia|tornielli|parolin|segretari[oa]\s+di\s+stato|secretar(?:y\s+of\s+state|io\s+de\s+estado)|dicaster\w*|pontificia\s+accademia|pontifical\s+academy|chiesa\s+cattolica|iglesia\s+catolica|catholic\s+church|eglise\s+catholique)\b)/;
       if(!target.test(title))return null;
       const role=/(?:suor|suora|sister|cardinal\w*|vescov\w*|bishop\w*|monsignor\w*|dicaster\w*|pontific\w*\s+(?:accademia|academy)|segretari[oa]\s+di\s+stato|parolin|papa|pope|pontifice|pontiff)/;
       const request=title.match(new RegExp('\\b(?:chied\\w*|invoc\\w*|sollecit\\w*|domand\\w*|pide\\w*|exig\\w*|reclam\\w*|calls?\\s+for|demands?|urges?)\\b.{0,55}\\b(?:revoc\\w*|rimozion\\w*|dimission\\w*|destitu\\w*|removal|resign\\w*|dismiss\\w*)\\b.{0,90}\\b'+role.source+'\\b'));
@@ -116,9 +116,13 @@
       const direct=new RegExp('\\b'+criticism+'\\b.{0,35}'+target.source);
       const passive=new RegExp(target.source+'.{0,22}\\b(?:sotto accusa|under fire|faces? criticism|facing criticism|al centro delle critiche|(?:is|was|est|e|fue)\\s+(?:criticat\\w*|criticad\\w*|critiqu\\w*|accus\\w*|attaccat\\w*))\\b');
       const contextual=new RegExp(target.source+'.{0,65}\\b(?:critics? demand action|vivement critiquee|rendez-vous rate|sotto pressione|under pressure|in difficolta|in crisis|in crisi|fails? to|failure to|omission\\w*|insabbi\\w*|cover[- ]?up)\\b');
-      const institutional=new RegExp('\\b(?:silenzio|silence|omission\\w*|insabbi\\w*|cover[- ]?up|responsabilit\\w*|accountability)\\b.{0,25}'+target.source);
+      const institutional=new RegExp('\\b(?:silenz(?:io|i)|silence|omission\\w*|insabbi\\w*|cover[- ]?up|responsabilit\\w*|accountability)\\b.{0,25}'+target.source);
       const explicit=title.match(direct)||title.match(passive)||title.match(contextual)||title.match(institutional);
       if(explicit)return{type:'explicit',label:'Critica esplicita',evidence:explicit[0].slice(0,95)};
+      const editorial = title.match(/\b(?:disastro|fallimento|debacle|disaster)\b/);
+      if(editorial&&Math.abs(editorial.index-title.search(target))<120)return{type:'review',label:'Da verificare',evidence:editorial[0]};
+      const accessCase=title.match(/\bcaso\b.{0,100}\b(?:accessi|accesso|chi decide)\b.{0,65}\bpapa\b/);
+      if(accessCase)return{type:'review',label:'Da verificare',evidence:accessCase[0].slice(0,160)};
       // Un tema sensibile (per esempio gli abusi) non è di per sé una critica al Papa.
       const controversyWord=/(?:scandal\w*|escandal\w*|corruz\w*|corrup\w*|polem\w*|controvers\w*|cism\w*|schism\w*)/;
       const controversy=title.match(new RegExp('\\b'+controversyWord.source+'\\b.{0,20}'+target.source))||title.match(new RegExp(target.source+'.{0,20}\\b'+controversyWord.source+'\\b'));
