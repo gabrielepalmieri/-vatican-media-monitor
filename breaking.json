@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-16T12:30:31.778201+00:00",
+  "updated_at": "2026-12-16T12:35:17.719099+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-16T12:30:31.778201+00:00"
+      "checked_at": "2026-12-16T12:35:17.719099+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-16T12:30:31.778201+00:00"
+      "checked_at": "2026-12-16T12:35:17.719099+00:00"
     }
   },
   "items": [
+    {
+      "id": "521682003a3ae31949b1",
+      "source": "TGcom24",
+      "title": "Salvini: \"Chiederò di non inviare più armi all'Ucraina\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-16-dicembre_120187891-202602k.shtml",
+      "published": "2026-12-16T12:10:00+00:00"
+    },
     {
       "id": "aa183ed450f7142d63fa",
       "source": "BBC News",
@@ -271,13 +278,6 @@
       "published": "2026-12-15T17:32:27+00:00"
     },
     {
-      "id": "ee3d82fe72e481edf675",
-      "source": "TGcom24",
-      "title": "Omicidio Argint, dopo David Gatti resta in carcere anche Gennaro Tufano",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/omicidio-riccardo-argint-resta-in-carcere-gennaro-tufano_120176223-202602k.shtml",
-      "published": "2026-12-15T17:04:00+00:00"
-    },
-    {
       "id": "e5c8347f8c7ff47cfdd9",
       "source": "BBC News",
       "title": "AfD premier plans office to organise 'remigration' from eastern German state",
@@ -367,13 +367,6 @@
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T04:14:31+00:00"
-    },
-    {
-      "id": "1be35e8aa15bc34a3805",
-      "source": "BBC News",
-      "title": "How India became the world's 'protest capital'",
-      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:31:52+00:00"
     }
   ]
 }
