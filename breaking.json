@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-16T23:05:24.700542+00:00",
+  "updated_at": "2026-12-16T23:10:23.673787+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-16T23:05:24.700542+00:00"
+      "ok": true,
+      "checked_at": "2026-12-16T23:10:23.673787+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-16T23:05:24.700542+00:00"
+      "checked_at": "2026-12-16T23:10:23.673787+00:00"
     }
   },
   "items": [
+    {
+      "id": "8b1d20b672ff52abdad6",
+      "source": "TGcom24",
+      "title": "Aliscafo a Ponza, il sindaco: \"Quattro dell’equipaggio hanno avuto la peggio\"",
+      "url": "https://www.tgcom24.mediaset.it/2026/video/aliscafo-sugli-scogli-a-ponza-il-sindaco-a-tgcom24-in-quattro-hanno-avuto-la-peggio-uno-ha-problemi-a-costole-e-testa-_120213079-02k.shtml",
+      "published": "2026-12-16T23:07:00+00:00"
+    },
     {
       "id": "f5d40a3e08bdf0b65081",
       "source": "BBC News",
@@ -269,13 +276,6 @@
       "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T10:02:36+00:00"
-    },
-    {
-      "id": "e6e12e361923e1ed264b",
-      "source": "TGcom24",
-      "title": "Travolto in casa da materiale edile: morto un bimbo di otto anni nell'Alessandrino",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/ozzano-monferrato-bimbo-travolto-incidente-domestico_120193382-202602k.shtml",
-      "published": "2026-12-16T09:59:00+00:00"
     },
     {
       "id": "64b4e2f3240d05c0f96e",
