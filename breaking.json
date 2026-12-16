@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-16T21:20:27.822643+00:00",
+  "updated_at": "2026-12-16T21:25:16.999235+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-16T21:20:27.822643+00:00"
+      "checked_at": "2026-12-16T21:25:16.999235+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-16T21:20:27.822643+00:00"
+      "checked_at": "2026-12-16T21:25:16.999235+00:00"
     }
   },
   "items": [
+    {
+      "id": "83d07bc6d06975975b89",
+      "source": "BBC News",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T21:19:43+00:00"
+    },
     {
       "id": "8401992195787c4669b8",
       "source": "TGcom24",
@@ -332,13 +339,6 @@
       "title": "US immigration agent charged with murder over Alex Pretti shooting",
       "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-16T00:07:01+00:00"
-    },
-    {
-      "id": "2e93200af6d914ee7ff0",
-      "source": "BBC News",
-      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:42:03+00:00"
     }
   ]
 }
