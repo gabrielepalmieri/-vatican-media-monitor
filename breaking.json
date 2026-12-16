@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-12-16T16:40:22.387872+00:00",
+  "updated_at": "2026-12-16T16:45:24.482221+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-16T16:40:22.387872+00:00"
+      "checked_at": "2026-12-16T16:45:24.482221+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-16T16:40:22.387872+00:00"
+      "checked_at": "2026-12-16T16:45:24.482221+00:00"
     }
   },
   "items": [
+    {
+      "id": "3311161ce27b39b320f5",
+      "source": "BBC News",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:40:10+00:00"
+    },
+    {
+      "id": "cb2ef8d682797399eb5f",
+      "source": "TGcom24",
+      "title": "Medio Oriente, telefonata Papa-Herzoz: \"Riprendere dialogo per Gaza e Cisgiordania\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-siria-onu-16-dicembre_120202909-202602k.shtml",
+      "published": "2026-12-16T16:40:00+00:00"
+    },
     {
       "id": "6f4532c1ff031988bb2e",
       "source": "TGcom24",
       "title": "Ex Ilva, al via la trattativa con Arvedi: piano da 3 miliardi e 5mila posti",
       "url": "https://www.tgcom24.mediaset.it/economia/ex-ilva-taranto-offerta-arvedi-occupati-trattative_120202930-202602k.shtml",
       "published": "2026-12-16T16:16:00+00:00"
-    },
-    {
-      "id": "3311161ce27b39b320f5",
-      "source": "BBC News",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T16:13:29+00:00"
     },
     {
       "id": "35f3090ade23ceff05ce",
