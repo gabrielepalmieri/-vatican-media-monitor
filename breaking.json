@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-16T16:45:24.482221+00:00",
+  "updated_at": "2026-12-16T16:50:25.428588+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-16T16:45:24.482221+00:00"
+      "checked_at": "2026-12-16T16:50:25.428588+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-16T16:45:24.482221+00:00"
+      "checked_at": "2026-12-16T16:50:25.428588+00:00"
     }
   },
   "items": [
+    {
+      "id": "e466243574248dca7ecc",
+      "source": "BBC News",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:46:13+00:00"
+    },
     {
       "id": "3311161ce27b39b320f5",
       "source": "BBC News",
@@ -21,7 +28,7 @@
     {
       "id": "cb2ef8d682797399eb5f",
       "source": "TGcom24",
-      "title": "Medio Oriente, telefonata Papa-Herzoz: \"Riprendere dialogo per Gaza e Cisgiordania\"",
+      "title": "Telefonata Papa-Herzog: \"Riprendere dialogo per Gaza e Cisgiordania\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-siria-onu-16-dicembre_120202909-202602k.shtml",
       "published": "2026-12-16T16:40:00+00:00"
     },
@@ -313,13 +320,6 @@
       "published": "2026-12-15T19:32:53+00:00"
     },
     {
-      "id": "b9cd9603f9e1fb9f0841",
-      "source": "BBC News",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T18:22:58+00:00"
-    },
-    {
       "id": "2e93200af6d914ee7ff0",
       "source": "BBC News",
       "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
@@ -334,46 +334,11 @@
       "published": "2026-12-15T17:02:38+00:00"
     },
     {
-      "id": "3abec86a9d1c5de8eeec",
-      "source": "BBC News",
-      "title": "Top court asks for Air India crash report to be submitted confidentially",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:29:12+00:00"
-    },
-    {
-      "id": "c8a1806a5a55e042d978",
-      "source": "BBC News",
-      "title": "Venezuela pardons more than 1,000 people detained over political protests",
-      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:21:45+00:00"
-    },
-    {
-      "id": "e9fe1f574e8cd37aa67c",
-      "source": "BBC News",
-      "title": "South Africa's poet laureate Wally Serote dies aged 82",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:19:06+00:00"
-    },
-    {
-      "id": "3ddfa3af149dfc6d6488",
-      "source": "BBC News",
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T11:08:09+00:00"
-    },
-    {
       "id": "2fb43a983882b96fe4fa",
       "source": "BBC News",
       "title": "Oklahoma town reels after police force quits following violent traffic stop",
       "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-15T11:00:17+00:00"
-    },
-    {
-      "id": "022d3a2acdaf2d91e86e",
-      "source": "BBC News",
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T07:53:08+00:00"
     }
   ]
 }
