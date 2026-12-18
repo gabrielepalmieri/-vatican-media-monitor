@@ -28,6 +28,10 @@
     .toolbar{justify-content:flex-start;align-items:stretch}
     .toolbar .mb-launch{font-weight:750;white-space:nowrap;background:var(--gold);border-color:var(--gold);color:var(--navy)}
     .toolbar .mb-launch:hover,.toolbar .mb-launch:focus-visible{background:#f0d182;border-color:#f0d182;color:var(--navy)}
+    .mb-new-clock{display:inline-block;position:relative;width:16px;height:16px;border:2px solid currentColor;border-radius:50%;vertical-align:-3px;margin-left:6px;flex-shrink:0}
+    .mb-new-clock::before{content:"";position:absolute;left:5px;top:2px;width:2px;height:5px;background:currentColor;border-radius:2px}
+    .mb-new-clock::after{content:"";position:absolute;left:5px;top:6px;width:4px;height:2px;background:currentColor;border-radius:2px}
+    .mb-new-clock[hidden]{display:none!important}
     .export-more{position:relative;flex:0 0 auto;z-index:6}
     .export-more-toggle{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;height:100%;list-style:none;font-size:24px;line-height:1;padding:5px 12px}
     .export-more-toggle::-webkit-details-marker{display:none}
@@ -111,7 +115,7 @@
       <select id="country"><option value="">Tutti i Paesi</option></select>
       <details id="topicFilter" class="topic-filter"><summary id="topicSummary">Tutti i temi</summary><div class="topic-menu"><div class="topic-actions"><button type="button" id="selectAllTopics">Seleziona tutti</button><button type="button" id="clearTopics">Deseleziona tutti</button></div><div id="topicOptions" class="topic-options" role="group" aria-label="Temi da mostrare"></div></div></details>
     </section>
-    <div class="toolbar"><button type="button" class="action primary mb-launch" id="openMediaBriefing" aria-haspopup="dialog" aria-controls="mediaBriefingPanel">Media Briefing</button><button id="exportPdf" class="action primary">Esporta rassegna PDF</button><button id="downloadMorningDigest" class="action primary" type="button" disabled>Scarica rassegna del mattino</button><details class="export-more" id="exportMore"><summary class="action export-more-toggle" aria-label="Altre opzioni di esportazione" title="Altre opzioni di esportazione">⋯</summary><div class="export-more-options"><button type="button" id="exportCsv" class="action">Esporta CSV</button><button type="button" id="exportJson" class="action">Esporta JSON</button></div></details><span id="morningDigestStatus" role="status" aria-live="polite" style="flex-basis:100%;font-size:14px;color:var(--muted)"></span></div>
+    <div class="toolbar"><button type="button" class="action primary mb-launch" id="openMediaBriefing" aria-haspopup="dialog" aria-controls="mediaBriefingPanel">Media Briefing<span class="mb-new-clock" id="mbNewClock" aria-hidden="true" hidden></span></button><button id="exportPdf" class="action primary">Esporta rassegna PDF</button><button id="downloadMorningDigest" class="action primary" type="button" disabled>Scarica rassegna del mattino</button><details class="export-more" id="exportMore"><summary class="action export-more-toggle" aria-label="Altre opzioni di esportazione" title="Altre opzioni di esportazione">⋯</summary><div class="export-more-options"><button type="button" id="exportCsv" class="action">Esporta CSV</button><button type="button" id="exportJson" class="action">Esporta JSON</button></div></details><span id="morningDigestStatus" role="status" aria-live="polite" style="flex-basis:100%;font-size:14px;color:var(--muted)"></span></div>
     <section id="bulletinPanel" class="bulletin-panel" hidden>
       <div class="bulletin-controls"><div class="bulletin-date-field"><label for="bulletinDate">Data del Bollettino</label><input id="bulletinDate" type="date" min="2000-01-01"><button id="bulletinToday" class="action" type="button">Oggi</button></div><a id="bulletinOfficial" class="bulletin-official" target="_blank" rel="noopener">Pagina ufficiale ↗</a></div>
       <div id="bulletinCheck" class="bulletin-check" aria-live="polite"></div>
@@ -156,7 +160,7 @@
       </div>
       </div>
     </dialog>
-  <script src="media_briefing.js?v=1"></script>
+  <script src="media_briefing.js?v=2"></script>
   <script>
     (()=>{const dialog=document.getElementById('mediaBriefingPanel'),opener=document.getElementById('openMediaBriefing'),closer=document.getElementById('mbClose');opener.addEventListener('click',()=>{if(dialog.open)return;dialog.showModal();document.body.classList.add('mb-modal-open');window.MediaBriefing?.open()});closer.addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('mb-modal-open');window.MediaBriefing?.close();opener.focus()});})();
     (()=>{const more=document.getElementById('exportMore'),toggle=more.querySelector('summary');document.addEventListener('click',e=>{if(more.open&&!more.contains(e.target))more.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;toggle.focus();e.preventDefault()}});more.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{more.open=false;toggle.focus()}));})();
