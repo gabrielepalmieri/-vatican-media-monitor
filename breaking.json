@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-18T13:50:26.927708+00:00",
+  "updated_at": "2026-12-18T13:55:20.752655+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-18T13:50:26.927708+00:00"
+      "checked_at": "2026-12-18T13:55:20.752655+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-18T13:50:26.927708+00:00"
+      "checked_at": "2026-12-18T13:55:20.752655+00:00"
     }
   },
   "items": [
+    {
+      "id": "6ab8fab6812fe3a3b800",
+      "source": "TGcom24",
+      "title": "Meloni: \"Cordoglio per vittime naufragio Lampedusa, fermare i trafficanti\"",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/naufragio-lampedusa-migranti_120255571-202602k.shtml",
+      "published": "2026-12-18T13:50:00+00:00"
+    },
     {
       "id": "235a6990ef4391f79d7b",
       "source": "BBC News",
@@ -292,25 +299,11 @@
       "published": "2026-12-17T18:00:00+00:00"
     },
     {
-      "id": "aa0abf4e9a6a186ccf4c",
-      "source": "TGcom24",
-      "title": "Roma: uccisa a coltellate durante rissa tra rom in strada, arrestate 7 donne",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/roma-uccisa-coltellate-rissa-rom-arrestate-sette-donne_120239513-202602k.shtml",
-      "published": "2026-12-17T16:44:00+00:00"
-    },
-    {
       "id": "8ea519a757458831dc9f",
       "source": "BBC News",
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T07:52:54+00:00"
-    },
-    {
-      "id": "4c08ae306236072cad23",
-      "source": "BBC News",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T01:51:07+00:00"
     }
   ]
 }
