@@ -84,6 +84,49 @@
       .filter(e=>{if(seen.has(e.timestamp))return false;seen.add(e.timestamp);return true});
   }
   function current(){return entriesFor(recentDays())[0]}
+  const readKey='vatican-media-monitor:briefing-last-read';
+  let lastRead='';
+  try{lastRead=localStorage.getItem(readKey)||''}catch(e){}
+  let checkingLatest=false;
+  function updateUnread(latest,viewed=false){
+    if(viewed&&latest&&(!lastRead||Date.parse(latest.timestamp)>Date.parse(lastRead))){
+      lastRead=latest.timestamp;
+      try{localStorage.setItem(readKey,lastRead)}catch(e){}
+    }
+    const unread=!!latest&&(!Number.isFinite(Date.parse(lastRead))||Date.parse(latest.timestamp)>Date.parse(lastRead));
+    const clock=byId('mbNewClock'),button=byId('openMediaBriefing');
+    if(clock)clock.hidden=!unread;
+    if(button){
+      if(unread){button.setAttribute('aria-label','Media Briefing – nuovo aggiornamento');button.title='Nuovo briefing disponibile'}
+      else{button.removeAttribute('aria-label');button.title=''}
+    }
+  }
+  async function checkLatest(){
+    if(checkingLatest||document.hidden)return;
+    if(state.active){await refresh(true);return}
+    checkingLatest=true;
+    try{
+      const keys=recentDays();
+      await Promise.all(keys.slice(0,2).map(k=>loadDay(k,true)));
+      if(!current())await Promise.all(keys.slice(2).map(k=>loadDay(k)));
+      if(!state.active)updateUnread(current());
+    }finally{checkingLatest=false}
+  }
+  // With editions at 08:00, 14:00 and 20:00, the normal overnight gap is 12 hours.
+  function expectedEdition(now=new Date()){
+    const hour=Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',hour:'2-digit',hourCycle:'h23'}).format(now));
+    const day=localDay(now), minute=Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',minute:'2-digit'}).format(now));
+    const minutes=hour*60+minute;
+    // Allow time for execution and publication (one hour).
+    const slot=[20,14,8].find(h=>minutes>=h*60+60);
+    if(slot!==undefined)return day+'T'+String(slot).padStart(2,'0');
+    return new Date(Date.parse(day+'T12:00:00Z')-86400000).toISOString().slice(0,10)+'T20';
+  }
+  function editionKey(timestamp){
+    const d=new Date(timestamp);
+    const hour=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',hour:'2-digit',hourCycle:'h23'}).format(d);
+    return localDay(d)+'T'+hour;
+  }
   function renderCurrent(){
     const latest=current(), key=latest?JSON.stringify(latest):'empty';
     const currentEl=byId('mbCurrent');
@@ -100,7 +143,8 @@
     }
     const warnings=[];
     if(state.errors.has(localDay()))warnings.push('Non è stato possibile aggiornare i dati. Verrà effettuato un nuovo tentativo.');
-    if(latest&&Date.now()-Date.parse(latest.timestamp)>2*3600000)warnings.push('L’ultimo resoconto risale a oltre due ore fa.');
+    if(latest&&editionKey(latest.timestamp)<expectedEdition())warnings.push('Il nuovo resoconto programmato non è ancora disponibile.');
+    updateUnread(latest,true);
     byId('mbStatus').textContent=warnings.join(' ');
   }
   function normalized(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
@@ -155,6 +199,8 @@
     open(){if(state.active)return;state.active=true;refresh(true)},
     close(){state.active=false}
   };
-  setInterval(()=>{if(state.active&&!document.hidden)refresh(true)},120000);
-  document.addEventListener('visibilitychange',()=>{if(state.active&&!document.hidden)refresh(true)});
+  checkLatest();
+  setInterval(checkLatest,120000);
+  document.addEventListener('visibilitychange',checkLatest);
+  window.addEventListener('storage',e=>{if(e.key===readKey){lastRead=e.newValue||'';updateUnread(current())}});
 })();
