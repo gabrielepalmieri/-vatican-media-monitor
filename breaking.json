@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-18T19:55:24.442534+00:00",
+  "updated_at": "2026-12-18T20:05:20.387819+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-18T19:55:24.442534+00:00"
+      "checked_at": "2026-12-18T20:05:20.387819+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-18T19:55:24.442534+00:00"
+      "checked_at": "2026-12-18T20:05:20.387819+00:00"
     }
   },
   "items": [
+    {
+      "id": "1102a177b8445de04dad",
+      "source": "BBC News",
+      "title": "UN peacekeepers to stay longer than year-end in Lebanon in compromise",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:57:35+00:00"
+    },
+    {
+      "id": "aa810fae4cfba29821f6",
+      "source": "TGcom24",
+      "title": "Torino, tensione al corteo per Askatasuna: bombe carta contro la polizia",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/torino-tensione-corteo-askatasuna_120289922-202602k.shtml",
+      "published": "2026-12-18T19:56:00+00:00"
+    },
     {
       "id": "dff2c9fbda2d662cb416",
       "source": "BBC News",
@@ -187,13 +201,6 @@
       "published": "2026-12-18T08:33:00+00:00"
     },
     {
-      "id": "4ec90b86d9040ee65a26",
-      "source": "BBC News",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T08:22:27+00:00"
-    },
-    {
       "id": "c44032efc7d722540de2",
       "source": "TGcom24",
       "title": "Raid russo a Dnipro, tre feriti e danneggiata la cattedrale",
@@ -297,13 +304,6 @@
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
       "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T22:41:04+00:00"
-    },
-    {
-      "id": "664f4a863a002fd92228",
-      "source": "TGcom24",
-      "title": "Super rialzo di Nvidia: il colosso dei microchip chiude a +12%",
-      "url": "https://www.tgcom24.mediaset.it/economia/nvidia-rialzo-wall-street_120251110-202602k.shtml",
-      "published": "2026-12-17T22:30:00+00:00"
     }
   ]
 }
