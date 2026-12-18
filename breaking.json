@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-18T12:15:27.954101+00:00",
+  "updated_at": "2026-12-18T12:20:25.055522+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-18T12:15:27.954101+00:00"
+      "checked_at": "2026-12-18T12:20:25.055522+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-18T12:15:27.954101+00:00"
+      "checked_at": "2026-12-18T12:20:25.055522+00:00"
     }
   },
   "items": [
+    {
+      "id": "6554c7ca1a928c8fc491",
+      "source": "BBC News",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T11:57:00+00:00"
+    },
     {
       "id": "fcf9848e79baa89a206e",
       "source": "BBC News",
@@ -304,13 +311,6 @@
       "title": "Two catchy songs, one familiar tune and a $10m dispute",
       "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-17T01:51:07+00:00"
-    },
-    {
-      "id": "da6bd7cee011fcaa1beb",
-      "source": "BBC News",
-      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T00:30:57+00:00"
     }
   ]
 }
