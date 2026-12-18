@@ -25,8 +25,21 @@
 
   <style>
     #mbMore[hidden]{display:none!important}
-    .mb-launch{margin-left:auto;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;cursor:pointer;background:var(--gold);border:1px solid var(--gold);border-radius:9px;color:var(--navy);padding:7px 13px;font:inherit;font-size:13px;font-weight:750;line-height:1.45}
-    .mb-launch:hover,.mb-launch:focus-visible{background:#f0d182;border-color:#f0d182}
+    .toolbar{justify-content:flex-start;align-items:stretch}
+    .toolbar .mb-launch{font-weight:750;white-space:nowrap}
+    .export-more{position:relative;flex:0 0 auto;z-index:6}
+    .export-more-toggle{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;height:100%;list-style:none;font-size:24px;line-height:1;padding:5px 12px}
+    .export-more-toggle::-webkit-details-marker{display:none}
+    .export-more-toggle::marker{content:''}
+    .export-more[open] .export-more-toggle{border-color:var(--gold)}
+    .export-more-options{position:absolute;top:calc(100% + 6px);right:0;min-width:160px;padding:6px;display:grid;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 24px #07152b25}
+    .export-more:not([open]) .export-more-options{display:none}
+    .export-more-options .action{border:0;text-align:left;white-space:nowrap;width:100%}
+    .export-more-options .action:hover,.export-more-options .action:focus-visible{background:var(--soft)}
+    .bulletin-view .toolbar{display:flex!important}
+    .bulletin-view .toolbar > :not(#openMediaBriefing){display:none!important}
+    @media(max-width:600px){.export-more{margin-left:auto}}
+    @media print{.bulletin-view .toolbar{display:none!important}}
     #mediaBriefingPanel{width:min(900px,calc(100% - 28px));max-width:none;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:auto;border:1px solid var(--line);border-radius:16px;padding:0;background:var(--paper);color:var(--ink);box-shadow:0 12px 64px #07152b55}
     #mediaBriefingPanel:not([open]){display:none}
     #mediaBriefingPanel::backdrop{background:#07152b90}
@@ -36,7 +49,7 @@
     .mb-heading-copy .mb-status{display:block;margin:4px 0 0}
     .mb-body{padding:18px 20px 24px}
     #mbClose{flex-shrink:0;min-height:40px}
-    @media(max-width:600px){.status .mb-launch{margin-left:0}.mb-body{padding:12px}#mediaBriefingPanel .mb-heading{padding:12px}#mediaBriefingPanel{width:calc(100% - 16px);max-height:calc(100dvh - 16px);border-radius:12px}}
+    @media(max-width:600px){.mb-body{padding:12px}#mediaBriefingPanel .mb-heading{padding:12px}#mediaBriefingPanel{width:calc(100% - 16px);max-height:calc(100dvh - 16px);border-radius:12px}}
     #mediaBriefingPanel h2{font:700 25px Georgia,serif;color:var(--blue);margin:0}
     #mediaBriefingPanel h3{margin:0;color:var(--blue);font:700 19px Georgia,serif}
     .mb-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 3px 14px #12233a08}
@@ -72,7 +85,7 @@
     <div class="eyebrow">International press & social listening</div>
     <h1>Vatican Media Monitor</h1>
     <div class="subtitle">Una lettura rapida della copertura internazionale su Papa Leone XIV, Santa Sede e temi collegati.</div>
-    <div class="status"><span><i class="dot"></i>Aggiornamento automatico</span><span id="lastUpdate">Caricamento…</span><button type="button" class="mb-launch" id="openMediaBriefing" aria-haspopup="dialog" aria-controls="mediaBriefingPanel">Media Briefing</button></div>
+    <div class="status"><span><i class="dot"></i>Aggiornamento automatico</span><span id="lastUpdate">Caricamento…</span></div>
   </div></header>
   <nav class="nav"><div class="wrap">
     <button class="tab active" data-view="top">Top stories</button><button class="tab" data-view="all">Panoramica</button><button class="tab" data-view="news">Ora per ora</button><button class="tab" data-view="critical">Critiche e controversie</button><button class="tab" data-view="vaticanists">Vaticanisti</button><button class="tab" data-view="social">Social</button><button class="tab" data-view="trending">Temi in crescita</button><button class="tab" data-view="sources">Copertura fonti</button><button class="tab" data-view="bulletin">Bollettino del giorno</button>
@@ -97,7 +110,7 @@
       <select id="country"><option value="">Tutti i Paesi</option></select>
       <details id="topicFilter" class="topic-filter"><summary id="topicSummary">Tutti i temi</summary><div class="topic-menu"><div class="topic-actions"><button type="button" id="selectAllTopics">Seleziona tutti</button><button type="button" id="clearTopics">Deseleziona tutti</button></div><div id="topicOptions" class="topic-options" role="group" aria-label="Temi da mostrare"></div></div></details>
     </section>
-    <div class="toolbar"><button id="exportCsv" class="action">Esporta CSV</button><button id="exportJson" class="action">Esporta JSON</button><button id="exportPdf" class="action primary">Esporta rassegna PDF</button><button id="downloadMorningDigest" class="action primary" type="button" disabled>Scarica rassegna del mattino</button><span id="morningDigestStatus" role="status" aria-live="polite" style="flex-basis:100%;font-size:14px;color:var(--muted)"></span></div>
+    <div class="toolbar"><button type="button" class="action primary mb-launch" id="openMediaBriefing" aria-haspopup="dialog" aria-controls="mediaBriefingPanel">Media Briefing</button><button id="exportPdf" class="action primary">Esporta rassegna PDF</button><button id="downloadMorningDigest" class="action primary" type="button" disabled>Scarica rassegna del mattino</button><details class="export-more" id="exportMore"><summary class="action export-more-toggle" aria-label="Altre opzioni di esportazione" title="Altre opzioni di esportazione">⋯</summary><div class="export-more-options"><button type="button" id="exportCsv" class="action">Esporta CSV</button><button type="button" id="exportJson" class="action">Esporta JSON</button></div></details><span id="morningDigestStatus" role="status" aria-live="polite" style="flex-basis:100%;font-size:14px;color:var(--muted)"></span></div>
     <section id="bulletinPanel" class="bulletin-panel" hidden>
       <div class="bulletin-controls"><div class="bulletin-date-field"><label for="bulletinDate">Data del Bollettino</label><input id="bulletinDate" type="date" min="2000-01-01"><button id="bulletinToday" class="action" type="button">Oggi</button></div><a id="bulletinOfficial" class="bulletin-official" target="_blank" rel="noopener">Pagina ufficiale ↗</a></div>
       <div id="bulletinCheck" class="bulletin-check" aria-live="polite"></div>
@@ -145,6 +158,7 @@
   <script src="media_briefing.js?v=1"></script>
   <script>
     (()=>{const dialog=document.getElementById('mediaBriefingPanel'),opener=document.getElementById('openMediaBriefing'),closer=document.getElementById('mbClose');opener.addEventListener('click',()=>{if(dialog.open)return;dialog.showModal();document.body.classList.add('mb-modal-open');window.MediaBriefing?.open()});closer.addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('mb-modal-open');window.MediaBriefing?.close();opener.focus()});})();
+    (()=>{const more=document.getElementById('exportMore'),toggle=more.querySelector('summary');document.addEventListener('click',e=>{if(more.open&&!more.contains(e.target))more.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;toggle.focus();e.preventDefault()}});more.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{more.open=false;toggle.focus()}));})();
     let dailyCalendarData=null,dailyCalendarLoadedKey='',dailyCalendarChecked=0,dailyCalendarBusy=false;
     function romeDateKey(now=new Date()){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now),get=k=>p.find(x=>x.type===k).value;return `${get('year')}-${get('month')}-${get('day')}`}
     function calendarLink(x){const url=/^https:\/\//i.test(x.url||'')?x.url:'https://www.vatican.va/';return `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(x.title)}</a></li>`}
