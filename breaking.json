@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-19T04:55:23.047220+00:00",
+  "updated_at": "2026-12-19T05:00:42.635256+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-19T04:55:23.047220+00:00"
+      "ok": true,
+      "checked_at": "2026-12-19T05:00:42.635256+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-19T04:55:23.047220+00:00"
+      "checked_at": "2026-12-19T05:00:42.635256+00:00"
     }
   },
   "items": [
+    {
+      "id": "f731a8f9f5ca74cd46eb",
+      "source": "TGcom24",
+      "title": "Trump avverte Seul: \"Ritireremo truppe se non saldate il deficit con gli Usa\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/usa-trump-seul-truppe-deficit_120297411-202602k.shtml",
+      "published": "2026-12-19T05:00:00+00:00"
+    },
     {
       "id": "884fdabcc9212201bfda",
       "source": "BBC News",
@@ -89,11 +96,11 @@
       "published": "2026-12-18T23:01:59+00:00"
     },
     {
-      "id": "84f4b1d42a97a199885a",
+      "id": "982d234811a85d0bc540",
       "source": "TGcom24",
       "title": "Torino, scontri al corteo per Askatasuna: otto agenti feriti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/torino-tensione-corteo-askatasuna_120289922-202602k.shtml",
-      "published": "2026-12-18T22:30:00+00:00"
+      "published": "2026-12-18T22:45:00+00:00"
     },
     {
       "id": "ed61a50f1bc80c1ce3e9",
@@ -290,13 +297,6 @@
       "title": "Lampedusa, gommone di migranti contro gli scogli: 8 morti, anche una bambina",
       "url": "https://www.tgcom24.mediaset.it/cronaca/lampedusa-migranti-scogliera-cala-maluk_120255571-202602k.shtml",
       "published": "2026-12-18T07:20:00+00:00"
-    },
-    {
-      "id": "ba8f02949dda9a482734",
-      "source": "TGcom24",
-      "title": "Filorussi: \"Tre morti e otto feriti in un attacco ucraino contro minibus nel Lugansk\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-18-dicembre_120252645-202602k.shtml",
-      "published": "2026-12-18T06:40:00+00:00"
     },
     {
       "id": "5761de3f1e8f3e9234ea",
