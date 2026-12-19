@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-19T14:35:19.880416+00:00",
+  "updated_at": "2026-12-19T14:40:25.746208+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-19T14:35:19.880416+00:00"
+      "checked_at": "2026-12-19T14:40:25.746208+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-19T14:35:19.880416+00:00"
+      "checked_at": "2026-12-19T14:40:25.746208+00:00"
     }
   },
   "items": [
+    {
+      "id": "ffd5afd1af1568028621",
+      "source": "TGcom24",
+      "title": "Forlì, spara al vicino durante una lite e lo ferisce gravemente",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/forli-cesena-spara-a-vicino-ferito-gravemente_120316519-202602k.shtml",
+      "published": "2026-12-19T14:35:00+00:00"
+    },
     {
       "id": "d9a9ad5f04ab2c76473e",
       "source": "TGcom24",
@@ -299,25 +306,11 @@
       "published": "2026-12-18T18:00:00+00:00"
     },
     {
-      "id": "d51b9faba98ce0d36a75",
-      "source": "TGcom24",
-      "title": "Lampedusa, la Procura di Agrigento apre un'inchiesta per naufragio colposo",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/naufragio-lampedusa-migranti_120255571-202602k.shtml",
-      "published": "2026-12-18T17:05:00+00:00"
-    },
-    {
       "id": "6a95fca1aed9f2310947",
       "source": "BBC News",
       "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
       "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-18T14:21:37+00:00"
-    },
-    {
-      "id": "5761de3f1e8f3e9234ea",
-      "source": "BBC News",
-      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T02:38:57+00:00"
     }
   ]
 }
