@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-20T04:55:25.063991+00:00",
+  "updated_at": "2026-12-20T05:00:41.295964+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-20T04:55:25.063991+00:00"
+      "ok": true,
+      "checked_at": "2026-12-20T05:00:41.295964+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-20T04:55:25.063991+00:00"
+      "checked_at": "2026-12-20T05:00:41.295964+00:00"
     }
   },
   "items": [
+    {
+      "id": "18fd739af3a24aa10419",
+      "source": "TGcom24",
+      "title": "Iran, bloccata la navigazione nello Stretto di Hormuz per maltempo",
+      "url": "https://www.tgcom24.mediaset.it/mondo/iran-bloccata-navigazione-stretto-di-hormuz-per-maltempo_120348343-202602k.shtml",
+      "published": "2026-12-20T05:00:00+00:00"
+    },
     {
       "id": "e9b6c020b2f52128e737",
       "source": "BBC News",
@@ -234,13 +241,6 @@
       "title": "Lampedusa, nelle ultime ore sbarcati 156 migranti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/notte-sbarchi-lampedusa-migranti_120307091-202602k.shtml",
       "published": "2026-12-19T09:35:00+00:00"
-    },
-    {
-      "id": "fd11a3729447e774e954",
-      "source": "TGcom24",
-      "title": "Nyt: \"Amministrazione Trump spinge iter per 7 miliardi in armi a Israele\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/usa-amministrazione-trump-armi-bombe-israele_120305253-202602k.shtml",
-      "published": "2026-12-19T08:43:00+00:00"
     },
     {
       "id": "5392ef7e1c4e0d4a263e",
