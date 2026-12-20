@@ -2,6 +2,468 @@
   "editions": [
     {
       "format_version": 2,
+      "date": "2026-12-20",
+      "available_at": "2026-12-20T07:00:00+01:00",
+      "prepared_at": "2026-12-20T05:40:25.757771+00:00",
+      "coverage_from": "2026-12-19T05:40:25.757771+00:00",
+      "coverage_to": "2026-12-20T05:40:25.757771+00:00",
+      "sections": [
+        {
+          "title": "Attualità",
+          "items": [
+            {
+              "id": "e3aeb9bdc2e6bfe6",
+              "title": "Condono, Meloni in trincea. La manovra elettorale arriva in aula",
+              "url": "https://www.repubblica.it/economia/2026/12/20/news/manovra_2027_giorgia_meloni_condono-425811661/",
+              "source": "la Repubblica",
+              "published": "2026-12-20T00:00:00+00:00",
+              "language": "Italiano",
+              "author": "Giuseppe Colombo",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "e3aeb9bdc2e6bfe6",
+              "summary": "Approvata in commissione Bilancio dopo una maratona con scintille finali tra la premier e Salvini. Irpef e flat tax, una legge con vista sul voto",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f3fa25058cfd859a",
+              "title": "Speranza e paura, la sfida dell'Italia nell'anno delle elezioni",
+              "url": "https://www.ilmessaggero.it/editoriali/direttore/italia_elezioni_sfida_speranza_e_paura-9961926.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-19T23:17:08+00:00",
+              "language": "Italiano",
+              "author": "Roberto Napoletano",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "f3fa25058cfd859a",
+              "summary": "Sulla speranza scommettono in pochi, ma quella di cui questo Paese più ha bisogno è proprio la speranza",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "743fc7847bca2cd1",
+              "title": "Le 100 donne più potenti al mondo, Meloni sul podio con Takaichi e von der Leyen",
+              "url": "https://www.ansa.it/donne/notizie/2026/12/19/le-100-donne-piu-potenti-al-mondo-meloni-sul-podio-con-takaichi_d5127bb7-df4c-4a7c-96e9-7627fe163dbc.html",
+              "source": "ANSA",
+              "published": "2026-12-19T20:47:15+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "743fc7847bca2cd1",
+              "summary": "Per la classifica di Forbes la premier italiana terza, 'il suo governo il più longevo' (ANSA)",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "ded70106e1c63b6b",
+              "title": "Macugnaga, dal Governo arrivano 25 milioni per rinnovare gli impianti di risalita",
+              "url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/20/news/macugnaga_soldi_impianti_risalita_governo_candiani-15832658/amp/",
+              "source": "La Stampa",
+              "published": "2026-12-20T04:00:00+00:00",
+              "language": "Italiano",
+              "author": "Cristina Pastore",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "ded70106e1c63b6b",
+              "summary": "Ieri mattina in Consiglio comunale il sindaco Candiani ha confermato lo stanziamento che sarà ripartito su quattro anni",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "826e1f77299cf5242254",
+              "title": "Manovra, Meloni: \"Nessun condono per nuovi abusi, solo ordine\"",
+              "url": "https://www.tgcom24.mediaset.it/2026/video/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri-finsero-di-non-vedere-_120308473-02k.shtml",
+              "source": "TGcom24",
+              "published": "2026-12-19T10:46:00+00:00",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "summary": "La premier sui social: \"Una misura per la certezza del diritto, oltre 4 milioni di pratiche ferme da decenni\"",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Internazionale",
+          "items": [
+            {
+              "id": "aa4576b9b719e400",
+              "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+              "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC News",
+              "published": "2026-12-20T05:26:43+00:00",
+              "language": "English",
+              "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "450a631bc77e6cc2",
+              "title": "Giordania, nove persone giustiziate per 'terrorismo'",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_1587d6f0-2626-49cb-966d-6fa6117eac2a.html",
+              "source": "ANSA",
+              "published": "2026-12-20T03:33:07+00:00",
+              "language": "Italiano",
+              "summary": "Tra gli impiccati tre uomini condannati a morte per l'attacco a una chiesa",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "18fd739af3a24aa10419",
+              "title": "Iran, bloccata la navigazione nello Stretto di Hormuz per maltempo",
+              "url": "https://www.tgcom24.mediaset.it/mondo/iran-bloccata-navigazione-stretto-di-hormuz-per-maltempo_120348343-202602k.shtml",
+              "source": "TGcom24",
+              "published": "2026-12-20T05:00:00+00:00",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "6bac372501890043",
+              "title": "Dal maxicondono alla tregua fiscale. Cosa cambia nella manovra 2027",
+              "url": "https://www.repubblica.it/economia/2026/12/20/news/maxicondono_tregua_fiscale_quota_64_fondo_nuovi_nati_manovra_2027-425811766/",
+              "source": "la Repubblica",
+              "published": "2026-12-20T00:00:00+00:00",
+              "language": "Italiano",
+              "summary": "La versione varata dalla commissione Bilancio della Camera prevede modifiche anche per la stretta alla rivalutazione delle pensioni. Fondo nuovi nati esteso ai bambini adottati e in affido",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "3cffe53d78973ab9",
+              "title": "Event Category List - 4.uruguay-argentina-peru-2026",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VOVNUSnJwT0NFSUhOdnNGbGtvNGlXeU0tNmhBeGx4WE9vVXJFbkV2Mmk4NHRWOWFPMTkyMVJWSWZZUFRmZFJFSUVHMFFaQUg2bTZzNUdEVURCNjlCc2d5WGl0SU1hVnpINFV5VldJcGlibV9HdmxiSFJDTQ?oc=5",
+              "source": "Vatican News",
+              "published": "2026-12-20T03:09:14+00:00",
+              "language": "Italiano",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "3cffe53d78973ab9"
+            }
+          ]
+        },
+        {
+          "title": "Vaticano",
+          "items": [
+            {
+              "id": "68cc4ebaa89f8a7e",
+              "title": "Papa Francesco, a Santa Marta una targa per ricordare i 12 anni a “casa”",
+              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/papa-francesco-santa-marta-targa-commemorativa-vaticano.html",
+              "source": "Vatican News",
+              "published": "2026-12-20T03:05:11+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "36c436358290a5a9",
+              "summary": "Cerimonia con il cardinale Parolin nell’appartamento della Domus in cui Jorge Mario Bergoglio scelse di vivere per tutto il pontificato. Il segretario ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "0b424d61df11bd47",
+              "title": "I bambini, i liceali, il Consiglio pastorale: chi incontrerà il Papa nella sua ultima visita d'Avvento",
+              "url": "https://www.avvenire.it/chiesa/i-bambini-i-liceali-il-consiglio-pastorale-chi-incontrera-il-papa-nella-sua-ultima-visita-davvento_117414",
+              "source": "Avvenire",
+              "published": "2026-12-20T04:55:00+00:00",
+              "language": "Italiano",
+              "author": "Roberta Pumpo",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0b424d61df11bd47",
+              "summary": "La parrocchia di san Roberto Bellarmino si trova nel quartiere Parioli della Capitale ed è una realtà complessa, che mette grande attenzione nella cura pastorale dei giovani e guarda con impegno alle nuove sfide, dalle famiglie ai papà…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "66e756692b5502c8",
+              "title": "Vaticano, silurato padre Spadaro, l'ex spin doctor di Francesco: un altro pezzo dell'era bergogliana esce di scena",
+              "url": "https://www.ilmessaggero.it/vaticano/antonio_spadaro_lascia_curia_spin_doctor_di_papa_francesco_cosa_e_successo-9961592.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-19T17:31:00+00:00",
+              "language": "Italiano",
+              "author": "Franca Giansoldati",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "66e756692b5502c8",
+              "summary": "Padre Antonio Spadaro, gesuita, ex direttore della Civiltà Cattolica e a lungo considerato lo spin doctor di Papa Francesco, lascia la Curia romana",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "a4fcb0bd5042facf",
+              "title": "Presepe inclusivo ad Afragola, dal Vaticano apprezzamento per iniziativa",
+              "url": "https://www.ansa.it/campania/notizie/2026/12/19/presepe-inclusivo-ad-afragola-dal-vaticano-apprezzamento-per-iniziativa_1734e3f3-c7dc-4061-9efe-358d7579c819.html",
+              "source": "ANSA",
+              "published": "2026-12-19T13:40:04+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "2e1cb0c641e67ad9",
+              "summary": "Papa Leone XIV ha espresso il proprio apprezzamento per il presepe inclusivo de \"Il Natale di Andrea\", iniziativa promossa dall'associazione \"La Battaglia di Andrea\" e presentata lo scorso 16 dicembre presso la Scuola Secondaria di…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "2cdfdcb0d37ca941",
+              "title": "Revue de presse Église et Vatican du 19 décembre 2026 –",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kTk9uSXJ5bWxnd0VWMEJxLXNLUHJXS0NlVmUtSmxva0RWWV9Sck1JaFZUWFZmSGQ3a2ZncVJwWkxoVzBKM2FKSnRFbWszTHR2cmZTNzVGaEt0RnUxWnR6Wm5WMlp6UWtWOG1ua2E5WUZHeWFoWHFjMk1HeFFOeXM?oc=5",
+              "source": "I.MEDIA",
+              "published": "2026-12-19T16:54:35+00:00",
+              "language": "Français",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "2cdfdcb0d37ca941"
+            }
+          ]
+        },
+        {
+          "title": "Chiesa",
+          "items": [
+            {
+              "id": "b6a4164209e191ba",
+              "title": "Note di Christian Music 19.12.2026",
+              "url": "https://www.vaticannews.va/it/podcast/radio-vaticana-musica/note-di-christian-music/2026/12/note-di-christian-music-19-12-2026.html",
+              "source": "Vatican News",
+              "published": "2026-12-20T03:25:16+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "b6a4164209e191ba",
+              "summary": "Note di Christian Music 19.12.2026 - Radio Vaticana - Vatican News",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "d0554d01ae058406",
+              "title": "Paola Del Din, l'ultima agente di Churchill si racconta alla Bbc",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/paola-del-din-lultima-agente-di-churchill-si-racconta-alla-bbc_4ee7bc08-35c1-4afb-ae7d-3a23435b626d.html",
+              "source": "ANSA",
+              "published": "2026-12-19T16:46:57+00:00",
+              "language": "Italiano",
+              "summary": "La partigiana friulana forse unica 007 superstite della guerra, 'bisogna ricordare'",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            },
+            {
+              "id": "d89771ea081fb022",
+              "title": "Papa a San Roberto Bellarmino: don Lonardo (parroco), “ci insegna ad amare Roma”",
+              "url": "https://www.agensir.it/chiesa/2026/12/19/papa-a-san-roberto-bellarmino-don-lonardo-parroco-ci-insegna-ad-amare-roma/",
+              "source": "AgenSIR",
+              "published": "2026-12-19T11:41:46+00:00",
+              "language": "Italiano",
+              "summary": "I gesuiti e la diocesi, il quartiere e la città, la carità e la cultura: sta in questa dialettica feconda, che non è mai opposizione, la vera ricchezza della parrocchia di San Roberto Bellarmino, che domani riceverà la visita di Leone…",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            },
+            {
+              "id": "1b424b9ee9837491",
+              "title": "Chiesa: tutte le notizie",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWF93Ujk3YWQ4S2Z4OUg5c3JkckdmQXhxSlhCNGpkcDMxeGVDbUpzbzg1ajB4MEFsWXNaQnlXVkRHZUFfRHotWnZYVEN2a1RsOUxqMkVzZ2wxZnFmYmhuREg3T0FVRFp5bHVQYWkxTmQ1MzdTWk56LTN4MjYxYTg2VUg4bGJXY1NHLXdtTWdvQ2NTVkhvazcxQ1ZGb21hNlgyRHNmYy1rVThPNWJBVzc4S0N6QQ?oc=5",
+              "source": "La Stampa",
+              "published": "2026-12-19T14:22:16+00:00",
+              "language": "Italiano",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "1b424b9ee9837491"
+            },
+            {
+              "id": "4ab2fcb6bbe7065b",
+              "title": "Alexander has 22 as Houston Christian knocks off New Orleans 91-67",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVDN6SEdlOUc3X1VucHMtRklLSzgtR2JWS1pvVnVkTWx2M1llZXUtcEM0WjQ0M01jTExwVE9CR0lTMUU1RUVSWUFTV3YxU24yM3BLSnptOTlXU1l1YVdNT0d4LTBiTVVkRkc1cXYyWW4zLUZJU3l4dXF2bkM0ODd2RVNvSERZaGlOb1daR2pOTUZJcGtNQ2pUdndPZU1ZdWdURjJQVllBSkZYMFFheld4ckpxQl94U2xRcVZHZ19VaDlXdzk4NEk2NElLTXZLX21ZZk1mYlo4V0NxYTNNVE95YWxscw?oc=5",
+              "source": "Associated Press",
+              "published": "2026-12-19T23:53:00+00:00",
+              "language": "English",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "4ab2fcb6bbe7065b"
+            }
+          ]
+        },
+        {
+          "title": "Società",
+          "items": [
+            {
+              "id": "5728dd745d398132",
+              "title": "Ballando con le Stelle 2026, chi ha vinto: Noemi Bocchi e Giovanni Pernice trionfano con il 52%. La classifica finale e tutti gli eliminati",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNk5PZjBpVXczVEhQa0dpcTJVejlZV2RfZTJKSEhDSllkX3BpMXdzYUc2cEYwUGNjQmFNMmg0QnMzcTM1Vm9ncjJob1h2cE13SW92c2RtMWNPeTBBeHVJaHFUM2xNekpFanhnS0RQVmhkTzZ1Z1RIcjVaUVZickVId1Y3b2NpTFBaWHJxc1U0RjdVZEtRT0o3N0xrOHBMSVNMd0t1QXNsSdIBrAFBVV95cUxNZjZNcVU4M1YtZzhNUWZiSjdIUmMxaW0wY3hrY0hyVFJlb0JiVHNRVy1jbjBid2FGQWwwMV9IUUd5czY1dGxlVEJmZkJqSHc5NWZxSDQ1MVdtZks3UDFZODctYlFMMWU3WTZQdmRaZFk4Q0FYcVRkeEVVTDl6c2NwczVfZzdjcnNCYkoxUmliOFg4MjRDZ3d5TUREQ01FaHlIajNRN2xPNDNNV0c5?oc=5",
+              "source": "Il Messaggero",
+              "published": "2026-12-20T03:27:38+00:00",
+              "language": "Italiano",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "5728dd745d398132"
+            },
+            {
+              "id": "35b621bfcc2b5c27",
+              "title": "“Io, finanziere, sono diventato Babbo Natale al Bambino Gesù. E mi sono commosso”",
+              "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/20/news/bambino_gesu_intervista_babbo_natale_guardia_finanza_bambini-425810715/",
+              "source": "la Repubblica",
+              "published": "2026-12-20T00:00:00+00:00",
+              "language": "Italiano",
+              "author": "Elena Dusi",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "35b621bfcc2b5c27",
+              "summary": "Mirko Marelli: “Spero che i miei occhi lucidi non si siano notati troppo. E’ un’esperienza che non lascia indifferenti. La sera l’ho raccontata anche ai miei f…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "e8b88455b067232b",
+              "title": "Tajani, 'solidarietà alla Romania, condanno ogni azione che minacci alleati'",
+              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/tajani-solidarieta-alla-romania-condanno-ogni-azione-che-minacci-alleati_eb16b69b-e065-4858-befd-e37261da8ed6.html",
+              "source": "ANSA",
+              "published": "2026-12-19T14:41:59+00:00",
+              "language": "Italiano",
+              "summary": "'La Russia garantisca il libero transito delle navi civili. Va evitata ogni escalation'",
+              "summary_origin": "feed",
+              "section": "Società",
+              "topic": "Società"
+            },
+            {
+              "id": "594cd10ef3f0c4b4",
+              "title": "Strage di Lampedusa, ritrovati 4 corpi tra cui quelli di 2 bambini",
+              "url": "https://www.avvenire.it/attualita/strage-lampedusa-ritrovati-i-corpi-di-una-bambina-di-7-anni-e-di-una-donna_117406",
+              "source": "Avvenire",
+              "published": "2026-12-19T17:45:06+00:00",
+              "language": "Italiano",
+              "author": "Redazione",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "594cd10ef3f0c4b4",
+              "summary": "La visita del ministro Piantedosi nel giorno di lutto cittadino. Sale a 19 morti, tra cui nove bambini, il bilancio del naufragio di Cala Maluk",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "699e1fe881c43914",
+              "title": "Bolivia, a Cochabamba la ricreazione è per tutti i bambini",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/bolivia-focsiv-dongnocchi-bambini-solidarieta-cooperazione.html",
+              "source": "Vatican News",
+              "published": "2026-12-19T13:35:00+00:00",
+              "language": "Italiano",
+              "summary": "Ecco cosa è cambiato grazie a Wawakuna, “bambini” in lingua quechua, un’iniziativa della Fondazione Don Gnocchi che coinvolge le Scuole popolari Don Bosco, l'associazione Tukuy Pacha e l’Università salesiana Leggi Tutto",
+              "summary_origin": "feed",
+              "section": "Società",
+              "topic": "Società"
+            }
+          ]
+        },
+        {
+          "title": "Cultura e idee",
+          "items": [
+            {
+              "id": "d2ddc34fb85f85ca",
+              "title": "I libri più belli del 2026 da recuperare (o regalare) durante le feste",
+              "url": "https://www.repubblica.it/cultura/2026/12/20/news/libri_2026_regali_natale_roth_barnes_hustvedt_whitehead_gabriele_romagnoli-425810946/",
+              "source": "la Repubblica",
+              "published": "2026-12-20T00:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Il memoir di Siri Hustvedt. Il ritorno della “Pastorale” di Philip Roth. Julian Barnes, Colson Whitehead e tanti altri. I titoli imperdibili secondo Gabriele Romagnoli. Su Robinson in edicola",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            },
+            {
+              "id": "6d9077bea4e964ab",
+              "title": "Il rumore del mondo è un mistero, dialoghi d’arte con Bressan degli Antoni e le illustrazioni di Sophie Taricone",
+              "url": "https://www.ilmessaggero.it/roma/eventi/sophie_taricone_bressan_degli_antoni_mostra_palazzo_merulana-9961841.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-20T00:00:05+00:00",
+              "language": "Italiano",
+              "author": "Valentina Venturi",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee",
+              "cluster_id": "6d9077bea4e964ab",
+              "summary": "\"Cosa è successo?\". È partendo da questa usuale domanda che ha preso il via un pomeriggio fatto di novità e ispirazioni, di idee e spunti, un pomeriggio in cui...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "53285df5e076eacd",
+              "title": "'Un costume ispirato al Dalai Lama', in Cina annullata l'anteprima di Dune 3",
+              "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/19/un-costume-ispirato-al-dalai-lama-in-cina-annullata-lanteprima-di-dune-3_7e9963a6-a11e-4aa7-9a0c-bb7a84c2c58b.html",
+              "source": "ANSA",
+              "published": "2026-12-19T17:19:07+00:00",
+              "language": "Italiano",
+              "summary": "L'account del film hollywoodiano, 'appuntamenti cancellati senza motivo'",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            },
+            {
+              "id": "480bb2139e81311d",
+              "title": "Senza cristiani, la Siria non sarebbe più un mosaico culturale",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/siria-cristiani-guerra-medio-oriente-intervista-pace-israele.html",
+              "source": "Vatican News",
+              "published": "2026-12-19T12:53:00+00:00",
+              "language": "Italiano",
+              "summary": "La comunità cristiana siriana teme per il futuro della propria presenza nel Paese. Il perdurare delle violenze, l’economia in crisi e una ricostruzione che tarda ad avviarsi alimentano nella popolazione un senso di disperazione e…",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            },
+            {
+              "id": "30c045e2ac798e2a",
+              "title": "Louis Clichy: “La fragilità nella vita e nell’arte può diventare un punto di forza”",
+              "url": "https://www.lastampa.it/spettacoli/2026/12/20/news/louis_clichy_la_fragilita_nella_vita_e_nell_arte_puo_diventare_un_punto_di_forza-15832713/",
+              "source": "La Stampa",
+              "published": "2026-12-20T03:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Il regista del “Corsetto”, storia di un ragazzino in un busto ortopedico",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            }
+          ]
+        }
+      ],
+      "feeds": [
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "la Repubblica",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Corriere della Sera",
+          "ok": true
+        },
+        {
+          "source": "La Stampa",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "AgenSIR",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "The Guardian",
+          "ok": true
+        }
+      ],
+      "pdf_url": "rassegne/rassegna-2026-12-20.pdf"
+    },
+    {
+      "format_version": 2,
       "date": "2026-12-19",
       "available_at": "2026-12-19T07:00:00+01:00",
       "prepared_at": "2026-12-19T05:40:32.631959+00:00",
@@ -938,466 +1400,6 @@
         }
       ],
       "pdf_url": "rassegne/rassegna-2026-12-18.pdf"
-    },
-    {
-      "format_version": 2,
-      "date": "2026-12-17",
-      "available_at": "2026-12-17T07:00:00+01:00",
-      "prepared_at": "2026-12-17T05:40:24.507025+00:00",
-      "coverage_from": "2026-12-16T05:40:24.507025+00:00",
-      "coverage_to": "2026-12-17T05:40:24.507025+00:00",
-      "sections": [
-        {
-          "title": "Attualità",
-          "items": [
-            {
-              "id": "fc4af80056157fe243b1",
-              "title": "I leader Ue nominano de Cos prossimo presidente della Bce",
-              "url": "https://www.tgcom24.mediaset.it/economia/de-cos-prossimo-presidente-bce-nominato-da-consiglio-europeo_120213613-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-17T05:23:00+00:00",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "summary": "Boone e Brunnermeier nominati membri del comitato esecutivo",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "fcaf804cdcec734c",
-              "title": "Meloni chiama Salvini: decreto sulle armi a Kiev entro Capodanno ma l’invio solo dopo il voto",
-              "url": "https://www.repubblica.it/politica/2026/12/17/news/telefonata_meloni_salvini_armi_kiev_decreto_invio-425801668/",
-              "source": "la Repubblica",
-              "published": "2026-12-17T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Telefonata tra la premier e il leghista che dice: “Così rischiamo di perdere elettori”. A Bruxelles frizioni con la leader danese sui visti turistici ai russi",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "3f96906c0ea02a6c",
-              "title": "Tajani: Premio Sakharov alla Corte penale internazionale monito a difendere la giustizia",
-              "url": "https://www.ilmessaggero.it/video/invista/tajani_premio_sakharov_alla_corte_penale_internazionale_monito_a_difendere_la_giustizia-9955604.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-16T17:46:25+00:00",
-              "language": "Italiano",
-              "author": "Redazione Web",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "3f96906c0ea02a6c",
-              "summary": "(Agenzia Vista) Roma, 16 dicembre 2026 Quest'anno il riconoscimento alla Corte penale internazionale assume un significato particolare. È un monito a difendere la giustizia internazionale, la sua...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "bb584b0891249808",
-              "title": "Armi a Kiev, Salvini sfida Meloni ma la premier tiene il punto: “Nuovo decreto entro fine anno”",
-              "url": "https://www.lastampa.it/politica/2026/12/17/news/armi_a_kiev_salvini_sfida_meloni_ma_la_premier_tiene_il_punto_nuovo_decreto_entro_fine_anno-15830030/",
-              "source": "La Stampa",
-              "published": "2026-12-17T03:00:00+00:00",
-              "language": "Italiano",
-              "summary": "La possibile soluzione allo studio per evitare il dibattito sul decreto: gli aiuti militari soltanto dopo il voto",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "ccb139d506b56348",
-              "title": "Giornata nazionale dello spazio: il valore della Space economy",
-              "url": "https://stream24.ilsole24ore.com/video/social/giornata-nazionale-spazio-valore-space-economy/AJov4ynC",
-              "source": "Il Sole 24 Ore",
-              "published": "2026-12-16T14:43:24+00:00",
-              "language": "Italiano",
-              "author": "Il Sole 24 ORE",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "ccb139d506b56348",
-              "summary": "La Space Economy rappresenta un’opportunità strategica per l’Italia e l’Europa. Ma qual è il ruolo del nostro Paese nello scenario internazionale?...",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Internazionale",
-          "items": [
-            {
-              "id": "10ec5b10369a0144",
-              "title": "Trump vetoes Epstein files bill minutes before deadline",
-              "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-17T05:07:15+00:00",
-              "language": "English",
-              "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "49b21db4a0ac5a16",
-              "title": "Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file",
-              "url": "https://www.repubblica.it/esteri/2026/12/17/news/epstein_trump_veto_legge_pubblicazione_nuovi_file-425801892/",
-              "source": "la Repubblica",
-              "published": "2026-12-17T05:10:03+00:00",
-              "language": "Italiano",
-              "summary": "Il presidente contro il Transparency Act II, approvato dal Congresso per rendere pubblici altri milioni di documenti legati al caso",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "d48457ce26dcc16b",
-              "title": "Haiti, quasi un milione e mezzo di sfollati nel 2026 secondo l'Onu",
-              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/haiti-quasi-un-milione-e-mezzo-di-sfollati-nel-2026-secondo-lonu_23768366-db73-407c-a789-a7b6f39976e4.html",
-              "source": "ANSA",
-              "published": "2026-12-17T02:15:04+00:00",
-              "language": "Italiano",
-              "summary": "Pesano bande e alluvioni, oltre 10.000 persone in fuga da Carrefour",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "927732e3859055df",
-              "title": "«Ballerina, ma con master e PhD». E lei, mr Trump?",
-              "url": "https://www.corriere.it/newsletter/mondo-capovolto/26_dicembre_17/ballerina-ma-con-master-e-phd-e-lei-mr-trump-46cc5306-6e1f-4913-898a-49a1e5377xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-17T02:12:46+00:00",
-              "language": "Italiano",
-              "author": "sara gandolfi, guido olimpio, ruggiero corcella, irene soave, CORRIERE ANIMALI, SILVIA MOROSI",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "927732e3859055df"
-            },
-            {
-              "id": "31122d5aedd3fe7cbc85",
-              "title": "Zelensky: \"Trump sta prendendo le parti della Russia, non è una mediazione\"",
-              "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-16-dicembre_120187891-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-16T23:39:00+00:00",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "summary": "Guerra Russia-Ucraina, Zelensky contro Trump: \"Prende le parti di Mosca, da lui nessuna mediazione\". Gli aggiornamenti in diretta.",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Vaticano",
-          "items": [
-            {
-              "id": "1b5ecb9b40db6bfc",
-              "title": "Cina, Papa Leone prega per vittime terremoto nel Gansu",
-              "url": "https://www.ilmessaggero.it/video/vaticano/cina_papa_leone_prega_per_vittime_terremoto_nel_gansu-9955357.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-16T17:27:05+00:00",
-              "language": "Italiano",
-              "author": "Redazione Web",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "051b75dff174e2be"
-            },
-            {
-              "id": "dfffd89142abdc6c",
-              "title": "Consegnato a Papa Leone XIV il docufilm 'Fides et Libertas' sulla visita a San Marino",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNVR5dC05SlN4SEI2N0FaQWtleW9RcS1ocnpYNC1Mam4wN0FTV3hhRWhvVWxmemllUE1ESWtkMS0wVllpU1g1X244TE5TRHludXotMVBJUEhwVzlEa2tVaUY2ai01U2Q2VmtyWjBWUmZyZFJfb2Q3REJKcExaQVRlUVRNbmJjN0pMRTJiZHRWbTlvdjF2X3k1TjAycWNKdGM0SFYwRWw4aGJnWmI1RkxXSWxuMWpUYU9QMnM1N0UwX09IaTM1bFJxdzREMUh2eE8zaHJsZERvUl9DWHM?oc=5",
-              "source": "Adnkronos",
-              "published": "2026-12-16T16:04:51+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "33843b00e85cf934"
-            },
-            {
-              "id": "3eb1808f50069d5c",
-              "title": "«Emergenza a Gaza e violenze dei coloni». La telefonata tra il Papa e il presidente israeliano Herzog",
-              "url": "https://www.avvenire.it/chiesa/papa/emergenza-a-gaza-e-violenze-dei-coloni-la-telefonata-tra-il-papa-e-il-presidente-israeliano-herzog_117297",
-              "source": "Avvenire",
-              "published": "2026-12-16T19:30:00+00:00",
-              "language": "Italiano",
-              "author": "Giacomo Gambassi",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "3eb1808f50069d5c"
-            },
-            {
-              "id": "ec1b7c881167635d",
-              "title": "Herzog al Papa, 'condanno atti di violenza contro luoghi cristiani in Terra Santa'",
-              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/herzog-al-papa-condanno-atti-di-violenza-contro-luoghi-cristiani-in-terra-santa_8f582689-1cf5-4010-809d-5073818b77d4.html",
-              "source": "ANSA",
-              "published": "2026-12-16T16:41:39+00:00",
-              "language": "Italiano",
-              "summary": "Un riferimento alle azioni di coloni israeliani in Cisgiordania",
-              "summary_origin": "feed",
-              "section": "Vaticano",
-              "topic": "Vaticano"
-            },
-            {
-              "id": "458da61b626cc283",
-              "title": "Il don e lo chef sui social: “Le nostre ricette di pesce dalla Biblioteca vaticana ai fornelli”",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV1U2Smd6clp0Yl95X0hKbVBPNzhTSF9neW1YMjRJWDdpa1BsOHZ0WjktRGxIVl9KSHF2VUJTLXA5am0yUVFHVmdFa0dmQmZETWNCSTNSQzZRSGVxNVQ1Rk9rXzlxTlhIaTU5VmtQZEZMc1ZNTk1DZVJiQV84SzAtMmJTVHBodXF6Z3RjMGx3UjBOczV2ekw2ZExURkNfOXJQc1FMeE9JUFEtSkZGOTQ4?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-16T18:39:32+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "458da61b626cc283"
-            }
-          ]
-        },
-        {
-          "title": "Chiesa",
-          "items": [
-            {
-              "id": "6daee335780a4443",
-              "title": "Sinodo, Rapporto sulla formazione dei vescovi: focus sul benessere spirituale",
-              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/sinodo-rapporto-gruppo-7-formazione-vescovi.html",
-              "source": "Vatican News",
-              "published": "2026-12-16T13:04:26+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "1ce1af7c10416b0e",
-              "summary": "La Segreteria Generale diffonde oggi, 16 dicembre, la terza e ultima parte del resoconto dei lavori del Gruppo di Studio n. 7 del Sinodo sulla ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "f06e13920a59f543",
-              "title": "A Pomigliano il vescovo contro la fabbrica di missili: «Il lavoro non giustifica tutto»",
-              "url": "https://www.avvenire.it/attualita/marino-vescovo-di-nola-contrario-allinsediamento-di-produzioni-belliche-a-pomigliano_117277",
-              "source": "Avvenire",
-              "published": "2026-12-16T15:08:00+00:00",
-              "language": "Italiano",
-              "author": "Redazione romana",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "f06e13920a59f543"
-            },
-            {
-              "id": "500a856df1c44cea",
-              "title": "Abusi, Segreteria del Sinodo 'disagio di alcuni vescovi nel giudicare i sacerdoti'",
-              "url": "https://www.ansa.it/vaticano/notizie/2026/12/16/abusi-segreteria-del-sinodo-disagio-di-alcuni-vescovi-nel-giudicare-i-sacerdoti_5f599e5d-1b23-4324-ab8d-9a468d0797fd.html",
-              "source": "ANSA",
-              "published": "2026-12-16T12:48:30+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "500a856df1c44cea",
-              "summary": "\"Un disagio espresso da alcuni vescovi\" e cioè \"il dover giudicare i propri sacerdoti, in particolare nei casi di abuso su minori e negli altri delitti più gravi, temendo che il ruolo di giudice comprometta quello di 'padre, fratello e…",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "018370b3f70f65a4",
-              "title": "Natale nel carcere di Rebibbia, un pranzo d’amore per riscoprire il valore della dignità e dell’incontro",
-              "url": "https://www.agensir.it/italia/2026/12/16/natale-nel-carcere-di-rebibbia-un-pranzo-damore-per-riscoprire-il-valore-della-dignita-e-dellincontro/",
-              "source": "AgenSIR",
-              "published": "2026-12-16T17:19:23+00:00",
-              "language": "Italiano",
-              "summary": "Un pranzo di Natale per portare un segno di vicinanza, restituire un momento di serenità e ricordare che, anche dietro le sbarre, ogni persona conserva la propria dignità. È il significato dell’iniziativa “L’ALTrA Cucina… per un Pranzo…",
-              "summary_origin": "feed",
-              "section": "Chiesa",
-              "topic": "Chiesa"
-            },
-            {
-              "id": "bbc1fda4e3460bdb",
-              "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-              "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-16T13:27:46+00:00",
-              "language": "English",
-              "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-              "summary_origin": "feed",
-              "section": "Chiesa",
-              "topic": "Chiesa"
-            }
-          ]
-        },
-        {
-          "title": "Società",
-          "items": [
-            {
-              "id": "010b4709f9550436",
-              "title": "Pensioni, le Quote di Salvini costano più di 38 miliardi allo Stato",
-              "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/16/news/pensioni_spesa_quote_salvini_lega_uscite_manovra-425800849/",
-              "source": "la Repubblica",
-              "published": "2026-12-17T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "La Ragioneria dello Stato aggiorna gli accessi a Quota 100, 102 e 103. Il nuovo anticipo a 64 anni vale altri 2,3 miliardi nel triennio. Con Opzione donna il totale sale a 43,6 miliardi",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            },
-            {
-              "id": "aa00ea2fe908209c",
-              "title": "Femminicidio Aurora, condanna ridotta in Appello. La madre: \"Sdegnata, scuse dell'assassino non sono sincere\"",
-              "url": "https://www.adnkronos.com/cronaca/femminicidio-aurora-condanna-ridotta-appello-sdegno_5f2TsdqxkbCWaoYHAcl9w1",
-              "source": "Adnkronos",
-              "published": "2026-12-16T19:17:53+00:00",
-              "language": "Italiano",
-              "author": "Redazione Adnkronos",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "aa00ea2fe908209c",
-              "summary": "Nelle motivazioni d'Appello i giudici spiegano perché hanno deciso di ridurre di due anni la condanna all'assassino reo-confesso della tredicenne, uccisa a Piacenza il 25 ottobre del 2024",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "db4c5293f7639bec",
-              "title": "Bollo auto e superbollo, l’esenzione per il 2027: chi ne ha diritto e quanto si risparmia",
-              "url": "https://www.ilmessaggero.it/economia/schede/bollo_auto_superbollo_esenzione_chi_ne_ha_diritto_quanto_si_risparmia_simulazioni-9952660.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-16T18:41:27+00:00",
-              "language": "Italiano",
-              "author": "Fausto Caruso",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "db4c5293f7639bec",
-              "summary": "La tregua fiscale sulle auto per il 2027 è ormai tracciata. Per l'ufficialità definitiva della norma sul superbollo, occorrerà attendere il via libera della prossima manovra economica entro la fine di dicembre",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "397389c812a0d11eb66a",
-              "title": "Femminicidio nel Ragusano, Floriana Gurrieri aveva accettato l'ultimo appuntamento",
-              "url": "https://www.tgcom24.mediaset.it/cronaca/ragusa-femminicidio-floriana-gurrieri-ultimo-messaggio_120192347-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-16T17:06:00+00:00",
-              "section": "Società",
-              "topic": "Società",
-              "summary": "Femminicidio di Floriana Gurrieri: l'omicida ha confessato, gli inquirenti indagano sull'ultimo sms inviato dal cellulare della vittima alla madre.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "300c4429cd9a5356",
-              "title": "Gli auguri di Natale di Harry e Meghan, con donazioni per poveri in Gb e Usa",
-              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/gli-auguri-di-natale-di-harry-e-meghan-con-donazioni-per-poveri-in-gb-e-usa_42a83bab-c96c-47ef-9f3d-15e4c6f47e25.html",
-              "source": "ANSA",
-              "published": "2026-12-16T11:09:26+00:00",
-              "language": "Italiano",
-              "summary": "Primo ritratto celebrativo di famiglia dei duchi di Sussex dopo recente ritorno nel Regno",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            }
-          ]
-        },
-        {
-          "title": "Cultura e idee",
-          "items": [
-            {
-              "id": "6d6ee7f15e3b94ef",
-              "title": "Un libro al giorno fino a Natale. Quando il fungo è re della tavola",
-              "url": "https://www.ilmessaggero.it/libri/un_libro_al_giorno_fino_a_natale_quando_il_fungo_e_re_della_tavola-9955889.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-17T03:30:52+00:00",
-              "language": "Italiano",
-              "author": "Valeria Arnaldi",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "2a2bda12df916291",
-              "summary": "Taschen ha pubblicato The Gourmand’s Mushroom. A Collection of Stories & Recipes, viaggio nel gusto, tra arte e sapore",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "4775fc863e34341d",
-              "title": "Victoria Cavalli è Raffaella Carrà nel musical di Luciano Cannito",
-              "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/16/victoria-cavalli-e-raffaella-carra-nel-musical-di-luciano-cannito_3b70aad4-ec0d-434d-9faa-62ce79eee2db.html",
-              "source": "ANSA",
-              "published": "2026-12-16T19:03:06+00:00",
-              "language": "Italiano",
-              "summary": "In scena dal 10 febbraio al Brancaccio di Roma e dal 1 aprile al Nazionale di Milano",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "145ce8624960f5a0",
-              "title": "Perché servono i musei",
-              "url": "https://www.repubblica.it/rubriche/invece-concita/2026/12/17/news/invece_concita_del_17_dicembre_2026-425800956/",
-              "source": "la Repubblica",
-              "published": "2026-12-16T23:01:00+00:00",
-              "language": "Italiano",
-              "author": "Concita De Gregorio",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "145ce8624960f5a0",
-              "summary": "Sulla scelta di aumentare il biglietto d’ingresso",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "8fa7b26fc884bf9b",
-              "title": "Cinematografo Awards 2026, la premiazione alla Casa del Cinema di Roma",
-              "url": "https://www.vaticannews.va/it/mondo/news/2026-12/cinematografo-awards-2026-premiazione-casa-del-cinema-roma.html",
-              "source": "Vatican News",
-              "published": "2026-12-16T11:55:00+00:00",
-              "language": "Italiano",
-              "summary": "\"L’Estranea\" di Paolo Strippoli è il film dell’anno, \"Nord Sud Ovest Est\" la serie. Premiati Vanessa Scalera e Riccardo Scamarcio per le interpretazioni. Riconoscimenti anche a Kasia Smutniak, Francesco Piras, Stefano Bollani e…",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "241d2faa904b07c2",
-              "title": "I migliori libri del 2026, secondo la Lettura: ecco la Classifica di Qualità (con tutti i 465 titoli votati dalla giuria)",
-              "url": "https://www.corriere.it/cultura/la-lettura/26_dicembre_16/classifica-di-qualita-2026-la-classifica-completa-tutti-i-465-titoli-votati-dalla-giuria-ddf216c6-5b53-4451-97cf-9f0977613xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-16T12:18:30+00:00",
-              "language": "Italiano",
-              "author": "Redazione la Lettura",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "241d2faa904b07c2",
-              "summary": "Vince «Il custode» (Einaudi Stile libero) di Niccolò Ammaniti. Secondo Emmanuel Carrère con «Kolchoz» (Adelphi), terza Elizabeth Strout per «Le cose che non diciamo» (Einaudi)",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        }
-      ],
-      "feeds": [
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "la Repubblica",
-          "ok": true
-        },
-        {
-          "source": "Vatican News",
-          "ok": true
-        },
-        {
-          "source": "Corriere della Sera",
-          "ok": true
-        },
-        {
-          "source": "La Stampa",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "AgenSIR",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "The Guardian",
-          "ok": true
-        }
-      ],
-      "pdf_url": "rassegne/rassegna-2026-12-17.pdf"
     }
   ]
 }
