@@ -32,6 +32,14 @@
     .mb-new-clock::before{content:"";position:absolute;left:5px;top:2px;width:2px;height:5px;background:currentColor;border-radius:2px}
     .mb-new-clock::after{content:"";position:absolute;left:5px;top:6px;width:4px;height:2px;background:currentColor;border-radius:2px}
     .mb-new-clock[hidden]{display:none!important}
+    .mb-breaking-count{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;margin-left:6px;border-radius:20px;background:#b42328;color:#fff;font-size:12px;font-weight:800;vertical-align:1px}
+    .mb-breaking-count[hidden],#mbBreaking[hidden]{display:none!important}
+    #mbBreaking{display:grid;gap:12px;margin-bottom:16px}
+    .mb-breaking-card{border-left:4px solid #b42328;border-top:1px solid var(--line);background:#fffafa}
+    .mb-badge.breaking{background:#b42328;color:#fff;text-transform:uppercase;letter-spacing:.025em}
+    .mb-breaking-title{font-size:19px;color:var(--navy);margin:0 0 12px;line-height:1.35}
+    .mb-archive-title{flex-basis:100%;font-size:14px;color:var(--navy);line-height:1.35}
+    .mb-entry summary:has(.mb-archive-title){flex-wrap:wrap}
     .export-more{position:relative;flex:0 0 auto;z-index:6}
     .export-more-toggle{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;height:100%;list-style:none;font-size:24px;line-height:1;padding:5px 12px}
     .export-more-toggle::-webkit-details-marker{display:none}
@@ -115,7 +123,7 @@
       <select id="country"><option value="">Tutti i Paesi</option></select>
       <details id="topicFilter" class="topic-filter"><summary id="topicSummary">Tutti i temi</summary><div class="topic-menu"><div class="topic-actions"><button type="button" id="selectAllTopics">Seleziona tutti</button><button type="button" id="clearTopics">Deseleziona tutti</button></div><div id="topicOptions" class="topic-options" role="group" aria-label="Temi da mostrare"></div></div></details>
     </section>
-    <div class="toolbar"><button type="button" class="action primary mb-launch" id="openMediaBriefing" aria-haspopup="dialog" aria-controls="mediaBriefingPanel">Media Briefing<span class="mb-new-clock" id="mbNewClock" aria-hidden="true" hidden></span></button><button id="exportPdf" class="action primary">Esporta rassegna PDF</button><button id="downloadMorningDigest" class="action primary" type="button" disabled>Scarica rassegna del mattino</button><details class="export-more" id="exportMore"><summary class="action export-more-toggle" aria-label="Altre opzioni di esportazione" title="Altre opzioni di esportazione">⋯</summary><div class="export-more-options"><button type="button" id="exportCsv" class="action">Esporta CSV</button><button type="button" id="exportJson" class="action">Esporta JSON</button></div></details><span id="morningDigestStatus" role="status" aria-live="polite" style="flex-basis:100%;font-size:14px;color:var(--muted)"></span></div>
+    <div class="toolbar"><button type="button" class="action primary mb-launch" id="openMediaBriefing" aria-haspopup="dialog" aria-controls="mediaBriefingPanel">Media Briefing<span class="mb-new-clock" id="mbNewClock" aria-hidden="true" hidden></span><span class="mb-breaking-count" id="mbBreakingCount" aria-hidden="true" hidden></span></button><button id="exportPdf" class="action primary">Esporta rassegna PDF</button><button id="downloadMorningDigest" class="action primary" type="button" disabled>Scarica rassegna del mattino</button><details class="export-more" id="exportMore"><summary class="action export-more-toggle" aria-label="Altre opzioni di esportazione" title="Altre opzioni di esportazione">⋯</summary><div class="export-more-options"><button type="button" id="exportCsv" class="action">Esporta CSV</button><button type="button" id="exportJson" class="action">Esporta JSON</button></div></details><span id="morningDigestStatus" role="status" aria-live="polite" style="flex-basis:100%;font-size:14px;color:var(--muted)"></span></div>
     <section id="bulletinPanel" class="bulletin-panel" hidden>
       <div class="bulletin-controls"><div class="bulletin-date-field"><label for="bulletinDate">Data del Bollettino</label><input id="bulletinDate" type="date" min="2000-01-01"><button id="bulletinToday" class="action" type="button">Oggi</button></div><a id="bulletinOfficial" class="bulletin-official" target="_blank" rel="noopener">Pagina ufficiale ↗</a></div>
       <div id="bulletinCheck" class="bulletin-check" aria-live="polite"></div>
@@ -144,6 +152,7 @@
     <dialog id="mediaBriefingPanel" aria-labelledby="mediaBriefingTitle">
       <div class="mb-heading"><div class="mb-heading-copy"><h2 id="mediaBriefingTitle">Media Briefing</h2><small id="mbLastTime" class="mb-status" aria-live="polite"></small></div><button type="button" class="action" id="mbClose" autofocus>Chiudi</button></div>
       <div class="mb-body">
+      <div id="mbBreaking" aria-label="Breaking News" aria-live="polite" hidden></div>
       <article id="mbCurrent" class="mb-card mb-current" aria-live="polite">Caricamento del monitoraggio…</article>
       <p class="mb-status" id="mbStatus" role="status"></p>
       <p class="mb-status">Analisi automatica delle fonti pubbliche, non comunicazione ufficiale della Santa Sede.</p>
@@ -160,7 +169,7 @@
       </div>
       </div>
     </dialog>
-  <script src="media_briefing.js?v=2"></script>
+  <script src="media_briefing.js?v=3"></script>
   <script>
     (()=>{const dialog=document.getElementById('mediaBriefingPanel'),opener=document.getElementById('openMediaBriefing'),closer=document.getElementById('mbClose');opener.addEventListener('click',()=>{if(dialog.open)return;dialog.showModal();document.body.classList.add('mb-modal-open');window.MediaBriefing?.open()});closer.addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('mb-modal-open');window.MediaBriefing?.close();opener.focus()});})();
     (()=>{const more=document.getElementById('exportMore'),toggle=more.querySelector('summary');document.addEventListener('click',e=>{if(more.open&&!more.contains(e.target))more.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;toggle.focus();e.preventDefault()}});more.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{more.open=false;toggle.focus()}));})();
