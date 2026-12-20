@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-20T14:30:32.106360+00:00",
+  "updated_at": "2026-12-20T14:35:19.481185+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-20T14:30:32.106360+00:00"
+      "checked_at": "2026-12-20T14:35:19.481185+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-20T14:30:32.106360+00:00"
+      "checked_at": "2026-12-20T14:35:19.481185+00:00"
     }
   },
   "items": [
+    {
+      "id": "54fd98aee307dc4edb0e",
+      "source": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T14:24:05+00:00"
+    },
     {
       "id": "1a2d1019fa88c100155d",
       "source": "TGcom24",
@@ -276,13 +283,6 @@
       "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T15:59:59+00:00"
-    },
-    {
-      "id": "27140df44b0a0355a56e",
-      "source": "BBC News",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T13:01:23+00:00"
     }
   ]
 }
