@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-20T14:40:39.865126+00:00",
+  "updated_at": "2026-12-20T14:45:28.667652+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-20T14:40:39.865126+00:00"
+      "checked_at": "2026-12-20T14:45:28.667652+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-20T14:40:39.865126+00:00"
+      "checked_at": "2026-12-20T14:45:28.667652+00:00"
     }
   },
   "items": [
+    {
+      "id": "74376fd6a2df1e29bb69",
+      "source": "BBC News",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T14:42:11+00:00"
+    },
     {
       "id": "54fd98aee307dc4edb0e",
       "source": "BBC News",
@@ -257,13 +264,6 @@
       "published": "2026-12-19T19:12:38+00:00"
     },
     {
-      "id": "46533e37204ec53d37a1",
-      "source": "BBC News",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T19:07:20+00:00"
-    },
-    {
       "id": "67b8ef44bacff12e0bbe",
       "source": "TGcom24",
       "title": "Il Nyt rivela: per l'intelligence Usa c'è la Russia dietro le esplosioni in Serbia",
@@ -276,13 +276,6 @@
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-19T17:22:40+00:00"
-    },
-    {
-      "id": "d4ea6c9fd6f261aae5cf",
-      "source": "BBC News",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T15:59:59+00:00"
     }
   ]
 }
