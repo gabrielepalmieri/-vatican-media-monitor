@@ -3,8 +3,8 @@
   'use strict';
   const byId = id => document.getElementById(id);
   const startDate = '2026-12-18';
-  const statuses = ['significant','routine','incomplete'];
-  const state = { active:false, busy:false, days:new Map(), pending:new Map(), errors:new Set(), limit:20, currentKey:'', revision:0 };
+  const statuses = ['significant','routine','incomplete','breaking'];
+  const state = { active:false, busy:false, days:new Map(), pending:new Map(), errors:new Set(), limit:20, currentKey:'', breakingKey:'', revision:0 };
   const timeFormat = new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',dateStyle:'long',timeStyle:'short'});
   const dateFormat = new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'});
   function localDay(now=new Date()){
@@ -23,8 +23,8 @@
   }
   function timeNode(timestamp){const t=element('time','',timeFormat.format(new Date(timestamp)));t.dateTime=timestamp;return t}
   function badge(status){
-    return element('span','mb-badge '+(status==='significant'?'significant':status==='incomplete'?'unverified':''),
-      status==='significant'?'Sviluppo rilevante':status==='incomplete'?'Verifica incompleta':'Monitoraggio ordinario');
+    return element('span','mb-badge '+(status==='breaking'?'breaking':status==='significant'?'significant':status==='incomplete'?'unverified':''),
+      status==='breaking'?'Breaking News':status==='significant'?'Sviluppo rilevante':status==='incomplete'?'Verifica incompleta':'Monitoraggio ordinario');
   }
   function addLink(parent,label,url){
     try{
@@ -55,21 +55,23 @@
   function reportNode(entry){
     const el=element('div','mb-report');appendText(el,entry.report);return el;
   }
-  function validated(payload,date){
+  function validated(payload,date,breaking=false){
     if(!payload||payload.date!==date||!Array.isArray(payload.reports))throw Error('Invalid archive');
     return payload.reports.filter(entry=>entry&&typeof entry.timestamp==='string'&&
       Number.isFinite(Date.parse(entry.timestamp))&&localDay(new Date(entry.timestamp))===date&&
-      typeof entry.report==='string'&&entry.report.trim()&&statuses.includes(entry.status));
+      typeof entry.report==='string'&&entry.report.trim()&&statuses.includes(entry.status)&&
+      (breaking?entry.status==='breaking'&&typeof entry.title==='string'&&entry.title.trim()&&typeof entry.id==='string'&&entry.id.trim():entry.status!=='breaking'));
   }
   async function loadDay(date,force=false){
-    if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||date<startDate||date>localDay())return;
+    const breaking=date.startsWith('breaking/'), day=breaking?date.slice(9):date;
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(day)||day<startDate||day>localDay()||(breaking&&day<'2026-12-20'))return;
     if(state.pending.has(date))return state.pending.get(date);
     if(!force&&state.days.has(date)&&!state.errors.has(date))return;
     const pending=(async()=>{
       try{
         const res=await fetch('media-briefing/'+date+'.json?'+Date.now(),{cache:'no-store'});
         if(!res.ok&&res.status!==404)throw Error('Archive unavailable');
-        const entries=res.status===404?[]:validated(await res.json(),date);
+        const entries=res.status===404?[]:validated(await res.json(),day,breaking);
         const old=state.days.get(date); if(state.errors.has(date))state.revision++;
         if(JSON.stringify(old)!==JSON.stringify(entries)){state.days.set(date,entries);state.revision++}
         state.errors.delete(date);
@@ -78,12 +80,40 @@
     state.pending.set(date,pending);
     try{await pending}finally{state.pending.delete(date)}
   }
+  function entryKey(e){return e.status==='breaking'?'breaking:'+e.id:'ordinary:'+e.timestamp}
   function entriesFor(keys){
     const seen=new Set();
     return keys.flatMap(k=>state.days.get(k)||[]).sort((a,b)=>Date.parse(b.timestamp)-Date.parse(a.timestamp))
-      .filter(e=>{if(seen.has(e.timestamp))return false;seen.add(e.timestamp);return true});
+      .filter(e=>{if(seen.has(entryKey(e)))return false;seen.add(entryKey(e));return true});
   }
   function current(){return entriesFor(recentDays())[0]}
+  function breakingKeys(keys){return keys.map(k=>'breaking/'+k)}
+  function breakingEntries(){return entriesFor(breakingKeys(recentDays()))}
+  const breakingReadKey='vatican-media-monitor:breaking-read-ids';
+  let breakingRead=new Set();
+  function loadBreakingRead(){try{const ids=JSON.parse(localStorage.getItem(breakingReadKey)||'[]');if(Array.isArray(ids))breakingRead=new Set(ids.filter(x=>typeof x==='string'))}catch(e){}}
+  loadBreakingRead();
+  function markBreakingRead(items){for(const item of items)breakingRead.add(item.id);try{const existing=JSON.parse(localStorage.getItem(breakingReadKey)||'[]');if(Array.isArray(existing))existing.forEach(id=>breakingRead.add(id));localStorage.setItem(breakingReadKey,JSON.stringify([...breakingRead].slice(-1000)))}catch(e){}}
+  function updateBreakingUnread(){
+    const count=breakingEntries().filter(e=>!breakingRead.has(e.id)).length;
+    const indicator=byId('mbBreakingCount'),button=byId('openMediaBriefing');
+    if(indicator){indicator.hidden=!count;indicator.textContent=count>99?'99+':String(count)}
+    if(button&&count){button.setAttribute('aria-label','Media Briefing – '+count+' Breaking News non lette');button.title=count+' Breaking News non lette'}
+  }
+  function renderBreaking(){
+    const items=breakingEntries(), latest=current();
+    // Keep alerts shown in this open panel visible until it is closed, including older unread alerts.
+    const shown=state.breakingShown||(state.breakingShown=new Set());
+    const visible=items.filter(e=>shown.has(e.id)||!breakingRead.has(e.id)||!latest||Date.parse(e.timestamp)>Date.parse(latest.timestamp));
+    visible.forEach(e=>shown.add(e.id));
+    const container=byId('mbBreaking');if(!container)return;
+    const key=JSON.stringify(visible);if(key!==state.breakingKey){
+      state.breakingKey=key;container.replaceChildren();container.hidden=!visible.length;
+      for(const entry of visible){const card=element('article','mb-card mb-breaking-card'),meta=element('div','mb-meta');meta.append(badge('breaking'),timeNode(entry.timestamp));card.append(meta,element('h3','mb-breaking-title',entry.title),reportNode(entry));container.append(card)}
+    }
+    if(visible.length&&!document.hidden)markBreakingRead(visible);
+    updateUnread(latest);
+  }
   const readKey='vatican-media-monitor:briefing-last-read';
   let lastRead='';
   try{lastRead=localStorage.getItem(readKey)||''}catch(e){}
@@ -100,6 +130,7 @@
       if(unread){button.setAttribute('aria-label','Media Briefing – nuovo aggiornamento');button.title='Nuovo briefing disponibile'}
       else{button.removeAttribute('aria-label');button.title=''}
     }
+    updateBreakingUnread();
   }
   async function checkLatest(){
     if(checkingLatest||document.hidden)return;
@@ -107,7 +138,8 @@
     checkingLatest=true;
     try{
       const keys=recentDays();
-      await Promise.all(keys.slice(0,2).map(k=>loadDay(k,true)));
+      await Promise.all([...keys.slice(0,2),...breakingKeys(keys.slice(0,2))].map(k=>loadDay(k,true)));
+      await Promise.all(breakingKeys(keys.slice(2)).map(k=>loadDay(k)));
       if(!current())await Promise.all(keys.slice(2).map(k=>loadDay(k)));
       if(!state.active)updateUnread(current());
     }finally{checkingLatest=false}
@@ -145,23 +177,27 @@
     if(state.errors.has(localDay()))warnings.push('Non è stato possibile aggiornare i dati. Verrà effettuato un nuovo tentativo.');
     if(latest&&editionKey(latest.timestamp)<expectedEdition())warnings.push('Il nuovo resoconto programmato non è ancora disponibile.');
     updateUnread(latest,true);
+    renderBreaking();
+    if(state.errors.has('breaking/'+localDay()))warnings.push('Non è stato possibile aggiornare le Breaking News.');
     byId('mbStatus').textContent=warnings.join(' ');
   }
   function normalized(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
   function renderArchive(){
     const date=byId('mbDate').value, latest=current(), query=normalized(byId('mbSearch').value.trim()), significant=byId('mbSignificant').checked;
     const keys=date?[date]:recentDays(), terms=query.split(/\s+/).filter(Boolean);
-    let list=entriesFor(keys).filter(e=>(!significant||e.status==='significant')&&terms.every(t=>normalized(e.report).includes(t)));
-    if(!date&&!query&&!significant&&latest)list=list.filter(e=>e.timestamp!==latest.timestamp);
+    let list=entriesFor([...keys,...breakingKeys(keys)]).filter(e=>(!significant||e.status==='significant'||e.status==='breaking')&&terms.every(t=>normalized((e.title||'')+' '+e.report).includes(t)));
+    if(!date&&!query&&!significant&&latest)list=list.filter(e=>entryKey(e)!==entryKey(latest));
     const archive=byId('mbArchive');
     const opened=new Set(Array.from(archive.querySelectorAll('details[open]'),el=>el.dataset.timestamp));
     archive.replaceChildren();
-    byId('mbArchiveStatus').textContent=keys.some(k=>state.errors.has(k))?'Alcuni resoconti non sono al momento accessibili.':list.length+' monitoraggi';
+    byId('mbArchiveStatus').textContent=[...keys,...breakingKeys(keys)].some(k=>state.errors.has(k))?'Alcuni resoconti non sono al momento accessibili.':list.length+' monitoraggi';
     if(!list.length)archive.append(element('p','empty','Nessun monitoraggio corrisponde alla selezione.'));
     for(const item of list.slice(0,state.limit)){
       const details=element('details','mb-entry'), summary=element('summary');
       summary.append(timeNode(item.timestamp),badge(item.status));
-      details.dataset.timestamp=item.timestamp;details.open=opened.has(item.timestamp);
+      if(item.status==='breaking')summary.append(element('span','mb-archive-title',item.title));
+      details.dataset.timestamp=entryKey(item);details.open=opened.has(entryKey(item));
+      if(item.status==='breaking')details.addEventListener('toggle',()=>{if(details.open){markBreakingRead([item]);updateUnread(current())}});
       details.append(summary,reportNode(item));archive.append(details);
     }
     byId('mbMore').hidden=list.length<=state.limit;
@@ -175,7 +211,7 @@
       const date=byId('mbDate').value;
       const keys=recentDays();
       if(date&&!keys.includes(date))keys.push(date);
-      await Promise.all(keys.map(k=>loadDay(k,force&&(k===today||k===recentDays()[1]))));
+      await Promise.all([...keys,...breakingKeys(keys)].map(k=>loadDay(k,force&&([today,recentDays()[1]].includes(k.replace('breaking/',''))))));
       if(!state.active)return;
       renderCurrent();
       if(revision!==state.revision||!byId('mbArchive').hasChildNodes())renderArchive();
@@ -184,9 +220,9 @@
   async function onFilter(){
     state.limit=20;
     const date=byId('mbDate').value;
-    if(date&&!state.days.has(date)){
+    if(date&&(!state.days.has(date)||!state.days.has('breaking/'+date))){
       byId('mbArchiveStatus').textContent='Caricamento…';
-      await loadDay(date);
+      await Promise.all([loadDay(date),loadDay('breaking/'+date)]);
     }
     if(state.active)renderArchive();
   }
@@ -196,11 +232,11 @@
   byId('mbSignificant').addEventListener('change',onFilter);
   byId('mbMore').addEventListener('click',()=>{state.limit+=20;renderArchive()});
   window.MediaBriefing={
-    open(){if(state.active)return;state.active=true;refresh(true)},
+    open(){if(state.active)return;state.active=true;state.breakingShown=new Set();refresh(true)},
     close(){state.active=false}
   };
   checkLatest();
   setInterval(checkLatest,120000);
   document.addEventListener('visibilitychange',checkLatest);
-  window.addEventListener('storage',e=>{if(e.key===readKey){lastRead=e.newValue||'';updateUnread(current())}});
+  window.addEventListener('storage',e=>{if(e.key===readKey){lastRead=e.newValue||'';updateUnread(current())}else if(e.key===breakingReadKey){loadBreakingRead();updateUnread(current())}});
 })();
