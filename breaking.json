@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-12-21T04:55:20.405154+00:00",
+  "updated_at": "2026-12-21T05:00:43.995231+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-21T04:55:20.405154+00:00"
+      "ok": true,
+      "checked_at": "2026-12-21T05:00:43.995231+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-21T04:55:20.405154+00:00"
+      "checked_at": "2026-12-21T05:00:43.995231+00:00"
     }
   },
   "items": [
+    {
+      "id": "038d8016237fccd091e0",
+      "source": "TGcom24",
+      "title": "SpaceX, annullato l'ultimo lancio di Starship per una perdita di carburante",
+      "url": "https://www.tgcom24.mediaset.it/spazio/spacex-lancio-starship-annullato-elon-musk_120381284-202602k.shtml",
+      "published": "2026-12-21T05:00:00+00:00"
+    },
+    {
+      "id": "e121f6e401f691f5b6e8",
+      "source": "BBC News",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T04:56:57+00:00"
+    },
     {
       "id": "54fd98aee307dc4edb0e",
       "source": "BBC News",
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T03:20:39+00:00"
-    },
-    {
-      "id": "e121f6e401f691f5b6e8",
-      "source": "BBC News",
-      "title": "Over 120 migrants found on Thai island sparks trafficking investigation",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T03:07:43+00:00"
     },
     {
       "id": "a053526142cd2aebe961",
@@ -66,6 +73,13 @@
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
       "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T00:12:22+00:00"
+    },
+    {
+      "id": "20cd13463bd624cc99f3",
+      "source": "TGcom24",
+      "title": "Usa, giudice assolve un uomo dopo 20 anni e scoppia a piangere in aula",
+      "url": "https://www.tgcom24.mediaset.it/mondo/memphis-giudice-lacrime-assolve-20-anni-carcere_120381968-202602k.shtml",
+      "published": "2026-12-20T22:58:00+00:00"
     },
     {
       "id": "c0783d1a70b5f99dffa5",
@@ -248,20 +262,6 @@
       "title": "Milano, spaccio di cocaina e ketamina: arrestati tre stranieri",
       "url": "https://www.tgcom24.mediaset.it/cronaca/milano-spaccio-cocaina-ketamina-tre-arresti_120352587-202602k.shtml",
       "published": "2026-12-20T08:52:00+00:00"
-    },
-    {
-      "id": "f9d8d4e056a898eaa6aa",
-      "source": "TGcom24",
-      "title": "Israele, scontri alla manifestazione pro Netanyahu: 29 poliziotti feriti",
-      "url": "https://www.tgcom24.mediaset.it/2026/video/israele-scontri-alla-manifestazione-pro-netanyahu-29-poliziotti-feriti-e-oltre-20-arresti_120351266-02k.shtml",
-      "published": "2026-12-20T07:50:00+00:00"
-    },
-    {
-      "id": "c2e329fedfe42144aa9b",
-      "source": "TGcom24",
-      "title": "Mosca: \"Nuovo attacco ucraino al ponte di Kerch in Crimea\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-20-dicembre_120349729-202602k.shtml",
-      "published": "2026-12-20T07:03:00+00:00"
     },
     {
       "id": "c28432cc95b32926fa5b",
