@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-21T17:55:20.336742+00:00",
+  "updated_at": "2026-12-21T18:00:53.802614+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-21T17:55:20.336742+00:00"
+      "checked_at": "2026-12-21T18:00:53.802614+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-21T17:55:20.336742+00:00"
+      "checked_at": "2026-12-21T18:00:53.802614+00:00"
     }
   },
   "items": [
+    {
+      "id": "a79d4c823dd112e84bc2",
+      "source": "TGcom24",
+      "title": "Antitrust, avviate due istruttorie contro Google e Microsoft",
+      "url": "https://www.tgcom24.mediaset.it/economia/antitrust-istruttoria-google-microsoft_120410467-202602k.shtml",
+      "published": "2026-12-21T17:53:00+00:00"
+    },
     {
       "id": "824790cd91bf9e3ddf6d",
       "source": "BBC News",
@@ -304,13 +311,6 @@
       "title": "China detains 60 people in diseased pork scandal",
       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T05:06:46+00:00"
-    },
-    {
-      "id": "038d8016237fccd091e0",
-      "source": "TGcom24",
-      "title": "SpaceX, annullato l'ultimo lancio di Starship per una perdita di carburante",
-      "url": "https://www.tgcom24.mediaset.it/spazio/spacex-lancio-starship-annullato-elon-musk_120381284-202602k.shtml",
-      "published": "2026-12-21T05:00:00+00:00"
     },
     {
       "id": "e121f6e401f691f5b6e8",
