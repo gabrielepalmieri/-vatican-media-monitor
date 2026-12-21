@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-21T12:45:26.246127+00:00",
+  "updated_at": "2026-12-21T12:50:48.744524+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-21T12:45:26.246127+00:00"
+      "checked_at": "2026-12-21T12:50:48.744524+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-21T12:45:26.246127+00:00"
+      "checked_at": "2026-12-21T12:50:48.744524+00:00"
     }
   },
   "items": [
+    {
+      "id": "824790cd91bf9e3ddf6d",
+      "source": "BBC News",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T12:46:25+00:00"
+    },
     {
       "id": "a38fb24820760d451065",
       "source": "BBC News",
@@ -236,13 +243,6 @@
       "published": "2026-12-21T02:48:47+00:00"
     },
     {
-      "id": "824790cd91bf9e3ddf6d",
-      "source": "BBC News",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T02:09:25+00:00"
-    },
-    {
       "id": "b59f68b4b0ada1458300",
       "source": "BBC News",
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
@@ -339,13 +339,6 @@
       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T16:23:27+00:00"
-    },
-    {
-      "id": "c28432cc95b32926fa5b",
-      "source": "BBC News",
-      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:49:44+00:00"
     }
   ]
 }
