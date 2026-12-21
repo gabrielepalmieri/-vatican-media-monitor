@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T20:05:21.359401+00:00",
+  "updated_at": "2026-12-21T20:10:26.418955+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-21T20:05:21.359401+00:00"
+      "checked_at": "2026-12-21T20:10:26.418955+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-21T20:05:21.359401+00:00"
+      "checked_at": "2026-12-21T20:10:26.418955+00:00"
     }
   },
   "items": [
@@ -40,11 +40,32 @@
       "published": "2026-12-21T19:00:00+00:00"
     },
     {
+      "id": "c81f83dff51c8c6b01ef",
+      "source": "BBC News",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:58:37+00:00"
+    },
+    {
+      "id": "0549d3ad94553280de4d",
+      "source": "BBC News",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:35:49+00:00"
+    },
+    {
       "id": "595af224f2bc7ff1b76f",
       "source": "TGcom24",
       "title": "Catania, 41enne ucciso a coltellate per un sorpasso: fermato un 22enne",
       "url": "https://www.tgcom24.mediaset.it/cronaca/foto/catania-41enne-ucciso-a-coltellate-per-un-sorpasso-fermato-un-22enne_120408953-202602k.shtml",
       "published": "2026-12-21T18:23:00+00:00"
+    },
+    {
+      "id": "03495e8c6600f0f6f134",
+      "source": "BBC News",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:59:27+00:00"
     },
     {
       "id": "a79d4c823dd112e84bc2",
