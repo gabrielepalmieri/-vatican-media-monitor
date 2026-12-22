@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T07:50:27.582156+00:00",
+  "updated_at": "2026-12-22T07:55:20.518652+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-22T07:50:27.582156+00:00"
+      "checked_at": "2026-12-22T07:55:20.518652+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-22T07:50:27.582156+00:00"
+      "checked_at": "2026-12-22T07:55:20.518652+00:00"
     }
   },
   "items": [
@@ -40,6 +40,13 @@
       "published": "2026-12-22T06:30:00+00:00"
     },
     {
+      "id": "03181ad33f2d6fb35b98",
+      "source": "BBC News",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T06:00:17+00:00"
+    },
+    {
       "id": "e4d3ec7cd6ed772fe42b",
       "source": "TGcom24",
       "title": "Mercato auto +7,3% in Europa a novembre, +6,1% negli undici mesi",
@@ -66,6 +73,13 @@
       "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T03:36:05+00:00"
+    },
+    {
+      "id": "cc812b25d4ee823fb77d",
+      "source": "BBC News",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T02:55:57+00:00"
     },
     {
       "id": "5a971b700fa1049f7ed6",
@@ -402,13 +416,6 @@
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
       "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T00:12:22+00:00"
-    },
-    {
-      "id": "65dd35eee7139edc9b21",
-      "source": "BBC News",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T20:05:13+00:00"
     }
   ]
 }
