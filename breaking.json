@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-12-22T15:50:27.509172+00:00",
+  "updated_at": "2026-12-22T15:55:21.037964+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-22T15:50:27.509172+00:00"
+      "checked_at": "2026-12-22T15:55:21.037964+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-22T15:50:27.509172+00:00"
+      "checked_at": "2026-12-22T15:55:21.037964+00:00"
     }
   },
   "items": [
+    {
+      "id": "54b53308fbafcd40f036",
+      "source": "BBC News",
+      "title": "Maradona's medical team found guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T15:51:34+00:00"
+    },
+    {
+      "id": "fc3c420ef6d27f4e2f15",
+      "source": "TGcom24",
+      "title": "Processo Maradona, condanna a 10 anni per il nerochirurgo Luque",
+      "url": "https://www.tgcom24.mediaset.it/mondo/maradona-processo-condanna-10-anni-luque_120437636-202602k.shtml",
+      "published": "2026-12-22T15:50:00+00:00"
+    },
     {
       "id": "746b7b9f7b3111df5007",
       "source": "TGcom24",
       "title": "Tajani: \"Meloni sarà in Bosnia per il saluto ai militari italiani\"",
       "url": "https://www.tgcom24.mediaset.it/politica/tajani-meloni-militari-bosnia_120437410-202602k.shtml",
       "published": "2026-12-22T15:29:00+00:00"
-    },
-    {
-      "id": "54b53308fbafcd40f036",
-      "source": "BBC News",
-      "title": "Judges to deliver verdict in trial over Maradona's death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T15:23:32+00:00"
     },
     {
       "id": "35ad8240fa181444bae7",
@@ -297,13 +304,6 @@
       "title": "Onu, il Consiglio di Sicurezza elegge Pollard come Segretaria Generale ad interim",
       "url": "https://www.tgcom24.mediaset.it/mondo/catherine-pollard-segretaria-generale-onu_120418879-202602k.shtml",
       "published": "2026-12-21T23:00:00+00:00"
-    },
-    {
-      "id": "d11b877faebc34a286a5",
-      "source": "TGcom24",
-      "title": "Prato, 83enne trovata morta in casa: il fratello ricoverato in gravi condizioni",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/prato-anziana-morta-casa-grave-fratello_120420451-202602k.shtml",
-      "published": "2026-12-21T22:31:00+00:00"
     },
     {
       "id": "63452f520749946f1365",
