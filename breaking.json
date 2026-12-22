@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-22T14:20:25.376514+00:00",
+  "updated_at": "2026-12-22T14:25:23.180662+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-22T14:20:25.376514+00:00"
+      "ok": true,
+      "checked_at": "2026-12-22T14:25:23.180662+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-22T14:20:25.376514+00:00"
+      "checked_at": "2026-12-22T14:25:23.180662+00:00"
     }
   },
   "items": [
+    {
+      "id": "2e1c0240d119de13e4fd",
+      "source": "BBC News",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T14:22:21+00:00"
+    },
     {
       "id": "69059643c8e9ac586957",
       "source": "BBC News",
@@ -59,13 +66,6 @@
       "title": "Iran blames US for deadly drone strike in Iraq",
       "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T12:47:13+00:00"
-    },
-    {
-      "id": "2e1c0240d119de13e4fd",
-      "source": "BBC News",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T12:44:31+00:00"
     },
     {
       "id": "475b7fadbe12f4cbcad0",
