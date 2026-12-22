@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-22T14:00:43.522948+00:00",
+  "updated_at": "2026-12-22T14:05:23.926331+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-22T14:00:43.522948+00:00"
+      "checked_at": "2026-12-22T14:05:23.926331+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-22T14:00:43.522948+00:00"
+      "checked_at": "2026-12-22T14:05:23.926331+00:00"
     }
   },
   "items": [
+    {
+      "id": "63de41442675088c64c7",
+      "source": "BBC News",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T14:04:29+00:00"
+    },
     {
       "id": "d5fd219e3b7e2578b5f5",
       "source": "TGcom24",
@@ -45,13 +52,6 @@
       "title": "Iran blames US for deadly drone strike in Iraq",
       "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T12:47:13+00:00"
-    },
-    {
-      "id": "63de41442675088c64c7",
-      "source": "BBC News",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T12:47:12+00:00"
     },
     {
       "id": "2e1c0240d119de13e4fd",
