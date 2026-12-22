@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-22T11:40:25.265274+00:00",
+  "updated_at": "2026-12-22T11:45:28.065691+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-22T11:40:25.265274+00:00"
+      "checked_at": "2026-12-22T11:45:28.065691+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-22T11:40:25.265274+00:00"
+      "checked_at": "2026-12-22T11:45:28.065691+00:00"
     }
   },
   "items": [
+    {
+      "id": "63de41442675088c64c7",
+      "source": "BBC News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:42:30+00:00"
+    },
+    {
+      "id": "b31790ba6b536b177927",
+      "source": "BBC News",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:40:09+00:00"
+    },
     {
       "id": "bf82a9eaf4e099cad550",
       "source": "TGcom24",
@@ -54,13 +68,6 @@
       "published": "2026-12-22T09:20:00+00:00"
     },
     {
-      "id": "b31790ba6b536b177927",
-      "source": "BBC News",
-      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T09:13:47+00:00"
-    },
-    {
       "id": "c295c762584ee907824c",
       "source": "BBC News",
       "title": "Singapore jails man who punched passenger for reclining seat on flight",
@@ -101,13 +108,6 @@
       "title": "Mosca, nuovo bombardamento su un ponte a Zaporizhzhia",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-22-dicembre_120421284-202602k.shtml",
       "published": "2026-12-22T07:03:00+00:00"
-    },
-    {
-      "id": "63de41442675088c64c7",
-      "source": "BBC News",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T06:54:51+00:00"
     },
     {
       "id": "bd38b596e24b82963257",
