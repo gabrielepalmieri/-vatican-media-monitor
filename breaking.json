@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T08:55:22.124475+00:00",
+  "updated_at": "2026-12-22T09:00:54.931075+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-22T08:55:22.124475+00:00"
+      "checked_at": "2026-12-22T09:00:54.931075+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-22T08:55:22.124475+00:00"
+      "checked_at": "2026-12-22T09:00:54.931075+00:00"
     }
   },
   "items": [
@@ -24,6 +24,13 @@
       "title": "Germania, Merz boccia la commissione per valutare il divieto dell'AfD",
       "url": "https://www.tgcom24.mediaset.it/mondo/germania-merz-boccia-commissione-divieto-afd_120422424-202602k.shtml",
       "published": "2026-12-22T08:09:00+00:00"
+    },
+    {
+      "id": "52ce8b38554dfdf03758",
+      "source": "BBC News",
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T07:46:08+00:00"
     },
     {
       "id": "86ec517b82aaa660cdaf",
@@ -80,13 +87,6 @@
       "title": "Dopo lo scandalo Nvidia il Congresso Usa approva i controlli per l'export di chip per l'IA",
       "url": "https://www.tgcom24.mediaset.it/mondo/nvidia-congresso-usa-controlli-export-chip-ia_120420457-202602k.shtml",
       "published": "2026-12-22T05:02:00+00:00"
-    },
-    {
-      "id": "824790cd91bf9e3ddf6d",
-      "source": "BBC News",
-      "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T03:36:05+00:00"
     },
     {
       "id": "cc812b25d4ee823fb77d",
@@ -278,13 +278,6 @@
       "published": "2026-12-21T15:25:00+00:00"
     },
     {
-      "id": "b4d59d873355551f606e",
-      "source": "BBC News",
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:23:05+00:00"
-    },
-    {
       "id": "d73294ba2d47491f8112",
       "source": "TGcom24",
       "title": "Ponte Morandi, i giudici su Castellucci: \"Condotta non scusabile\"",
@@ -334,20 +327,6 @@
       "published": "2026-12-21T12:31:25+00:00"
     },
     {
-      "id": "d8a939b73671d14523bc",
-      "source": "BBC News",
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T12:15:31+00:00"
-    },
-    {
-      "id": "4f39265ac394a43416b5",
-      "source": "BBC News",
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T10:43:28+00:00"
-    },
-    {
       "id": "74376fd6a2df1e29bb69",
       "source": "BBC News",
       "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
@@ -355,60 +334,11 @@
       "published": "2026-12-21T09:41:29+00:00"
     },
     {
-      "id": "593b92f7cec4876f1d50",
-      "source": "BBC News",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T09:28:34+00:00"
-    },
-    {
-      "id": "693a600d8fd96b1ad311",
-      "source": "BBC News",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T07:25:04+00:00"
-    },
-    {
       "id": "e63070e85386edf3c265",
       "source": "BBC News",
       "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
       "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T06:24:40+00:00"
-    },
-    {
-      "id": "eecb2a7753e7c0d43ebb",
-      "source": "BBC News",
-      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
-      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T06:10:07+00:00"
-    },
-    {
-      "id": "0aba0c3248ca1a08ee53",
-      "source": "BBC News",
-      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:29:11+00:00"
-    },
-    {
-      "id": "623fa2a6ba1064ebef7d",
-      "source": "BBC News",
-      "title": "China detains 60 people in diseased pork scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T05:06:46+00:00"
-    },
-    {
-      "id": "e121f6e401f691f5b6e8",
-      "source": "BBC News",
-      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T04:56:57+00:00"
-    },
-    {
-      "id": "54fd98aee307dc4edb0e",
-      "source": "BBC News",
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T03:20:39+00:00"
     },
     {
       "id": "a053526142cd2aebe961",
