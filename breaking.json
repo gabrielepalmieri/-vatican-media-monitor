@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-23T23:05:40.899052+00:00",
+  "updated_at": "2026-12-23T23:10:29.503832+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-23T23:05:40.899052+00:00"
+      "ok": true,
+      "checked_at": "2026-12-23T23:10:29.503832+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-23T23:05:40.899052+00:00"
+      "checked_at": "2026-12-23T23:10:29.503832+00:00"
     }
   },
   "items": [
+    {
+      "id": "fcd2aa3d98aa17b43422",
+      "source": "TGcom24",
+      "title": "Messico, autobus precipita in un burrone nel Chiapas: almeno 13 morti",
+      "url": "https://www.tgcom24.mediaset.it/mondo/messico-autobus-morti_120487554-202602k.shtml",
+      "published": "2026-12-23T23:01:00+00:00"
+    },
     {
       "id": "32d289dadef3b40349dc",
       "source": "BBC News",
@@ -290,13 +297,6 @@
       "title": "Eisenkot a Trump: \"L'Iran pagherà prezzo molto alto se userà armi chimiche\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-23-dicembre_120464632-202602k.shtml",
       "published": "2026-12-23T08:00:00+00:00"
-    },
-    {
-      "id": "2652a5f89d1a87cd42d1",
-      "source": "TGcom24",
-      "title": "Ucraina, due morti in un massiccio attacco russo su Kiev: danneggiati edifici e strutture",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
-      "published": "2026-12-23T07:26:00+00:00"
     },
     {
       "id": "b8397534fd4c75a3913f",
