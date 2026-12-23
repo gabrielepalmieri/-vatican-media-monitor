@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:51:15.132472+00:00",
+  "updated_at": "2026-12-23T05:01:24.823228+00:00",
   "items": [
     {
       "id": "9ea2f6f6c7ff4594",
@@ -53,6 +53,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
       "cluster_id": "e21339cf62d9ea08",
       "cluster_sources": [
         "EL PAÍS"
@@ -113,6 +114,7 @@
       "kind": "news",
       "cluster_size": 5,
       "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
       "cluster_id": "590ad9224566d605",
       "cluster_sources": [
         "EWTN News",
@@ -192,6 +194,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
       "cluster_id": "ddf542995f4a6c82",
       "cluster_sources": [
         "infovaticana"
@@ -209,6 +212,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
       "cluster_id": "6d6cd0878f5897d9",
       "cluster_sources": [
         "infovaticana"
@@ -226,6 +230,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
       "cluster_id": "84325c02df3aad4d",
       "cluster_sources": [
         "infovaticana"
@@ -297,6 +302,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
       "cluster_id": "fc62a74dda3083d4",
       "cluster_sources": [
         "infovaticana"
@@ -379,7 +385,11 @@
       "cluster_id": "6caa8470e3b0d435",
       "cluster_sources": [
         "La Stampa"
-      ]
+      ],
+      "author": "Filippo Massara",
+      "article_url": "https://www.lastampa.it/novara/2026/12/23/news/novara_gorgonzola_dop_trump_agroalimentare_auricchio_leonardi_igor-15834965/amp/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00"
     },
     {
       "id": "77a2f83441585fd5",
@@ -419,6 +429,26 @@
       "cluster_id": "df4db9391d6931bb",
       "cluster_sources": [
         "domradio.de"
+      ]
+    },
+    {
+      "id": "81d8ed66a9c6af7f",
+      "title": "Pope Leo XIV SAYS Simbang Gabi in Vatican! Greets Filipinos! #shorts #pope #filipino #christmas",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45a19zeHh1dnhNUjV6dnA5UDFMYzYyOE5HZllqR2pSVjBKUVJ2X18yWlQyVlBqd00tSG1MQ1VSMEJqelFXOVhvRTZJN1pGVmo2N3JLcUVMQmhvWVJkblZiZ084THhNQ1pqelRaMzZUdzhTUQ?oc=5",
+      "source": "TikTok",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-23T04:00:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "@asia.spotlight",
+      "author_url": "https://www.tiktok.com/@asia.spotlight",
+      "account_checked_at": "2026-12-23T05:01:13.549791+00:00",
+      "cluster_id": "81d8ed66a9c6af7f",
+      "cluster_sources": [
+        "TikTok"
       ]
     },
     {
@@ -620,10 +650,10 @@
       "cluster_size": 1,
       "origin": "search",
       "author": "RFI avec AFP",
-      "author_url": "",
       "article_url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T03:20:45.812810+00:00",
+      "author_url": "",
       "cluster_id": "f38488ff331d5433",
       "cluster_sources": [
         "RFI"
@@ -1416,6 +1446,24 @@
       "cluster_sources": [
         "Il Messaggero",
         "la Repubblica"
+      ]
+    },
+    {
+      "id": "d59e7889642114e1",
+      "title": "O Papa Leão XIV nomeou, nesta terça-feira, 22 de dezembro, o Cardeal Sergio da Rocha, de 67 anos, até então Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil, como novo Arcebispo Metropolitano de São Paulo. Dom Sergio sucederá o Cardeal Odilo Pedro Scherer, que, após completar 75 anos, em setembrode 2024, havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico. Na mesma ocasião, Dom Odilo foi nomeado pelo Papa Administrador Apostólico da Arquidiocese de São Paulo, função que exercerá até a posse do novo Arcebispo, prevista para 13 de fevereiro de 2027, às 15h, na Catedral da Sé. Dom Sergio da Rocha será o oitavo Arcebispo Metropolitano de São Paulo.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX21UMHhSM3NNaXIxQkFnU1BlNVk3ZGdEN20wR0ZHN1BxbkhjbWRqQjkzcXUyVXZPSDZPRHYycGIxaVNlLU9NQjQ2T3Q1V2s3UkRJY3lRd3RHdS16WkdRRHI0QmVFZmhZcmVEbGthZDZrc2RZMWJ3OXYxcHljdE9SaDduNzhDY0VqcWNfRURB?oc=5",
+      "source": "Facebook",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-23T01:33:26+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-23T05:01:13.549791+00:00",
+      "cluster_id": "39329c270fe6e1b9",
+      "cluster_sources": [
+        "Facebook"
       ]
     },
     {
@@ -2217,7 +2265,7 @@
       "title": "Gobierno de México y el Vaticano coordinan la primera visita del papa León XIV para 2027",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMl94N3ltbllqMGVsN3VXUHhTZldTdVZuZFVUM2NrbjMwU3JxQUJsVWxSaTdvaUM5QTJoOWZTeFN1bFc0Zjh0VHI4STJ6dkN1bWcyYkk3NkpKVFlRQmNEellFdWF3aUthQlE4SEt6NGIxYmRBNUoxbi1oRUo2RXhFZjFVR0htRXAxWGpaWTd5LXJPQ3dyZ1UtTjBxeDRPSWh5ZmRYM0NpR0NkWGZVbHVRSF9FSU1VZTJkYlY3VExFbw?oc=5",
       "source": "Noticias24hrs.com.ve",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2026-12-23T00:03:57+00:00",
       "topic": "Papa Leone XIV",
@@ -5547,6 +5595,24 @@
       "cluster_id": "4ba35f3ce7fe7c9e",
       "cluster_sources": [
         "Renascença"
+      ]
+    },
+    {
+      "id": "a519613d8ff677a1",
+      "title": "Four Seasons Resort Los Cabos at Costa Palmas",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2I2MTJWY0lEWjl6S2VEZW5ObXpwbXJHdnRSQ21kRW16dnU0djEtQTA5SUVkWVREQVFCQjNMLXVTOGxZS1ZjOU9JY1NZXzMxNXRuMWl5T2xYNE1SaVpXV0h0RW9kVkhkbmNCSzl3MHhDcUdVYVVXbVV2eTllbXRJVmgxWDk0cDhmZlBBZzBqTU85cnBBdWZYWTJ3ajhkbFR3WmpR?oc=5",
+      "source": "The Times",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-22T21:09:32+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
+      "cluster_id": "a519613d8ff677a1",
+      "cluster_sources": [
+        "The Times"
       ]
     },
     {
@@ -9101,6 +9167,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Redacción Clarín",
+      "article_url": "https://www.clarin.com/informacion-general/abren-bancos-24-31-diciembre-sabe-asueto-bancario-2026_0_5abPzUevlI.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
+      "author_url": "",
       "cluster_id": "bfe77d218749b036",
       "cluster_sources": [
         "Clarin.com"
@@ -10492,7 +10563,7 @@
       "cluster_size": 1,
       "origin": "search",
       "account_checked_at": "2026-12-22T17:20:52.042779+00:00",
-      "cluster_id": "d78a48bc5a3c9a7b",
+      "cluster_id": "39329c270fe6e1b9",
       "cluster_sources": [
         "Facebook"
       ]
@@ -12598,7 +12669,7 @@
       "id": "4fe68bd150061b71",
       "title": "Der Papst zum Fest in 3D – auf Maxi-Screens in Rom und Mailand",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFp1VFJKZlY1dmRyTk5KZFJQZTdMVl9zV1ZWQ05nWkZCazNmanRHem9jRHlIYWF5bjVwUmtDUG95Q3l6aDNDUTN0UVNCWF9oWnFXRmFXVGd6YWZPZGg0cHRqallObEZsdWxXU05xSEhPS1hERXhSbG1COGNhVzlZMC1jY3VfSXBTVmJLa0NGMk1kbFUyMFZCOVhlX2NRT2FKbGxRQmcxRQ?oc=5",
-      "source": "katholisch.de",
+      "source": "Katholisch.de",
       "country": "Germania",
       "language": "Deutsch",
       "published": "2026-12-22T17:09:21+00:00",
@@ -12613,7 +12684,7 @@
       "author_url": "",
       "cluster_id": "4fe68bd150061b71",
       "cluster_sources": [
-        "katholisch.de"
+        "Katholisch.de"
       ]
     },
     {
@@ -16409,7 +16480,7 @@
       "title": "Se reúne Kimi Antonelli con el Papa León XIV en el Vaticano",
       "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQeGZ4eUJ6NjF0XzFXMnBKX2wzd2o0QWItX1lBTU5iSVQxOG4xbkJUMTBHdko1MG1pdW1XdXlOZnpqSm52RmNOTWc3TWR3aFNySzAtemFpeDdHRlZ5RkVqRl80d0NmVFBBZjRuRFRtWU1pT1ZqX0owOWtBcC1CbHR3VUQ0ZnpScW03a0dKbWRfU1VyWkRZUGlrbE9kb2c3NHdjZFNxM091czkyYUdFVjBmTmFpdTdySWwyeFR2aUtobFJQb1NWa3RkUVo4VFR5YWVoNktGTmZiRHlYd2dMalprTzBLeG80ZXBnczN3ZHdINjdsMmJfaHppN3VxenNsWDJGTUZBb3ZBTlQ0M09DMUVvWGhNZVRJTkNLQnRrZXZjcXQxZ21fWEs0S2J1MXJJcWZEWlpvLTQwM2RfX2cyYzRzUEg3M2xoZWRwMTVpS2piOXFUSlJNTnJLaHNYY09SQXdaUFZMMC1JbXN3M3FOVk0wdS02aVFrdTZuOHZ4NXpvNnpUZHZId3NaMDBLVjJ1YVFkV205cDZMdnJNSnpJUnk0R2FWRHF3Zw?oc=5",
       "source": "MURAL | Periodismo independiente",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-22T16:00:00+00:00",
       "topic": "Papa Leone XIV",
@@ -20713,7 +20784,7 @@
       "title": "Philippine Ambassador to the Holy See Raphael Lotilla said Pope Leo XIV is expected to visit the Philippines, though the timing of the apostolic journey has yet to be determined. In an interview with Bilyonaryo News Channel on December 15, Lotilla said the P",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpOFc1V0YwQTc0N3RXMTh2SnNlUGFGUVNkLV9odnVnSE9acnR3bXB2ZnZwcWtjSE50REdXYkE4cVF6Vm80elJvTGpsRmdfTy05aUE?oc=5",
       "source": "Instagram",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-22T14:30:07+00:00",
       "topic": "Papa Leone XIV",
@@ -22223,6 +22294,26 @@
       ]
     },
     {
+      "id": "f4de17eef67b02a8",
+      "title": "Christmas at the Vatican, an auspicious calendar event where thousands gather from across the globe - with Pope Leo XIV presiding over the ceremony. Join us for this wonderful Xmas Eve celebration on Thursday at 22:30. #SABC2",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrV3pWZXNDVVJoTG9xbDNnNHZ6OVc3TVZWRkh2elVKS2RXZkVsZUpTckEzMEtMLVZXRjJQR05BRE1YX0lERG1OWnZGQVEzTjVYRDhVRVM3VEU4ell3cHV0QmoxRU1Ddw?oc=5",
+      "source": "X",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-22T14:00:01+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "account_checked_at": "2026-12-22T23:20:53.072214+00:00",
+      "cluster_id": "50f2f462d338a7c2",
+      "cluster_sources": [
+        "Facebook",
+        "TikTok",
+        "X"
+      ]
+    },
+    {
       "id": "50f2f462d338a7c2",
       "title": "SABC2youbelong. . Christmas at the Vatican, an auspicious calendar event where thousands gather from across the globe - with Pope Leo XIV presiding over the ceremony. Join us for this wonderful Xmas Eve celebration on Thursday at 22:30. #SABC2",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXhZMzV6dmVtN2dGMXUybkRlbG4xZi1BWWF6VUkzVnZKeFN5MUp1eF9tR0lNb0hCLW84ZmdtaWlGYVBnUGZ3cnM1bUNDOTBXWkF4dnVyVzR5NGJmQ2tsU2lBS3NmTXZ1M0J2TUJwNmRyZGh3LVlQVk5SRGtpVGR6RDJ2SFFLMnA5dnhNbHphdVRQSjJQQUFIbnJJbGtVTV9P?oc=5",
@@ -22259,26 +22350,6 @@
       "cluster_sources": [
         "Facebook",
         "Instagram",
-        "X"
-      ]
-    },
-    {
-      "id": "f4de17eef67b02a8",
-      "title": "Christmas at the Vatican, an auspicious calendar event where thousands gather from across the globe - with Pope Leo XIV presiding over the ceremony. Join us for this wonderful Xmas Eve celebration on Thursday at 22:30. #SABC2",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrV3pWZXNDVVJoTG9xbDNnNHZ6OVc3TVZWRkh2elVKS2RXZkVsZUpTckEzMEtMLVZXRjJQR05BRE1YX0lERG1OWnZGQVEzTjVYRDhVRVM3VEU4ell3cHV0QmoxRU1Ddw?oc=5",
-      "source": "X",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-22T14:00:01+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 3,
-      "origin": "search",
-      "account_checked_at": "2026-12-22T23:20:53.072214+00:00",
-      "cluster_id": "50f2f462d338a7c2",
-      "cluster_sources": [
-        "Facebook",
-        "TikTok",
         "X"
       ]
     },
@@ -23375,6 +23446,25 @@
         "Instagram",
         "X",
         "YouTube"
+      ]
+    },
+    {
+      "id": "99be4637782f5c1b",
+      "title": "🚨 ÚLTIMA HORA: Papa Leão XIV a caminho de Portugal no próximo ano: saiba quando e onde",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYU5JT1hocEpIeG9FTWxzcjgzTUh2b2hzMnllYnc1ZnhfQU5XaEhZNTNXN3R3QlJ1N2MyazJMUllrc2swLXBkMlRHUGM4YVRtNUw1cXhfbVF6WGtTaEd1LTBxalM0c1JkUi00QXplTVQ4NDN1UGRVZzVUTUp5ZWloU1lFLVREaDFlWGFrNzl2M205NFFCS3dGbzdmMUk1d2FoQ3BCQUxnOGlHa2dOSWtnaDNPVGF3bHpmc01OcTVNaFhQWDJNTmZnSllFUko3MlFCQ2xCZEtHbzFhdndtaW40eHhGVGZwbFE?oc=5",
+      "source": "Facebook",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-22T13:39:32+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 2,
+      "origin": "search",
+      "account_checked_at": "2026-12-22T09:31:06.326578+00:00",
+      "cluster_id": "74eba41e5baf0f48",
+      "cluster_sources": [
+        "Facebook",
+        "X"
       ]
     },
     {
@@ -25321,24 +25411,6 @@
       ]
     },
     {
-      "id": "d06f5a91ac50e151",
-      "title": "🇻🇦 El papa León XIV pidió fortalecer la unidad de la Iglesia y profundizar la lucha contra los abusos en su discurso de Navidad Durante la tradicional audiencia navideña con los integrantes de la Curia Romana, el pontífice reflexionó sobre la misión de la Sa",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZazFTZi1fOFpiM0F5WHhJeUw4c3ZRRk5QUWtSTXpHa2ZoNy1BM2RsNl9pZkRzNUVsbkZFNnRGQ0c4WFFFZFZWbERxY3Jac3dpRkE?oc=5",
-      "source": "Instagram",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-22T13:00:03+00:00",
-      "topic": "Abusi e tutela",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-22T17:51:03.917098+00:00",
-      "cluster_id": "d06f5a91ac50e151",
-      "cluster_sources": [
-        "Instagram"
-      ]
-    },
-    {
       "id": "ab83716c9544e457",
       "title": "A possibilidade de uma deslocação do Papa Leão XIV, de 71 anos, a Portugal, em junho, está a ganhar força, embora ainda não exista qualquer confirmação oficial do Vaticano. Estão a ser preparados vários cenários para uma visita entre os dias 10 e 14 de",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16dEZTamhybDdwOG5hUUZpX1pFZGZqX0RCeDJMVm54VjZrRWotdjM4dXZpMWhqZHp0clRPbWcwX3JMYkphaHJXNUNBWV9Gb1NDX3AzUW14ODI4MzA1TkZv?oc=5",
@@ -25358,6 +25430,24 @@
         "Facebook",
         "Instagram",
         "X"
+      ]
+    },
+    {
+      "id": "d06f5a91ac50e151",
+      "title": "🇻🇦 El papa León XIV pidió fortalecer la unidad de la Iglesia y profundizar la lucha contra los abusos en su discurso de Navidad Durante la tradicional audiencia navideña con los integrantes de la Curia Romana, el pontífice reflexionó sobre la misión de la Sa",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZazFTZi1fOFpiM0F5WHhJeUw4c3ZRRk5QUWtSTXpHa2ZoNy1BM2RsNl9pZkRzNUVsbkZFNnRGQ0c4WFFFZFZWbERxY3Jac3dpRkE?oc=5",
+      "source": "Instagram",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-22T13:00:03+00:00",
+      "topic": "Abusi e tutela",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-22T17:51:03.917098+00:00",
+      "cluster_id": "d06f5a91ac50e151",
+      "cluster_sources": [
+        "Instagram"
       ]
     },
     {
@@ -25718,7 +25808,7 @@
       "title": "The towering walls of Vatican City weren’t just for show—they were built for survival. In the 9th century, after repeated Saracen raids, Pope Leo IV fortified St. Peter’s Basilica and the surrounding Christian community. What started as protection became the bou",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KRjNlYXhDc1lKZHZNdVN4VmNhOWt6aDJRN1laSkwxdlNkMEN1RDZnWlpEWEpNaWZ6cXFoM1VDRTdUdWNpUEEyUXZ3dmE3clRKSzRCOW93?oc=5",
       "source": "Instagram",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-22T12:50:35+00:00",
       "topic": "Attualità",
@@ -26187,7 +26277,7 @@
       "kind": "social",
       "cluster_size": 3,
       "origin": "search",
-      "account_checked_at": "2026-12-22T04:51:05.843409+00:00",
+      "account_checked_at": "2026-12-23T05:01:13.549791+00:00",
       "cluster_id": "10e0154d46200c5d",
       "cluster_sources": [
         "Facebook",
@@ -29260,26 +29350,6 @@
       ]
     },
     {
-      "id": "dd0d25750475b5be",
-      "title": "Papa Leão XIV nomeia cardeal Sergio da Rocha como novo arcebispo de São Paulo; posse será em fevereiro de 2027 https://t.co/x36fnQ8a8E",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56emE3UlR1RXBGTUx1UWZNYkdyRmdLb1A0TGZmSmxXc2dBQmU4ejZCcjRibXhXaXMxYnRLZFEwd2RQWGtUNm5YX0NUdnRaeE9uOTFPWU9UclJIZEhnelRncElWWXIxUGNMdXVv?oc=5",
-      "source": "X",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-22T11:45:32+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 3,
-      "origin": "search",
-      "account_checked_at": "2026-12-22T20:31:03.133720+00:00",
-      "cluster_id": "27164a5a44836ce2",
-      "cluster_sources": [
-        "Facebook",
-        "Instagram",
-        "X"
-      ]
-    },
-    {
       "id": "adfddfe8c18cbf39",
       "title": "Papa Leão XIV nomeia cardeal Sergio da Rocha como novo arcebispo de São Paulo; posse será em fevereiro de 2027 https://t.co/x36fnQ8a8E",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LYmdMVlhDSUM5dElKcUR3VGUzZ2tZSHJSNFB6RnFYaFpZY294RHVpRmNjLVFRbWtSUlNkQnFzOGJad1ZNRnRITDI5cUFiRzVGblpET2YxQjUyQ3JXcW5pbA?oc=5",
@@ -29294,6 +29364,26 @@
       "author": "g1 São Paulo",
       "author_url": "https://x.com/g1saopaulo",
       "account_checked_at": "2026-12-22T18:10:56.339213+00:00",
+      "cluster_id": "27164a5a44836ce2",
+      "cluster_sources": [
+        "Facebook",
+        "Instagram",
+        "X"
+      ]
+    },
+    {
+      "id": "dd0d25750475b5be",
+      "title": "Papa Leão XIV nomeia cardeal Sergio da Rocha como novo arcebispo de São Paulo; posse será em fevereiro de 2027 https://t.co/x36fnQ8a8E",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56emE3UlR1RXBGTUx1UWZNYkdyRmdLb1A0TGZmSmxXc2dBQmU4ejZCcjRibXhXaXMxYnRLZFEwd2RQWGtUNm5YX0NUdnRaeE9uOTFPWU9UclJIZEhnelRncElWWXIxUGNMdXVv?oc=5",
+      "source": "X",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-22T11:45:32+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "account_checked_at": "2026-12-22T20:31:03.133720+00:00",
       "cluster_id": "27164a5a44836ce2",
       "cluster_sources": [
         "Facebook",
@@ -29990,6 +30080,27 @@
       "cluster_id": "5eead0de0ce26ba7",
       "cluster_sources": [
         "la Repubblica"
+      ]
+    },
+    {
+      "id": "3f2e1c59aadfff21",
+      "title": "Paredes anticipó un 2027 especial para Boca: “Van a haber muchos Superclásicos”",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlU3Y3J5RUlmdHNjNWU4SDRSUVlCbXdCcW5HcUR0Z3k3TUFSN0pLN1dzVHNwUXZBZE5CM3NoeDQxbzJ5ZFVCNGkxSm5JbVU3ZEtTQTZQYVhZTGRrZ2Z5bTlHeUZjaGZEeVZhWG9nM0lnZUlPc082eVU0N1piRWEwVXVDM3NKblJPM0RKcnEzdzU0QVkzUDNNNGNmSDRVREhZajZIamw4blU2R1F3d2QxQm1EenU0aVlvS1pJaG44a9IB0wFBVV95cUxOajIzSWZfcVRHcnU0TE9YUnBWNDQyV1ZvQ1psdXlUOHZNUFBBbllvVVpRejNkbzZ2d2NuaWFHNTlTT1RtMHJxd1A1aUVoVUtNVDNyQWc0NGZpWUVIVGVWT2k5am5xdkVFOVpMSmx0ei1zRy0zRGU2YzBNcmpEVXppakM5RVo5cURNQ3VIRVpEb25PVHdIOGhFcjdNUmM1VnR4YzdibzdZTEM0MHh5cV9QSzFPb3hnZnptbmpQNGNkYmk4QmpoWE9VNEZOYkZ4T0k5dWdB?oc=5",
+      "source": "TN",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-22T11:32:23+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Fernando Bianculli",
+      "article_url": "https://tn.com.ar/deportes/futbol/2026/12/22/paredes-anticipo-un-2027-especial-para-boca-van-a-haber-muchos-superclasicos/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-23T05:01:04.838980+00:00",
+      "cluster_id": "3f2e1c59aadfff21",
+      "cluster_sources": [
+        "TN"
       ]
     },
     {
@@ -32103,24 +32214,6 @@
       ]
     },
     {
-      "id": "d59e7889642114e1",
-      "title": "O Papa Leão XIV nomeou, nesta terça-feira, 22 de dezembro, o Cardeal Sergio da Rocha, de 67 anos, até então Arcebispo Metropolitano de São Salvador da Bahia e Primaz do Brasil, como novo Arcebispo Metropolitano de São Paulo. Dom Sergio sucederá o Cardeal Odilo Pedro Scherer, que, após completar 75 anos, em setembrode 2024, havia apresentado ao Papa sua renúncia ao governo pastoral da Arquidiocese, conforme prevê o Código de Direito Canônico. Na mesma ocasião, Dom Odilo foi nomeado pelo Papa Administrador Apostólico da Arquidiocese de São Paulo, função que exercerá até a posse do novo Arcebispo, prevista para 13 de fevereiro de 2027, às 15h, na Catedral da Sé. Dom Sergio da Rocha será o oitavo Arcebispo Metropolitano de São Paulo.",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMURfaHBxd2x1RkttSGJnRC0yZkJmVXFrd2IzbGpPRVJNNEF1NW5sTUtyQ0RieTVEMHdiWFhJWmdQaGhQUzNGRktmWkRmeFFrOG9Dak9MT0tjOS1JekVjY1JGTlBRckRfM0xDVGlrVzdWbG1fTG9XOENvYkRPQnRSbFFNbXJqSW9RNXFRb0FvWEowc21hcjFNUEgtbDJ0MUp6NE1Od25iaDhLUjhrRFE1TGFTRVZoMVZaV0RPZG1ZNlNNYUQ3UkJ2bVpzLVdidmxCeS13elpTVGlZeWVIZGljSQ?oc=5",
-      "source": "Facebook",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-22T10:59:29+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-22T11:40:53.868706+00:00",
-      "cluster_id": "39329c270fe6e1b9",
-      "cluster_sources": [
-        "Facebook"
-      ]
-    },
-    {
       "id": "0adb75bf4e438c13",
       "title": "Kimi Antonelli, cel mai tânăr campion mondial din istoria Formulei 1, a fost primit alături de familia sa la Vatican de Papa Leon al XIV-lea. Pilotul italian, în vârstă de 20 de ani, i-a oferit Suveranului Pontif o cască pe care a semnat-o chiar în fața acestuia, cu de",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WV0tfZFp6dlN5MUtrMWpWTFAyWGRFMFhkRW5QTU1yRktUd0VMaFR5R1o4aGFQRzNiWEdLaWJVT2pmcWdKcmJva1owX0VSazgtZmhBTGZR?oc=5",
@@ -33598,6 +33691,7 @@
       "article_url": "https://www.abc.es/espana/madrid/quintos-ordenados-madrugadores-riegan-millones-orense-barcelona-20261222110115-nt.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T10:41:02.499671+00:00",
+      "author_url": "",
       "cluster_id": "ee999f36eb5de73d",
       "cluster_sources": [
         "ABC"
@@ -36245,25 +36339,6 @@
       "cluster_id": "ca08589a72705eab",
       "cluster_sources": [
         "Facebook"
-      ]
-    },
-    {
-      "id": "99be4637782f5c1b",
-      "title": "🚨 ÚLTIMA HORA: Papa Leão XIV a caminho de Portugal no próximo ano: saiba quando e onde",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYU5JT1hocEpIeG9FTWxzcjgzTUh2b2hzMnllYnc1ZnhfQU5XaEhZNTNXN3R3QlJ1N2MyazJMUllrc2swLXBkMlRHUGM4YVRtNUw1cXhfbVF6WGtTaEd1LTBxalM0c1JkUi00QXplTVQ4NDN1UGRVZzVUTUp5ZWloU1lFLVREaDFlWGFrNzl2M205NFFCS3dGbzdmMUk1d2FoQ3BCQUxnOGlHa2dOSWtnaDNPVGF3bHpmc01OcTVNaFhQWDJNTmZnSllFUko3MlFCQ2xCZEtHbzFhdndtaW40eHhGVGZwbFE?oc=5",
-      "source": "Facebook",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-22T09:19:13+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 2,
-      "origin": "search",
-      "account_checked_at": "2026-12-22T09:31:06.326578+00:00",
-      "cluster_id": "74eba41e5baf0f48",
-      "cluster_sources": [
-        "Facebook",
-        "X"
       ]
     },
     {
@@ -39031,24 +39106,6 @@
       ]
     },
     {
-      "id": "858b79313c7547ae",
-      "title": "Das Papstjahr im Überblick: So prägte Leo XIV. 2026 | Volle Kanne",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wd01qNkUweG5EZEo1QnJTRHVvSnNYYjUydFpRWHNYZVR4R3BZUUZTUFZ6NjJWUThjR3QyTFpiRmNYN3BCYmhaLXFrN3dFZnVtN1lvMW9ndW1FOEJ0cjhZNWJKZFZxWjRrRy1YVkRiYmRhbzRnQ0pNT3NzN2lCUQ?oc=5",
-      "source": "ZDFheute",
-      "country": "Germania",
-      "language": "Deutsch",
-      "published": "2026-12-22T08:05:00+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-22T17:31:00.615672+00:00",
-      "cluster_id": "858b79313c7547ae",
-      "cluster_sources": [
-        "ZDFheute"
-      ]
-    },
-    {
       "id": "d3f230d9886899c1",
       "title": "Weihnachten im Vatikan: Über das Wirken Papst Leos XIV. und ein Ausblick auf 2027 | Volle Kanne",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenJ3cGpVeHAzejRpUEZibXlZZzVXcm1ScnhjRmFjU2NLV1R6ZGRsUS12c1AwZGNxNUZscmFLSzF2QWJJa0xtbUIzdUVQd3c0eUxtTGx5dnpTcjVwVG5yWGRWTkdwNnNldmRfenR4X0Q2bkotLTlZOHRKUGlYMUdaaTJMMGtuRnB5OGM1OGt2aWtBcTdBY1E?oc=5",
@@ -39062,6 +39119,24 @@
       "origin": "search",
       "byline_checked_at": "2026-12-22T10:41:02.499671+00:00",
       "cluster_id": "d3f230d9886899c1",
+      "cluster_sources": [
+        "ZDFheute"
+      ]
+    },
+    {
+      "id": "858b79313c7547ae",
+      "title": "Das Papstjahr im Überblick: So prägte Leo XIV. 2026 | Volle Kanne",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wd01qNkUweG5EZEo1QnJTRHVvSnNYYjUydFpRWHNYZVR4R3BZUUZTUFZ6NjJWUThjR3QyTFpiRmNYN3BCYmhaLXFrN3dFZnVtN1lvMW9ndW1FOEJ0cjhZNWJKZFZxWjRrRy1YVkRiYmRhbzRnQ0pNT3NzN2lCUQ?oc=5",
+      "source": "ZDFheute",
+      "country": "Germania",
+      "language": "Deutsch",
+      "published": "2026-12-22T08:05:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-22T17:31:00.615672+00:00",
+      "cluster_id": "858b79313c7547ae",
       "cluster_sources": [
         "ZDFheute"
       ]
@@ -43283,6 +43358,24 @@
       ]
     },
     {
+      "id": "4ab809252de8ef20",
+      "title": "Résultats des élections européennes 2024 à Saint-Priest 69800",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ubXJFUzJRbUJpaTJWTFptcjFxU1pndXNBWkh4Nl9xeFV3d1picjFzU2ZIbUViaUtGZzNBMWdqTDRuWXdYUXQ2cUZIV2VXWmdvNDl1RURybENVUmg0dzhWOWhXSkpzMF9MWTBONnZOMm91VkVzLWNEZQ?oc=5",
+      "source": "Le Monde.fr",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2026-12-22T04:58:53+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-23T01:10:45.731049+00:00",
+      "cluster_id": "2f72c6d6b9931777",
+      "cluster_sources": [
+        "Le Monde.fr"
+      ]
+    },
+    {
       "id": "24e3f03e44cf0295",
       "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0?oc=5",
@@ -43606,7 +43699,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-22T04:51:05.843409+00:00",
+      "account_checked_at": "2026-12-23T05:01:13.549791+00:00",
       "cluster_id": "a04385be09fee42c",
       "cluster_sources": [
         "Instagram"
@@ -44512,24 +44605,6 @@
       "cluster_id": "52eba276d820a69d",
       "cluster_sources": [
         "la Repubblica"
-      ]
-    },
-    {
-      "id": "4ab809252de8ef20",
-      "title": "Résultats des élections européennes 2024 à Saint-Priest 69800",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ubXJFUzJRbUJpaTJWTFptcjFxU1pndXNBWkh4Nl9xeFV3d1picjFzU2ZIbUViaUtGZzNBMWdqTDRuWXdYUXQ2cUZIV2VXWmdvNDl1RURybENVUmg0dzhWOWhXSkpzMF9MWTBONnZOMm91VkVzLWNEZQ?oc=5",
-      "source": "Le Monde.fr",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2026-12-22T03:58:40+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-23T01:10:45.731049+00:00",
-      "cluster_id": "2f72c6d6b9931777",
-      "cluster_sources": [
-        "Le Monde.fr"
       ]
     },
     {
@@ -47621,7 +47696,7 @@
       "title": "El papa León XIV pidió no olvidar en esta Navidad a quienes carecen de vivienda, electricidad, agua potable y atención médica, recordando que la fe exige solidaridad y empatía con los desfavorecidos. https://t.co/8AJG9IIJJF",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VN3ZXSVpuWGhUVlhvQUlNS0ZMRkQ3dzNiUVB2OUpmWVF6VTl4MTliY3QyTF95VHlmM0ZhYmZZZVBfZEFTMWhFaGRBTVpaZXpqUV9mNHVrV25id1NMWnNhVnpMYzRDVEU?oc=5",
       "source": "X",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2026-12-22T00:27:00+00:00",
       "topic": "Papa Leone XIV",
@@ -48052,25 +48127,6 @@
       "cluster_id": "e91f98b89a08031f",
       "cluster_sources": [
         "MotorBiscuit"
-      ]
-    },
-    {
-      "id": "d66a4b0fbb9f1cbb",
-      "title": "Ángelus con el Papa León XIV 🇻🇦 - Domingo 27/diciembre/2026",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ndmprd1Q2OGppZnI1QWg1ajVFbU5JbDRrZ2ViQlc5bHVzdVNYRXFDVDdwbV9VM01LNUxYcUZFWTVGZy02YUlkZ0pNeGMtMjNOdnhsYWp3?oc=5",
-      "source": "YouTube",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-22T00:08:30+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 2,
-      "origin": "search",
-      "account_checked_at": "2026-12-22T01:21:22.365356+00:00",
-      "cluster_id": "0d745d3a4bc754bb",
-      "cluster_sources": [
-        "ABC",
-        "YouTube"
       ]
     },
     {
@@ -48820,13 +48876,12 @@
       "published": "2026-12-21T23:26:38+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-21T23:50:45.270983+00:00",
       "cluster_id": "0d745d3a4bc754bb",
       "cluster_sources": [
-        "ABC",
-        "YouTube"
+        "ABC"
       ]
     },
     {
@@ -56341,7 +56396,7 @@
       "title": "VATICAN: POPE LEO XIV WELCOMES RUSSIA-UKRAINE CHRISTMAS TRUCE, URGES PEACE",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03RHB2MWRKaC1CWHVkYUhTNDBRMzFkbkdTbTJ0bllqdTEyNTBlUWxPS1FvdWlBVmhuMTg4SXBpTlpDNkgzV0VhSXdWcXBwejN4NWFEU2pB?oc=5",
       "source": "YouTube",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-21T19:55:16+00:00",
       "topic": "Papa Leone XIV",
@@ -63100,28 +63155,6 @@
       ]
     },
     {
-      "id": "be84c23d635b2d5a",
-      "title": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85Q0EwSURhSU1KN0hKZmFwYVJXaWY1SklTVFBNV3pvcU1hbFdwdkt0Z250MG00T0lFdk15X3VHRzZxVkpxeDdJ?oc=5",
-      "source": "TASS",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-21T17:25:43+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "TASS",
-      "article_url": "https://tass.com/economy/2238971",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-21T18:01:00.853732+00:00",
-      "author_url": "",
-      "cluster_id": "be84c23d635b2d5a",
-      "cluster_sources": [
-        "TASS"
-      ]
-    },
-    {
       "id": "224cc74bd92f3055",
       "title": "Strengthening cooperation at CIS remains Russia’s foreign policy priority — Putin",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9aR0JDekRINVQzcWxTNXhBaDJUWFZtT2lONlNEVy1nVjdRbl9vZVFoNEp3V1l1U0IzR1AxQUZ1b1RFb1Y1VlNNdtIBTkFVX3lxTFBtdjdHY2pwT2FEYWhZSkNrdFZYSURCUFNxWGFNUzRnQ2c4WVNXcGJGLWJBV3lYZlA3UzBDUkNDTUpPTi1tY2tMVFlQNXZ4QQ?oc=5",
@@ -63139,6 +63172,28 @@
       "byline_checked_at": "2026-12-21T18:01:00.853732+00:00",
       "author_url": "",
       "cluster_id": "224cc74bd92f3055",
+      "cluster_sources": [
+        "TASS"
+      ]
+    },
+    {
+      "id": "be84c23d635b2d5a",
+      "title": "Gazprom Neft to start production at Yamal’s largest oil field in 30 years in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85Q0EwSURhSU1KN0hKZmFwYVJXaWY1SklTVFBNV3pvcU1hbFdwdkt0Z250MG00T0lFdk15X3VHRzZxVkpxeDdJ?oc=5",
+      "source": "TASS",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-21T17:25:43+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "TASS",
+      "article_url": "https://tass.com/economy/2238971",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-21T18:01:00.853732+00:00",
+      "author_url": "",
+      "cluster_id": "be84c23d635b2d5a",
       "cluster_sources": [
         "TASS"
       ]
@@ -63808,7 +63863,7 @@
       "title": "Pope Leo XIV has urged the Roman Curia to spare no effort in preventing and combating sexual abuse, abuse of power, and abuse of conscience within the Chur...",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05T1hnMVp3UUNySmVCQzZmYVBmZHNoS3picnNuY2FWdXFtdklDc1hqS2FqejNCN241Sm5GS0NiSnUyLTRTWFJsY2hyeTFYYUpldTZFcHhlT0ZTSldEQjdrUGNvdGNXRWY2b3dRTDNDbDZ1N3M?oc=5",
       "source": "YouTube",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-21T17:19:29+00:00",
       "topic": "Abusi e tutela",
@@ -71247,7 +71302,7 @@
       "title": "El Papa León XIV recibe a Kimi Antonelli en el Vaticano 👏🇮🇹 El camp...",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQklqRGlQOUV4RUUyZkxOckxrRUoxNW5nQmZYWFhPNmhLM2ZNejZZOHEtMHB3MmFSYkctdVpBdEtCU3Z1YVBCeVJndFlTb1YxZmNqdHBpSkNIUnlsT2VQLTNxQzlHeEFjRzlNVWNPRW0xa1VwZ0NjLW9ieWJzR0JZWXVmTHg4dw?oc=5",
       "source": "TikTok",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2026-12-21T15:42:12+00:00",
       "topic": "Papa Leone XIV",
@@ -92784,28 +92839,6 @@
       ]
     },
     {
-      "id": "11624fb8cdc7c858",
-      "title": "Press review: Allies seek Ukraine funding as Trump may target Cuba in military operation",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBycDNkdkxNOHBDMkE5SHlOM0hibk45RDBHMm9HaGtVbmt1UDJoT3RmcDEwSWR4d3pIeHM5Vlg2Um5zZktwMTFwa3dQXzjSAVJBVV95cUxOWHFyckU4N05WZ3FuaC1SWUlGelkzYkZIZkZaeTFGaDlvSWVLSWFOcVBvTkp1dGpGVTBVOXFSWERocEVOTllXUy1DVHhCcWg2dGhB?oc=5",
-      "source": "TASS",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-21T10:02:53+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "TASS",
-      "article_url": "https://tass.com/pressreview/2238621",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-22T21:01:07.336548+00:00",
-      "author_url": "",
-      "cluster_id": "11624fb8cdc7c858",
-      "cluster_sources": [
-        "TASS"
-      ]
-    },
-    {
       "id": "e0b8fa6d8108a4a9",
       "title": "Battlegroup Center artillery strikes Ukrainian UAV control post in Dnepropetrovsk area",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5oTVFXaVpmak5CeHdtMHpNYnlBS1RFeUQ5Rm5qQlFVUXh1NjM3d05YVHpJNmNGUHZIb2dCdVRNcG1XYVZpTXFYRNIBTkFVX3lxTFA1cHo5NDdiVFJkamRqZ2tiRy1LXzVUc2xGdnl5eEUxLWpjNzlVbWZ6VlotMV91TXVkektCSkFwVVhIRWwycmRWT0tzOFctQQ?oc=5",
@@ -92823,6 +92856,28 @@
       "byline_checked_at": "2026-12-22T21:01:07.336548+00:00",
       "author_url": "",
       "cluster_id": "e0b8fa6d8108a4a9",
+      "cluster_sources": [
+        "TASS"
+      ]
+    },
+    {
+      "id": "11624fb8cdc7c858",
+      "title": "Press review: Allies seek Ukraine funding as Trump may target Cuba in military operation",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBycDNkdkxNOHBDMkE5SHlOM0hibk45RDBHMm9HaGtVbmt1UDJoT3RmcDEwSWR4d3pIeHM5Vlg2Um5zZktwMTFwa3dQXzjSAVJBVV95cUxOWHFyckU4N05WZ3FuaC1SWUlGelkzYkZIZkZaeTFGaDlvSWVLSWFOcVBvTkp1dGpGVTBVOXFSWERocEVOTllXUy1DVHhCcWg2dGhB?oc=5",
+      "source": "TASS",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-21T10:02:53+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "TASS",
+      "article_url": "https://tass.com/pressreview/2238621",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-22T21:01:07.336548+00:00",
+      "author_url": "",
+      "cluster_id": "11624fb8cdc7c858",
       "cluster_sources": [
         "TASS"
       ]
@@ -93184,7 +93239,7 @@
       "title": "Pope Leo XIV's Christmas Greetings to the Roman Curia | LIVE from the Hall of Benedictions, Vatican",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1dUFkY0xIQlM0Nl8tMGNJdks1UHp3T1p0bzN6dDA3cXBQd1N3d2NhNkhHLXIyd3BZTFpOVll0WGRORzlWN3VQVzFEQWxqMW1LY3hzYTNpX0dVLVpQeG1BVk9UVUhCV21SRmVtdTZGcV82OWNXZTY0OW4zZlo?oc=5",
       "source": "YouTube",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-21T09:47:29+00:00",
       "topic": "Papa Leone XIV",
@@ -95478,6 +95533,23 @@
       ]
     },
     {
+      "id": "6e8e419d6f88aa4a",
+      "title": "ore 9:25 - UDIENZA DI PAPA LEONE XIV ALLA CURIA ROMANA E DIPENDENTI DEL VATICANO - 21\\12\\2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAybGw2UXhIWGtYck9EelEtTjIzTm5NQ1pOU25lcndNNXk1QWQtVnpBU0JCUXBnMUdaUG1mV3EtNUh0M1Jfc05OY1pCS056UXQ5TWczN21R?oc=5",
+      "source": "YouTube",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-21T08:16:11+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "15300be539a098d0",
+      "cluster_sources": [
+        "YouTube"
+      ]
+    },
+    {
       "id": "1685a2c049c7f631",
       "title": "Patriarch Pizzaballa zeigt sich über Situation in Gaza erschrocken",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2UtbzBKdk9UTmVtZXlVNXBJOUgyeUFncnUyZ09GaXNua29SNEtDSXdNeWJLaVVQTnVkLTdjcVpMSXVnUGZtRGZpZzl6NXE3VDZUdks2WWFxLURiSnVkWmZ0UnkwQXpDWVhLQy04LVJvX09LTHFKc1U5dGE3dEFpN3UzTjFuaEUwbWZtSUhkY3B4eG1RUE1IUHNlQTc?oc=5",
@@ -95793,23 +95865,6 @@
       ]
     },
     {
-      "id": "1dc3920b70150a9a",
-      "title": "Mmc Death in The Vatican – Thrilling Murder Mystery Games",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnUxVzUzTkIxbk1EaVVVZ1dHODNWcHFVR3otQ3FTQWpwbGQzNXFraklwOEowbjM2ZURxU1NoNTBfQXp1bURTS1ZFa2F5QXB2WXlmUDlJbVN2aVdNemlBUlRUbU10LVRoUzV6YnVRbzVlVUxmVm5samdIRjNMck9NRGQxZS1KQ1BXaXNKbmc0bFE0b2ppX1hlWWV4NFBjdw?oc=5",
-      "source": "TikTok",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-21T08:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "1dc3920b70150a9a",
-      "cluster_sources": [
-        "TikTok"
-      ]
-    },
-    {
       "id": "6f357c1b313ea853",
       "title": "The Pope Jennifer Hudson",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83UW1nM2FueFl3dzdLMjV4NHE0czh3bW9KVWNVaUNHYUp5UGpCU3dTbUNQSzE1YmFIaFpWdnhyU3RjaE8wSUdIS3gwb3VDRHRlLTAtTnNlYmd3cjV3M2RRMFBBSFRhYkE?oc=5",
@@ -95825,23 +95880,6 @@
       "cluster_sources": [
         "TikTok",
         "voz.us"
-      ]
-    },
-    {
-      "id": "2bfae8f52926b0cd",
-      "title": "Lou Ferrigno Meets The Pope",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mQlJxTDNNbnFwUTA4dTRFc2FpTGgwcXVCRTJlRTBnMkpkUHRmWHJfOXc5YnU1TjNjc2l2eEhBRFRvenZzWlpFVnhuMG5SbmpnSlh2c2tmamRkallLRlJIVWtzQjJueXNpc3Bj?oc=5",
-      "source": "TikTok",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-21T08:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "2bfae8f52926b0cd",
-      "cluster_sources": [
-        "TikTok"
       ]
     },
     {
@@ -95944,6 +95982,40 @@
       "cluster_id": "9b7b5601087b0d1c",
       "cluster_sources": [
         "Clarin.com"
+      ]
+    },
+    {
+      "id": "1dc3920b70150a9a",
+      "title": "Mmc Death in The Vatican – Thrilling Murder Mystery Games",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRnUxVzUzTkIxbk1EaVVVZ1dHODNWcHFVR3otQ3FTQWpwbGQzNXFraklwOEowbjM2ZURxU1NoNTBfQXp1bURTS1ZFa2F5QXB2WXlmUDlJbVN2aVdNemlBUlRUbU10LVRoUzV6YnVRbzVlVUxmVm5samdIRjNMck9NRGQxZS1KQ1BXaXNKbmc0bFE0b2ppX1hlWWV4NFBjdw?oc=5",
+      "source": "TikTok",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-21T08:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "1dc3920b70150a9a",
+      "cluster_sources": [
+        "TikTok"
+      ]
+    },
+    {
+      "id": "2bfae8f52926b0cd",
+      "title": "Lou Ferrigno Meets The Pope",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mQlJxTDNNbnFwUTA4dTRFc2FpTGgwcXVCRTJlRTBnMkpkUHRmWHJfOXc5YnU1TjNjc2l2eEhBRFRvenZzWlpFVnhuMG5SbmpnSlh2c2tmamRkallLRlJIVWtzQjJueXNpc3Bj?oc=5",
+      "source": "TikTok",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-21T08:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "2bfae8f52926b0cd",
+      "cluster_sources": [
+        "TikTok"
       ]
     },
     {
@@ -97126,7 +97198,7 @@
       "title": "Papa León XIV: palabras sobre fe, esperanza y solidaridad",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdFBaWFRqdURxN0FoMVlYbXlfeFA4OVdyYjdLV0dBcjk0UDFJQk9NWmFPUHFzS1Z3UFJySTNfNXptNC16ZV80bmFLWDE4RzU3dExwcUNqbDJKdndsZV9NVW9SYlFnNVNmYjdQQlR5MVNoOUZmRDhGYzVISmotaFhWcVg1YjNRRF9jY2c?oc=5",
       "source": "TikTok",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2026-12-21T06:12:08+00:00",
       "topic": "Papa Leone XIV",
@@ -98030,28 +98102,6 @@
       "cluster_id": "847703557aac13e6",
       "cluster_sources": [
         "Renascença"
-      ]
-    },
-    {
-      "id": "42b522689ead7318",
-      "title": "Obispo mexicano pide reconocer en el migrante a “Jesús, nacido en Belén”",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1pVemJPdk81TXBTQUNaWWpfMnZockY5Tl9PT0RYSnU1UjZnamVycVRSclV5Qngtc2lyVWNRb3BLTzBWRmUwSmJ2TmpzSVZHZVFqMUNpWHVfeEtfYzk5TlRIRjVEcU5rdW5IR0ZFeVNPTTQ5Mmc1c2x4ekVDREljM05OZHhTcC1INEp1cFhnMTBMLS1KQ3daZDdMWGxnOUtaYUJVSzBhWGZPVXNsVXpWMHRPc0Q?oc=5",
-      "source": "Vida Nueva",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-21T04:40:57+00:00",
-      "topic": "Società e diritti",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "ralcantara, Roberto Alcántara ",
-      "article_url": "https://www.vidanuevadigital.com/2026/12/21/obispo-mexicano-pide-reconocer-en-el-migrante-a-jesus-nacido-en-belen/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-23T04:30:57.428541+00:00",
-      "author_url": "",
-      "cluster_id": "42b522689ead7318",
-      "cluster_sources": [
-        "Vida Nueva"
       ]
     },
     {
@@ -104970,41 +105020,6 @@
       ]
     },
     {
-      "id": "866e63d3d2ce4d7b",
-      "title": "'I wanted him to stop falling down' - Moyes on exchange with Barry",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84d3BKNEx4dWxNYXJrX2RFbEtjTHh3czVsT2RCX2dibXpmaEVtUDNPTU9Ed2Q4WDMtYW4tRzE4NlBqTmptazlZM1dGRzkyTk5DZEk2TURsUW1MU3VtYS0xRHd5OURmb3dD?oc=5",
-      "source": "BBC",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-20T18:04:36+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-20T20:30:49.725067+00:00",
-      "cluster_id": "866e63d3d2ce4d7b",
-      "cluster_sources": [
-        "BBC"
-      ]
-    },
-    {
-      "id": "189f73e45857af16",
-      "title": "Lula llama a crear un «bloque fuerte» en Suramérica para defender sus intereses",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSDdOX2dfMU5wT2NWUTJpbHdNMXJobXZ0UTBxbGV0Z3dzVnNQWGxlN0d5NEtuRURyckdfZjJ1NVl6T2hGczdYZ2tDaTVXbmFaU0ZnYnZoRlZqQ3VuX2Z1a2J6RmFFc1lIbDVXTU5Tek9rQUx4RjBTdg?oc=5",
-      "source": "EFE - Agencia de noticias",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-20T18:03:58+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "189f73e45857af16",
-      "cluster_sources": [
-        "EFE - Agencia de noticias"
-      ]
-    },
-    {
       "id": "7343ec97b87fb1ba",
       "title": "Messa speciale di Leone XIV ai Parioli, tra i presenti anche Sergio Mattarella",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JnNjlZdVhpUVRaejhGUURRTDBGcURFb0VKTVVtcXFYYkRzM085TklibDhiMmx1eWUzaVVybHg1WjBPbGQ2ZzhobkNEWTZsMkhmSkFoNVptZGlMZXFYSHdUcUwybkFMWGdDVUt2NlU5U0pDREpCQnBmSVFwXzJhcWcwVjVySDNwWEZiRkpCNHlFVkxRNEFXX0llaFF0b2thNHpqLU5qbjhuMXRCNjJScExBYTRKRERKRzRnMTNYOTdWeTQ2eTRFVkpEajJ1RmFhZHp3WnZvNNIBZkFVX3lxTE1NendYMVRkb0phUWR3ME1vazZORkk1TUUtVUVWUDFGc0pndDBZS2pDU05KUFEzYmZ4MmpKMjV3bHk2dldUbFZaTERNUjhCME9CY0pHemF6QnRQZEZzSm1DQkIyWURaQQ?oc=5",
@@ -109287,7 +109302,7 @@
       "country": "Spagna",
       "source": "Vida Nueva",
       "group": "Testata",
-      "count": 43,
+      "count": 42,
       "last_seen": "2026-12-23T02:02:10+00:00",
       "item_ids": [
         "86ead2e45d77e68a",
@@ -109330,7 +109345,6 @@
         "adc3e6735d6d65dc",
         "dadbae23e646067b",
         "e90702f0cd456bbd",
-        "42b522689ead7318",
         "255eb032438d5454",
         "0a7c4752a6ef8add"
       ]
@@ -109440,7 +109454,7 @@
       "country": "America Latina",
       "source": "TN",
       "group": "Testata",
-      "count": 57,
+      "count": 58,
       "last_seen": "2026-12-22T15:54:47+00:00",
       "item_ids": [
         "83f342a87698201d",
@@ -109456,6 +109470,7 @@
         "6299fddb8729785b",
         "982e4ec6eec23773",
         "d382737757b2f6a0",
+        "3f2e1c59aadfff21",
         "5374c88ec5d9b269",
         "4ab3dac2df59994f",
         "3e0ae1d281b00fb5",
@@ -109898,10 +109913,10 @@
         "41d67eea1e590c5a",
         "8e6466e92b809146",
         "0b230d49ba5a1df3",
+        "4ab809252de8ef20",
         "fce89f9df2b2fdd5",
         "2f72c6d6b9931777",
         "2f2ecd012d020b9b",
-        "4ab809252de8ef20",
         "5616016f492f7f81",
         "c4abe8a90a702d59",
         "085bb2d42209682f",
@@ -110751,7 +110766,7 @@
       "country": "Regno Unito",
       "source": "BBC",
       "group": "Testata",
-      "count": 60,
+      "count": 59,
       "last_seen": "2026-12-22T19:53:44+00:00",
       "item_ids": [
         "10d3302b93c06dc9",
@@ -110812,8 +110827,7 @@
         "16d7c71ad001a668",
         "961e15ab05906218",
         "f58a8a05d45f2285",
-        "c6fbce83629aceea",
-        "866e63d3d2ce4d7b"
+        "c6fbce83629aceea"
       ]
     },
     {
@@ -110874,12 +110888,13 @@
       "country": "Regno Unito",
       "source": "The Times",
       "group": "Testata",
-      "count": 18,
+      "count": 19,
       "last_seen": "2026-12-23T04:11:11+00:00",
       "item_ids": [
         "edf6517af083d0a2",
         "bd3d46f18b77e720",
         "020163e86d123485",
+        "a519613d8ff677a1",
         "943d50e4b574d93e",
         "7bd78066e8fd76e8",
         "d70fbbc390b7e8ab",
@@ -111613,7 +111628,7 @@
       "country": "Spagna",
       "source": "EFE",
       "group": "Agenzia",
-      "count": 24,
+      "count": 23,
       "last_seen": "2026-12-22T15:00:51+00:00",
       "item_ids": [
         "6c1f037a8b873020",
@@ -111638,8 +111653,7 @@
         "5543ab2da1ac58c2",
         "206edd9a0cc1f5f9",
         "cbec83c551f32324",
-        "e45ad5e4ad4910e4",
-        "189f73e45857af16"
+        "e45ad5e4ad4910e4"
       ]
     },
     {
@@ -111756,8 +111770,8 @@
         "23fa6912f6a06d4e",
         "7d39a904347e4168",
         "808bd42dadb02ab5",
-        "be84c23d635b2d5a",
         "224cc74bd92f3055",
+        "be84c23d635b2d5a",
         "a81fe9c5c23a596f",
         "6d11deebbaa8878b",
         "455c4294d4558a5b",
@@ -111807,8 +111821,8 @@
         "6b7b0996b43b2b48",
         "c8610e4bb0ed1a1c",
         "241e066f4e013d10",
-        "11624fb8cdc7c858",
         "e0b8fa6d8108a4a9",
+        "11624fb8cdc7c858",
         "320449e60cd16e78",
         "59874a99688d0e2c",
         "f9ab513c361f39e6",
