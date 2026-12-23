@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-23T12:30:39.074211+00:00",
+  "updated_at": "2026-12-23T12:35:26.837405+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-23T12:30:39.074211+00:00"
+      "checked_at": "2026-12-23T12:35:26.837405+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-23T12:30:39.074211+00:00"
+      "checked_at": "2026-12-23T12:35:26.837405+00:00"
     }
   },
   "items": [
+    {
+      "id": "644e2c99ebcc91f7e24a",
+      "source": "TGcom24",
+      "title": "Finlandia, abbattuto un drone sospetto",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
+      "published": "2026-12-23T12:30:00+00:00"
+    },
     {
       "id": "6bb894db54517d671978",
       "source": "BBC News",
@@ -299,13 +306,6 @@
       "published": "2026-12-22T17:11:51+00:00"
     },
     {
-      "id": "58ef8dbb9e2a3305b52b",
-      "source": "TGcom24",
-      "title": "Ucraina, Zelensky sente Trump: \"In arrivo missili intercettori, sono grato\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-22-dicembre_120421284-202602k.shtml",
-      "published": "2026-12-22T16:43:00+00:00"
-    },
-    {
       "id": "44d62afde41d8baa4451",
       "source": "BBC News",
       "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
@@ -346,13 +346,6 @@
       "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
       "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T06:00:17+00:00"
-    },
-    {
-      "id": "5a971b700fa1049f7ed6",
-      "source": "BBC News",
-      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T00:34:03+00:00"
     }
   ]
 }
