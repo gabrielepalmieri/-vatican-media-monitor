@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-24T12:35:41.807033+00:00",
+  "updated_at": "2026-12-24T12:40:44.048367+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T12:35:41.807033+00:00"
+      "checked_at": "2026-12-24T12:40:44.048367+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T12:35:41.807033+00:00"
+      "checked_at": "2026-12-24T12:40:44.048367+00:00"
     }
   },
   "items": [
+    {
+      "id": "23a833ed2eacb02c6bef",
+      "source": "TGcom24",
+      "title": "Zelensky: \"Gran parte del fronte calmo, ma alcune violazioni russe della tregua\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-24-dicembre_120488495-202602k.shtml",
+      "published": "2026-12-24T12:36:00+00:00"
+    },
+    {
+      "id": "79ebba2b3f27f31bc7dd",
+      "source": "BBC News",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:32:00+00:00"
+    },
     {
       "id": "b54fac79ad7bb9dd28ca",
       "source": "BBC News",
@@ -299,13 +313,6 @@
       "published": "2026-12-23T16:02:00+00:00"
     },
     {
-      "id": "ced5a339150777ca9d22",
-      "source": "TGcom24",
-      "title": "Card. Pizzaballa: \"Doloroso vedere i bimbi giocare scalzi nel fango a Gaza\"",
-      "url": "https://www.tgcom24.mediaset.it/2026/video/card-pizzaballa-doloroso-vedere-bimbi-giocare-scalzi-nel-fango-a-gaza-_120477743-02k.shtml",
-      "published": "2026-12-23T15:30:00+00:00"
-    },
-    {
       "id": "8f1b455877e432e4f7fb",
       "source": "BBC News",
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -360,13 +367,6 @@
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T01:18:57+00:00"
-    },
-    {
-      "id": "af8dcf03fa3cb53a98df",
-      "source": "BBC News",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T00:36:26+00:00"
     }
   ]
 }
