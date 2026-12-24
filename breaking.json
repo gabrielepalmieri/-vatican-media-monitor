@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-24T01:05:21.714194+00:00",
+  "updated_at": "2026-12-24T01:10:44.745274+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T01:05:21.714194+00:00"
+      "checked_at": "2026-12-24T01:10:44.745274+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T01:05:21.714194+00:00"
+      "checked_at": "2026-12-24T01:10:44.745274+00:00"
     }
   },
   "items": [
+    {
+      "id": "aadf741802f2b77de80f",
+      "source": "BBC News",
+      "title": "US-China trade truce extended by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T00:39:29+00:00"
+    },
     {
       "id": "f4995833ec1aa6be8700",
       "source": "BBC News",
@@ -87,6 +94,13 @@
       "title": "Giallo Pietracatella, esperti tedeschi: \"Niente ricina su Gianni e Alice Di Vita\"",
       "url": "https://www.tgcom24.mediaset.it/cronaca/morte-avvelenate-ricina_120480323-202602k.shtml",
       "published": "2026-12-23T20:36:00+00:00"
+    },
+    {
+      "id": "7b792c91be56737e40e8",
+      "source": "BBC News",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T19:55:03+00:00"
     },
     {
       "id": "6772882a096b533f9f40",
@@ -360,20 +374,6 @@
       "title": "SpaceX makes historic double catch of Starship rocket",
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T20:13:34+00:00"
-    },
-    {
-      "id": "dda8a44b77a485e0535f",
-      "source": "BBC News",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T20:04:03+00:00"
-    },
-    {
-      "id": "44d62afde41d8baa4451",
-      "source": "BBC News",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T16:41:08+00:00"
     }
   ]
 }
