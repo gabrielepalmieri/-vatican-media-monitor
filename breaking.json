@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-24T07:15:25.943050+00:00",
+  "updated_at": "2026-12-24T07:20:26.672548+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T07:15:25.943050+00:00"
+      "checked_at": "2026-12-24T07:20:26.672548+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T07:15:25.943050+00:00"
+      "checked_at": "2026-12-24T07:20:26.672548+00:00"
     }
   },
   "items": [
+    {
+      "id": "686ccdda31fa6459394c",
+      "source": "TGcom24",
+      "title": "Messico, autobus precipita tra le montagne del Chiapas: almeno 11 morti",
+      "url": "https://www.tgcom24.mediaset.it/mondo/messico-autobus-precipita-chiapas_120488966-202602k.shtml",
+      "published": "2026-12-24T07:15:00+00:00"
+    },
     {
       "id": "c4f8a56f0bc3eb76406b",
       "source": "BBC News",
@@ -89,20 +96,6 @@
       "published": "2026-12-23T23:54:02+00:00"
     },
     {
-      "id": "3730e8023c45ba2d6a72",
-      "source": "TGcom24",
-      "title": "Ucraina, SpaceX ammette di avere limitato l'uso di Starshield per Kiev",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
-      "published": "2026-12-23T23:30:00+00:00"
-    },
-    {
-      "id": "fcd2aa3d98aa17b43422",
-      "source": "TGcom24",
-      "title": "Messico, autobus precipita in un burrone nel Chiapas: almeno 13 morti",
-      "url": "https://www.tgcom24.mediaset.it/mondo/messico-autobus-morti_120487554-202602k.shtml",
-      "published": "2026-12-23T23:01:00+00:00"
-    },
-    {
       "id": "32d289dadef3b40349dc",
       "source": "BBC News",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
@@ -115,6 +108,13 @@
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T23:00:48+00:00"
+    },
+    {
+      "id": "5ec5ebe74327ea4ba3e2",
+      "source": "TGcom24",
+      "title": "Ucraina, SpaceX ammette di avere limitato l'uso di Starshield per Kiev",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
+      "published": "2026-12-23T23:00:00+00:00"
     },
     {
       "id": "cdec44ecb7b563896b38",
