@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:51:09.992466+00:00",
+  "updated_at": "2026-12-24T13:07:13.803188+00:00",
   "items": [
     {
       "id": "dd22c24d1f8b9e22",
@@ -16,7 +16,8 @@
       "cluster_id": "dd22c24d1f8b9e22",
       "cluster_sources": [
         "La Croix"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "41100d023b5096d1",
@@ -73,7 +74,8 @@
       "cluster_id": "6cbd26bd47bbdc7b",
       "cluster_sources": [
         "Vatican News"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "08a71db69af3420d",
@@ -90,7 +92,8 @@
       "cluster_id": "08a71db69af3420d",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "94573f0db68b6cb1",
@@ -107,6 +110,49 @@
       "cluster_id": "94573f0db68b6cb1",
       "cluster_sources": [
         "COPE"
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
+    },
+    {
+      "id": "0347f73bb8419276",
+      "title": "Il Natale di Papa Leone XIV e l’annuncio di pace di Cristo",
+      "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-natale-cristo-annuncio-celebrazioni-san-pietro.html",
+      "source": "Vatican News",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-24T12:38:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "direct",
+      "author": "Vatican News",
+      "article_url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-natale-cristo-annuncio-celebrazioni-san-pietro.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00",
+      "cluster_id": "0347f73bb8419276",
+      "cluster_sources": [
+        "Vatican News"
+      ]
+    },
+    {
+      "id": "f161b3fe4d5b93ae",
+      "title": "Il fragile Natale della tregua nel Myanmar ancora devastato dalla guerra",
+      "url": "https://www.vaticannews.va/it/mondo/news/2026-12/myanmar-natale-tregua-guerra.html",
+      "source": "Vatican News",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-24T12:36:00+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "direct",
+      "author": "Vatican News",
+      "article_url": "https://www.vaticannews.va/it/mondo/news/2026-12/myanmar-natale-tregua-guerra.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00",
+      "cluster_id": "f161b3fe4d5b93ae",
+      "cluster_sources": [
+        "Vatican News"
       ]
     },
     {
@@ -165,16 +211,16 @@
       "article_url": "https://roma.corriere.it/notizie/cronaca/26_dicembre_24/nascita-gesu-2e26a805-82c7-4310-ad72-18f4689fdxlk.shtml",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T12:40:48.252852+00:00",
+      "author_url": "",
+      "cluster_id": "a341a09850dbd9c3",
+      "cluster_sources": [
+        "Corriere Roma"
+      ],
       "vaticanist_ids": [
         "11"
       ],
       "vaticanist_names": [
         "Gian Guido Vecchi"
-      ],
-      "author_url": "",
-      "cluster_id": "a341a09850dbd9c3",
-      "cluster_sources": [
-        "Corriere Roma"
       ]
     },
     {
@@ -290,7 +336,8 @@
       "cluster_id": "56a08fbae1da45f2",
       "cluster_sources": [
         "Lanza Digital"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "8333c0e4faa6800f",
@@ -508,7 +555,8 @@
       "cluster_id": "dfc58bd3443c2469",
       "cluster_sources": [
         "Il Messaggero"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "db9191acc3ae6fbc",
@@ -1221,7 +1269,8 @@
       "cluster_id": "08c0c63f89fb2dd9",
       "cluster_sources": [
         "AICA.org"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "38402aa9bafd9585",
@@ -2081,17 +2130,17 @@
       "article_url": "https://www.lastampa.it/esteri/2026/12/24/news/ucraina_la_strategia_di_leone_per_trasformare_la_tregua_natalizia_in_pace-15836215/",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T12:01:15.249710+00:00",
-      "vaticanist_ids": [
-        "38"
-      ],
-      "vaticanist_names": [
-        "Giacomo Galeazzi"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "6715d125de15377d",
       "cluster_sources": [
         "La Stampa"
+      ],
+      "vaticanist_ids": [
+        "38"
+      ],
+      "vaticanist_names": [
+        "Giacomo Galeazzi"
       ]
     },
     {
@@ -2210,17 +2259,17 @@
       "article_url": "https://www.ilgiornale.it/news/attualita/elogio-alla-pazienza-di-chi-sa-aspettare-che-il-raccolto-sbocci/",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T12:01:15.249710+00:00",
-      "vaticanist_ids": [
-        "175"
-      ],
-      "vaticanist_names": [
-        "Nico Spuntoni"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "1715a468304e664a",
       "cluster_sources": [
         "il Giornale"
+      ],
+      "vaticanist_ids": [
+        "175"
+      ],
+      "vaticanist_names": [
+        "Nico Spuntoni"
       ]
     },
     {
@@ -6161,17 +6210,17 @@
       "article_url": "https://www.repubblica.it/cultura/2026/12/24/news/la_storia_del_natale_dal_solstizio_degli_antichi_romani_a_santa_claus_e_la_coca_cola-425822467/",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T09:30:51.123979+00:00",
-      "vaticanist_ids": [
-        "43"
-      ],
-      "vaticanist_names": [
-        "Iacopo Scaramuzzi"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "ccaad688532816e2",
       "cluster_sources": [
         "la Repubblica"
+      ],
+      "vaticanist_ids": [
+        "43"
+      ],
+      "vaticanist_names": [
+        "Iacopo Scaramuzzi"
       ]
     },
     {
@@ -6495,7 +6544,8 @@
       "cluster_id": "bec4cf984b10902d",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "e9178505de92a625",
@@ -7776,16 +7826,16 @@
       "article_url": "https://alfayomega.es/la-paz-tiene-el-tamano-de-un-nino/",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T08:10:49.340618+00:00",
+      "author_url": "",
+      "cluster_id": "1d18afc7e1ad18ca",
+      "cluster_sources": [
+        "Alfa y Omega"
+      ],
       "vaticanist_ids": [
         "151"
       ],
       "vaticanist_names": [
         "Eva Fernández"
-      ],
-      "author_url": "",
-      "cluster_id": "1d18afc7e1ad18ca",
-      "cluster_sources": [
-        "Alfa y Omega"
       ]
     },
     {
@@ -8270,17 +8320,17 @@
       "article_url": "https://roma.corriere.it/notizie/cronaca/26_dicembre_23/papa-leone-zelensky-pace-ucraina-0a9580f3-9c63-4f99-9e9a-1fefd32f9xlk.shtml",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T20:50:46.754645+00:00",
-      "vaticanist_ids": [
-        "11"
-      ],
-      "vaticanist_names": [
-        "Gian Guido Vecchi"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "e74f67b4ec0e4a8f",
       "cluster_sources": [
         "Corriere Roma"
+      ],
+      "vaticanist_ids": [
+        "11"
+      ],
+      "vaticanist_names": [
+        "Gian Guido Vecchi"
       ]
     },
     {
@@ -8495,7 +8545,8 @@
       "cluster_sources": [
         "La Stampa",
         "la Repubblica"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "d10c66bf4b432e4e",
@@ -9924,7 +9975,8 @@
       "cluster_id": "0dd0aea0c32fed74",
       "cluster_sources": [
         "la Repubblica"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "ad87c2155292003d",
@@ -10154,7 +10206,8 @@
       "cluster_id": "12cacb50c34f947a",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "9a16aff1a928044b",
@@ -10375,7 +10428,8 @@
       "cluster_id": "920e74161d1f13ba",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "a66474742113c3be",
@@ -10432,7 +10486,8 @@
       "cluster_id": "4c41064eb5662127",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "29f663f2d707cf96",
@@ -14084,7 +14139,8 @@
       "cluster_id": "8c221afae6302336",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "c303301689c57c4d",
@@ -15394,17 +15450,17 @@
       "article_url": "https://www.famigliacristiana.it/attualita/italia/fuochi-dartificio-attenti-alle-mani-il-decalogo-dei-chirurghi-del-san-camillo-per-non-farsi-male-ejc5lyx8",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T12:01:15.249710+00:00",
-      "vaticanist_ids": [
-        "19"
-      ],
-      "vaticanist_names": [
-        "Annachiara Valle"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "c32d9168bb87d49d",
       "cluster_sources": [
         "Famiglia Cristiana"
+      ],
+      "vaticanist_ids": [
+        "19"
+      ],
+      "vaticanist_names": [
+        "Annachiara Valle"
       ]
     },
     {
@@ -15874,16 +15930,16 @@
       "article_url": "https://www.larazon.es/sociedad/lacra-abusos-llaga-todavia-abierta_202612246a24789c9c159d030fe24cdf.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T01:40:50.995668+00:00",
+      "author_url": "",
+      "cluster_id": "8f4f91963ad8c67c",
+      "cluster_sources": [
+        "La Razón"
+      ],
       "vaticanist_ids": [
         "93"
       ],
       "vaticanist_names": [
         "Ángeles Conde"
-      ],
-      "author_url": "",
-      "cluster_id": "8f4f91963ad8c67c",
-      "cluster_sources": [
-        "La Razón"
       ]
     },
     {
@@ -16417,17 +16473,17 @@
       "article_url": "https://www.ilmessaggero.it/vaticano/cappella_sistina_macchie_bianche_affreschi_giudizio_universale_cosa_sono-9961678.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-20T00:01:06.035968+00:00",
-      "vaticanist_ids": [
-        "20"
-      ],
-      "vaticanist_names": [
-        "Franca Giansoldati"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "36bc3829111505a1",
       "cluster_sources": [
         "Il Messaggero"
+      ],
+      "vaticanist_ids": [
+        "20"
+      ],
+      "vaticanist_names": [
+        "Franca Giansoldati"
       ]
     },
     {
@@ -17413,17 +17469,17 @@
       "article_url": "https://www.ilmessaggero.it/mondo/mondo_guerra_piano_nuova_oleshky_lavoro_segreto_santa_sede-9969406.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T00:20:48.002505+00:00",
-      "vaticanist_ids": [
-        "20"
-      ],
-      "vaticanist_names": [
-        "Franca Giansoldati"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "cdec24a2782e2c63",
       "cluster_sources": [
         "Il Messaggero"
+      ],
+      "vaticanist_ids": [
+        "20"
+      ],
+      "vaticanist_names": [
+        "Franca Giansoldati"
       ]
     },
     {
@@ -17750,7 +17806,8 @@
       "cluster_id": "066eaae81c24960c",
       "cluster_sources": [
         "Il Messaggero"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "36882e06da1d0ffd",
@@ -19043,7 +19100,8 @@
       "cluster_id": "a0bf9d754ea2d043",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "9adb2900067202c2",
@@ -19496,7 +19554,8 @@
       "cluster_id": "8e24e8ff34bc741c",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "fe3077bcb3a23829",
@@ -20380,17 +20439,17 @@
       "article_url": "https://www.cnn.com/2026/12/23/world/video/prisoners-helped-create-the-vaticans-nativity-scene-digvid-vrtc",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T21:40:47.368322+00:00",
-      "vaticanist_ids": [
-        "266"
-      ],
-      "vaticanist_names": [
-        "Christopher Lamb"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "3e04208c4ef187d2",
       "cluster_sources": [
         "CNN"
+      ],
+      "vaticanist_ids": [
+        "266"
+      ],
+      "vaticanist_names": [
+        "Christopher Lamb"
       ]
     },
     {
@@ -20716,7 +20775,8 @@
       "cluster_id": "2b455a0525907443",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "cfee1367b07c5a26",
@@ -20773,7 +20833,8 @@
       "cluster_id": "03f1723f396c9d6d",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "d8da6e7337d0f2a7",
@@ -20812,7 +20873,8 @@
       "cluster_id": "4c04e706c7771680",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "456cc9287c85bc47",
@@ -20963,7 +21025,8 @@
       "cluster_id": "9d2ed6f817df5e7b",
       "cluster_sources": [
         "Desde la Fe"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "075515347e9cda94",
@@ -21916,12 +21979,6 @@
       "article_url": "https://www.lastampa.it/cronaca/2026/12/23/news/telefonata_leone-zelensky_la_tregua_di_natale_sia_l_inizio_della_pace-15835938/",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T21:01:25.774178+00:00",
-      "vaticanist_ids": [
-        "38"
-      ],
-      "vaticanist_names": [
-        "Giacomo Galeazzi"
-      ],
       "author_url": "",
       "author_search": true,
       "source_original_url": "https://www.lastampa.it/cronaca/2026/12/23/news/telefonata_leone-zelensky_la_tregua_di_natale_sia_l_inizio_della_pace-15835938/",
@@ -21932,6 +21989,12 @@
         "IlSussidiario.net",
         "La Stampa",
         "X"
+      ],
+      "vaticanist_ids": [
+        "38"
+      ],
+      "vaticanist_names": [
+        "Giacomo Galeazzi"
       ]
     },
     {
@@ -22547,7 +22610,8 @@
       "cluster_id": "0266dd71a4ab4e2c",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "7c1b78abadbcf2f6",
@@ -22798,7 +22862,8 @@
       "cluster_id": "3efcaa9fa377f8f8",
       "cluster_sources": [
         "la Repubblica"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "4bd53caf2b8af625",
@@ -23234,7 +23299,8 @@
       "cluster_id": "06d5d04c9971277c",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "3be4efc6824ed33a",
@@ -23295,7 +23361,8 @@
       "cluster_id": "dab18c787bd967d1",
       "cluster_sources": [
         "TN"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "66bf4631b861d993",
@@ -23509,17 +23576,17 @@
       "article_url": "https://www.pillarcatholic.com/p/brazil-appointment-shifts-latin-america",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T20:20:49.315660+00:00",
-      "vaticanist_ids": [
-        "34"
-      ],
-      "vaticanist_names": [
-        "Edgar Beltrán"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "9bd24f77f6469e3f",
       "cluster_sources": [
         "The Pillar"
+      ],
+      "vaticanist_ids": [
+        "34"
+      ],
+      "vaticanist_names": [
+        "Edgar Beltrán"
       ]
     },
     {
@@ -23579,7 +23646,8 @@
       "cluster_id": "676cb20ff0866d74",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "1fb2dbd0cd0e6322",
@@ -23800,18 +23868,18 @@
       "article_url": "https://www.ewtnnews.com/world/europe/spiritual-abuse-difficult-to-define-psychologist-says",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T19:31:12.215311+00:00",
-      "vaticanist_ids": [
-        "150"
-      ],
-      "vaticanist_names": [
-        "Victoria Cardiel"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "20070975beb3e2eb",
       "cluster_sources": [
         "EWTN News",
         "National Catholic Register"
+      ],
+      "vaticanist_ids": [
+        "150"
+      ],
+      "vaticanist_names": [
+        "Victoria Cardiel"
       ]
     },
     {
@@ -24695,7 +24763,8 @@
       "cluster_id": "996b305e47f11c2b",
       "cluster_sources": [
         "Infobae"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "1b46eda40149fd08",
@@ -24944,7 +25013,8 @@
       "cluster_id": "55b7b8298dcdbefc",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "9fd19690639a06b2",
@@ -26815,7 +26885,8 @@
       "cluster_id": "20ba4807b1a2b9ca",
       "cluster_sources": [
         "Corriere Del Mezzogiorno"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "8dbf7572347bdd17",
@@ -28564,7 +28635,8 @@
       "cluster_id": "fd4b8b3b6b457e85",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "4352a2a95f50e61f",
@@ -28820,7 +28892,8 @@
       "cluster_sources": [
         "SIR - Servizio Informazione Religiosa",
         "la Repubblica"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "658462882d4258a1",
@@ -29077,7 +29150,8 @@
       "cluster_id": "7c2b2a4206d53607",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "47b5814e4c6e3b6b",
@@ -29172,7 +29246,8 @@
       "cluster_id": "6d24635c17004fea",
       "cluster_sources": [
         "La Croix"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "b664632542e16e65",
@@ -29697,7 +29772,8 @@
       "cluster_id": "5cdd0cb3a7ad4030",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "ee8735582f1a114f",
@@ -29759,12 +29835,6 @@
       "article_url": "https://www.americamagazine.org/news/2026/12/23/pope-leo-christmas-god-humanity/",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T17:20:48.029001+00:00",
-      "vaticanist_ids": [
-        "77"
-      ],
-      "vaticanist_names": [
-        "Josephine Peterson"
-      ],
       "author_url": "",
       "cluster_id": "3c2fa5dfcf52a77e",
       "cluster_sources": [
@@ -29777,6 +29847,12 @@
         "X",
         "iObserve",
         "iObserve.org"
+      ],
+      "vaticanist_ids": [
+        "77"
+      ],
+      "vaticanist_names": [
+        "Josephine Peterson"
       ]
     },
     {
@@ -29836,7 +29912,8 @@
       "cluster_id": "0e6bcbc631fbcf7f",
       "cluster_sources": [
         "Le Figaro TV"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "516e03e3fd29a82d",
@@ -29988,7 +30065,8 @@
       "cluster_id": "5152a34ead487862",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "7181462849c87bd0",
@@ -30666,17 +30744,17 @@
       "article_url": "https://www.americamagazine.org/vatican-dispatch/2026/12/23/mary-vatican-advent-reflection/",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T16:50:46.200525+00:00",
-      "vaticanist_ids": [
-        "134"
-      ],
-      "vaticanist_names": [
-        "Colleen Dulle"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "c2611943d42114fc",
       "cluster_sources": [
         "America Magazine"
+      ],
+      "vaticanist_ids": [
+        "134"
+      ],
+      "vaticanist_names": [
+        "Colleen Dulle"
       ]
     },
     {
@@ -31648,7 +31726,8 @@
       "cluster_id": "b80926616d3d3f9f",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "4d4afcb44477f723",
@@ -31728,12 +31807,6 @@
       "article_url": "https://www.osvnews.com/the-story-of-christmas-reveals-a-god-who-reaches-out-to-humanity-pope-says/",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T16:50:46.200525+00:00",
-      "vaticanist_ids": [
-        "77"
-      ],
-      "vaticanist_names": [
-        "Josephine Peterson"
-      ],
       "author_url": "",
       "cluster_id": "3c2fa5dfcf52a77e",
       "cluster_sources": [
@@ -31746,6 +31819,12 @@
         "X",
         "iObserve",
         "iObserve.org"
+      ],
+      "vaticanist_ids": [
+        "77"
+      ],
+      "vaticanist_names": [
+        "Josephine Peterson"
       ]
     },
     {
@@ -32635,7 +32714,8 @@
       "cluster_id": "71a58f500cfc65a0",
       "cluster_sources": [
         "CNA Deutsch"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "24ccd4102c73b2c7",
@@ -34619,16 +34699,16 @@
       "article_url": "https://www.ewtnnews.com/es/mundo/acuerdo-vaticano-e-italia-formacion-de-religiosas-africanas-como-enfermeras",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T15:41:03.032152+00:00",
+      "author_url": "",
+      "cluster_id": "8ac648879c813d5d",
+      "cluster_sources": [
+        "EWTN News"
+      ],
       "vaticanist_ids": [
         "150"
       ],
       "vaticanist_names": [
         "Victoria Cardiel"
-      ],
-      "author_url": "",
-      "cluster_id": "8ac648879c813d5d",
-      "cluster_sources": [
-        "EWTN News"
       ]
     },
     {
@@ -35006,7 +35086,8 @@
         "JAMMA",
         "X",
         "vaticanstate.va"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "b18a608f344e33f0",
@@ -35323,7 +35404,8 @@
       "cluster_id": "c931031fcdf80830",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "952df84863c2a720",
@@ -35654,7 +35736,8 @@
       "cluster_id": "bbe93050ac5d9e38",
       "cluster_sources": [
         "ABC"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "8fa368bb2397e948",
@@ -35748,7 +35831,8 @@
       "cluster_id": "80538b92146f9292",
       "cluster_sources": [
         "El Confidencial"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "46aff72f31b47250",
@@ -38204,7 +38288,8 @@
       "cluster_id": "a929da02564f253b",
       "cluster_sources": [
         "domradio.de"
-      ]
+      ],
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00"
     },
     {
       "id": "dfff7df9165fad43",
@@ -43728,28 +43813,6 @@
       ]
     },
     {
-      "id": "cecf6223f3cf8365",
-      "title": "Carceri, a Livorno l’arte presepiale che fa sentire liberi",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQczk4aDI2TUR0S1RBaFA2N0RsUWh5QURnSFB6bElXMERSX2hYUmstNDZSWUN1dm5fNWVPU0l1RmxveVRqMUk5b24wbTVaOGNVXzVvZ280MGU0dEZnQUhjQVNuTFEzS3QtZkU3S2J4cjBFZFliNDgyelViZklGamNCNWU5VlZQM3lTLWFzeA?oc=5",
-      "source": "Vatican News",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-23T12:11:37+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Vatican News",
-      "article_url": "https://www.vaticannews.va/it/mondo/news/2026-12/mostra-presepi-carcere-livorno.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-23T12:30:58.045333+00:00",
-      "author_url": "",
-      "cluster_id": "cecf6223f3cf8365",
-      "cluster_sources": [
-        "Vatican News"
-      ]
-    },
-    {
       "id": "e1643dde3f5a2914",
       "title": "Kenya calls for lifting of Ebola-related travel restrictions",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lYmhRS2FVNlFwMTYyYWM5TlAzUjRqVldIaWs4eXhGYUEwSTRoOUtzbXZyZWZWazJqMThVTG9HVGt5WnBXMEFLYkZuWHdMSHVqOXRZWGh4OHRvdThqaVUxdmNMNjV6eU0?oc=5",
@@ -44011,28 +44074,6 @@
       "cluster_id": "e9289f8b2811c5bd",
       "cluster_sources": [
         "Le Figaro TV"
-      ]
-    },
-    {
-      "id": "363e4dd3770968c1",
-      "title": "O Natal de Anna, entre a esperança e a saudade do irmão que está no front",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkNzMW8tLVI5TE9IT2xWNXZFNUVKaHJhVDFaSjVraHkzUFBlS1dkaHhaS2g3aTExUjAxNFVaVUdUY3p6dkdHQnM0R3NOM0JuNUZKa0thUkNNMFVfVmF6dDlVbEV2M2lkQWMxcjVlV0dMMHUxUkhGUFkxaFZRRUpSVDJQeExTd0JqVmVjY1VYWk9HUXFGVGM1ZVZnWjk1T0RDeWpfUXRlbF9Kb1l3ZTc4MUVnRQ?oc=5",
-      "source": "Vatican News",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-23T12:05:56+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Vatican News",
-      "article_url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-natal-anna-19-anos-esperanca-saudade-irmao-no-front.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-23T13:20:52.151213+00:00",
-      "author_url": "",
-      "cluster_id": "363e4dd3770968c1",
-      "cluster_sources": [
-        "Vatican News"
       ]
     },
     {
@@ -46872,12 +46913,6 @@
       "article_url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reveals-god-s-search-for-lost-humanity",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T11:21:01.568719+00:00",
-      "vaticanist_ids": [
-        "150"
-      ],
-      "vaticanist_names": [
-        "Victoria Cardiel"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "3c2fa5dfcf52a77e",
@@ -46891,6 +46926,12 @@
         "X",
         "iObserve",
         "iObserve.org"
+      ],
+      "vaticanist_ids": [
+        "150"
+      ],
+      "vaticanist_names": [
+        "Victoria Cardiel"
       ]
     },
     {
@@ -47752,18 +47793,18 @@
       "article_url": "https://www.ewtnnews.com/vatican/relic-of-christ-s-manger-preserved-in-rome-makes-christmas-tangible",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T11:10:48.529414+00:00",
-      "vaticanist_ids": [
-        "85"
-      ],
-      "vaticanist_names": [
-        "Hannah Brockhaus"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "0352f4514a86311d",
       "cluster_sources": [
         "EWTN News",
         "National Catholic Register"
+      ],
+      "vaticanist_ids": [
+        "85"
+      ],
+      "vaticanist_names": [
+        "Hannah Brockhaus"
       ]
     },
     {
@@ -48554,18 +48595,18 @@
       "article_url": "https://www.la-croix.com/religion/le-pere-spadaro-qui-avait-amene-bob-dylan-au-pape-quitte-la-curie-20261223",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T11:10:48.529414+00:00",
-      "vaticanist_ids": [
-        "4"
-      ],
-      "vaticanist_names": [
-        "Mikaël Corre"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "95b155c5277618d7",
       "cluster_sources": [
         "Facebook",
         "La Croix"
+      ],
+      "vaticanist_ids": [
+        "4"
+      ],
+      "vaticanist_names": [
+        "Mikaël Corre"
       ]
     },
     {
@@ -49310,16 +49351,16 @@
       "article_url": "https://www.acidigital.com/noticia/71667/a-historia-da-salvacao-e-a-busca-incessante-de-deus-pelo-homem-perdido-diz-leao-xiv",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T12:50:44.833038+00:00",
+      "author_url": "",
+      "cluster_id": "1e6cc3be7c89fd17",
+      "cluster_sources": [
+        "ACI Digital"
+      ],
       "vaticanist_ids": [
         "150"
       ],
       "vaticanist_names": [
         "Victoria Cardiel"
-      ],
-      "author_url": "",
-      "cluster_id": "1e6cc3be7c89fd17",
-      "cluster_sources": [
-        "ACI Digital"
       ]
     },
     {
@@ -49687,17 +49728,17 @@
       "article_url": "https://thecatholicherald.com/article/pope-mergers-vatican-s-science-and-social-science-offices",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T11:30:53.588392+00:00",
-      "vaticanist_ids": [
-        "143"
-      ],
-      "vaticanist_names": [
-        "Michael Haynes"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "c76d2f9422c7e44b",
       "cluster_sources": [
         "The Catholic Herald"
+      ],
+      "vaticanist_ids": [
+        "143"
+      ],
+      "vaticanist_names": [
+        "Michael Haynes"
       ]
     },
     {
@@ -49738,17 +49779,17 @@
       "article_url": "https://www.ewtnnews.com/es/vaticano/leon-xiv-salvacion-busqueda-dios",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T11:30:53.588392+00:00",
-      "vaticanist_ids": [
-        "150"
-      ],
-      "vaticanist_names": [
-        "Victoria Cardiel"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "6fe4ca6272635365",
       "cluster_sources": [
         "EWTN News"
+      ],
+      "vaticanist_ids": [
+        "150"
+      ],
+      "vaticanist_names": [
+        "Victoria Cardiel"
       ]
     },
     {
@@ -51435,10 +51476,10 @@
       "cluster_size": 2,
       "origin": "direct",
       "author": "Vatican News",
-      "author_url": "",
       "article_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T10:00:58.628420+00:00",
+      "author_url": "",
       "cluster_id": "055762d6f0f91ec4",
       "cluster_sources": [
         "Vatican News",
@@ -52559,17 +52600,17 @@
       "article_url": "https://www.acistampa.com/index.php/story/38193/papa-leone-xiv-dio-va-incontro-alla-sua-pecorella-smarrita",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T10:20:51.283206+00:00",
-      "vaticanist_ids": [
-        "202"
-      ],
-      "vaticanist_names": [
-        "Antonio Tarallo"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "adab50b33b374fb5",
       "cluster_sources": [
         "ACI Stampa"
+      ],
+      "vaticanist_ids": [
+        "202"
+      ],
+      "vaticanist_names": [
+        "Antonio Tarallo"
       ]
     },
     {
@@ -61825,17 +61866,17 @@
       "article_url": "https://www.famigliacristiana.it/attualita/italia/lampedusa-monsignor-lorefice-non-e-una-tragedia-ma-una-strage-annunciata-leuropa-torni-a-essere-casa-dei-diritti-e-dellumanita-byfi83dq",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T08:30:59.998510+00:00",
-      "vaticanist_ids": [
-        "19"
-      ],
-      "vaticanist_names": [
-        "Annachiara Valle"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "9edb020f96248fbe",
       "cluster_sources": [
         "Famiglia Cristiana"
+      ],
+      "vaticanist_ids": [
+        "19"
+      ],
+      "vaticanist_names": [
+        "Annachiara Valle"
       ]
     },
     {
@@ -62026,16 +62067,16 @@
       "article_url": "https://www.famigliacristiana.it/papa/udienza-generale-papa/udienza-generale-papa-leone-ryd84o43",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T10:00:58.628420+00:00",
+      "cluster_id": "0e5a6081afd2560b",
+      "cluster_sources": [
+        "Famiglia Cristiana",
+        "RaiNews"
+      ],
       "vaticanist_ids": [
         "19"
       ],
       "vaticanist_names": [
         "Annachiara Valle"
-      ],
-      "cluster_id": "0e5a6081afd2560b",
-      "cluster_sources": [
-        "Famiglia Cristiana",
-        "RaiNews"
       ]
     },
     {
@@ -66966,12 +67007,6 @@
       "article_url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T19:30:59.291811+00:00",
-      "vaticanist_ids": [
-        "150"
-      ],
-      "vaticanist_names": [
-        "Victoria Cardiel"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2e871ffb46ae4280",
@@ -66981,6 +67016,12 @@
         "InfoVaticana",
         "The Pillar",
         "Vatican News"
+      ],
+      "vaticanist_ids": [
+        "150"
+      ],
+      "vaticanist_names": [
+        "Victoria Cardiel"
       ]
     },
     {
@@ -67580,12 +67621,6 @@
       "article_url": "https://www.pillarcatholic.com/p/leo-merges-pontifical-academies-of",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T19:20:47.674418+00:00",
-      "vaticanist_ids": [
-        "34"
-      ],
-      "vaticanist_names": [
-        "Edgar Beltrán"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2e871ffb46ae4280",
@@ -67595,6 +67630,12 @@
         "InfoVaticana",
         "The Pillar",
         "Vatican News"
+      ],
+      "vaticanist_ids": [
+        "34"
+      ],
+      "vaticanist_names": [
+        "Edgar Beltrán"
       ]
     },
     {
@@ -67613,12 +67654,6 @@
       "article_url": "https://www.pillarcatholic.com/p/leo-merges-pontifical-academies-of/comments?utm_source=post&utm_medium=web&triedRedirect=true",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T23:20:45.795891+00:00",
-      "vaticanist_ids": [
-        "34"
-      ],
-      "vaticanist_names": [
-        "Edgar Beltrán"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2e871ffb46ae4280",
@@ -67628,6 +67663,12 @@
         "InfoVaticana",
         "The Pillar",
         "Vatican News"
+      ],
+      "vaticanist_ids": [
+        "34"
+      ],
+      "vaticanist_names": [
+        "Edgar Beltrán"
       ]
     },
     {
@@ -70404,7 +70445,8 @@
         "Proceso",
         "X",
         "YouTube"
-      ]
+      ],
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00"
     },
     {
       "id": "466ec8f3eaab1523",
@@ -70493,7 +70535,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-23T09:40:58.552429+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "33a23c3db55da159",
       "cluster_sources": [
         "Instagram",
@@ -70674,7 +70716,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-23T09:11:00.046935+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "272e90e84a10d6fe",
       "cluster_sources": [
         "Instagram"
@@ -70842,7 +70884,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-23T05:20:57.546385+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "4a57d2b603a1c9c9",
       "cluster_sources": [
         "Instagram",
@@ -71707,16 +71749,16 @@
       "article_url": "https://www.acidigital.com/noticia/71663/missa-de-natal-de-leao-xiv-tera-oracoes-em-cinco-idiomas-e-cancoes-natalinas-tradicionais",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T19:20:47.674418+00:00",
+      "author_url": "",
+      "cluster_id": "2462702874f0daca",
+      "cluster_sources": [
+        "ACI Digital"
+      ],
       "vaticanist_ids": [
         "150"
       ],
       "vaticanist_names": [
         "Victoria Cardiel"
-      ],
-      "author_url": "",
-      "cluster_id": "2462702874f0daca",
-      "cluster_sources": [
-        "ACI Digital"
       ]
     },
     {
@@ -72097,7 +72139,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-23T08:41:01.850775+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "1e2b1f476d93fa2e",
       "cluster_sources": [
         "Instagram",
@@ -72196,7 +72238,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-23T10:10:55.124417+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "22fb6b364e1bcd20",
       "cluster_sources": [
         "Instagram"
@@ -72747,7 +72789,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-23T03:50:53.427110+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "3347e3fa31e6934c",
       "cluster_sources": [
         "Instagram"
@@ -73071,17 +73113,17 @@
       "article_url": "https://www.la-croix.com/religion/qui-est-le-frere-augustin-laffay-nomme-au-dicastere-des-causes-des-saints-20261222",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T16:50:43.772957+00:00",
-      "vaticanist_ids": [
-        "4"
-      ],
-      "vaticanist_names": [
-        "Mikaël Corre"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "79d79aa9deacf3e6",
       "cluster_sources": [
         "La Croix"
+      ],
+      "vaticanist_ids": [
+        "4"
+      ],
+      "vaticanist_names": [
+        "Mikaël Corre"
       ]
     },
     {
@@ -73944,7 +73986,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-23T10:40:51.224973+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "7dca952b3c8d073d",
       "cluster_sources": [
         "Instagram"
@@ -74045,7 +74087,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-23T12:01:23.777927+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "0c66f6f7fcf20c36",
       "cluster_sources": [
         "Instagram",
@@ -74546,7 +74588,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-22T23:31:03.791267+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "1b3cf3d5aa9334d8",
       "cluster_sources": [
         "YouTube"
@@ -74586,7 +74628,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-23T12:01:23.777927+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "2ea4af254e9b659c",
       "cluster_sources": [
         "Instagram"
@@ -74727,17 +74769,17 @@
       "article_url": "https://www.ncregister.com/commentaries/pope-leo-new-year",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T17:20:45.821408+00:00",
-      "vaticanist_ids": [
-        "33"
-      ],
-      "vaticanist_names": [
-        "Andrea Gagliarducci"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2bc566c35aaa3a6b",
       "cluster_sources": [
         "National Catholic Register"
+      ],
+      "vaticanist_ids": [
+        "33"
+      ],
+      "vaticanist_names": [
+        "Andrea Gagliarducci"
       ]
     },
     {
@@ -76052,7 +76094,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-23T02:30:56.539716+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "6cb6a04349ba0454",
       "cluster_sources": [
         "Facebook",
@@ -76840,18 +76882,18 @@
       "article_url": "https://thecatholicherald.com/article/father-spadaro-leaves-vatican-post-to-develop-francis-chair-at-rome-s-jesuit-university",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T17:42:02.325377+00:00",
-      "vaticanist_ids": [
-        "143"
-      ],
-      "vaticanist_names": [
-        "Michael Haynes"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2512ffa9bbc80c2d",
       "cluster_sources": [
         "The Catholic Herald",
         "Vatican News"
+      ],
+      "vaticanist_ids": [
+        "143"
+      ],
+      "vaticanist_names": [
+        "Michael Haynes"
       ]
     },
     {
@@ -77017,7 +77059,7 @@
       "kind": "social",
       "cluster_size": 3,
       "origin": "search",
-      "account_checked_at": "2026-12-23T12:41:02.109212+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "362658289a59630b",
       "cluster_sources": [
         "Instagram",
@@ -77189,7 +77231,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-22T23:41:01.333528+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "349d20e8a7f1fb39",
       "cluster_sources": [
         "Instagram",
@@ -77317,7 +77359,7 @@
       "kind": "social",
       "cluster_size": 3,
       "origin": "search",
-      "account_checked_at": "2026-12-23T01:40:54.556785+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "362658289a59630b",
       "cluster_sources": [
         "Instagram",
@@ -77820,7 +77862,8 @@
       "cluster_sources": [
         "X",
         "mi-lorenteggio.com"
-      ]
+      ],
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00"
     },
     {
       "id": "db215288ab94aafd",
@@ -77855,7 +77898,8 @@
       "cluster_id": "e4a022be09faac59",
       "cluster_sources": [
         "YouTube"
-      ]
+      ],
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00"
     },
     {
       "id": "4b26aaf083af6fa0",
@@ -78025,7 +78069,7 @@
       "kind": "social",
       "cluster_size": 2,
       "origin": "search",
-      "account_checked_at": "2026-12-23T09:11:00.046935+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "2ac1073e659d0963",
       "cluster_sources": [
         "KTO TV",
@@ -79046,7 +79090,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-23T08:41:01.850775+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "237742ed27cc035d",
       "cluster_sources": [
         "Instagram"
@@ -80447,7 +80491,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-22T20:11:10.746284+00:00",
+      "account_checked_at": "2026-12-24T13:05:48.861142+00:00",
       "cluster_id": "6fa543beff1b0401",
       "cluster_sources": [
         "Instagram"
@@ -80605,17 +80649,17 @@
       "article_url": "https://thecatholicherald.com/article/cardinal-sturla-people-are-returning-to-church-after-pope-s-visit-to-uruguay",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T14:10:48.070542+00:00",
-      "vaticanist_ids": [
-        "143"
-      ],
-      "vaticanist_names": [
-        "Michael Haynes"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2812a5efe26cf1fe",
       "cluster_sources": [
         "The Catholic Herald"
+      ],
+      "vaticanist_ids": [
+        "143"
+      ],
+      "vaticanist_names": [
+        "Michael Haynes"
       ]
     },
     {
@@ -81086,12 +81130,6 @@
       "article_url": "https://www.ewtnnews.com/es/vaticano/leon-xiv-fusiona-pontificias-academias",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T14:10:48.070542+00:00",
-      "vaticanist_ids": [
-        "150"
-      ],
-      "vaticanist_names": [
-        "Victoria Cardiel"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2082c91353cab655",
@@ -81105,6 +81143,12 @@
         "Radio Onda Azul",
         "Vos TV",
         "televen.com"
+      ],
+      "vaticanist_ids": [
+        "150"
+      ],
+      "vaticanist_names": [
+        "Victoria Cardiel"
       ]
     },
     {
@@ -82925,16 +82969,16 @@
       "article_url": "https://www.eldebate.com/religion/vaticano/20261222/bendicion-300-kmh-papa-recibe-kimi-antonelli-campeon-f1-busca-refugio-oracion_494430.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T12:50:47.542967+00:00",
+      "author_url": "",
+      "cluster_id": "7429a02bb2b2388d",
+      "cluster_sources": [
+        "El Debate"
+      ],
       "vaticanist_ids": [
         "171"
       ],
       "vaticanist_names": [
         "María Rabell García"
-      ],
-      "author_url": "",
-      "cluster_id": "7429a02bb2b2388d",
-      "cluster_sources": [
-        "El Debate"
       ]
     },
     {
@@ -83135,7 +83179,7 @@
       "kind": "news",
       "cluster_size": 2,
       "origin": "search",
-      "byline_checked_at": "2026-12-22T12:50:47.542967+00:00",
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00",
       "author_search": true,
       "cluster_id": "7dd324de83414710",
       "cluster_sources": [
@@ -83155,7 +83199,7 @@
       "kind": "news",
       "cluster_size": 2,
       "origin": "search",
-      "byline_checked_at": "2026-12-22T12:50:47.542967+00:00",
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00",
       "author_search": true,
       "cluster_id": "7dd324de83414710",
       "cluster_sources": [
@@ -83562,7 +83606,7 @@
       "kind": "news",
       "cluster_size": 2,
       "origin": "search",
-      "byline_checked_at": "2026-12-22T12:50:47.542967+00:00",
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00",
       "author_search": true,
       "cluster_id": "07ba7c8c93d00aec",
       "cluster_sources": [
@@ -85055,18 +85099,18 @@
       "article_url": "https://www.ewtnnews.com/es/vaticano/villancicos-idiomas-navidad-leon-xiv",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T12:01:07.004128+00:00",
-      "vaticanist_ids": [
-        "150"
-      ],
-      "vaticanist_names": [
-        "Victoria Cardiel"
-      ],
       "author_url": "",
       "cluster_id": "2b7a4d2966fae8e1",
       "cluster_sources": [
         "EWTN News",
         "Radio Mitre",
         "Radio Onda Azul"
+      ],
+      "vaticanist_ids": [
+        "150"
+      ],
+      "vaticanist_names": [
+        "Victoria Cardiel"
       ]
     },
     {
@@ -88207,7 +88251,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "byline_checked_at": "2026-12-22T11:40:45.660810+00:00",
+      "byline_checked_at": "2026-12-24T13:05:00.107786+00:00",
       "author_search": true,
       "cluster_id": "249dd232d1bed4c9",
       "cluster_sources": [
@@ -90292,18 +90336,18 @@
       "article_url": "https://www.lastampa.it/cronaca/2026/12/22/news/niente_cardinalato_all_arcivescovo_di_parigi_appello_al_papa_delle_vittime_di_abusi-15834500/",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T10:10:45.215275+00:00",
-      "vaticanist_ids": [
-        "38"
-      ],
-      "vaticanist_names": [
-        "Giacomo Galeazzi"
-      ],
       "author_url": "",
       "author_search": true,
       "source_original_url": "https://www.lastampa.it/cronaca/2026/12/22/news/niente_cardinalato_all_arcivescovo_di_parigi_appello_al_papa_delle_vittime_di_abusi-15834500/",
       "cluster_id": "96a1eb036e871755",
       "cluster_sources": [
         "La Stampa"
+      ],
+      "vaticanist_ids": [
+        "38"
+      ],
+      "vaticanist_names": [
+        "Giacomo Galeazzi"
       ]
     },
     {
@@ -90766,17 +90810,17 @@
       "article_url": "https://thecatholicherald.com/article/veteran-vatican-journalist-sandro-magister-retires",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T10:43:45.116805+00:00",
-      "vaticanist_ids": [
-        "143"
-      ],
-      "vaticanist_names": [
-        "Michael Haynes"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "9c2ad8a39947bb90",
       "cluster_sources": [
         "The Catholic Herald"
+      ],
+      "vaticanist_ids": [
+        "143"
+      ],
+      "vaticanist_names": [
+        "Michael Haynes"
       ]
     },
     {
@@ -95892,17 +95936,17 @@
       "article_url": "https://www.lavanguardia.com/cultura/20261222/11714154/biblioteca-moneo-conquisto-turin.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T05:30:56.256811+00:00",
-      "vaticanist_ids": [
-        "176"
-      ],
-      "vaticanist_names": [
-        "Francesco Olivo"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "926a73b6ef83952a",
       "cluster_sources": [
         "La Vanguardia"
+      ],
+      "vaticanist_ids": [
+        "176"
+      ],
+      "vaticanist_names": [
+        "Francesco Olivo"
       ]
     },
     {
@@ -96040,16 +96084,16 @@
       "article_url": "https://www.lavanguardia.com/internacional/20261222/11714138/libia-pone-jaque-politica-migratoria-meloni.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T05:20:45.552817+00:00",
+      "author_url": "",
+      "cluster_id": "dcab5830b8f6e8c9",
+      "cluster_sources": [
+        "La Vanguardia"
+      ],
       "vaticanist_ids": [
         "176"
       ],
       "vaticanist_names": [
         "Francesco Olivo"
-      ],
-      "author_url": "",
-      "cluster_id": "dcab5830b8f6e8c9",
-      "cluster_sources": [
-        "La Vanguardia"
       ]
     },
     {
@@ -97382,18 +97426,18 @@
       "article_url": "https://angelusnews.com/news/pope-curia-address",
       "author_verified": true,
       "byline_checked_at": "2026-12-22T19:50:48.220944+00:00",
-      "vaticanist_ids": [
-        "77"
-      ],
-      "vaticanist_names": [
-        "Josephine Peterson"
-      ],
       "author_url": "",
       "cluster_id": "2b3cd9a05325f3f5",
       "cluster_sources": [
         "Angelus News",
         "The Dialog",
         "trentonmonitor.com"
+      ],
+      "vaticanist_ids": [
+        "77"
+      ],
+      "vaticanist_names": [
+        "Josephine Peterson"
       ]
     },
     {
@@ -99528,17 +99572,17 @@
       "article_url": "https://www.washingtonpost.com/world/2026/12/21/vatican-pope-abuse-christmas/1cbbc69a-fd26-11f1-80de-af242cb53285_story.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T10:30:57.580095+00:00",
-      "vaticanist_ids": [
-        "132"
-      ],
-      "vaticanist_names": [
-        "Nicole Winfield"
-      ],
       "author_url": "",
       "cluster_id": "004e2219e0e20cb4",
       "cluster_sources": [
         "Baptist News Global",
         "The Washington Post"
+      ],
+      "vaticanist_ids": [
+        "132"
+      ],
+      "vaticanist_names": [
+        "Nicole Winfield"
       ]
     },
     {
@@ -99580,16 +99624,16 @@
       "article_url": "https://www.euronews.com/2026/12/21/kimi-antonelli-welcomed-by-pope-leo-xiv-and-meloni-after-f1-world-title",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T20:20:46.336777+00:00",
+      "author_url": "",
+      "cluster_id": "39c88fc1176d063d",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
       "vaticanist_ids": [
         "314"
       ],
       "vaticanist_names": [
         "Gabriele Barbati"
-      ],
-      "author_url": "",
-      "cluster_id": "39c88fc1176d063d",
-      "cluster_sources": [
-        "Euronews.com"
       ]
     },
     {
@@ -99748,17 +99792,17 @@
       "article_url": "https://www.americamagazine.org/vatican-dispatch/2026/12/21/pope-leo-roman-curia-unity-vatican-abuse/",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T17:41:09.150790+00:00",
-      "vaticanist_ids": [
-        "9"
-      ],
-      "vaticanist_names": [
-        "Gerard O'Connell"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "edcfef591a62ba9e",
       "cluster_sources": [
         "America Magazine"
+      ],
+      "vaticanist_ids": [
+        "9"
+      ],
+      "vaticanist_names": [
+        "Gerard O'Connell"
       ]
     },
     {
@@ -99845,17 +99889,17 @@
       "article_url": "https://www.lavanguardia.com/economia/20261221/11714036/ue-encalla-negociar-sobre-made-in-europe-futuro-coche-combustion.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T04:10:49.487932+00:00",
-      "vaticanist_ids": [
-        "22"
-      ],
-      "vaticanist_names": [
-        "Anna Buj"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "df44b972845cb6f5",
       "cluster_sources": [
         "La Vanguardia"
+      ],
+      "vaticanist_ids": [
+        "22"
+      ],
+      "vaticanist_names": [
+        "Anna Buj"
       ]
     },
     {
@@ -100018,17 +100062,17 @@
       "article_url": "https://www.ilmessaggero.it/vaticano/papa_leone_messa_parioli_sorpresa_mattarella-9963599.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-20T23:20:40.824067+00:00",
-      "vaticanist_ids": [
-        "20"
-      ],
-      "vaticanist_names": [
-        "Franca Giansoldati"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "2d552e194ca4685c",
       "cluster_sources": [
         "Il Messaggero"
+      ],
+      "vaticanist_ids": [
+        "20"
+      ],
+      "vaticanist_names": [
+        "Franca Giansoldati"
       ]
     },
     {
@@ -100155,17 +100199,17 @@
       "article_url": "https://www.die-tagespost.de/kirche/vatikan-und-papst/papst-danke-euch-allen-die-ihr-fuer-mich-gebetet-habt-art-281624",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T13:20:44.332289+00:00",
-      "vaticanist_ids": [
-        "3"
-      ],
-      "vaticanist_names": [
-        "Sabine Kleyboldt"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "ff378f03c15a847a",
       "cluster_sources": [
         "die-tagespost.de"
+      ],
+      "vaticanist_ids": [
+        "3"
+      ],
+      "vaticanist_names": [
+        "Sabine Kleyboldt"
       ]
     },
     {
@@ -100206,16 +100250,16 @@
       "article_url": "https://www.todoalicante.es/english/pope-insists-tackling-abuse-20261221121224-nt.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T12:30:52.277148+00:00",
+      "author_url": "",
+      "cluster_id": "d846d77cb92e327a",
+      "cluster_sources": [
+        "todoalicante.es"
+      ],
       "vaticanist_ids": [
         "26"
       ],
       "vaticanist_names": [
         "Darío Menor"
-      ],
-      "author_url": "",
-      "cluster_id": "d846d77cb92e327a",
-      "cluster_sources": [
-        "todoalicante.es"
       ]
     },
     {
@@ -100307,7 +100351,9 @@
       "id": "572f933c40479f5c",
       "title": "Papa Leone e Mattarella si ritrovano (a sorpresa) in parrocchia",
       "url": "https://www.ilgiornale.it/news/vaticano/papa-leone-e-mattarella-si-ritrovano-a-sorpresa-in-parrocchia/",
-      "source": "il Giornale",
+      "source": "Il Giornale",
+      "author": "Nico Spuntoni",
+      "author_url": "https://www.ilgiornale.it/autore/nico-spuntoni/",
       "country": "Italia",
       "language": "Italiano",
       "published": "2026-12-21T11:05:00+00:00",
@@ -100315,8 +100361,6 @@
       "kind": "news",
       "cluster_size": 2,
       "origin": "direct",
-      "author": "Nico Spuntoni",
-      "author_url": "https://www.ilgiornale.it/autore/nico-spuntoni/",
       "article_url": "https://www.ilgiornale.it/news/vaticano/papa-leone-e-mattarella-si-ritrovano-a-sorpresa-in-parrocchia/",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T12:01:04.731436+00:00",
@@ -100329,7 +100373,7 @@
       "author_search": true,
       "cluster_id": "572f933c40479f5c",
       "cluster_sources": [
-        "il Giornale",
+        "Il Giornale",
         "la Repubblica"
       ]
     },
@@ -100451,7 +100495,6 @@
       "cluster_size": 1,
       "origin": "direct",
       "author": "Franca Giansoldati",
-      "author_url": "",
       "article_url": "https://www.ilmessaggero.it/vaticano/macchie_bianche_sistina_musei_vaticani_turismo_conservazione_vaticano_leone_xiv-9963642.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T07:10:47.240616+00:00",
@@ -100461,6 +100504,7 @@
       "vaticanist_names": [
         "Franca Giansoldati"
       ],
+      "author_url": "",
       "author_search": true,
       "cluster_id": "2d2137fd25d3bae3",
       "cluster_sources": [
@@ -100633,7 +100677,6 @@
       "cluster_size": 1,
       "origin": "direct",
       "author": "Franca Giansoldati",
-      "author_url": "",
       "article_url": "https://www.ilmessaggero.it/vaticano/papa_leone_mattarella_sintonia_non_solo_politica_migranti_multilateralismo-9963589.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-20T23:20:40.824067+00:00",
@@ -100643,6 +100686,7 @@
       "vaticanist_names": [
         "Franca Giansoldati"
       ],
+      "author_url": "",
       "author_search": true,
       "cluster_id": "6692877a887771ec",
       "cluster_sources": [
@@ -100780,7 +100824,7 @@
       "byline_checked_at": "2026-12-22T17:42:02.325377+00:00",
       "cluster_id": "572f933c40479f5c",
       "cluster_sources": [
-        "il Giornale",
+        "Il Giornale",
         "la Repubblica"
       ]
     },
@@ -100917,16 +100961,16 @@
       "article_url": "https://www.tgcom24.mediaset.it/2026/video/messa-speciale-di-leone-xiv-ai-parioli-tra-i-presenti-anche-sergio-mattarella_120368667-02k.shtml",
       "author_verified": true,
       "byline_checked_at": "2026-12-20T22:10:45.619628+00:00",
+      "author_url": "",
+      "cluster_id": "7343ec97b87fb1ba",
+      "cluster_sources": [
+        "Tgcom24"
+      ],
       "vaticanist_ids": [
         "246"
       ],
       "vaticanist_names": [
         "Fabio Marchese Ragona"
-      ],
-      "author_url": "",
-      "cluster_id": "7343ec97b87fb1ba",
-      "cluster_sources": [
-        "Tgcom24"
       ]
     },
     {
@@ -101074,7 +101118,6 @@
       "cluster_size": 1,
       "origin": "direct",
       "author": "Franca Giansoldati",
-      "author_url": "",
       "article_url": "https://www.ilmessaggero.it/vaticano/papa_leone_messa_parioli_mattarella_ucraina_roma_san_roberto_bellarmino-9963307.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-20T16:40:48.743100+00:00",
@@ -101084,6 +101127,7 @@
       "vaticanist_names": [
         "Franca Giansoldati"
       ],
+      "author_url": "",
       "author_search": true,
       "cluster_id": "13bcf79d96e8b164",
       "cluster_sources": [
@@ -101503,16 +101547,16 @@
       "article_url": "https://www.avvenire.it/chiesa/i-bambini-i-liceali-il-consiglio-pastorale-chi-incontrera-il-papa-nella-sua-ultima-visita-davvento_117414",
       "author_verified": true,
       "byline_checked_at": "2026-12-20T05:20:46.811419+00:00",
+      "author_url": "",
+      "cluster_id": "0b424d61df11bd47",
+      "cluster_sources": [
+        "Avvenire"
+      ],
       "vaticanist_ids": [
         "164"
       ],
       "vaticanist_names": [
         "Roberta Pumpo"
-      ],
-      "author_url": "",
-      "cluster_id": "0b424d61df11bd47",
-      "cluster_sources": [
-        "Avvenire"
       ]
     },
     {
@@ -101532,12 +101576,6 @@
       "article_url": "https://www.lastampa.it/cronaca/2026/12/20/news/monsignor_savino_di_fronte_all_olocausto_del_mare_l_europa_pensa_al_suo_tornaconto-15832811/",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T01:50:44.128621+00:00",
-      "vaticanist_ids": [
-        "38"
-      ],
-      "vaticanist_names": [
-        "Giacomo Galeazzi"
-      ],
       "author_search": true,
       "publisher_published": "2026-12-20T04:00:00+00:00",
       "source_original_url": "https://www.lastampa.it/cronaca/2026/12/20/news/monsignor_savino_di_fronte_all_olocausto_del_mare_l_europa_pensa_al_suo_tornaconto-15832811/",
@@ -101546,6 +101584,12 @@
       "cluster_id": "82bcf4e3a5babb80",
       "cluster_sources": [
         "La Stampa"
+      ],
+      "vaticanist_ids": [
+        "38"
+      ],
+      "vaticanist_names": [
+        "Giacomo Galeazzi"
       ]
     },
     {
@@ -101958,16 +102002,16 @@
       "article_url": "https://www.domradio.de/artikel/vatikan-bericht-plaediert-fuer-neue-wege-der-familienseelsorge",
       "author_verified": true,
       "byline_checked_at": "2026-12-19T15:20:49.361473+00:00",
+      "author_url": "",
+      "cluster_id": "f8801904510290ea",
+      "cluster_sources": [
+        "domradio.de"
+      ],
       "vaticanist_ids": [
         "64"
       ],
       "vaticanist_names": [
         "Ludwig Ring-Eifel"
-      ],
-      "author_url": "",
-      "cluster_id": "f8801904510290ea",
-      "cluster_sources": [
-        "domradio.de"
       ]
     },
     {
@@ -102373,17 +102417,17 @@
       "article_url": "https://www.ncregister.com/interview/mariana-be-s-holy-land-calling",
       "author_verified": true,
       "byline_checked_at": "2026-12-19T02:00:58.871564+00:00",
-      "vaticanist_ids": [
-        "30"
-      ],
-      "vaticanist_names": [
-        "Edward Pentin"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "99866c8712ea1935",
       "cluster_sources": [
         "National Catholic Register"
+      ],
+      "vaticanist_ids": [
+        "30"
+      ],
+      "vaticanist_names": [
+        "Edward Pentin"
       ]
     },
     {
@@ -102402,17 +102446,17 @@
       "article_url": "https://www.die-tagespost.de/kirche/vatikan-und-papst/leos-o-ton-so-predigt-der-papst-wenn-er-nicht-abliest-art-281567",
       "author_verified": true,
       "byline_checked_at": "2026-12-18T13:10:46.644024+00:00",
-      "vaticanist_ids": [
-        "193"
-      ],
-      "vaticanist_names": [
-        "Guido Horst"
-      ],
       "author_url": "",
       "author_search": true,
       "cluster_id": "200292078317cc0b",
       "cluster_sources": [
         "die-tagespost.de"
+      ],
+      "vaticanist_ids": [
+        "193"
+      ],
+      "vaticanist_names": [
+        "Guido Horst"
       ]
     },
     {
@@ -103180,6 +103224,8 @@
       "item_ids": [
         "41100d023b5096d1",
         "6cbd26bd47bbdc7b",
+        "0347f73bb8419276",
+        "f161b3fe4d5b93ae",
         "ef6e7c7f7f0aaf5a",
         "35a1017ff06512e3",
         "0232433090184944",
@@ -103298,8 +103344,6 @@
         "d519d558935c1bd4",
         "fcac1b0a3e5cdec1",
         "59cb521db8d070b6",
-        "cecf6223f3cf8365",
-        "363e4dd3770968c1",
         "ccf865f7cb30d746",
         "dad15de5dd65d0ab",
         "1d51a02aebecae3a",
