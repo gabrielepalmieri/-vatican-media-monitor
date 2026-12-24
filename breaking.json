@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-24T13:15:27.875510+00:00",
+  "updated_at": "2026-12-24T13:20:25.738314+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T13:15:27.875510+00:00"
+      "checked_at": "2026-12-24T13:20:25.738314+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T13:15:27.875510+00:00"
+      "checked_at": "2026-12-24T13:20:25.738314+00:00"
     }
   },
   "items": [
+    {
+      "id": "42286686497a609bffef",
+      "source": "TGcom24",
+      "title": "Ucraina, Tajani: speriamo tregua possa prolungarsi, Putin non sembra orientato alla pace",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-24-dicembre_120488495-202602k.shtml",
+      "published": "2026-12-24T13:14:00+00:00"
+    },
     {
       "id": "3ec442e2e14a2bf328e6",
       "source": "BBC News",
@@ -306,13 +313,6 @@
       "published": "2026-12-23T16:02:19+00:00"
     },
     {
-      "id": "7b25af2bd0cb36bba5d0",
-      "source": "TGcom24",
-      "title": "Sankt Moritz, valanga travolge scialpinisti italiani: morto 29enne bergamasco",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/saint-moritz-valanga-morto-josef-caccia_120478906-202602k.shtml",
-      "published": "2026-12-23T16:02:00+00:00"
-    },
-    {
       "id": "8f1b455877e432e4f7fb",
       "source": "BBC News",
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -360,13 +360,6 @@
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T08:03:46+00:00"
-    },
-    {
-      "id": "9e3668262f4ffa4eecaf",
-      "source": "BBC News",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T01:18:57+00:00"
     }
   ]
 }
