@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-24T11:15:31.281988+00:00",
+  "updated_at": "2026-12-24T11:20:28.404235+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T11:15:31.281988+00:00"
+      "checked_at": "2026-12-24T11:20:28.404235+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T11:15:31.281988+00:00"
+      "checked_at": "2026-12-24T11:20:28.404235+00:00"
     }
   },
   "items": [
+    {
+      "id": "cb1ac12a518059020d69",
+      "source": "BBC News",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T11:15:33+00:00"
+    },
     {
       "id": "59f5fcd0b738266f4ced",
       "source": "TGcom24",
@@ -122,13 +129,6 @@
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T03:20:17+00:00"
-    },
-    {
-      "id": "cb1ac12a518059020d69",
-      "source": "BBC News",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T01:46:12+00:00"
     },
     {
       "id": "f4995833ec1aa6be8700",
@@ -374,13 +374,6 @@
       "title": "Somalia's national airline is back, but for how long can it stay airborne?",
       "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T00:23:56+00:00"
-    },
-    {
-      "id": "d97072d45dc118dc3023",
-      "source": "BBC News",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T23:17:10+00:00"
     }
   ]
 }
