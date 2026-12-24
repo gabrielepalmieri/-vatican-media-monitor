@@ -1,29 +1,36 @@
 {
-  "updated_at": "2026-12-24T08:40:28.739548+00:00",
+  "updated_at": "2026-12-24T08:45:27.839151+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T08:40:28.739548+00:00"
+      "checked_at": "2026-12-24T08:45:27.839151+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T08:40:28.739548+00:00"
+      "checked_at": "2026-12-24T08:45:27.839151+00:00"
     }
   },
   "items": [
+    {
+      "id": "c4f8a56f0bc3eb76406b",
+      "source": "BBC News",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T08:44:03+00:00"
+    },
+    {
+      "id": "51b918883cd9f1a4eea8",
+      "source": "TGcom24",
+      "title": "Ucraina, Zelensky: \"Tregua sia estesa ininterrottamente per due settimane\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-24-dicembre_120488495-202602k.shtml",
+      "published": "2026-12-24T08:41:00+00:00"
+    },
     {
       "id": "d30774d8817d1cb37df8",
       "source": "TGcom24",
       "title": "EssilorLuxottica acquisisce il gruppo canadese New Look Vision",
       "url": "https://www.tgcom24.mediaset.it/economia/essilorluxottica-acquisisce-new-look-vision-group_120488741-202602k.shtml",
       "published": "2026-12-24T07:52:00+00:00"
-    },
-    {
-      "id": "c4f8a56f0bc3eb76406b",
-      "source": "BBC News",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T07:48:00+00:00"
     },
     {
       "id": "686ccdda31fa6459394c",
@@ -122,6 +129,13 @@
       "title": "Ucraina, SpaceX ammette di avere limitato l'uso di Starshield per Kiev",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
       "published": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "id": "8a50b9a2ffb42d8921b6",
+      "source": "BBC News",
+      "title": "The complicated politics of Clint Eastwood",
+      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T22:56:45+00:00"
     },
     {
       "id": "cdec44ecb7b563896b38",
@@ -297,13 +311,6 @@
       "title": "Russia: \"Se Kiev viola tregua natalizia reagiremo in maniera massiccia\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-23-dicembre_120462254-202602k.shtml",
       "published": "2026-12-23T11:55:00+00:00"
-    },
-    {
-      "id": "bec08d4f7cfee857b0fa",
-      "source": "TGcom24",
-      "title": "Naufragio Lampedusa, trovato un altro cadavere: salgono a 21 le vittime",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/lampedusa-migranti-recuperata-vittima_120472718-202602k.shtml",
-      "published": "2026-12-23T11:20:00+00:00"
     },
     {
       "id": "816cac28e30114035407",
