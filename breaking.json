@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-24T12:10:34.138038+00:00",
+  "updated_at": "2026-12-24T12:15:29.162481+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T12:10:34.138038+00:00"
+      "checked_at": "2026-12-24T12:15:29.162481+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T12:10:34.138038+00:00"
+      "checked_at": "2026-12-24T12:15:29.162481+00:00"
     }
   },
   "items": [
+    {
+      "id": "41b99f1b89b6c974bc72",
+      "source": "BBC News",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:14:10+00:00"
+    },
     {
       "id": "f4995833ec1aa6be8700",
       "source": "BBC News",
@@ -52,13 +59,6 @@
       "title": "A Valencia smantellata rete di finanziamento ad Hamas: sequestrati 350mila euro",
       "url": "https://www.tgcom24.mediaset.it/mondo/spagna-smantellata-rete-finanziamento-hamas_120496065-202602k.shtml",
       "published": "2026-12-24T11:05:00+00:00"
-    },
-    {
-      "id": "41b99f1b89b6c974bc72",
-      "source": "BBC News",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T10:53:36+00:00"
     },
     {
       "id": "120e8dc6e6302c03b955",
@@ -348,13 +348,6 @@
       "published": "2026-12-23T08:03:46+00:00"
     },
     {
-      "id": "b8397534fd4c75a3913f",
-      "source": "BBC News",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T03:03:02+00:00"
-    },
-    {
       "id": "9e3668262f4ffa4eecaf",
       "source": "BBC News",
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
@@ -367,13 +360,6 @@
       "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
       "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T00:36:26+00:00"
-    },
-    {
-      "id": "c8eaf7680761f6b19b52",
-      "source": "BBC News",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T00:23:56+00:00"
     }
   ]
 }
