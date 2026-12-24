@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T21:30:35.746580+00:00",
+  "updated_at": "2026-12-24T21:35:24.617958+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-24T21:30:35.746580+00:00"
+      "checked_at": "2026-12-24T21:35:24.617958+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-24T21:30:35.746580+00:00"
+      "checked_at": "2026-12-24T21:35:24.617958+00:00"
     }
   },
   "items": [
@@ -19,11 +19,32 @@
       "published": "2026-12-24T21:23:00+00:00"
     },
     {
+      "id": "a8cb9aa75594abe82eec",
+      "source": "BBC News",
+      "title": "Thousands of US flights delayed by Christmas Eve storm",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T21:22:33+00:00"
+    },
+    {
       "id": "b738b858f175f1b19811",
       "source": "TGcom24",
       "title": "Perù, sale a 64 morti il bilancio delle vittime della frana causata dal maltempo",
       "url": "https://www.tgcom24.mediaset.it/mondo/peru-64-morti-frana-strada-fango-bilancio-vittime_120507758-202602k.shtml",
       "published": "2026-12-24T20:58:00+00:00"
+    },
+    {
+      "id": "1faaf3ca3d1351bc1929",
+      "source": "BBC News",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "id": "a64b0e2fb613da920b25",
+      "source": "BBC News",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:54:43+00:00"
     },
     {
       "id": "a02bb0cca6a933955bea",
@@ -325,20 +346,6 @@
       "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
       "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T19:55:03+00:00"
-    },
-    {
-      "id": "e0415845349cecc0ecd9",
-      "source": "BBC News",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:54:36+00:00"
-    },
-    {
-      "id": "2e193f887d4341644c17",
-      "source": "BBC News",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:02:19+00:00"
     },
     {
       "id": "7ec847da06f6609b7e0e",
