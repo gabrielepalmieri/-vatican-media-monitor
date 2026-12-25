@@ -1,22 +1,36 @@
 {
-  "updated_at": "2026-12-25T14:05:38.523571+00:00",
+  "updated_at": "2026-12-25T14:10:39.138367+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-25T14:05:38.523571+00:00"
+      "checked_at": "2026-12-25T14:10:39.138367+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-25T14:05:38.523571+00:00"
+      "checked_at": "2026-12-25T14:10:39.138367+00:00"
     }
   },
   "items": [
+    {
+      "id": "7ad032dd4a2f74050bd9",
+      "source": "BBC News",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T14:01:20+00:00"
+    },
     {
       "id": "cc69a6b4bea10c62a052",
       "source": "TGcom24",
       "title": "Israele, primo colloquio Eisenkot-Netanyahu dopo la visita del premier negli Usa",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-25-dicembre_120518899-202602k.shtml",
       "published": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "id": "c62b185e478cfe3521fa",
+      "source": "BBC News",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T13:26:26+00:00"
     },
     {
       "id": "3ccfc595224bc12dc120",
@@ -131,13 +145,6 @@
       "published": "2026-12-25T05:00:00+00:00"
     },
     {
-      "id": "a8cb9aa75594abe82eec",
-      "source": "BBC News",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T01:21:15+00:00"
-    },
-    {
       "id": "c3214575f2ff31f216fe",
       "source": "BBC News",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -150,6 +157,13 @@
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T23:45:25+00:00"
+    },
+    {
+      "id": "29f5a18250fa465e8765",
+      "source": "BBC News",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:14:26+00:00"
     },
     {
       "id": "5e2989ecc3827afb6847",
@@ -297,13 +311,6 @@
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T14:22:48+00:00"
-    },
-    {
-      "id": "3ec442e2e14a2bf328e6",
-      "source": "BBC News",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T13:07:54+00:00"
     },
     {
       "id": "8a33cbb0d9b41a890d7e",
