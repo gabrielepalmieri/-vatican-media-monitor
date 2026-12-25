@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-25T16:05:20.198944+00:00",
+  "updated_at": "2026-12-25T16:10:25.870827+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-25T16:05:20.198944+00:00"
+      "checked_at": "2026-12-25T16:10:25.870827+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-25T16:05:20.198944+00:00"
+      "checked_at": "2026-12-25T16:10:25.870827+00:00"
     }
   },
   "items": [
+    {
+      "id": "c62b185e478cfe3521fa",
+      "source": "BBC News",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T16:07:43+00:00"
+    },
+    {
+      "id": "ae4b143be036cf7bace6",
+      "source": "TGcom24",
+      "title": "Parma, 33enne gettata nuda da un'auto davanti all'ospedale: soccorsa da un passante",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/parma-donna-nuda-gettata-ospedale-maggiore-violenza_120523276-202602k.shtml",
+      "published": "2026-12-25T16:05:00+00:00"
+    },
     {
       "id": "6b82b54af08dcfb0e9c4",
       "source": "TGcom24",
@@ -45,13 +59,6 @@
       "title": "Israele, primo colloquio Eisenkot-Netanyahu dopo la visita del premier negli Usa",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-25-dicembre_120518899-202602k.shtml",
       "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "id": "c62b185e478cfe3521fa",
-      "source": "BBC News",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T13:26:26+00:00"
     },
     {
       "id": "3ccfc595224bc12dc120",
@@ -278,13 +285,6 @@
       "published": "2026-12-24T19:16:27+00:00"
     },
     {
-      "id": "282e0e80a2bff15af113",
-      "source": "TGcom24",
-      "title": "Francia, getta dalla finestra le gemelline di 3 mesi della sua ex: fermato",
-      "url": "https://www.tgcom24.mediaset.it/mondo/francia-getta-finestra-gemelline-morta_120506523-202602k.shtml",
-      "published": "2026-12-24T18:44:00+00:00"
-    },
-    {
       "id": "73a8884df52f2e8913ec",
       "source": "BBC News",
       "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
@@ -332,13 +332,6 @@
       "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
       "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:35:23+00:00"
-    },
-    {
-      "id": "7d0fdfead93e7f069555",
-      "source": "BBC News",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T04:06:39+00:00"
     }
   ]
 }
