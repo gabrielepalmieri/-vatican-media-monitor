@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T20:20:26.732413+00:00",
+  "updated_at": "2026-12-25T20:25:21.981505+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-25T20:20:26.732413+00:00"
+      "checked_at": "2026-12-25T20:25:21.981505+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-25T20:20:26.732413+00:00"
+      "checked_at": "2026-12-25T20:25:21.981505+00:00"
     }
   },
   "items": [
@@ -229,6 +229,13 @@
       "published": "2026-12-25T00:09:13+00:00"
     },
     {
+      "id": "7b8b7acac458644e3a4c",
+      "source": "BBC News",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T00:02:53+00:00"
+    },
+    {
       "id": "3b592a3310d4073ba0e0",
       "source": "BBC News",
       "title": "Australian mainland set for first white Christmas in 20 years",
@@ -327,25 +334,11 @@
       "published": "2026-12-24T15:31:12+00:00"
     },
     {
-      "id": "aadf741802f2b77de80f",
-      "source": "BBC News",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T14:25:11+00:00"
-    },
-    {
       "id": "e8ceb060d1e322fdaa2f",
       "source": "BBC News",
       "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
       "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T14:22:48+00:00"
-    },
-    {
-      "id": "0e1bc0fc447ead66fde4",
-      "source": "BBC News",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:35:23+00:00"
     }
   ]
 }
