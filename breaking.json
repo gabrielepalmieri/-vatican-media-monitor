@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-25T05:00:42.431829+00:00",
+  "updated_at": "2026-12-25T05:05:23.707330+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-25T05:00:42.431829+00:00"
+      "ok": true,
+      "checked_at": "2026-12-25T05:05:23.707330+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-25T05:00:42.431829+00:00"
+      "checked_at": "2026-12-25T05:05:23.707330+00:00"
     }
   },
   "items": [
+    {
+      "id": "be17baf73424bc7867ca",
+      "source": "TGcom24",
+      "title": "Il Papa nella messa di Natale: \"Servire l'umanità dove ferita e umiliata\"",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/papa-leone-xiv-omelia-messa-natale-san-pietro-roma_120508321-202602k.shtml",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
     {
       "id": "0f7004f04451968b38e2",
       "source": "BBC News",
@@ -311,13 +318,6 @@
       "title": "Pesaro, auto contro albero: morti un 19enne e un 21enne",
       "url": "https://www.tgcom24.mediaset.it/cronaca/pesaro-incidente-stradale_120494385-202602k.shtml",
       "published": "2026-12-24T10:26:00+00:00"
-    },
-    {
-      "id": "e4870ad9cba56e27cf3c",
-      "source": "TGcom24",
-      "title": "Leader E5 e Ue: \"Bene tregua in Ucraina, ma sia estesa fino 8 gennaio\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-24-dicembre_120488495-202602k.shtml",
-      "published": "2026-12-24T09:59:00+00:00"
     },
     {
       "id": "7d0fdfead93e7f069555",
