@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-26T12:05:24.362728+00:00",
+  "updated_at": "2026-12-26T12:10:40.621397+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-26T12:05:24.362728+00:00"
+      "checked_at": "2026-12-26T12:10:40.621397+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-26T12:05:24.362728+00:00"
+      "checked_at": "2026-12-26T12:10:40.621397+00:00"
     }
   },
   "items": [
+    {
+      "id": "ac4ee7b43af2ebecbcc1",
+      "source": "TGcom24",
+      "title": "Roma Termini, studente 19enne rapinato e accoltellato da una banda di ragazzi",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/roma-termini-studente-19enne-rapinato-e-accoltellato_120542370-202602k.shtml",
+      "published": "2026-12-26T12:05:00+00:00"
+    },
     {
       "id": "e1526fe0ccb16551e2de",
       "source": "TGcom24",
@@ -278,25 +285,11 @@
       "published": "2026-12-25T14:00:00+00:00"
     },
     {
-      "id": "3ccfc595224bc12dc120",
-      "source": "TGcom24",
-      "title": "Putin firma un decreto sulla coscrizione militare per 286mila russi",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-25-dicembre_120509456-202602k.shtml",
-      "published": "2026-12-25T13:25:00+00:00"
-    },
-    {
       "id": "c3214575f2ff31f216fe",
       "source": "BBC News",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T00:22:28+00:00"
-    },
-    {
-      "id": "38978d6e9ed64cfeae56",
-      "source": "BBC News",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T00:09:13+00:00"
     }
   ]
 }
