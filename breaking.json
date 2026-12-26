@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-26T21:15:25.704082+00:00",
+  "updated_at": "2026-12-26T21:20:26.343319+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-26T21:15:25.704082+00:00"
+      "checked_at": "2026-12-26T21:20:26.343319+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-26T21:15:25.704082+00:00"
+      "checked_at": "2026-12-26T21:20:26.343319+00:00"
     }
   },
   "items": [
+    {
+      "id": "c759b180913dfa6d5ec5",
+      "source": "TGcom24",
+      "title": "Libano, aeroporto di Beirut bloccato dagli Hezbollah: voli sospesi",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
+      "published": "2026-12-26T21:16:00+00:00"
+    },
     {
       "id": "ab17745cb6276b8a9300",
       "source": "BBC News",
@@ -24,6 +31,13 @@
       "title": "Polonia, Tusk: \"Violato il nostro spazio aereo da un drone probabilmente russo\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-26-dicembre_120534942-202602k.shtml",
       "published": "2026-12-26T20:40:00+00:00"
+    },
+    {
+      "id": "6af820adaf35306d881a",
+      "source": "BBC News",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T20:33:37+00:00"
     },
     {
       "id": "aae785d30880cb3c9c7d",
@@ -241,13 +255,6 @@
       "title": "Nexi: accesso non autorizzato ai nostri sistemi, coinvolte 42mila transazioni",
       "url": "https://www.tgcom24.mediaset.it/economia/nexi-dati-sottratti-42mila-transazioni-digitali-attacco-informatico_120535320-202602k.shtml",
       "published": "2026-12-26T06:44:00+00:00"
-    },
-    {
-      "id": "7edeec6f319a5daacb17",
-      "source": "TGcom24",
-      "title": "Ucraina, mezza Kiev rimasta senza acqua per i raid russi: almeno 11 feriti",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-26-dicembre_120534942-202602k.shtml",
-      "published": "2026-12-26T06:06:00+00:00"
     },
     {
       "id": "574167c52a5c6443ebe6",
