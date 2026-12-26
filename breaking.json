@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-26T15:10:28.760658+00:00",
+  "updated_at": "2026-12-26T15:15:41.131959+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-26T15:10:28.760658+00:00"
+      "checked_at": "2026-12-26T15:15:41.131959+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-26T15:10:28.760658+00:00"
+      "checked_at": "2026-12-26T15:15:41.131959+00:00"
     }
   },
   "items": [
+    {
+      "id": "c62b185e478cfe3521fa",
+      "source": "BBC News",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T15:12:08+00:00"
+    },
     {
       "id": "4869bceebd616de635ff",
       "source": "TGcom24",
@@ -220,13 +227,6 @@
       "title": "Natale di sangue sulle strade: tre morti nel Centro-Nord, grave un bambino",
       "url": "https://www.tgcom24.mediaset.it/cronaca/natale-incidenti-stradali-morti-feriti_120530002-202602k.shtml",
       "published": "2026-12-25T21:32:00+00:00"
-    },
-    {
-      "id": "c62b185e478cfe3521fa",
-      "source": "BBC News",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T21:15:05+00:00"
     },
     {
       "id": "2aecf72a9b98314e3952",
