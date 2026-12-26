@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-26T10:55:21.953689+00:00",
+  "updated_at": "2026-12-26T11:00:42.230063+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-26T10:55:21.953689+00:00"
+      "checked_at": "2026-12-26T11:00:42.230063+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-26T10:55:21.953689+00:00"
+      "checked_at": "2026-12-26T11:00:42.230063+00:00"
     }
   },
   "items": [
+    {
+      "id": "3855355bf2bee5e19372",
+      "source": "TGcom24",
+      "title": "Cede il cric mentre ripara la macchina: 31enne muore nel Ravennate",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/ripara-auto-cede-cric-morto-31enne_120542355-202602k.shtml",
+      "published": "2026-12-26T10:55:00+00:00"
+    },
     {
       "id": "4b5252b5470f0babe7bc",
       "source": "TGcom24",
@@ -278,13 +285,6 @@
       "published": "2026-12-25T12:50:00+00:00"
     },
     {
-      "id": "881ca457f5d2d3e76dbb",
-      "source": "TGcom24",
-      "title": "Ragusa, soffoca con un boccone durante la cena di Natale: morto 49enne",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/soffocamento-boccone-natale-morto-49enne-ragusa_120517794-202602k.shtml",
-      "published": "2026-12-25T12:10:00+00:00"
-    },
-    {
       "id": "c3214575f2ff31f216fe",
       "source": "BBC News",
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -311,13 +311,6 @@
       "title": "DR Congo floods kill at least 115 in Kinshasa",
       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T23:14:26+00:00"
-    },
-    {
-      "id": "5e2989ecc3827afb6847",
-      "source": "BBC News",
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T22:55:49+00:00"
     }
   ]
 }
