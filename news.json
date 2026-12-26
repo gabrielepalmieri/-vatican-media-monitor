@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:37:55.454983+00:00",
+  "updated_at": "2026-12-26T05:41:04.042096+00:00",
   "items": [
     {
       "id": "1cafa797fb9196cc",
@@ -57,6 +57,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Robertus",
+      "article_url": "https://blog.messainlatino.it/2026/12/s-stefano-protomartire-nellottava-di-di.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "0f33813569bc37d6",
       "cluster_sources": [
         "Messainlatino.it"
@@ -75,10 +80,10 @@
       "cluster_size": 1,
       "origin": "direct",
       "author": "Vatican News",
-      "author_url": "",
       "article_url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T23:01:07.032467+00:00",
+      "author_url": "",
       "cluster_id": "ba061e7893f39dba",
       "cluster_sources": [
         "Vatican News"
@@ -310,6 +315,7 @@
         "Mikaël Corre"
       ],
       "author_url": "",
+      "author_search": true,
       "cluster_id": "0fb82e1540c4b8aa",
       "cluster_sources": [
         "La Croix"
@@ -327,6 +333,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Danilo Poggio",
+      "article_url": "https://www.avvenire.it/vita-e-cura/culle-per-la-vita-un-segnale-per-accogliere-la-vita-e-non-gettarla-via_117626",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "747c91152d4452e6",
       "cluster_sources": [
         "Avvenire"
@@ -366,6 +377,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Eusebio Val",
+      "article_url": "https://www.lavanguardia.com/internacional/20261226/11716678/progresiva-perdida-legitimidad-emmanuel-macron.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "c2e9d40b6858a081",
       "cluster_sources": [
         "La Vanguardia"
@@ -570,6 +586,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Clarin.com",
+      "article_url": "https://www.clarin.com/ultimo-momento/page/9?gad_source=1&gad_campaignid=21057596333",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "8fc7e9acfb8c5e2b",
       "cluster_sources": [
         "Clarin.com"
@@ -821,28 +842,6 @@
       ]
     },
     {
-      "id": "6f10cf2404ee23b1",
-      "title": "La nueva batalla en Ucrania se libra en los puentes (y no solo en el de Kerch)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjdrRFhzVC13NTNuUVBoNHhJR0Z2TklkazhqSnIwZ0xrODZ3MGFrTFFXamx5MHJmLXNWcEdJc0NYVFk2Yk9tdWRVcnNZdUVRNEJTUFBPV29hTzdBSGZuNE54U3BSajcyOGd4eEJYaVBPbzlLSWhNMlFnQ2ZIVFYwWG41ZFhoa2xjbGtJTkxlUQ?oc=5",
-      "source": "El Confidencial",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-26T04:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Mónica Redondo",
-      "article_url": "https://www.elconfidencial.com/mundo/2026-12-26/nueva-batalla-ucrania-puentes_4493186/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-26T04:20:52.844966+00:00",
-      "author_url": "",
-      "cluster_id": "6f10cf2404ee23b1",
-      "cluster_sources": [
-        "El Confidencial"
-      ]
-    },
-    {
       "id": "9abc53ed3e8ced3f",
       "title": "Estos son los cuatro principales escenarios de la política global en 2027",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTG5hMEFPWUljeFZTa2JFdm9VQnF3VGg1YThEZmVsT1gyQ1BwZFRRNEhMamNoaW1UaTRRZHNPVWotaGpybmYxTkx0NzJNR2VhaXJoR3pCT2N5UW5EREFkSGtUZnNvYnpPVzd5UnR4d0JIejBfbTQ4ZzljUkpCVFgteWNJUTFLbVFfTDh5d2psLWJlMlFPRXNFRXVBQ1NwSURs?oc=5",
@@ -860,6 +859,28 @@
       "byline_checked_at": "2026-12-26T04:50:53.101264+00:00",
       "author_url": "",
       "cluster_id": "9abc53ed3e8ced3f",
+      "cluster_sources": [
+        "El Confidencial"
+      ]
+    },
+    {
+      "id": "6f10cf2404ee23b1",
+      "title": "La nueva batalla en Ucrania se libra en los puentes (y no solo en el de Kerch)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjdrRFhzVC13NTNuUVBoNHhJR0Z2TklkazhqSnIwZ0xrODZ3MGFrTFFXamx5MHJmLXNWcEdJc0NYVFk2Yk9tdWRVcnNZdUVRNEJTUFBPV29hTzdBSGZuNE54U3BSajcyOGd4eEJYaVBPbzlLSWhNMlFnQ2ZIVFYwWG41ZFhoa2xjbGtJTkxlUQ?oc=5",
+      "source": "El Confidencial",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-26T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Mónica Redondo",
+      "article_url": "https://www.elconfidencial.com/mundo/2026-12-26/nueva-batalla-ucrania-puentes_4493186/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T04:20:52.844966+00:00",
+      "author_url": "",
+      "cluster_id": "6f10cf2404ee23b1",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -887,24 +908,6 @@
       ]
     },
     {
-      "id": "d2a20e0c8949587e",
-      "title": "Diez mensajes de los obispos españoles para celebrar la Jornada de la Sagrada Familia, diez años después de «Amoris laetitia»",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTDNESzNVUlNNODVRQUhrT1BlY3FRNnd3SncwUFJ6blpFcmFwTXNrSHpYemJnMDN2U2thc3dQNGZwVDNOblVacHNkMnRsUXBISnhYRE9odVlRTU0wWmdGcU1wUl8zR3V5NTVkOEN4WEY0X2s1SXFBOGJsR0YydkoyQVdTSElzenZDQl9QdF9YaHNGMTdRSlRoWDg2bXU1SlpUUnR4OVl5RXRONnEySkJVbHFaNWlMZ2UySzNrSzZnWVJ6ZDNjcjdGVHU2U25PVml5c2UzdEQ0dmNENXBoZjd2eVF5WVJ3dVJuZjVXVENiMFc4Yzh5YkhRdmRxMFV6c0NsWkI2T09vaGtsZUFUZHdRaGl6YWt4Qm9pUkN6RnQ5UdIBpAJBVV95cUxQcThUTlFVVDdQLVg2V3Jqb0ZHSzF5YU4xa0oxSDhFRHk5V2VneTZKdkpBbVF6aTlxaWwwbEctSl9CVnphMWJKSUlsNjhDX2FOa1lNSHpjYVlybjNEYmNtU1hyTUIyNjRPdkJVR1R4T0RSc3dFeWF6VTFxQmZGUGhhbGd3QVdzOWV5QmdlZGVaVWVoNUZrREhFYnR4SWZqWlNTTjE1ZVZ3c1R6RktVRTFxOGVWT2RPd3FyLWtyM3JUaDBudE9ZeTJhQmlCa3lwcXQyaHNyc1QyMjh4Y2R4aWNkQUhGYk15R1Z1cXNIWC1NbldNLWRoNFhEYnhwTXlXb1U4dDhfdjhvRDB3eGY3b2QwSzZJelNsSG1HOVltNTVZNHlfdWh0?oc=5",
-      "source": "Confidencial Digital",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-26T04:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-26T04:20:52.844966+00:00",
-      "cluster_id": "d2a20e0c8949587e",
-      "cluster_sources": [
-        "Confidencial Digital"
-      ]
-    },
-    {
       "id": "5247d8aa7bf8c3e5",
       "title": "La singular campaña de la Diócesis de Coria-Cáceres para conseguir suscripciones: «Igual que se paga la cuota del móvil»",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZnVhRjdTTjRWSTliS25xOE9IX1JSeXN2Z19NWFFBQ2JZTXE3bUZFT1ljbk5ULUNjS21VQXY4c1FRU1VvZDdDZ25EVGo0a1pzSk9VQlZoR2l5UFlTZUVySE9tdk1KUzJOeFlOMHdhbVpkejJDRDB0TWY5bW5ERzNfVUhxWWthQkFGeUFkdnRubXhvRkpwMG8zdlNzeVpOc2lwUHJ4OXhDX2ptU0JpVWdZdjVZMTdHVGRKT1FicDJLQXpTR2tZNXh1VmlQR2tVUDRBVzBkV090OFRCYTcyb1prZVQ1RkhvcGdCTjVSOTRMQUhXUmttOUI1N3lFQkYyTWRXUjlobm1DNNIBjAJBVV95cUxOcENBblNXRk1jLXAydEJaa3hvdUdPczREYnRiOEZBR19PZUowc3M1WGNNd1lTZUx6b2NucjJDUDYyUHRwRHFOSzNsQ2E5UjRMYzRGcVdyd2JTNW9sZXdaS0xiZ3RGVlJUUGI0WFc3T0tCNXlnU0czMGJ2U296R2xnNkJHWlRlVUt4RF96a0t6bUwyVXNkS3ZkQ0dSZHprYVp1QnZKWEFickNWQWRVZ1Jmb2czZE5fSmFTVXlvdWdGamdVNXcwb3otLXBhUzRiVnRLOUttRjZCcUU0SVk4aERYWjNaTFBOU3RVWjg4UnFRUFFvSlJleUZhR1hoTmk1ZmFiQTNMN0g5NkQxWDR2?oc=5",
@@ -918,6 +921,24 @@
       "origin": "search",
       "byline_checked_at": "2026-12-26T04:20:52.844966+00:00",
       "cluster_id": "5247d8aa7bf8c3e5",
+      "cluster_sources": [
+        "Confidencial Digital"
+      ]
+    },
+    {
+      "id": "d2a20e0c8949587e",
+      "title": "Diez mensajes de los obispos españoles para celebrar la Jornada de la Sagrada Familia, diez años después de «Amoris laetitia»",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTDNESzNVUlNNODVRQUhrT1BlY3FRNnd3SncwUFJ6blpFcmFwTXNrSHpYemJnMDN2U2thc3dQNGZwVDNOblVacHNkMnRsUXBISnhYRE9odVlRTU0wWmdGcU1wUl8zR3V5NTVkOEN4WEY0X2s1SXFBOGJsR0YydkoyQVdTSElzenZDQl9QdF9YaHNGMTdRSlRoWDg2bXU1SlpUUnR4OVl5RXRONnEySkJVbHFaNWlMZ2UySzNrSzZnWVJ6ZDNjcjdGVHU2U25PVml5c2UzdEQ0dmNENXBoZjd2eVF5WVJ3dVJuZjVXVENiMFc4Yzh5YkhRdmRxMFV6c0NsWkI2T09vaGtsZUFUZHdRaGl6YWt4Qm9pUkN6RnQ5UdIBpAJBVV95cUxQcThUTlFVVDdQLVg2V3Jqb0ZHSzF5YU4xa0oxSDhFRHk5V2VneTZKdkpBbVF6aTlxaWwwbEctSl9CVnphMWJKSUlsNjhDX2FOa1lNSHpjYVlybjNEYmNtU1hyTUIyNjRPdkJVR1R4T0RSc3dFeWF6VTFxQmZGUGhhbGd3QVdzOWV5QmdlZGVaVWVoNUZrREhFYnR4SWZqWlNTTjE1ZVZ3c1R6RktVRTFxOGVWT2RPd3FyLWtyM3JUaDBudE9ZeTJhQmlCa3lwcXQyaHNyc1QyMjh4Y2R4aWNkQUhGYk15R1Z1cXNIWC1NbldNLWRoNFhEYnhwTXlXb1U4dDhfdjhvRDB3eGY3b2QwSzZJelNsSG1HOVltNTVZNHlfdWh0?oc=5",
+      "source": "Confidencial Digital",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-26T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-26T04:20:52.844966+00:00",
+      "cluster_id": "d2a20e0c8949587e",
       "cluster_sources": [
         "Confidencial Digital"
       ]
@@ -1050,6 +1071,11 @@
       "kind": "news",
       "cluster_size": 2,
       "origin": "search",
+      "author": "France 24",
+      "article_url": "https://www.france24.com/fr/info-en-continu/20261226-voile-d%C3%A9part-houleux-pour-la-classique-sydney-hobart",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "64916961ae8300c0",
       "cluster_sources": [
         "France 24",
@@ -1140,6 +1166,25 @@
       ]
     },
     {
+      "id": "b4a2b599d4add173",
+      "title": "🎄⛪ En su segunda Navidad como papa, León XIV llamó al mundo a recuperar la humanidad y no resignarse a las guerras. Durante su mensaje navideño, expresó su preocupación por los niños víctimas de los conflictos en Ucrania, Gaza y Sudán, donde pad",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqdUE1Y3F0dkY4N1pYLWFKWl9TbDRXU0hseUNRbXZoRU1yTm9ZSUdJR0JBMk05UkpCZm4yS2R4NmtWM1M1WnhIWjFnRUJMeS1UNi1fM3BmYzFKZllFUVZPb1lGX3o5aTdK?oc=5",
+      "source": "TikTok",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-26T03:40:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 2,
+      "origin": "search",
+      "account_checked_at": "2026-12-26T05:40:52.917393+00:00",
+      "cluster_id": "a23177340e5e4665",
+      "cluster_sources": [
+        "Facebook",
+        "TikTok"
+      ]
+    },
+    {
       "id": "a23177340e5e4665",
       "title": "🎄⛪ En su segunda Navidad como papa, León XIV llamó al mundo a recuperar la humanidad y no resignarse a las guerras. Durante su mensaje navideño, expresó su preocupación por los niños víctimas de los conflictos en Ucrania, Gaza y Sudán, donde padecen ataques, falta de ayuda humanitaria y hambre. También denunció las violaciones al derecho humanitario y pidió que la paz prevalezca sobre la fuerza. El pontífice exhortó a trabajar por una tregua global y expresó su deseo de que el alto el fuego entre Rusia y Ucrania abra el camino hacia el fin de la guerra. 📸🖋️ Con la información e imágenes de EFE #MilenioNoticias #MilenioInforma #LeónXIV #Navidad #Guerra",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZXowQVd5bWZrVkVEanZlRWdGMFZpQk9TM3dVX1FKd3FXMmtzRWZhRnNuaHdpc1ptVW9Qa3h6ckJQeThCV2dGUlNQN2lhNTdqenRqSUNLR1MzY0ZxY2lGVmFKalM5SFpQb0ZrcEh4MENjUFdHc3JaTV9PVklHQzl3eGVqNDQ2aDhxa3EwQ04yc1IwWnczdloxUU5rLWhLWHpqT2Zodk5jaFo1a1NmX0ZCeXpYUUtxNDY5TG00UElmOGVYLW9ZOVlrT1UxaDdTM1FTY2tkVU8wOFlJV0NXbG1INS1uY2pxSHls?oc=5",
@@ -1149,12 +1194,13 @@
       "published": "2026-12-26T03:37:05+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 1,
+      "cluster_size": 2,
       "origin": "search",
       "account_checked_at": "2026-12-26T03:40:55.655955+00:00",
       "cluster_id": "a23177340e5e4665",
       "cluster_sources": [
-        "Facebook"
+        "Facebook",
+        "TikTok"
       ]
     },
     {
@@ -2240,7 +2286,7 @@
       "title": "Pope Leo XIV called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. Follow the link in our bio for more details.",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lMGp4emV4MGJaTlBQaW5nSmU4MjMtQ3pKUy1IUzFBQTEyS2JGQm1xVnVvaC1PSjltS1Z3aHFyaXpzMW5neE5sZWR1bjRPYUZRVkszSlM2a3VjYW95NEwzZzg1NTgyU3hzckE?oc=5",
       "source": "X",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-26T02:01:02+00:00",
       "topic": "Papa Leone XIV",
@@ -6548,24 +6594,6 @@
       ]
     },
     {
-      "id": "5b456b413ac7bf89",
-      "title": "22:00H | 25 DIC 2026 | La Linterna",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1hKTFlNYWRXcjdZMDh0MVJZTU5SZnlRMm1ZcTVfNHRtdGZfTk5CWWFhUUVIeklaUXkyTzRYbVNiaUwxQWtZLWJJZTIwb1A4Q09pOTBWa0Q0ekxvdHdIQWFfZUxYdXNkSnl0Z2t6LUlrZDFpSFFRYWFIdFlnQUs5LTQtc1hhWEt0OXRnTTdqVVhfRjQ1dDdwNE9ocks1cWcyZVZWVnpfYUZJd2_SAbABQVVfeXFMUHMxQzZJdHE0aFE0NEZYYTNoRFgxMVFBbVI3MHFGR3NEbEgzQkM5eTJrcTR3am1iM1kxM20tMGMzTGMwb3o5VFdyM2VGbzRaaVc3STNWZ3B4bV9mX045a2pvbjNWNWZodnVrbTExSXdUcUpxbGNndlNqUjhqTktSY0xjYUxnMFV0aElFR2hYemZRVk8za3ZRWkVDVGFNOVNLQTVSVVI4WTk4Q3FTT1dUUm0?oc=5",
-      "source": "COPE",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-25T22:08:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T22:20:58.486706+00:00",
-      "cluster_id": "5b456b413ac7bf89",
-      "cluster_sources": [
-        "COPE"
-      ]
-    },
-    {
       "id": "cbeb395793c16feb",
       "title": "22:30H | 25 DIC 2026 | La Linterna de la Iglesia",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOTcyYVNmUEszelZPLVFjcFlIOHQxc0dkMFpYUHRERlpkSDZqaVR6c0tvckRQandieEQ4R1lLaVJSeFJpYmVBTjVFNnNEaDhnN01kWW5PWWpIWTYyczF6Zmt2N0V5V01YSFdFUWZkVlkzdFVGZDNSNU4tNEtDbWpsTUZ2NXFwWHJORnhTNnF5RjlEbXotU1d5azhRQjNNbUVCY0FyclM1d2JGRzBnQVRZSUZCRGo5eGs2RlIxaUFqeklsWjJSUk53M9IBzgFBVV95cUxQcG9XTnZjT3drRm1sbk5yTlA2SWhhZGlPcDUxc21wemZ2aXljQVJGREFSTVFyblNucmZFZGx2MnRaQWkzcld1eWdjWFBFYzNtQ0pPWHgtYS1BdTlTVEh2dGthM1M5QVBVUmdodHBKb3NXQjdnUngyY3A2Q1p6ZjdId2tTOHNFUk90Z3pnZGpDNFZta0NET0ZQWWk1UVdrRlc1SmR2NHlZb2hwcE5PMi1EcGRndDVQcl8tdENNRmhyaEo0YUdPXzBDcS1OSmRiZw?oc=5",
@@ -6583,6 +6611,24 @@
       "byline_checked_at": "2026-12-25T22:40:46.846007+00:00",
       "author_url": "",
       "author_search": true,
+      "cluster_id": "5b456b413ac7bf89",
+      "cluster_sources": [
+        "COPE"
+      ]
+    },
+    {
+      "id": "5b456b413ac7bf89",
+      "title": "22:00H | 25 DIC 2026 | La Linterna",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1hKTFlNYWRXcjdZMDh0MVJZTU5SZnlRMm1ZcTVfNHRtdGZfTk5CWWFhUUVIeklaUXkyTzRYbVNiaUwxQWtZLWJJZTIwb1A4Q09pOTBWa0Q0ekxvdHdIQWFfZUxYdXNkSnl0Z2t6LUlrZDFpSFFRYWFIdFlnQUs5LTQtc1hhWEt0OXRnTTdqVVhfRjQ1dDdwNE9ocks1cWcyZVZWVnpfYUZJd2_SAbABQVVfeXFMUHMxQzZJdHE0aFE0NEZYYTNoRFgxMVFBbVI3MHFGR3NEbEgzQkM5eTJrcTR3am1iM1kxM20tMGMzTGMwb3o5VFdyM2VGbzRaaVc3STNWZ3B4bV9mX045a2pvbjNWNWZodnVrbTExSXdUcUpxbGNndlNqUjhqTktSY0xjYUxnMFV0aElFR2hYemZRVk8za3ZRWkVDVGFNOVNLQTVSVVI4WTk4Q3FTT1dUUm0?oc=5",
+      "source": "COPE",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-25T22:08:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-25T22:20:58.486706+00:00",
       "cluster_id": "5b456b413ac7bf89",
       "cluster_sources": [
         "COPE"
@@ -7208,6 +7254,50 @@
       ]
     },
     {
+      "id": "0d6ff93c267b92ad",
+      "title": "Pope Leo makes new call for Vatican leaders to address abuse with transparency",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaV9IMXdLa3Z3Rlc5cVVpaE5NWHZKRV90U3RZVHVnQnd0UEpNM2F1VmJweGlLMkl0bS11MnJpQ2htMmtwamRUcE9wNm5abDNoTW1UQkJvN1N4b3JpVm8yZkpMcTFxX1A3VDdKQUprMkg3ZVUyWW1GRVh4V2JtZkNuZkpQdUprRkdpenJaeTlsYWFnMElocW5pNTZkcEtQelZuU1BrRWlwUVlHZUstT09J?oc=5",
+      "source": "WTOK",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-25T21:37:00+00:00",
+      "topic": "Abusi e tutela",
+      "kind": "news",
+      "cluster_size": 27,
+      "origin": "search",
+      "byline_checked_at": "2026-12-26T03:50:45.692382+00:00",
+      "cluster_id": "0d6ff93c267b92ad",
+      "cluster_sources": [
+        "ABC7 WWSB",
+        "AZ Family",
+        "CNN",
+        "Dakota News Now",
+        "Hawaii News Now",
+        "KCBD",
+        "KCRG",
+        "KGNS",
+        "KLTV.com",
+        "KMOV",
+        "KNOE",
+        "KSNB",
+        "KWQC",
+        "WBTV",
+        "WDRB",
+        "WGEM",
+        "WKYT",
+        "WLFI",
+        "WLOX",
+        "WNEM",
+        "WOWT",
+        "WSMV",
+        "WTOK",
+        "WTVA",
+        "WTVG",
+        "WWBT",
+        "wbbjtv.com"
+      ]
+    },
+    {
       "id": "3f33cc50a9eca836",
       "title": "Pope Leo makes new call for Vatican leaders to address abuse with transparency",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1JPNXIzVTR5bm5QcC00el9yR3hMUm9CME84dl9Ka0xucVZrVXJpTHRZMkRhZS1VcjczRXIyeUptbDhHWDRXZV9hTXVRT044QkQ3OFhMQ09rSE9peVFvd2VuVVVpZ21EZ1ZGN05HSFZ4bGtia1RPZWYyUEZCOGlIQ1RuWkVKMlBRVXYyZ1RBR1pBN2pZNW9MNFNoQUM4eVFVOU5ueTlPWHlPRjlUMTNyWnBn?oc=5",
@@ -7264,50 +7354,6 @@
       "cluster_size": 27,
       "origin": "search",
       "byline_checked_at": "2026-12-25T22:40:46.846007+00:00",
-      "cluster_id": "0d6ff93c267b92ad",
-      "cluster_sources": [
-        "ABC7 WWSB",
-        "AZ Family",
-        "CNN",
-        "Dakota News Now",
-        "Hawaii News Now",
-        "KCBD",
-        "KCRG",
-        "KGNS",
-        "KLTV.com",
-        "KMOV",
-        "KNOE",
-        "KSNB",
-        "KWQC",
-        "WBTV",
-        "WDRB",
-        "WGEM",
-        "WKYT",
-        "WLFI",
-        "WLOX",
-        "WNEM",
-        "WOWT",
-        "WSMV",
-        "WTOK",
-        "WTVA",
-        "WTVG",
-        "WWBT",
-        "wbbjtv.com"
-      ]
-    },
-    {
-      "id": "0d6ff93c267b92ad",
-      "title": "Pope Leo makes new call for Vatican leaders to address abuse with transparency",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaV9IMXdLa3Z3Rlc5cVVpaE5NWHZKRV90U3RZVHVnQnd0UEpNM2F1VmJweGlLMkl0bS11MnJpQ2htMmtwamRUcE9wNm5abDNoTW1UQkJvN1N4b3JpVm8yZkpMcTFxX1A3VDdKQUprMkg3ZVUyWW1GRVh4V2JtZkNuZkpQdUprRkdpenJaeTlsYWFnMElocW5pNTZkcEtQelZuU1BrRWlwUVlHZUstT09J?oc=5",
-      "source": "WTOK",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-25T21:37:00+00:00",
-      "topic": "Abusi e tutela",
-      "kind": "news",
-      "cluster_size": 27,
-      "origin": "search",
-      "byline_checked_at": "2026-12-26T03:50:45.692382+00:00",
       "cluster_id": "0d6ff93c267b92ad",
       "cluster_sources": [
         "ABC7 WWSB",
@@ -11169,24 +11215,6 @@
       ]
     },
     {
-      "id": "7a87819a25a1aae1",
-      "title": "Na missa de Natal no Vaticano, o papa Leão XIV condenou guerras, injustiças sociais e violência contra vulneráveis, ligando os conflitos ao desrespeito à dignidade humana. Ele também alertou para os desafios da inteligência artificial e pediu uso em favor",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yaHh2OHQtblpRTzB4MzhEZTY5bEFOZ1BUMldGdlN2WUJJTXBqanVRYjlWUkVNWVRJdVBUZ1ZUa1lsY1d1MnhxNUZPMWpOY0gwblE?oc=5",
-      "source": "Instagram",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-25T20:00:10+00:00",
-      "topic": "Pace e diplomazia",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-25T20:51:13.865523+00:00",
-      "cluster_id": "7a87819a25a1aae1",
-      "cluster_sources": [
-        "Instagram"
-      ]
-    },
-    {
       "id": "a3c15e1cc24bd9b3",
       "title": "CHRISTMAS MESSAGE: From St. Peter’s Square, Pope Leo XIV shared a Christmas message centered on peace, human dignity and compassion for those suffering around the world. 📷 AP Today's top stories: fox8.com",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUN1bklnU0c5b0hkb0FEcWtSRElER2JYMWl3YXJNQmFndTdyTHpFbzd3MnUwXzU0T1RYVHJYU0dfTmdHNXAzS0haYW14Slc2bGtfTEN6U3Jpd2EwX0JpZXB2ZjlZYldPcm5LbW9XalRGRXpoTnRyQWw2Vk5vWUtiZFJWZThraUU4aXdxcGlHaW55R3l0R1JmbWpYVFlzaXdBeHhsQjZfNG54OWZiX3NCNDA2OVkzNVNRbFdJYkE3M1B2SEZILWlrcHU2NTlhdi1laEd2b3pLdnhZU1M5WXY1NA?oc=5",
@@ -11202,6 +11230,24 @@
       "cluster_id": "a3c15e1cc24bd9b3",
       "cluster_sources": [
         "Facebook"
+      ]
+    },
+    {
+      "id": "7a87819a25a1aae1",
+      "title": "Na missa de Natal no Vaticano, o papa Leão XIV condenou guerras, injustiças sociais e violência contra vulneráveis, ligando os conflitos ao desrespeito à dignidade humana. Ele também alertou para os desafios da inteligência artificial e pediu uso em favor",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yaHh2OHQtblpRTzB4MzhEZTY5bEFOZ1BUMldGdlN2WUJJTXBqanVRYjlWUkVNWVRJdVBUZ1ZUa1lsY1d1MnhxNUZPMWpOY0gwblE?oc=5",
+      "source": "Instagram",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-25T20:00:10+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-25T20:51:13.865523+00:00",
+      "cluster_id": "7a87819a25a1aae1",
+      "cluster_sources": [
+        "Instagram"
       ]
     },
     {
@@ -13967,6 +14013,27 @@
       ]
     },
     {
+      "id": "ff7a5c207f7de84e",
+      "title": "Pope Leo XIV has called for greater compassion, humility and solidarity with the needy, urging people to embrace a life of service as Christians celebrate the birth of Jesus Christ. @MNuwaha #NBSLiveAt9 #NBSUpdates",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSeW1pZldTOEhKRFRwVHAzWkFpeDVidTJkQnR0eTJlTEhCODlFZ3h4eU1POXpJN0Jmcjk0cUZCVFlYTEdjQ1F2RXpkNno0ZERFMUxmb1NWZmVTZVlNYVhneXdNTW5VMGs?oc=5",
+      "source": "X",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-25T18:35:38+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 2,
+      "origin": "search",
+      "author": "NBS Breaking News",
+      "author_url": "https://x.com/NBSBreakingNews",
+      "account_checked_at": "2026-12-26T05:40:52.917393+00:00",
+      "cluster_id": "13e469a8581792b8",
+      "cluster_sources": [
+        "TikTok",
+        "X"
+      ]
+    },
+    {
       "id": "13e469a8581792b8",
       "title": "Pope Leo XIV has called for greater compassion, humility and solidarity with the needy, urging people to embrace a life of service as Christians celebrate the birth of Jesus Christ. @MNuwaha #NBSLiveAt9 #NBSUpdates",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lekxMN3ZTdDVkdG9QRnpoNlBRcGw5VEtBN0twMHFXOXdUWjFtYkt1Mk9uaVQtVDFIWDdJWXFtQVcwZVVFZkN6SnY3NjM2enFZSmJENVFEYWRSNExmZ29FaW1pY0RlZHk5RkxvNmMxT0VCZw?oc=5",
@@ -14574,6 +14641,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
       "cluster_id": "a78c989486849981",
       "cluster_sources": [
         "Reuters"
@@ -15204,13 +15272,14 @@
       "published": "2026-12-25T18:02:10+00:00",
       "topic": "Pace e diplomazia",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 3,
       "origin": "search",
       "account_checked_at": "2026-12-25T18:11:01.996835+00:00",
-      "cluster_id": "12f2eeeb9e1077f8",
+      "cluster_id": "0e1e5bac847395df",
       "cluster_sources": [
         "Facebook",
-        "Instagram"
+        "Instagram",
+        "X"
       ]
     },
     {
@@ -15260,13 +15329,14 @@
       "published": "2026-12-25T18:01:45+00:00",
       "topic": "Pace e diplomazia",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 3,
       "origin": "search",
       "account_checked_at": "2026-12-25T19:01:09.650293+00:00",
-      "cluster_id": "12f2eeeb9e1077f8",
+      "cluster_id": "0e1e5bac847395df",
       "cluster_sources": [
         "Facebook",
-        "Instagram"
+        "Instagram",
+        "X"
       ]
     },
     {
@@ -15375,6 +15445,26 @@
       ]
     },
     {
+      "id": "0e1e5bac847395df",
+      "title": "O papa Leão XIV afirmou, durante a homilia da missa de Natal celebrada nesta sexta (25), na Basílica de São Pedro, que as guerras e as injustiças sociais estão enraizadas no “desconhecimento do rosto humano”. Ele também alertou para os desafios “comp",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9admtfZG93TmJtU1ZDYUxZR3hvT0tCb2hCTG9GTlM0cFI3SFdFclZwdFR2OW8tR1lfN3VtVkQ3QzVFRTJ5ZndRTHR4UVJiSDdNaXExbVJ3TjNIcUlmdVhSTy0xZ1N4SWJTMGc?oc=5",
+      "source": "X",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-25T18:00:33+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "account_checked_at": "2026-12-26T05:40:52.917393+00:00",
+      "cluster_id": "0e1e5bac847395df",
+      "cluster_sources": [
+        "Facebook",
+        "Instagram",
+        "X"
+      ]
+    },
+    {
       "id": "9f129e3f90b758a0",
       "title": "En su bendición navideña, el Papa pidió por las víctimas de Gaza, Ucrania y Sudán: “Nuestra humanidad tiene un rostro que no puede ser violento”",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEJpVUZja0Zla2RocFpFN2FNNEdxU1Q4T0pJTDhiMmM1elZMa3FDM3R3ZjVHMjBDQ1NadzFtMXlVVDdLdnR5ZHJDNHV1YzNkUjM5T3J2YkhCOGhUa19GRlY4bFo0NDVZOXNuSU1nUnZYVmF2YnBHcENfZmFITjFuM1JzUTlDWE1RNkxuNXd2dzdEVDBXbDMyUXoyRUlkallHWHZDMlRtMXBiZ0hyN0JlaTMyRXdRR3VoMzEwMkU4Ym9MaTB5MFBuYUtFNEI5YUQtWnc?oc=5",
@@ -15451,13 +15541,14 @@
       "published": "2026-12-25T18:00:06+00:00",
       "topic": "Pace e diplomazia",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 3,
       "origin": "search",
       "account_checked_at": "2026-12-25T18:20:59.323911+00:00",
-      "cluster_id": "12f2eeeb9e1077f8",
+      "cluster_id": "0e1e5bac847395df",
       "cluster_sources": [
         "Facebook",
-        "Instagram"
+        "Instagram",
+        "X"
       ]
     },
     {
@@ -16518,7 +16609,7 @@
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message https://t.co/x6ERVEsz34",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBINHc0cmV1eHNzai1reVR3X1pDRlRjX3JLVTJfcmd0NU9ndUNvN3hkVzk3amtZSjd6cGgtRV9RWTIzU3ROTDBvNDl6TmVvUHFEMmhBRjZBdTl6MUFKcGdYLQ?oc=5",
       "source": "X",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-25T17:40:04+00:00",
       "topic": "Papa Leone XIV",
@@ -16551,13 +16642,12 @@
       "published": "2026-12-25T17:39:28+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "account_checked_at": "2026-12-25T17:51:01.063548+00:00",
-      "cluster_id": "8d1b731c68069532",
+      "cluster_id": "f56d4e4277e191b2",
       "cluster_sources": [
-        "Facebook",
-        "X"
+        "Facebook"
       ]
     },
     {
@@ -20396,7 +20486,7 @@
       "cluster_size": 2,
       "origin": "search",
       "account_checked_at": "2026-12-25T22:21:04.369278+00:00",
-      "cluster_id": "02c513d18f3b0ad9",
+      "cluster_id": "73ea840279cceea7",
       "cluster_sources": [
         "The Holy See",
         "YouTube"
@@ -20734,6 +20824,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Edwin Montesinos Nolasco",
+      "article_url": "https://www.infobae.com/peru/2026/12/25/cronograma-de-pagos-de-enero-2027-del-banco-de-la-nacion-fechas-del-inicio-del-ano-para-pensiones-y-sueldos/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "e4ff8ea6a96e4879",
       "cluster_sources": [
         "Infobae"
@@ -22735,6 +22830,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Le Figaro avec AFP",
+      "article_url": "https://www.lefigaro.fr/international/jusqu-a-300c-a-tel-aviv-israel-bat-des-records-de-chaleur-pour-fin-decembre-20261225",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T05:40:43.989065+00:00",
+      "author_url": "",
       "cluster_id": "ab505d6e4e356fb8",
       "cluster_sources": [
         "Le Figaro"
@@ -24452,24 +24552,6 @@
       ]
     },
     {
-      "id": "90bcb744457581ed",
-      "title": "El papa León da su mensaje de Navidad y advierte sobre los riesgos de la IA y por qué el mundo debe poner a las personas por delante de la tecnología",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclRnU2l1dUxmc21ONU5UcGRYX0hudE9EY2UwVmU5dUF6ZXd5ZmFiS2QxMklXLURIdENPUExFTWpOZ3MzUURMQUtzZHR5anlIQnNWV3h4V0RjS2lxNGVwLWRVdDFnTFpfX3dCTThtMTJ1N3hhM1czeDd3YVVmMEdjZXN4TWVuU0RsU19vN1V2RzJzX1dnRE9DZHVrVm0tbnoydzlsR05RdTBPaktHTmJQc044eVc?oc=5",
-      "source": "Reddit",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-25T15:35:49+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-25T19:31:02.096885+00:00",
-      "cluster_id": "90bcb744457581ed",
-      "cluster_sources": [
-        "Reddit"
-      ]
-    },
-    {
       "id": "f3687bc51338a01b",
       "title": "Papa Leão faz discurso de Natal alertando sobre os riscos da IA e explicando por que o mundo deve colocar as pessoas antes da tecnologia",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSU45NnZ2X0JYX1E1V01xM2REV05HaGt2REw0VHhxVXR5MW1tVTZpbmR5YTdRVXQ3Z1RqbzNZekhMQzJQWnJmbFhpUFFlS25yVGM3UVJBVktLTlIyTEF2b0ViMGI3Rm9mWHJpenZUdFFxODRKWktvUzdnekhfc2luZlh3bTRfOXhvRGRwN1FmVEFZd3NaaHdLZXJsc25zOGN4MXZVbUdHejJXTGQ2bXFNUm8waw?oc=5",
@@ -24483,6 +24565,24 @@
       "origin": "search",
       "account_checked_at": "2026-12-25T18:31:01.670835+00:00",
       "cluster_id": "f3687bc51338a01b",
+      "cluster_sources": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "90bcb744457581ed",
+      "title": "El papa León da su mensaje de Navidad y advierte sobre los riesgos de la IA y por qué el mundo debe poner a las personas por delante de la tecnología",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclRnU2l1dUxmc21ONU5UcGRYX0hudE9EY2UwVmU5dUF6ZXd5ZmFiS2QxMklXLURIdENPUExFTWpOZ3MzUURMQUtzZHR5anlIQnNWV3h4V0RjS2lxNGVwLWRVdDFnTFpfX3dCTThtMTJ1N3hhM1czeDd3YVVmMEdjZXN4TWVuU0RsU19vN1V2RzJzX1dnRE9DZHVrVm0tbnoydzlsR05RdTBPaktHTmJQc044eVc?oc=5",
+      "source": "Reddit",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-25T15:35:49+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-25T19:31:02.096885+00:00",
+      "cluster_id": "90bcb744457581ed",
       "cluster_sources": [
         "Reddit"
       ]
@@ -24692,7 +24792,7 @@
     {
       "id": "1a0e6850b2796f66",
       "title": "Pope Leo Appeals For Peace Before Thousands At Vatican Christmas Gathering",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMWNodmVWZ1JtRVhVLWtBUGZ6ZEtiZE5fUGx3cm5xVjFEY1BaYkxSS1lDUk41ZUNTbHhHYmlCcWljdF9LLXVjS2ZDYmJGMUNrdDViaW9zVzhmRDNCSjNpdmcyMVZtNzRnSzZGRUI5dEI1azRkQk1pd2pCbWZrZGhjc1pDSW1NZ2VabDVOd0RBaDhESFhNNjh2Y2tiS0NYb2xQaTc4N3RKUldIbDQ0ajJWZzJtMHpiTWYtaVFZN19FdUNUS3ZWQmsxcDIxQkY4bWFySXh2Y0tlamROMFphR0xSQWpJQVlLQlBEaFHSAe8BQVVfeXFMTUlHRUx2Zlk3RTgzZWxrV1hVS0swcVZObzdLZFFBNkRoN2Z5R2I3aTc3b0dEd2V1NlhHLXAxRjhaQS1VWkR5LUtJdE1VWm9fbDUzaXFrX0xmcmdreGFHWTZOZzNCSFI5Y2hleDFHZDVyTXBCM1ZJUEg2UnRPdW5LU1F5M2lramhoZFY5cDZ6enkwcEo2Mktwbk9lc041elNZblRnRFdUejJtNFFfZGpIcHFkQ0RMd0RoTmE2UnJmaE9BNTVKODIyUlVfZGtrUUZwZDdMZ2J0MFIwTk9VTXI0RHZUSm95cl9CanhnZHVid2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd055c1FzNnZxb0lnWjY3V19JaXB5TnoycnluanZXMXVlZDdGQnJ0aXRjRVp3SF9ZZG0wWGJWVzZtTVY3Wk5VVHpuLTROZTdocUV1cXRFYVlJTzUxTGMtQUZLS2lqSHRnYzgzSnRqcnh3OExlY3AwNzNuYnZKc0lfdWFqakJGcVFuaWZURzlyMHB1V2RGYXNIYnhiSlFkeWNCRG1rekFiOXVlNmExd0Y0TzFqX1hLSktQUGxEZFNJc2x5NlJOOTYyVzJya0xMNVJCR0pxREt3QXZhR3NfSWFtRGJUbFNVd2Z3cUdZ?oc=5",
       "source": "The Times of India",
       "country": "Stati Uniti",
       "language": "English",
@@ -24701,7 +24801,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "byline_checked_at": "2026-12-26T04:50:53.101264+00:00",
+      "byline_checked_at": "2026-12-25T16:01:06.012603+00:00",
       "cluster_id": "1a0e6850b2796f66",
       "cluster_sources": [
         "The Times of India"
@@ -26728,6 +26828,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-25T18:40:51.389922+00:00",
       "author_url": "",
+      "author_search": true,
       "cluster_id": "7b653841a526841f",
       "cluster_sources": [
         "La Croix"
@@ -27890,6 +27991,7 @@
       "article_url": "https://www.telegraph.co.uk/world-news/2026/12/25/uae-britain-gulf-states-un-candidate/",
       "author_verified": true,
       "byline_checked_at": "2026-12-25T17:20:50.553460+00:00",
+      "author_url": "",
       "cluster_id": "031aa4d6e80b9b49",
       "cluster_sources": [
         "The Telegraph"
@@ -28162,6 +28264,28 @@
         "EWTN News",
         "EWTN Vatican",
         "National Catholic Register"
+      ]
+    },
+    {
+      "id": "130242da7972de31",
+      "title": "VATICANO | Natale a P.za S.Pietro",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uTzJtNG1KNUNRQTJGbkp6S3NHUlFORktpNXJ4NklVN0dCMWpIVFZrTlZqSDVJUWZuek9Ub3dMR0Q5VkMwWGdnN0pXY0VudmJ5R2FVSGd3?oc=5",
+      "source": "YouTube",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-25T14:55:00+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 6,
+      "origin": "search",
+      "cluster_id": "130242da7972de31",
+      "cluster_sources": [
+        "ANSA",
+        "Adnkronos",
+        "SIR - Servizio Informazione Religiosa",
+        "Sbircia la Notizia Magazine",
+        "YouTube",
+        "il Giornale"
       ]
     },
     {
@@ -32854,30 +32978,6 @@
       ]
     },
     {
-      "id": "b6d48821cf396b7c",
-      "title": "Gaza celebrates Christmas with pain of war and hope for peace",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUx4eWJrYXNyS1Via3MwSUszM092UG9EODVPQXlXeGtGOGVBQUpFdGdYc2hzUC1BNUY2bHQzam1Va0FwTlRMd3J2R0tpZTAydFk3bW1IRU1sUDJ2RVFOZm9GY1NXX044d2dLWFh2MTlSVXdIQWYza1NjbUp5S2pPa19WZ3RfajloQklTQ0dBVnJUOGRwanpZRlBRSE9kVTdocWJEdk1qWHZISG1sYkpCc0RuWWVrV1k?oc=5",
-      "source": "Anadolu Ajansı",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-25T14:04:45+00:00",
-      "topic": "Pace e diplomazia",
-      "kind": "news",
-      "cluster_size": 3,
-      "origin": "search",
-      "author": "Hosni Nadim, Mohammad Sio",
-      "author_url": "",
-      "article_url": "https://www.aa.com.tr/en/middle-east/gaza-s-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/4170533",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-25T03:50:48.389584+00:00",
-      "cluster_id": "113967526f3cbc17",
-      "cluster_sources": [
-        "Anadolu Ajansı",
-        "DW.com",
-        "Tempo.co English"
-      ]
-    },
-    {
       "id": "5aafb691a44b6746",
       "title": "Israel misses Gaza aid target despite Trump plan, military data shows",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnVMc3JmbHNibzNDSC1xbm5rREI5U255NFdhRGFPZFFqNFh2NXFKWWxpcDg3WVJ3MFU2VnVsRzVIaG53ZUoyQ2w0SEQ0TXh4T2ZLWDZFOU9maEJpVS1MX0dlSEprT2tTRFJETE5sTlNXcU1jVTUtV0E4Q0xvTE41cmRGbG1Qdi1FS2tqSTRjWnRncW5tWkJWOVk3TDdXV0gtWGFQZ1NGQzRUOGdpUk1GSg?oc=5",
@@ -32944,6 +33044,30 @@
       "cluster_id": "396aa4c69051399a",
       "cluster_sources": [
         "Anadolu Ajansı"
+      ]
+    },
+    {
+      "id": "b6d48821cf396b7c",
+      "title": "Gaza celebrates Christmas with pain of war and hope for peace",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUx4eWJrYXNyS1Via3MwSUszM092UG9EODVPQXlXeGtGOGVBQUpFdGdYc2hzUC1BNUY2bHQzam1Va0FwTlRMd3J2R0tpZTAydFk3bW1IRU1sUDJ2RVFOZm9GY1NXX044d2dLWFh2MTlSVXdIQWYza1NjbUp5S2pPa19WZ3RfajloQklTQ0dBVnJUOGRwanpZRlBRSE9kVTdocWJEdk1qWHZISG1sYkpCc0RuWWVrV1k?oc=5",
+      "source": "Anadolu Ajansı",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-25T14:04:45+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "news",
+      "cluster_size": 3,
+      "origin": "search",
+      "author": "Hosni Nadim, Mohammad Sio",
+      "author_url": "",
+      "article_url": "https://www.aa.com.tr/en/middle-east/gaza-s-christians-celebrate-christmas-amid-pain-of-war-and-hope-for-peace/4170533",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-25T03:50:48.389584+00:00",
+      "cluster_id": "113967526f3cbc17",
+      "cluster_sources": [
+        "Anadolu Ajansı",
+        "DW.com",
+        "Tempo.co English"
       ]
     },
     {
@@ -35738,7 +35862,7 @@
     {
       "id": "0fee68c60523380d",
       "title": "Dentro il Norad, il Comando che monitora in tempo reale il percorso di Babbo Natale",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXROM0RsdGdzclAwdk53S1o5bzlUN1NGT1FHSTI5NTVoWU9GakNaMnhMejhvd3ZqbnFVRWJDUXBkMkQ5N3VtTDFuMkdDNkM0LXZBRjNJQWNhWlpvUUdqN3NsQnE2dklQNEx2bzVGazFHODM0blB3b1IxX1RsXzVOUlY3V1JaYXpaYkNqeFBfa2p6MjhXTHJGd1pkbzgyNXNtYnBTYUZtSFlLYnh4MWRsNjhBb3JudS1TWlJkdGtsV3VaaG8yR0hHNTQtam8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUjVpd2FMRlc0QUlBQkdSdVhYclZNOEQ3ZGlmdlBmd0FHOUpDLVVaTWtWQjFMcDNsd2pmYTFQeDExbkdUc2J3S1RMSGpDS2lwam9sZUIwa000OVhxQzFQeUNRdWJWa2FVZnJqVExzQUkxLUdKZWdnVTY2Y3E2TUNzS3JhZHVXdHBOZjQwTHFMZnFWUTNiYWJ3a3M1NFEzTHpNLThpMzU0RFVuQUM1Z20tLUxNaTlhQTJWUFYtYTBn?oc=5",
       "source": "Il Sole 24 ORE",
       "country": "Italia",
       "language": "Italiano",
@@ -43717,25 +43841,6 @@
       "byline_checked_at": "2026-12-25T14:01:04.303138+00:00"
     },
     {
-      "id": "8d1b731c68069532",
-      "title": "🇻🇦🎄 « Réveillons-nous ! » : le plaidoyer du pape Léon XIV lors de la bénédiction Urbi et Orbi. Une exhortation à la paix en Ukraine, à Gaza et au Soudan ⬇️ 📺 @pl_monnier @FlorenceCrimon",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MeDduUkczTkYxcWR1M0RISTl5N290Nk1wMTBTYmhWRWlMa0ViU3RtWVByWmpYeTY1eUtJUHlBbm94ZTVRbGdLTkIwWW4xaUZfSWtkMHdBaHVTYUlYOU11VUlyTHBUbmFYNFdSejJR?oc=5",
-      "source": "X",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2026-12-25T12:20:14+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 2,
-      "origin": "search",
-      "account_checked_at": "2026-12-26T04:46:32.688170+00:00",
-      "cluster_id": "8d1b731c68069532",
-      "cluster_sources": [
-        "Facebook",
-        "X"
-      ]
-    },
-    {
       "id": "0cdb83e1aac8a0fb",
       "title": "Papst Leo prangert in Weihnachtsbotschaft »schwere Verstöße gegen humanitäres Völkerrecht« an",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbUhBVnFlUG4wZjZTeXJlU1plV3ZMaHlreVVxN29ic3hoSDB3UzFrN3RRR3oweEx6MFFvR3VyT1NPX0tIVmNBQjJ4LUcwcTJpWXQ4SVl0VFZyc3pPb0NtcDlMdElSY3lkQlhYaXZ1MjZ3Y2tUeWI5eDNQbGY3Y0dRS3FLMXJLXzFXQm1kdDg4V2ZsZjlzREhDN1lycVBaN2ZCM2FaLTM0ZElINGhuaC03SllROC1RSF9tR2lxYTg0YXAtemFHVjUtVzlScjB6SlZCWEZxNGRGdVJVSVJfdlAwZUJWS1lHS0w0WUhjUFEtcjE1NmRIOWVMQzFB?oc=5",
@@ -44276,24 +44381,6 @@
       "cluster_sources": [
         "YouTube"
       ]
-    },
-    {
-      "id": "8d79945a85d1629b",
-      "title": "Bollettino della Sala Stampa della Santa Sede di venerdì 25 dicembre: nel giorno di Natale, Papa Leone XIV ha presieduto nella Basilica Vaticana la Santa Messa del giorno nella Solennità del Natale del Signore. Il Bollettino pubblica l'omelia pronunciata dal",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hc252eWY1VG83bTN6Q0pROGhGUFlfQ19MOVFjSmI5dXlSNlpsTmpSLVRMR3hKbnVCMzQ4Nm5qeVM5NXBURzVGanV6d3FRUExHNXl3VGJ1U1dnRnhnTUxkSjljZDdvQkk?oc=5",
-      "source": "X",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-25T12:16:21+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "8d79945a85d1629b",
-      "cluster_sources": [
-        "X"
-      ],
-      "account_checked_at": "2026-12-26T04:46:32.688170+00:00"
     },
     {
       "id": "45d799e3c27ad0d2",
@@ -48550,12 +48637,6 @@
       "article_url": "https://www.tgcom24.mediaset.it/2026/video/natale-papa-leone-a-san-pietro-guerre-e-ingiustizie-disprezzano-il-volto-umano-_120517741-02k.shtml",
       "author_verified": true,
       "byline_checked_at": "2026-12-25T12:20:43.371385+00:00",
-      "vaticanist_ids": [
-        "246"
-      ],
-      "vaticanist_names": [
-        "Fabio Marchese Ragona"
-      ],
       "author_url": "",
       "cluster_id": "96ac5543e4042378",
       "cluster_sources": [
@@ -48563,6 +48644,12 @@
         "Tgcom24",
         "il Giornale",
         "la Repubblica"
+      ],
+      "vaticanist_ids": [
+        "246"
+      ],
+      "vaticanist_names": [
+        "Fabio Marchese Ragona"
       ]
     },
     {
@@ -51508,26 +51595,6 @@
       ]
     },
     {
-      "id": "6eae65509a3ac5e4",
-      "title": "Leone XIV, Urbi et Orbi di Natale. “Necessario un risveglio delle coscienze”",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTU53emlSaDdIa2kwbjdwM3dZWTRWQS1zTng5VEhRN0lvWjBhTUNXNFhYQjlGXy1rTFJwRU9oQ3M2M2FNVFRpQ3RGRF9mOXNKZS1YOFFmVEE4VE0yeXlvR0FyVWJXa1IwakZRWXctZVlRVXA0Q2NBdy1GRXM3M3MxTk1KNnFOUEE3THNoVDVOaHRoZmVZSzhIaEJZa3JtZWJRcVk4MDdGcm5qaVg4LVMw0gG0AUFVX3lxTE9RUnZYNzFXOTV5NGgxMjR5NW83em5hZ2d2dVJHODRIbUFRSDR6akI3Mm03eC1BNS1Ob1lzcktKek9Ka1JNY0Nad3RJN3M3dURFRkxjckpLT0tBSEM3bVh0LWVSN3c2R2FzUjZnUFl2MnlRUFBsT1ktQlEtUGdpSHJmN05uQnJzNVBKQlpzYkItaW5pRGQzSHY3eEZuLXpFcjRzaVE0U0JyclJOMmVURHE5QXZCdw?oc=5",
-      "source": "ACI Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-25T11:15:00+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 3,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T21:01:04.085566+00:00",
-      "cluster_id": "16ef36ff75e984de",
-      "cluster_sources": [
-        "ACI Stampa",
-        "Insider.sm",
-        "SIR - Servizio Informazione Religiosa"
-      ]
-    },
-    {
       "id": "dd7212f5739b4473",
       "title": "Leone XIV: Urbi et Orbi, “siamo grati a chi crede nella forza del diritto e non nel diritto della forza”",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZUVPcGNYVFdOWDB4RFVCTFlVQ2hnOGxqb01XZ0dRTURWcGE5U0JCOHVQdVJMb0VGNlRiX3EwRXc0eFl6QURsbGltNU9oV2xzWTBmTEhiUEFnVE1lY01uTnFqRW5TVVpXSHhYd3VOX1R2S090aF92czBaWHh2OGwxYmI1RzdVV3lsWE5QUnI1VVJybENucjdHME9LLUVoa3laZVJPMFk2Z0xtRnFIZkk3QWQydlRxcUxyTVBrN2tOMmxOVjEyekpxVllLdm01dERxeHM2QjR5Zm82c3RMNWF3?oc=5",
@@ -51597,6 +51664,26 @@
         "Notícias ao Minuto",
         "Rádio Itatiaia",
         "Terra"
+      ]
+    },
+    {
+      "id": "6eae65509a3ac5e4",
+      "title": "Leone XIV, Urbi et Orbi di Natale. “Necessario un risveglio delle coscienze”",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTU53emlSaDdIa2kwbjdwM3dZWTRWQS1zTng5VEhRN0lvWjBhTUNXNFhYQjlGXy1rTFJwRU9oQ3M2M2FNVFRpQ3RGRF9mOXNKZS1YOFFmVEE4VE0yeXlvR0FyVWJXa1IwakZRWXctZVlRVXA0Q2NBdy1GRXM3M3MxTk1KNnFOUEE3THNoVDVOaHRoZmVZSzhIaEJZa3JtZWJRcVk4MDdGcm5qaVg4LVMw0gG0AUFVX3lxTE9RUnZYNzFXOTV5NGgxMjR5NW83em5hZ2d2dVJHODRIbUFRSDR6akI3Mm03eC1BNS1Ob1lzcktKek9Ka1JNY0Nad3RJN3M3dURFRkxjckpLT0tBSEM3bVh0LWVSN3c2R2FzUjZnUFl2MnlRUFBsT1ktQlEtUGdpSHJmN05uQnJzNVBKQlpzYkItaW5pRGQzSHY3eEZuLXpFcjRzaVE0U0JyclJOMmVURHE5QXZCdw?oc=5",
+      "source": "ACI Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-25T11:15:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 3,
+      "origin": "search",
+      "byline_checked_at": "2026-12-25T21:01:04.085566+00:00",
+      "cluster_id": "16ef36ff75e984de",
+      "cluster_sources": [
+        "ACI Stampa",
+        "Insider.sm",
+        "SIR - Servizio Informazione Religiosa"
       ]
     },
     {
@@ -52172,23 +52259,6 @@
       "cluster_sources": [
         "Il Sole 24 ORE",
         "YouTube"
-      ]
-    },
-    {
-      "id": "65a4a86c59e0b382",
-      "title": "The Urbi et Orbi blessing carries a plenary indulgence for those who receive it devoutly — in St Peter's Square, or by radio, television, or livestream — under the usual conditions: sacramental confession, Holy Communion, prayer for the Pope's intentions, and",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UOGs4RXpoSEdwV0RRa0FkcTF6YmFGVEpQMUROVmVWUVJNa241Q25nZ0tabGJxejliU1JsNGNqLXJJN1VJck9qd2NUYUgwd1dBNlZmb0lpMzUxMVlnT09MeERMWVZ2QXdCQkdXLW1JU01SbHM?oc=5",
-      "source": "TikTok",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-25T11:08:51+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "65a4a86c59e0b382",
-      "cluster_sources": [
-        "TikTok"
       ]
     },
     {
@@ -54993,27 +55063,6 @@
       ]
     },
     {
-      "id": "02c513d18f3b0ad9",
-      "title": "Highlights - 24 December 2026 Holy Mass during the Night - Pope Leo XIV",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZTnh2MlVPTmZPUmM4UkxaM0ZwVzJ2ZUN0aVlLOUE0UFYyVlJTWWhQdVBETk9qbGY4NExjWnR3YmN3WGhudHBKaHhGRk1HOTA0NExUamRn?oc=5",
-      "source": "YouTube",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-24T23:18:09+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 2,
-      "origin": "search",
-      "author": "Vatican News",
-      "author_url": "https://www.youtube.com/@VaticanNews",
-      "account_checked_at": "2026-12-24T23:31:04.747361+00:00",
-      "cluster_id": "02c513d18f3b0ad9",
-      "cluster_sources": [
-        "The Holy See",
-        "YouTube"
-      ]
-    },
-    {
       "id": "58f9655594ef1faa",
       "title": "Pope Leo wishes pilgrims a Merry Christmas at Vatican audience",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXNpMS1uZEJlRE5fSUxVTGM0MnkwRk1tdTU1NUlrbkhxLV9kNk5TZ2hwWGtBZGFkUGw4TS1ya2hvNjVKWFFCLTI1UXp5Z0ZHZzFrNlBTR1NRQ3ROeUQ4bEV6NW5SNXlPVXJ0d19McDR2UHNoYTJvSmJ3ZXNPbUs4cTR2ZDE1TklGTGJPVEpTT2phOE1kdFZWZTZiUWVYV0JRa1hIeEFhdkMyLUpvU3BwRktOYw?oc=5",
@@ -55811,18 +55860,20 @@
       "published": "2026-12-24T23:05:00+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
       "author": "Junior Cristarella",
       "article_url": "https://www.sbircialanotizia.it/articoli/2026/12/25/papa-leone-xiv-messa-natale-san-pietro-sagrato-r6n2q/",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T23:50:46.548182+00:00",
       "author_url": "",
-      "cluster_id": "191e347ac2102074",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
+        "ANSA",
         "Adnkronos",
         "SIR - Servizio Informazione Religiosa",
         "Sbircia la Notizia Magazine",
+        "YouTube",
         "il Giornale"
       ]
     },
@@ -57124,19 +57175,21 @@
       "published": "2026-12-24T22:41:01+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
       "author": "Agenzia ANSA",
       "article_url": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/24/la-messa-di-natale-in-vaticano-con-il-papa_e2ffb5f9-c2ca-46bf-a4bc-096a4c65d98b.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T23:01:07.032467+00:00",
       "author_url": "",
-      "cluster_id": "245c3a0c8f3227ec",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
         "ANSA",
-        "RaiPlay",
-        "Sky TG24",
-        "la Repubblica"
+        "Adnkronos",
+        "SIR - Servizio Informazione Religiosa",
+        "Sbircia la Notizia Magazine",
+        "YouTube",
+        "il Giornale"
       ]
     },
     {
@@ -61059,7 +61112,7 @@
       "published": "2026-12-24T21:14:57+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
       "author": "Redazione web",
       "article_url": "https://www.ilgiornale.it/news/vaticano/papa-leone-a-sorpresa-sul-sagrato-di-san-pietro-saluta-i-fedeli-bello-celebrare-insieme-la-nostra-fede/",
@@ -61067,11 +61120,13 @@
       "byline_checked_at": "2026-12-24T21:40:49.214085+00:00",
       "author_url": "",
       "author_search": true,
-      "cluster_id": "191e347ac2102074",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
+        "ANSA",
         "Adnkronos",
         "SIR - Servizio Informazione Religiosa",
         "Sbircia la Notizia Magazine",
+        "YouTube",
         "il Giornale"
       ]
     },
@@ -61085,13 +61140,15 @@
       "published": "2026-12-24T21:14:57+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
-      "cluster_id": "191e347ac2102074",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
+        "ANSA",
         "Adnkronos",
         "SIR - Servizio Informazione Religiosa",
         "Sbircia la Notizia Magazine",
+        "YouTube",
         "il Giornale"
       ],
       "author": "Redazione web",
@@ -61327,14 +61384,16 @@
       "published": "2026-12-24T21:08:34+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
       "byline_checked_at": "2026-12-24T21:20:48.493691+00:00",
-      "cluster_id": "191e347ac2102074",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
+        "ANSA",
         "Adnkronos",
         "SIR - Servizio Informazione Religiosa",
         "Sbircia la Notizia Magazine",
+        "YouTube",
         "il Giornale"
       ]
     },
@@ -61585,18 +61644,20 @@
       "published": "2026-12-24T21:04:30+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
       "author": "Redazione Adnkronos",
       "article_url": "https://www.adnkronos.com/cronaca/santa-messa-natale-vaticano-papa-leone_3mt3lAHMp556OfJtJ6mmAL",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T21:20:48.493691+00:00",
       "author_url": "",
-      "cluster_id": "191e347ac2102074",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
+        "ANSA",
         "Adnkronos",
         "SIR - Servizio Informazione Religiosa",
         "Sbircia la Notizia Magazine",
+        "YouTube",
         "il Giornale"
       ]
     },
@@ -61720,29 +61781,6 @@
       ]
     },
     {
-      "id": "93ce0b01fe4b6dc0",
-      "title": "Miracolo di Natale ad Avellino",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FvYXpMY1FIbFJ4SGR5UUwyemg3U1ZSWk1mbG5FVVZwUjRtSk9wTFk2UHR1MzJNajJzOWV2RFFucHhfSzh5N1AtNHpndlNWenRscmtqV3ZIM21ZT0V0OV9rTUFpYjJ6VXhrcFd4bXhmV1VUQVpXWlJKTHBZRXc5clFmSUNwT3Q0TXRZazEtSWhXSDEzSFVhdDk5elo?oc=5",
-      "source": "Famiglia Cristiana",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-24T21:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Agnese Pellegrini",
-      "article_url": "https://www.famigliacristiana.it/credere/miracolo-di-natale-ad-avellino-malzoni-presepe-smq65xkk",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-25T06:31:07.442845+00:00",
-      "author_url": "",
-      "author_search": true,
-      "cluster_id": "93ce0b01fe4b6dc0",
-      "cluster_sources": [
-        "Famiglia Cristiana"
-      ]
-    },
-    {
       "id": "51443f99d123acf0",
       "title": "Il Natale di Exodus, nel ricordo di don Mazzi: «Auguriamoci di essere una buona notizia per chi incontriamo»",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRlhNQ1E4aXB3M2hNUUtfc1hnZHpSS2Nka0hGYmtEcHAxeDA5NzNvZWtacFFnZmxTeko5T0FEblBYTGcwcTRWalR3Q0YzbmxOTFhvVzRmNUdCTGd4UTY5TnNmSVNWczN0Vms2SV9FcDRXeE9pRjNxVFFhbmZkNVlfaEJSdmF1WEFKWmdQOGlBNVVpLU5GTDZ6ZFk4bTd2X1U4TndWekFENmpyNUF0d1p4eXlmZzdEaFI2MDdnaE1lUXh3U3pvei13WGxxYXNTODd2LVN3LUc1SmN4YlV0NWJyUWszdFZ4dmlnWENtN1ZaVE5Lelk?oc=5",
@@ -61761,6 +61799,29 @@
       "author_url": "",
       "author_search": true,
       "cluster_id": "51443f99d123acf0",
+      "cluster_sources": [
+        "Famiglia Cristiana"
+      ]
+    },
+    {
+      "id": "93ce0b01fe4b6dc0",
+      "title": "Miracolo di Natale ad Avellino",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1FvYXpMY1FIbFJ4SGR5UUwyemg3U1ZSWk1mbG5FVVZwUjRtSk9wTFk2UHR1MzJNajJzOWV2RFFucHhfSzh5N1AtNHpndlNWenRscmtqV3ZIM21ZT0V0OV9rTUFpYjJ6VXhrcFd4bXhmV1VUQVpXWlJKTHBZRXc5clFmSUNwT3Q0TXRZazEtSWhXSDEzSFVhdDk5elo?oc=5",
+      "source": "Famiglia Cristiana",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-24T21:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Agnese Pellegrini",
+      "article_url": "https://www.famigliacristiana.it/credere/miracolo-di-natale-ad-avellino-malzoni-presepe-smq65xkk",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-25T06:31:07.442845+00:00",
+      "author_url": "",
+      "author_search": true,
+      "cluster_id": "93ce0b01fe4b6dc0",
       "cluster_sources": [
         "Famiglia Cristiana"
       ]
@@ -62099,14 +62160,16 @@
       "published": "2026-12-24T20:50:00+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 4,
+      "cluster_size": 6,
       "origin": "search",
       "byline_checked_at": "2026-12-24T21:20:48.493691+00:00",
-      "cluster_id": "191e347ac2102074",
+      "cluster_id": "130242da7972de31",
       "cluster_sources": [
+        "ANSA",
         "Adnkronos",
         "SIR - Servizio Informazione Religiosa",
         "Sbircia la Notizia Magazine",
+        "YouTube",
         "il Giornale"
       ]
     },
@@ -63103,7 +63166,7 @@
       "title": "WATCH LIVE: Pope Leo XIV presides over Christmas Eve Mass at Vatican",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSN2FDMm1LVjJTbkc4bEdrM01UNWh6S2xGSWNUODJWTEkyT1NnTG54YmtDTjA2SldQUzVMeTR5a2JwUkNLYW5SY2w1RjVpaXVMTVNUbDhn?oc=5",
       "source": "Fox News",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-24T20:23:27+00:00",
       "topic": "Papa Leone XIV",
@@ -68739,7 +68802,7 @@
       "cluster_size": 2,
       "origin": "search",
       "byline_checked_at": "2026-12-24T22:30:51.373767+00:00",
-      "cluster_id": "02c513d18f3b0ad9",
+      "cluster_id": "73ea840279cceea7",
       "cluster_sources": [
         "The Holy See",
         "YouTube"
@@ -70976,23 +71039,6 @@
       ]
     },
     {
-      "id": "59639e27e6a6ae05",
-      "title": "El gobernador demócrata de California, Gavin Newsom, reveló que una conversación con el papa en el Vaticano ayudó a convencerlo de conmutar las condenas de los 548 reclusos del corredor de la muerte en California.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzBfVXZFZ3Z2UUtWMmpEcnd5TTM3Tzg4eHFBalNBb2RPaFZVd05yX2Y3ek04YU5LampuWW5Ya2k1UTI4MEpKbFcwRkJDV0RnOHBiak5jNnBST0RQVEI1dmJ2dWYtZlZucHc3ODVCYy1OZENLV3dxa19WUFZjWDkyX01BajZ2M1pDYXBMWjNIUnBQemR1N0R2QkZJaVl4UHc4S2dKN3JkQjczcXNMS245VzVRdw?oc=5",
-      "source": "Reddit",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-24T16:28:42+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "59639e27e6a6ae05",
-      "cluster_sources": [
-        "Reddit"
-      ]
-    },
-    {
       "id": "3470f65e296aa465",
       "title": "O governador democrata da Califórnia, Gavin Newsom, revelou que uma conversa com o papa no Vaticano ajudou a convencê-lo a comutar as penas dos 548 detentos no corredor da morte da Califórnia.",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX0VLelRJVW5DS3YtQk1sODJDNlVZSHJyTy1wUVZ3OVhzbFE1dFd3c3NjNDBDSzk2LUFTamlMaGhwU0pxMEM1YV9ieEtEcVFpTDUxZ2p3OWZuc1hJdUtHT1czeXNtd0o1V01Xd25HLXd6R3ZDWjBKT0pqZmNtczdGT1E3bHR1VVNMODlwQmkzM2pscERCVTJWRUh3cVJjVmNUNHNZT3ZDOVMwZDBXRDEtY0NR?oc=5",
@@ -71006,6 +71052,23 @@
       "origin": "search",
       "account_checked_at": "2026-12-25T06:31:15.480496+00:00",
       "cluster_id": "3470f65e296aa465",
+      "cluster_sources": [
+        "Reddit"
+      ]
+    },
+    {
+      "id": "59639e27e6a6ae05",
+      "title": "El gobernador demócrata de California, Gavin Newsom, reveló que una conversación con el papa en el Vaticano ayudó a convencerlo de conmutar las condenas de los 548 reclusos del corredor de la muerte en California.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSzBfVXZFZ3Z2UUtWMmpEcnd5TTM3Tzg4eHFBalNBb2RPaFZVd05yX2Y3ek04YU5LampuWW5Ya2k1UTI4MEpKbFcwRkJDV0RnOHBiak5jNnBST0RQVEI1dmJ2dWYtZlZucHc3ODVCYy1OZENLV3dxa19WUFZjWDkyX01BajZ2M1pDYXBMWjNIUnBQemR1N0R2QkZJaVl4UHc4S2dKN3JkQjczcXNMS245VzVRdw?oc=5",
+      "source": "Reddit",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-24T16:28:42+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "59639e27e6a6ae05",
       "cluster_sources": [
         "Reddit"
       ]
@@ -79595,28 +79658,6 @@
       ]
     },
     {
-      "id": "be35b1eecc8cbb24",
-      "title": "Si nos regalamos cultura, Papá Noel lleva menos peso",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWHFaaFM2QVdkNE1VNlhpcHFLd0ZKaklscU5oRFJMXzBJSzI1eWpqQ011akZhRWxCUHFNU3hWczlMVE14bVpfVEZPV2NPTlQ1cy1wMjhsdFFvMi05REpsQXNQd1ZHUFF6NHVBUk9BOXZTVGRRc3RCZm5vdV9mX0g0UVg1NnA3NnZzZHJFODZqM3VlU1hUT2duTnZyM1hiRXZwekFIaVp2ZW5TUG1RRkE3aXlzeWRsSVN6X0N0eUluclBEajBlWFVzTVVxZklzU3FKZDV6ejgxcHJJd2xuMDFWZ9IB5gFBVV95cUxQY1p6WWlXUWVibzBWVVZMRFZha1locG5VZWZ0VXZmRDd1QjV4SkZQOWhfbzh5eEV1RkJKNWo2UjlHR05Fb2NDUldZTGRadjFTTE5wVS1LaDdlVEx2cG5KVUo2N1c2SnBNRVJweURVdmxaTnc3ZF9TMzhXaGhBRm9FWjNXaVZWSkxfNHhGSkIyTjM1X1VOQ1hOVDJNazFSRDBRX1lJV2o5anE1aUVrelRxSTJmZnh1MDZDdEJwX1hsQ3lMazZWWndLX1FKYm44ZmpJZ2tDd3FSRE5vaGY1ZXFQRERWdXZJQQ?oc=5",
-      "source": "COPE",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-24T13:05:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Redacción COPE Valencia",
-      "article_url": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/noticias/regalamos-cultura-papa-noel-lleva-peso-20261224_3499508.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-24T14:40:50.529363+00:00",
-      "author_url": "",
-      "cluster_id": "be35b1eecc8cbb24",
-      "cluster_sources": [
-        "COPE"
-      ]
-    },
-    {
       "id": "43bf765782dccf03",
       "title": "13:00H | 24 DIC 2026 | Mediodía COPE",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjBrb3lUWFBPelJRZF85V0tXWk9Yc3RfeFhQMUJRTUxKNWtzVnVpaElEQTdmaDZIZXp3bmVvRDBJSlpzbm5ySy1IbC01akF2UHNlMlJkSVEteWZOZ2daOEllRk4wMkdoWU5oZE44Q0dRb0dqSjhwYWd4akp0MlJpdkNwYU91MGZXZlJJSnZjeVYyQmJpblp5dExPSU1tcTluMXhEQThQb0ZRUVhqWUhqSVBPcEbSAboBQVVfeXFMUDVWOTJJLWdLU21PV0dHdUJBcnJFNllIWTNuY0JRWjlxWXdmYWxQR2h4TTg3X21yY1ctTmR1Y2Y2dFozRDJmdlNNWUx2bHBZX3c0OE1OWDhrMFB6dDExSWdROHdpOHVXdmh0c3pWNWxPaXZRcnBhUE13OVo3WG1Hb21rakxnV21rVFRHdXNkSDRMeUplM2taSmptSVpDckFiWldmV2Y4eS1qM2lCM3lDdUJYYTVoUjRFTVF3?oc=5",
@@ -79634,6 +79675,28 @@
       "byline_checked_at": "2026-12-24T13:20:46.173854+00:00",
       "author_url": "",
       "cluster_id": "121f5060e9fc1e77",
+      "cluster_sources": [
+        "COPE"
+      ]
+    },
+    {
+      "id": "be35b1eecc8cbb24",
+      "title": "Si nos regalamos cultura, Papá Noel lleva menos peso",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWHFaaFM2QVdkNE1VNlhpcHFLd0ZKaklscU5oRFJMXzBJSzI1eWpqQ011akZhRWxCUHFNU3hWczlMVE14bVpfVEZPV2NPTlQ1cy1wMjhsdFFvMi05REpsQXNQd1ZHUFF6NHVBUk9BOXZTVGRRc3RCZm5vdV9mX0g0UVg1NnA3NnZzZHJFODZqM3VlU1hUT2duTnZyM1hiRXZwekFIaVp2ZW5TUG1RRkE3aXlzeWRsSVN6X0N0eUluclBEajBlWFVzTVVxZklzU3FKZDV6ejgxcHJJd2xuMDFWZ9IB5gFBVV95cUxQY1p6WWlXUWVibzBWVVZMRFZha1locG5VZWZ0VXZmRDd1QjV4SkZQOWhfbzh5eEV1RkJKNWo2UjlHR05Fb2NDUldZTGRadjFTTE5wVS1LaDdlVEx2cG5KVUo2N1c2SnBNRVJweURVdmxaTnc3ZF9TMzhXaGhBRm9FWjNXaVZWSkxfNHhGSkIyTjM1X1VOQ1hOVDJNazFSRDBRX1lJV2o5anE1aUVrelRxSTJmZnh1MDZDdEJwX1hsQ3lMazZWWndLX1FKYm44ZmpJZ2tDd3FSRE5vaGY1ZXFQRERWdXZJQQ?oc=5",
+      "source": "COPE",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-24T13:05:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Redacción COPE Valencia",
+      "article_url": "https://www.cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/noticias/regalamos-cultura-papa-noel-lleva-peso-20261224_3499508.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-24T14:40:50.529363+00:00",
+      "author_url": "",
+      "cluster_id": "be35b1eecc8cbb24",
       "cluster_sources": [
         "COPE"
       ]
@@ -83752,24 +83815,6 @@
       ]
     },
     {
-      "id": "38402aa9bafd9585",
-      "title": "Cáritas Resistencia acompaña a las familias evacuadas por la crecida de los ríos",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzQxSXRoZ21oaUtZdmhSUS1SbUF6cXprYXk5Y3JEMDhMRU9FNUFpMWNKNm9WSmFSOWFNZ1VtZmJnNm56ZU9xYWZLaTI4N0x1YkZvNDlmYkdwUlRZUGQzbE52akhHNjNxdkQxc21mQUx2VGUxWDNINEpjV3JyRDZJU3MyR3NnZzd3Y3R2SHNNaFktUmdrRGdVUl9OV3JGNGFnU2tuVUdDc04?oc=5",
-      "source": "AICA.org",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-24T11:55:02+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-24T12:40:48.252852+00:00",
-      "cluster_id": "38402aa9bafd9585",
-      "cluster_sources": [
-        "AICA.org"
-      ]
-    },
-    {
       "id": "4e3883b20e9f71a0",
       "title": "Corrientes: Mons. Larregain llamó a vivir una Navidad austera y solidaria",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzJacE1lc0hQTGpEOXRjX1BZbmpOYi1vQV9aZVhRZTI3blo4LVBsVlJXSkFXZGlaeVJNb01uRDdCZEVSYXptNmdqYkVSdGE5UE9neU1RWkU5Q3dDNGxBUzVhc1dBazdhcmhjYzdDamRQUlU3dloxOFFEd18tN0ZhSHZKWkhyZ1pVbTZoUnBVdHNVY1F6bHZldUZWVDY?oc=5",
@@ -83787,6 +83832,24 @@
       "byline_checked_at": "2026-12-24T13:30:57.962580+00:00",
       "author_url": "",
       "cluster_id": "4e3883b20e9f71a0",
+      "cluster_sources": [
+        "AICA.org"
+      ]
+    },
+    {
+      "id": "38402aa9bafd9585",
+      "title": "Cáritas Resistencia acompaña a las familias evacuadas por la crecida de los ríos",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzQxSXRoZ21oaUtZdmhSUS1SbUF6cXprYXk5Y3JEMDhMRU9FNUFpMWNKNm9WSmFSOWFNZ1VtZmJnNm56ZU9xYWZLaTI4N0x1YkZvNDlmYkdwUlRZUGQzbE52akhHNjNxdkQxc21mQUx2VGUxWDNINEpjV3JyRDZJU3MyR3NnZzd3Y3R2SHNNaFktUmdrRGdVUl9OV3JGNGFnU2tuVUdDc04?oc=5",
+      "source": "AICA.org",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-24T11:55:02+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-24T12:40:48.252852+00:00",
+      "cluster_id": "38402aa9bafd9585",
       "cluster_sources": [
         "AICA.org"
       ]
@@ -86878,7 +86941,7 @@
     {
       "id": "23d716f2ce561c8c",
       "title": "Natale a Roma, cosa fare gratis il 25 e 26 dicembre: concerti, spettacoli, presepi e luminarie",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFVad3NjX1dZS2RvalN0TEF5ME1iV1pVRWZiek1LcHdIMk1CSEZCOEpidXNsQnFIQ2d2NnkzdXltanA4VVhvSURxU09PM0dTVWlPSGQ1M3lheEJqNlBHTnlBdTFKSmkxM2p5Wlc4ZlAzWXQ1bldxbXlfYXBJZkdwdDNZVVlvdGtUN1RNeTFZVGJ5SzdGbzdkZkxnLXhKb0hDRkdVSGlVcVY2dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk8wOVpZcVBIWGw1V2VZVm4tMHBweVBPX3ZKYVRoV1dZYXhWbVYyY3FOQkVLazRZNTZKZ2doSl9mWS1YSDBNdUF2ZTZ0VkV4dlpFNmtnYXJmdC00M0lTZlVraGhhYlpEZzJIWlAwam9RMG5iMlJMejVNNnVNRlUxOERqbndEM09pOHZQN3JUY1lCS2k3QkVhRmtHeldXOXV6YlUwTnQxRV83OTVrVF9J0gGvAUFVX3lxTE5mTzA5WllxUEhYbDVXZVlWbi0wcHB5UE9fdkphVGhXV1lheFZtVjJjcU5CRUtrNFk1NkpnZ2hKX2ZZLVhIME11QXZlNnRWRXh2WkU2a2dhcmZ0LTQzSVNmVWtoaGFiWkRnMkhaUDBqb1EwbmIyUkx6NU02dU1GVTE4RGpud0QzT2k4dlA3clRjWUJLaTdCRWFGa0d6V1c5dXpiVTBOdDFFXzc5NWtUX0k?oc=5",
       "source": "la Repubblica",
       "country": "Italia",
       "language": "Italiano",
@@ -93401,6 +93464,23 @@
       "cluster_id": "3984bb4f39d5710c",
       "cluster_sources": [
         "La Stampa"
+      ]
+    },
+    {
+      "id": "d534c0dd22ac2239",
+      "title": "LE MAGNIFFICHE CRONICHE DI ROMA di mons. Eleuterio Favella: sull’udienza di Papa Leone XIV alla Curia Romana per gli auguri natalizi",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSnA1ZjFLV29fRlJCNzhJREdYR2NYWGJPOXpydnpnTVdNVUI5LU5GX0ZKV2ZPcFppRWhKUVNnYjJQY05rNnJlQS16RXd0WUtXSTdjbUstcTU0UlljU0hXQkIxV1hMUXJtRmkwQktLNnoyQ3dkOVRjZFo3UGZQTW9qbzlORkZtYlFnTUJ6d0pqRHBUVVpNSVJVY1o0V2Zod0NCUGZkM0w0WWFWVEVGel9US2d5S2xvM25BWTBqcFRfTVhpdGlkem5wUHBHbEt3LXlCb0dqZV9lT2NScmg2T2VERl91SmZPRTBVQUVHNDZocEVtR3hBM3d1bmVPY05ZWHFWLXc?oc=5",
+      "source": "Messainlatino.it",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-24T08:00:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "d534c0dd22ac2239",
+      "cluster_sources": [
+        "Messainlatino.it"
       ]
     },
     {
@@ -102978,24 +103058,6 @@
       ]
     },
     {
-      "id": "c5a746555f472a42",
-      "title": "Results from Tag: ' christian musicians",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BQzJtQVNwcWU2QlU2LTdUMUQ1N3o2QzNramhtdjlNNFQ3bkdCZndmenp3RjM3QmJ3c0F3WHZDMEJTU1hiNWRHN0xvUDNDa1lDT2huZDB5RDRqSWdJS0VF?oc=5",
-      "source": "National Catholic Register",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-23T20:46:02+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-23T22:30:52.000989+00:00",
-      "cluster_id": "c5a746555f472a42",
-      "cluster_sources": [
-        "National Catholic Register"
-      ]
-    },
-    {
       "id": "0df45aad3cb043e1",
       "title": "Pope to Vatican employees: We all serve on the Barque of Peter",
       "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-vatican-employees-we-are-all-at-the-service.html",
@@ -107245,8 +107307,8 @@
         "55a153938a465c59",
         "046edcefb64f2eb0",
         "3041b20612dcf38a",
-        "93ce0b01fe4b6dc0",
         "51443f99d123acf0",
+        "93ce0b01fe4b6dc0",
         "7212f5cf7595b2fd",
         "d62cc603239982b7",
         "fd0ae59e2fd93c83",
@@ -107689,8 +107751,8 @@
         "815aabf1e916511d",
         "07ed26d7b6bc4c1a",
         "08c0c63f89fb2dd9",
-        "38402aa9bafd9585",
         "4e3883b20e9f71a0",
+        "38402aa9bafd9585",
         "8938757a15ec3f24",
         "37186bb31536975c"
       ]
@@ -108116,7 +108178,7 @@
       "country": "Italia",
       "source": "Messa in Latino",
       "group": "Testata",
-      "count": 19,
+      "count": 20,
       "last_seen": "2026-12-26T05:30:00+00:00",
       "item_ids": [
         "0f33813569bc37d6",
@@ -108136,6 +108198,7 @@
         "92548f90b67bde8e",
         "6ef12a6bca7d6bef",
         "6cd3b0e89d051bf3",
+        "d534c0dd22ac2239",
         "a63e25d6acbad371",
         "0f424a5ff7774849"
       ]
@@ -108649,8 +108712,8 @@
       "count": 72,
       "last_seen": "2026-12-26T04:00:00+00:00",
       "item_ids": [
-        "6f10cf2404ee23b1",
         "9abc53ed3e8ced3f",
+        "6f10cf2404ee23b1",
         "13a066d008c26510",
         "7145079b40fc1c79",
         "b2047452c5b0512d",
@@ -108983,7 +109046,7 @@
       "country": "Stati Uniti",
       "source": "EWTN News / ACI Prensa / National Catholic Register",
       "group": "Testata",
-      "count": 78,
+      "count": 77,
       "last_seen": "2026-12-26T03:00:00+00:00",
       "item_ids": [
         "bca081591eafe3b8",
@@ -109060,7 +109123,6 @@
         "303f9cedf44d1627",
         "4f5eb0ddc62e6f93",
         "d9846de7674990c5",
-        "c5a746555f472a42",
         "0352f4514a86311d",
         "2bc566c35aaa3a6b",
         "94944152b410eefa"
@@ -109395,8 +109457,8 @@
       "last_seen": "2026-12-25T23:04:00+00:00",
       "item_ids": [
         "64cfb7ef0214eca1",
-        "5b456b413ac7bf89",
         "cbeb395793c16feb",
+        "5b456b413ac7bf89",
         "d08572cb26071794",
         "a2f5172938513e53",
         "3733527c861188fa",
@@ -109447,8 +109509,8 @@
         "3b7e36ad6786a7a4",
         "1ceb96cc96f146f9",
         "487ee11dc4762818",
-        "be35b1eecc8cbb24",
         "43bf765782dccf03",
+        "be35b1eecc8cbb24",
         "6142dfcce8ca3353",
         "f6f34cd6f0bd17f7",
         "a938264ac9d518d6",
