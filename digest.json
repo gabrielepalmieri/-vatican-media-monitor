@@ -2,6 +2,479 @@
   "editions": [
     {
       "format_version": 2,
+      "date": "2026-12-27",
+      "available_at": "2026-12-27T07:00:00+01:00",
+      "prepared_at": "2026-12-27T05:40:30.829168+00:00",
+      "coverage_from": "2026-12-26T05:40:30.829168+00:00",
+      "coverage_to": "2026-12-27T05:40:30.829168+00:00",
+      "sections": [
+        {
+          "title": "Attualità",
+          "items": [
+            {
+              "id": "93dc20046b8919e4",
+              "title": "Scontro sul dl Kiev: lite tra Salvini e FI sugli aiuti dopo il voto",
+              "url": "https://www.repubblica.it/politica/2026/12/27/news/armi_kiev_scontro_lite_salvini_fi-425827655/",
+              "source": "la Repubblica",
+              "published": "2026-12-27T00:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Il leghista martedì darà l’ok al decreto ma in cdm insisterà sul no all’invio di armi: decida il nuovo governo. Tajani contrario",
+              "summary_origin": "feed",
+              "section": "Attualità",
+              "topic": "Attualità"
+            },
+            {
+              "id": "58ecfd09a5be3b0e",
+              "title": "Elezioni a fine maggio, fine legislatura “ordinata” e niente passaggio in Aula: gli scenari verso il voto",
+              "url": "https://www.ilmessaggero.it/politica/elezioni_quando_si_vota_italia_meloni-9972012.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-26T23:25:40+00:00",
+              "language": "Italiano",
+              "author": "Francesco Bechis",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "58ecfd09a5be3b0e",
+              "summary": "Le interlocuzioni del governo con il Colle e il rebus del discorso alle camere: con le urne a maggio potrebbe non essere necessario. Il precedente Draghi",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "84068b0899438f4e",
+              "title": "Manovra, come cambia la busta paga: tutte le novità da gennaio",
+              "url": "https://www.lastampa.it/economia/2026/12/27/news/manovra_come_cambia_busta_paga_novita_gennaio-15837009/",
+              "source": "La Stampa",
+              "published": "2026-12-27T03:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Dal 2027 scattano le norme fiscali per il ceto medio e i giovani, novità anche per gli autonomi",
+              "summary_origin": "feed",
+              "section": "Attualità",
+              "topic": "Attualità"
+            },
+            {
+              "id": "06c2ce11cd5ac148f27e",
+              "title": "L'Aquila, muore travolto da uno spazzaneve in manovra a Campo Felice",
+              "url": "https://www.tgcom24.mediaset.it/cronaca/l-aquila-uomo-muore-travolto-da-spazzaneve_120545102-202602k.shtml",
+              "source": "TGcom24",
+              "published": "2026-12-26T13:15:00+00:00",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "summary": "Tragedia a Campo Felice, nell'Aquilano, dove un uomo è morto dopo essere stato travolto da uno spazzaneve. La vittima aveva 62 anni.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "0f1a29adfa2acd84",
+              "title": "'Detty December' dilemma: Nigerians find ways to enjoy the party season despite economic woes",
+              "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
+              "source": "BBC News",
+              "published": "2026-12-27T00:03:03+00:00",
+              "language": "English",
+              "author": "Mansur Abubakar, Makuochi Okafor",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "0f1a29adfa2acd84",
+              "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Internazionale",
+          "items": [
+            {
+              "id": "77a411f00231d538",
+              "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+              "source": "BBC News",
+              "published": "2026-12-27T05:20:03+00:00",
+              "language": "English",
+              "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "28347b13ea801a89",
+              "title": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/ultimatum-di-israele-ad-hamas-manifestazioni-a-tel-aviv_cb51a1e9-6199-422b-9d08-0bcd998a0e6f.html",
+              "source": "ANSA",
+              "published": "2026-12-27T05:17:28+00:00",
+              "language": "Italiano",
+              "summary": "'Oltre 120 feriti fra cui 37 agenti', 29 gli arresti'. Raid su Gaza, 11 morti. Gli Houthi attaccano Yemen e Riad. Ucciso un capo di Hezbollah",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "53856b023880e0da",
+              "title": "Navi da guerra e aerei cisterna, Trump stringe la morsa su Cuba: che cosa può succedere ora",
+              "url": "https://www.avvenire.it/mondo/su-cuba-lo-spettro-dellinvasione-ma-trump-ha-gia-preso-lisola_117671",
+              "source": "Avvenire",
+              "published": "2026-12-27T05:00:00+00:00",
+              "language": "Italiano",
+              "author": "Lucia Capuzzi",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "53856b023880e0da",
+              "summary": "Gli Usa hanno intensificato le pressioni in vista del primo anniversario del blitz a Caracas. Il presidente resta ambiguo. Ma l'isola, privata dei suoi alleati e stremata dalla crisi energetica, è già finita nella sfera di controllo…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "5bdc4ef16393c8f03dc4",
+              "title": "Brasile, incendio in una casa di riposo: 14 morti e 8 feriti",
+              "url": "https://www.tgcom24.mediaset.it/mondo/brasile-incendio-casa-di-riposo-morti_120563249-202602k.shtml",
+              "source": "TGcom24",
+              "published": "2026-12-27T05:00:00+00:00",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "summary": "È salito ad almeno 14 morti e 8 feriti il bilancio di un incendio divampato nella notte di Natale in una casa di riposo di Porto Belo, nel Sud del Brasile.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "41100d023b5096d1",
+              "title": "Tensioni Cuba-Usa, l'arcivescovo Coakley: pace, dialogo e assistenza umanitaria",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/tensioni-cuba-usa-il-messaggio-di-coakley.html",
+              "source": "Vatican News",
+              "published": "2026-12-27T04:11:23+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "41100d023b5096d1",
+              "summary": "A fronte dell'escalation delle tensioni tra Washington e L'Avana nelle ultime settimane, l'arcivescovo Coakley, presidente della Conferenza episcopale ...",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Vaticano",
+          "items": [
+            {
+              "id": "e02b68b9e1dd0f91",
+              "title": "Ecco l'albero di Natale del Vaticano in Piazza san Pietro con i desideri dei bambini",
+              "url": "https://www.ilmessaggero.it/video/invista/ecco_l_albero_di_natale_del_vaticano_in_piazza_san_pietro_con_i_desideri_dei_bambini-9971885.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-26T17:59:22+00:00",
+              "language": "Italiano",
+              "author": "Redazione Web",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0591fe0a91434ca5",
+              "summary": "(Agenzia Vista) Vaticano, 26 dicembre 2026 Un abete bianco di 24 metri donato da Terranova di Pollino (Basilicata) e addobbato con circa 3.000 decorazioni in ceramica realizzate nei laboratori di...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "6f084603898395b7",
+              "title": "Il Papa, 'troppe volte si chiede la pace ma si vuole la guerra'",
+              "url": "https://www.ansa.it/vaticano/notizie/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_d0815523-aad8-4f8b-88c7-8f36b6a725a9.html",
+              "source": "ANSA",
+              "published": "2026-12-26T15:56:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "02c98b61466ea2d8",
+              "summary": "'L''umanità si svegli, dall'Ucraina a Gaza, ingiustizie e tecnologie violano la dignità' (ANSA)",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "a58598521d9ac1f1",
+              "title": "Il Papa: Dio non è lontano da noi, viene ad abitare la nostra debolezza e povertà",
+              "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-udienza-generale-natale.html",
+              "source": "Vatican News",
+              "published": "2026-12-26T21:42:25+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "82ff9bafcc65d3e3",
+              "summary": "All’udienza generale in Aula Paolo VI, Leone XIV parla del significato del Natale ed evidenzia che, nell'antichità, c'era l'idea di un Dio distante ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "93c6915347a19698",
+              "title": "Il Papa: «La fede dà conforto ai perseguitati della storia»",
+              "url": "https://www.avvenire.it/chiesa/il-papa-la-fede-da-conforto-ai-perseguitati-della-storia_117646",
+              "source": "Avvenire",
+              "published": "2026-12-26T12:23:00+00:00",
+              "language": "Italiano",
+              "author": "Agnese Palmucci",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "5e89ecc89b73d76a",
+              "summary": "Nella festa liturgica di santo Stefano, durante il tradizionale Angelus del 26 dicembre, Leone XIV ha invocato l'intercessione del primo martire perché sostenga nella fede chi «si sforza di vivere il Vangelo in situazioni di…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "707400813ccb7b8c",
+              "title": "Ecco \"Il grande Mistero\", il presepe del Vaticano in Piazza San Pietro",
+              "url": "https://stream24.ilsole24ore.com/video/mondo/ecco-il-grande-mistero-presepe-vaticano-piazza-san-pietro/AJgHgbxC",
+              "source": "Il Sole 24 Ore",
+              "published": "2026-12-26T15:15:13+00:00",
+              "language": "Italiano",
+              "author": "Il Sole 24 ORE",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "36a3be5b6d79edd0",
+              "summary": "(Agenzia Vista) Ecco le immagini del presepe di Piazza San Pietro, realizzato dall'Associazione Italiana Amici del Presepio dal titolo \"Il grande...",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Chiesa",
+          "items": [
+            {
+              "id": "62ed7ff989fc7003",
+              "title": "Ultime news di Chiesa/Papa",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrVUtqN3ZqTU9vanlsUVVBNEpYTUJHUG43S2xNcG0zNDNDXzl0UE9PSGYwSmZ3bFVjQzA5NWJZejF6VlhkamNSS1dyeUZMVWFX?oc=5",
+              "source": "Avvenire",
+              "published": "2026-12-27T02:22:59+00:00",
+              "language": "Italiano",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "62ed7ff989fc7003"
+            },
+            {
+              "id": "740064dccbd235b7",
+              "title": "Il capodanno perfetto a tavola? Con le ricette di Cristiano Tomei",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFVsUTl1cXQzZlpPNEdORGw5clJfLWxCTmtvSDZ6QnJ1Zlpta3MyX1VzYVVQcTdCbzg2dS1ibmZTOW1QOWdsbW95RWdyQXZpUVNfRld1blhmM3VtdFp2YTJqSnJnWlZTZFhaUzZqdUJCdnJMc1JUV3FFVGVzUGZLQ3ZxMjZOUlZWSklabVRSOE9GUy1VM1RmamlkTnU0aWZOUGFUSEpzNEM?oc=5",
+              "source": "la Repubblica",
+              "published": "2026-12-26T23:10:00+00:00",
+              "language": "Italiano",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "740064dccbd235b7"
+            },
+            {
+              "id": "44405cb453c45b3b",
+              "title": "La Cei: a Natale riscoprire la gioia di essere radicati in Cristo",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/cei-messaggio-natale-zuppi-assemblea.html",
+              "source": "Vatican News",
+              "published": "2026-12-26T22:58:31+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "44405cb453c45b3b",
+              "summary": "Messaggio di Natale del presidente della Conferenza episcopale italiana, cardinale Zuppi, e del segretario generale, arcivescovo Baturi, a vescovi e ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "d80f43e5d3c794ae",
+              "title": "Tre cristiani uccisi e 50 fedeli rapiti in Mozambico",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/tre-cristiani-uccisi-e-50-fedeli-rapiti-in-mozambico_e4493abf-dc1d-4393-a2ef-4b5923014cf8.html",
+              "source": "ANSA",
+              "published": "2026-12-26T06:18:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "d80f43e5d3c794ae",
+              "summary": "L'assalto delle milizie jihadiste il 20 dicembre nella diocesi di Lichinga (ANSA)",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "4be610cb29e4129d",
+              "title": "Missionari martiri: almeno cinque operatori pastorali assassinati nel 2026. Dal vescovo in Mozambico al laico filippino",
+              "url": "https://www.agensir.it/mondo/2026/12/26/missionari-martiri-almeno-cinque-operatori-pastorali-assassinati-nel-2026-dal-vescovo-in-mozambico-al-laico-filippino/",
+              "source": "AgenSIR",
+              "published": "2026-12-26T07:34:58+00:00",
+              "language": "Italiano",
+              "summary": "Da Stefano all’ultimo dei testimoni. Dal protomartire cristiano agli ultimi testimoni del Vangelo, la schiera dei martiri per la fede cristiana continua a crescere anno dopo anno. Tra questi, mons. Osório Citora Afonso, 54 anni, vescovo…",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            }
+          ]
+        },
+        {
+          "title": "Società",
+          "items": [
+            {
+              "id": "4322c0ea9a2392f0",
+              "title": "I giovani visti da un boomer: perché dobbiamo ascoltarli davvero",
+              "url": "https://www.repubblica.it/cronaca/2026/12/27/news/giovani_boomer_michele_serra_protagonisti_2027-425816177/",
+              "source": "la Repubblica",
+              "published": "2026-12-27T05:00:00+00:00",
+              "language": "Italiano",
+              "summary": "“Bisogna che noi anziani cominciamo a domandarci come rendere più decente, e anche più interessante, la convivenza con le nuove generazioni. La via diretta per farlo è chiedere a loro chi sono e cosa vogliono e non affrettarci a dire…",
+              "summary_origin": "feed",
+              "section": "Società",
+              "topic": "Società"
+            },
+            {
+              "id": "cba4acf35c1d96026637",
+              "title": "Usa, tragedia familiare in Florida: donna e tre bambini uccisi a coltellate",
+              "url": "https://www.tgcom24.mediaset.it/mondo/usa-tragedia-florida-donna-bambini-uccisi_120564581-202602k.shtml",
+              "source": "TGcom24",
+              "published": "2026-12-27T05:30:00+00:00",
+              "section": "Società",
+              "topic": "Società",
+              "summary": "Tragedia familiare negli Usa: una donna e tre bambini sono stati uccisi a coltellate nella mattina di sabato 26 dicembre a St. Petersburg, in Florida.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "a8d461d574b492b3",
+              "title": "Schianto Airbus, Papa prega per vittime e ricorda studenti tedeschi",
+              "url": "https://www.ilmessaggero.it/video/primopiano/schianto_airbus_papa_prega_per_vittime_e_ricorda_studenti_tedeschi-162664.html?addtofavorite&utm=click-da-amp",
+              "source": "Il Messaggero",
+              "published": "2026-12-27T03:22:07+00:00",
+              "language": "Italiano",
+              "author": "Redazione Web",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "a8d461d574b492b3",
+              "summary": "E ora ci rivolgiamo in preghiera a Maria nostra Madre, perché ci aiuti a vivere con fede la Settimana Santa. Anche Lei era presente quando Gesù entrò in Gerusalemme acclamato dalla folla; ma il...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "8896dcb9c7b0ff6f",
+              "title": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
+              "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/26/eisenkot-difendere-a-oltranza-il-diritto-di-manifestare-ma-respingere-le-menzogne_6ab73d88-7a4c-4e8a-8242-da18e4db6d5a.html",
+              "source": "ANSA",
+              "published": "2026-12-26T18:44:54+00:00",
+              "language": "Italiano",
+              "summary": "'Contro incitazioni pericolose che mirano a incendiare le strade e alimentare i conflitti'",
+              "summary_origin": "feed",
+              "section": "Società",
+              "topic": "Società"
+            },
+            {
+              "id": "430e9c3413718910",
+              "title": "Covid, ricoveri in aumento negli ospedali: dal 4% al 10% in poche settimane",
+              "url": "https://www.avvenire.it/covid-ricoveri-in-aumento-negli-ospedali-dal-4-al-10-in-poche-settimane_117650",
+              "source": "Avvenire",
+              "published": "2026-12-26T21:33:45+00:00",
+              "language": "Italiano",
+              "author": "Redazione",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "430e9c3413718910",
+              "summary": "L'indagine della Fadoi su cento dipartimenti ospedalieri fotografa una crescita della quota di pazienti ricoverati per Covid. Il presidente Montagnani: «I malati più fragili gravano su reparti di medicina interna già sottodotati»",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Cultura e idee",
+          "items": [
+            {
+              "id": "0fb0d09bcbb69cb3",
+              "title": "I giovani artisti, la creatività esclude i confini",
+              "url": "https://www.repubblica.it/cultura/2026/12/27/news/sandra_mujinga_adji_dieyei_protagonisti_arte_2027-425824582/",
+              "source": "la Repubblica",
+              "published": "2026-12-27T05:00:00+00:00",
+              "language": "Italiano",
+              "author": "Dario Pappalardo",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee",
+              "cluster_id": "0fb0d09bcbb69cb3",
+              "summary": "Il 2027 consacrerà la generazione nata tra gli Ottanta e i Novanta. In Italia e non solo. Nelle opere c’è il postcolonialismo e l’ossessione per il controllo s…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "2bf34fdf60c7fa39",
+              "title": "Roma eventi weekend. Musei aperti, laboratori, proiezioni, cosa fare in città per le feste di Natale",
+              "url": "https://www.ilmessaggero.it/nl/roma_weekend/roma_eventi_weekend_musei_aperti_laboratori_proiezioni_cosa_fare_in_citta_per_le_feste_di_natale-9970675.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-26T23:16:32+00:00",
+              "language": "Italiano",
+              "author": "Valeria Arnaldi",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee",
+              "cluster_id": "2bf34fdf60c7fa39",
+              "summary": "Musica, spettacoli e mostre: tanti gli appuntamenti dal 24 al 27 dicembre",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "06b24fa1378e1349",
+              "title": "Bespaloff, l'umanesimo una risposta contro la barbarie",
+              "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/bespaloff-lumanesimo-una-risposta-contro-la-barbarie_04262ec1-075b-44a7-b710-10678ecf4eee.html",
+              "source": "ANSA",
+              "published": "2026-12-26T19:07:22+00:00",
+              "language": "Italiano",
+              "summary": "Saggio di Guarnieri, impegnata nella ricostruzione di vita e opere della filosofa",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            },
+            {
+              "id": "cecf6223f3cf8365",
+              "title": "Carceri, a Livorno l’arte presepiale che fa sentire liberi",
+              "url": "https://www.vaticannews.va/it/mondo/news/2026-12/mostra-presepi-carcere-livorno.html",
+              "source": "Vatican News",
+              "published": "2026-12-26T20:58:30+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee",
+              "cluster_id": "cecf6223f3cf8365",
+              "summary": "L’iniziativa è nata quattro anni fa quando nella provincia toscana trasferirono da Asti un detenuto che si era distinto per le sue capacità ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "22beaa87827b5d10",
+              "title": "Settimana Teologica: tutte le notizie",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0tXcE1FckJLWllzUkI1a1VlNmo2aUZWN29jVHpDNE9NTVJNWktVVVY5ZnJMenV6UU40Yy1BMTZzS0hVT1Y0T2FJYnhTNEdibkxxeHdvR1RIbS1Kbkd1TTI1eHRBTWgzQkp2OUtTZ3prbDkxVVUza3dFQnlaY05sc21IOER0eDh1aG15Q1NWSHRBNlF0U09mNjdDT09sSkc1NHlIME40dW9pSTFvVXZtYw?oc=5",
+              "source": "La Stampa",
+              "published": "2026-12-27T04:08:23+00:00",
+              "language": "Italiano",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee",
+              "cluster_id": "0d4bcb1d1ab01c3e"
+            }
+          ]
+        }
+      ],
+      "feeds": [
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "la Repubblica",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Corriere della Sera",
+          "ok": true
+        },
+        {
+          "source": "La Stampa",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "AgenSIR",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "The Guardian",
+          "ok": true
+        }
+      ],
+      "pdf_url": "rassegne/rassegna-2026-12-27.pdf"
+    },
+    {
+      "format_version": 2,
       "date": "2026-12-26",
       "available_at": "2026-12-26T07:00:00+01:00",
       "prepared_at": "2026-12-26T05:40:27.347870+00:00",
@@ -933,485 +1406,6 @@
         }
       ],
       "pdf_url": "rassegne/rassegna-2026-12-25.pdf"
-    },
-    {
-      "format_version": 2,
-      "date": "2026-12-24",
-      "available_at": "2026-12-24T07:00:00+01:00",
-      "prepared_at": "2026-12-24T05:40:31.626556+00:00",
-      "coverage_from": "2026-12-23T05:40:31.626556+00:00",
-      "coverage_to": "2026-12-24T05:40:31.626556+00:00",
-      "sections": [
-        {
-          "title": "Attualità",
-          "items": [
-            {
-              "id": "5043a6335f0c4a2b",
-              "title": "Parla la ministra Locatelli: «Così la legge si prende cura dei caregiver»",
-              "url": "https://www.avvenire.it/attualita/parla-la-ministra-locatelli-cosi-la-legge-si-prende-cura-dei-caregiver_117625",
-              "source": "Avvenire",
-              "published": "2026-12-24T05:00:00+00:00",
-              "language": "Italiano",
-              "author": "Francesco Riccardi",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "5043a6335f0c4a2b",
-              "summary": "La soddisfazione per il risultato raggiunto ieri in Senato: «Stanziati 330 milioni contro i 20-25 del passato. Era importante approvare la norma entro fine anno dopo 35 tentativi falliti. Da gennaio la piattaforma Inps al via»",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "68a1fb9c0837de8c",
-              "title": "Tajani incalza Calenda: decida dove stare. Lui si sfila: “Corro da premier per il centro”",
-              "url": "https://www.repubblica.it/politica/2026/12/24/news/tajani_calenda_premier_centro-425823023/",
-              "source": "la Repubblica",
-              "published": "2026-12-24T00:00:00+00:00",
-              "language": "Italiano",
-              "author": "Gabriella Cerami",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "68a1fb9c0837de8c",
-              "summary": "Il leader di Azione non cede alle lusinghe della destra: “Il bipolarismo fa male all’Italia”. Nuova lite con Renzi: “Prono a Conte”",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "f9938146699a27ce",
-              "title": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
-              "url": "https://www.adnkronos.com/politica/primarie-centrosinistra-storia_92O7XoXOJPxjR2WLNfaiW",
-              "source": "Adnkronos",
-              "published": "2026-12-23T23:07:05+00:00",
-              "language": "Italiano",
-              "author": "Giuseppe Greco",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "f9938146699a27ce",
-              "summary": "l 'battesimo' al Lamezia Terme il 28 novembre 2004, tutte le date storiche per il centrosinistra e i precedenti a destra",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "271f9b8a4797b929",
-              "title": "Cedolare secca anche per i negozi, Meloni: «Così si abbassano gli affitti»",
-              "url": "https://www.corriere.it/economia/aziende/26_dicembre_23/cedolare-secca-negozi-meloni-d3cabf82-9d23-47c5-8d21-877b1fd84xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-23T22:22:00+00:00",
-              "language": "Italiano",
-              "author": "Claua Voltattoni",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "271f9b8a4797b929",
-              "summary": "La presidente del Consiglio: «Al 10% nelle grandi città». La gestione del fondo nuovi nati verrà affidata all’Inps non più a Cassa depositi e prestiti",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "be037f996a954b99",
-              "title": "Unifi, 'ok manovra da 527 mln all'insegna investimenti, ricerca, servizi'",
-              "url": "https://www.ansa.it/canale_legalita_scuola/notizie/universita_degli_studi_di_firenze/2026/12/23/unifi-ok-manovra-da-527-mln-allinsegna-investimenti-ricerca-servizi_f757904d-1d8a-48bc-a3f8-395709a337a3.html",
-              "source": "ANSA",
-              "published": "2026-12-23T17:23:00+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "be037f996a954b99",
-              "summary": "Il Consiglio di amministrazione ha dato il via libera oggi al documento di previsione e al piano triennale 2027-2029, manovra da 567 milioni di euro che punta \"a consolidare qualità della didattica, ricerca e servizi, mantenendo i conti…",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Internazionale",
-          "items": [
-            {
-              "id": "46d73c7ec3408882",
-              "title": "US and China agree to extend trade truce by six months",
-              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-24T04:50:47+00:00",
-              "language": "English",
-              "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "e4590afd7425086f",
-              "title": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
-              "source": "ANSA",
-              "published": "2026-12-24T03:17:24+00:00",
-              "language": "Italiano",
-              "summary": "'Colpite centrale elettrica, torre distillazione e raffineria di Riad'",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "c13ccba8449c648d368a",
-              "title": "Dazi, Usa e Cina prorogano la tregua commerciale fino a luglio 2027",
-              "url": "https://www.tgcom24.mediaset.it/mondo/dazi-usa-cina-tregua-commerciale_120487341-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-24T05:05:00+00:00",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "summary": "Gli Stati Uniti e la Cina hanno deciso di prolungare la tregua commerciale di sei mesi, estendendo i termini dell'Accordo di Busan fino al 10 luglio 2027.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "0e946594aa65568f",
-              "title": "Sensi: “I gazebo non siano un rodeo sull’Ucraina. Il cinismo sarà sconfitto”",
-              "url": "https://www.repubblica.it/politica/2026/12/24/news/filippo_sensi_primarie_ucraina_intervista-425822938/",
-              "source": "la Repubblica",
-              "published": "2026-12-24T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Il senatore del Pd: “Anche con un 5Stelle alla Difesa non è pensabile che l’Italia non sostenga Kiev con le armi”",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "1782459f9f9a4b7f",
-              "title": "Trump firma il Farm Bill, parmesan diventa un nome comune: i rischi per il made in Italy",
-              "url": "https://www.adnkronos.com/internazionale/esteri/farm-bill-usa-nomi-comuni-parmesan_7D5S80Mdd5s15mWFgvOCQC",
-              "source": "Adnkronos",
-              "published": "2026-12-23T22:53:38+00:00",
-              "language": "Italiano",
-              "author": "Otto Lanzavecchia",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "1782459f9f9a4b7f",
-              "summary": "Gli Stati Uniti intervengono sulle denominazioni dei prodotti agroalimentari che considerano generiche e non legate a un'indicazione geografica",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Vaticano",
-          "items": [
-            {
-              "id": "a06599e9071029b5",
-              "title": "Ucraina-Russia, tregua di Natale in vigore. Telefonata tra Papa Leone XIV e Zelensky: \"Sia l'inizio della de-escalation\"",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFF5MG1LU1dQc1pYb1JjYVlEZEJoMjdhMzQ2NDFxaV9xOEl2VkpMWGxDMEdEX2NyczhuM3pkeFVjMjdKSVd1MEZYU3NCaGhYaTZCM05SSGNLS3JsdUdjRWo0UWRTeDJsSGxlMUdYYkQ3RVBtOUpCY0k1c19KM0J5TFZRM3ZqeHRxREk2bUtla3pQV0hUWnFBbnpMQW5EM1FiQy1hWnhzV3o?oc=5",
-              "source": "Adnkronos",
-              "published": "2026-12-23T21:05:07+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "075515347e9cda94"
-            },
-            {
-              "id": "33d05b2d2d7b5ef7",
-              "title": "Il Vaticano su telefonata Papa-Zelensky, 'tregua apra al cessate il fuoco'++",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_0a46cebc-a26c-40c4-b2e8-1e1970996938.html",
-              "source": "ANSA",
-              "published": "2026-12-23T19:09:00+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "04fbcf2c4a0d6baa",
-              "summary": "Nel corso della conversazione di oggi tra il Papa e il presidente dell'Ucraina Volodymyr Zelensky, comunica la Sala Stampa vaticana, \"è stata ribadita la solidarietà nei confronti del popolo ucraino e sottolineata l'urgenza di favorire…",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "7311c936c00ad988",
-              "title": "Settore sanitario, Piano Mattei e Santa Sede insieme",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONmd6YXMteVdWaHRpQU9Bcmtabnk0a09HVF9HUHFjN1VOZVJUYkFIbEFKa0NXM3cwV1pEa3FpOTg3UXMtbUs1UTM3TEZuMlpaUnppWUtxWEtONFhxZGs5bjJGbGJrczhlM0VJRkNpZU5XSThTOWJjT0h6OXh1bEcxVldkLUFDblhSWVpjQ004U1lOSHpXV2FhR0VtQzI2cmN0TDBFNg?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-23T14:37:00+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "00e98122eb23b9c0"
-            },
-            {
-              "id": "a58598521d9ac1f1",
-              "title": "Il Papa: Dio non è lontano da noi, viene ad abitare la nostra debolezza e povertà",
-              "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-udienza-generale-natale.html",
-              "source": "Vatican News",
-              "published": "2026-12-24T04:47:08+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "203d751659667436",
-              "summary": "All’udienza generale in Aula Paolo VI, Leone XIV parla del significato del Natale ed evidenzia che, nell'antichità, c'era l'idea di un Dio distante ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "096997d3c5e16c9d",
-              "title": "Ucraina, oggi la tregua ma ieri c’è stato l’inferno: 20 morti nei raid russi Il Papa chiama Zelensky",
-              "url": "https://www.ilmessaggero.it/mondo/guerra_ucraina_tregua_raid_russia_cosa_e_successo-9969404.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-23T23:04:29+00:00",
-              "language": "Italiano",
-              "author": "Angelo Paura, da New York",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "096997d3c5e16c9d",
-              "summary": "Violenta ondata di attacchi della Russia per tutto il giorno: almeno 20 morti. Leone a Volodymyr: «Questo stop alle armi apra al cessate il fuoco definitivo»",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Chiesa",
-          "items": [
-            {
-              "id": "fc0a31d8cc939f18",
-              "title": "I vescovi in Venezuela chiedono la liberazione di tutti i prigionieri politici",
-              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/23/i-vescovi-in-venezuela-chiedono-la-liberazione-di-tutti-i-prigionieri-politici_24dd8a0e-7cdd-423a-8f48-d06d24f8385f.html",
-              "source": "ANSA",
-              "published": "2026-12-23T20:03:22+00:00",
-              "language": "Italiano",
-              "summary": "Dopo l'indulto restano almeno 103 persone in carcere e 629 con restrizioni alla libertà",
-              "summary_origin": "feed",
-              "section": "Chiesa",
-              "topic": "Chiesa"
-            },
-            {
-              "id": "44e859216683ae8a",
-              "title": "A Betlemme il Natale sospeso, via i cristiani dalla terra di Gesù: «Siamo pochi, ma resisteremo»",
-              "url": "https://www.ilmessaggero.it/mondo/betlemme_natale_cristiani_crisi_pellegrini-9969398.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-23T23:03:59+00:00",
-              "language": "Italiano",
-              "author": "Lorenzo Vita, da Betlemme",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "44e859216683ae8a",
-              "summary": "Il nostro viaggio in uno dei luoghi simbolo della tradizione cattolica tra tensioni, integralismo e grave crisi economica",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "202dd409345b8441",
-              "title": "Il patriarca ecumenico Bartolomeo nel messaggio di Natale: non tradire il Vangelo della pace",
-              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/messaggio-di-natale-di-bartolomeo.html",
-              "source": "Vatican News",
-              "published": "2026-12-23T22:36:18+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "202dd409345b8441",
-              "summary": "L'arcivescovo di Costantinopoli, in un messaggio in occasione del Natale, invita alla preghiera per la pace, esorta a proteggere la famiglia e chiede ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "a8a6aec53d1da487",
-              "title": "Il messaggio di Natale della presidenza Cei: «Ripartiamo dall’essenziale»",
-              "url": "https://www.avvenire.it/chiesa/presidenza-della-cei-natale-ripartire-dallessenziale_117594",
-              "source": "Avvenire",
-              "published": "2026-12-23T21:06:22+00:00",
-              "language": "Italiano",
-              "author": "Redazione",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "58deaf1493b4dfb9",
-              "summary": "La lettera di auguri ai vescovi e alle comunità diocesane del cardinale Matteo Zuppi e dell’arcivescovo Giuseppe Baturi, rispettivamente presidente e segretario generale della Conferenza episcopale italiana",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "6edf732d4ec76d4d",
-              "title": "Puglia, pioggia di mancette: 5 milioni dalla destra di governo per campi da bocce, anguille e chiese",
-              "url": "https://bari.repubblica.it/cronaca/2026/12/23/news/mancette_5_milioni_destra_governo_campi_bocce_anguille_chiese-425819588/",
-              "source": "la Repubblica",
-              "published": "2026-12-23T22:04:06+00:00",
-              "language": "Italiano",
-              "author": "Davide Carlucci",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "6edf732d4ec76d4d",
-              "summary": "Cinquantamila euro al Blu festival di Zapponeta Altri 20mila a Futuro radioso, associazione nota anche per i tornei di beer pong",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Società",
-          "items": [
-            {
-              "id": "0137941e72e233af",
-              "title": "Fabio Testi: “Da giovani sul set di Leone Clint Eastwood spiegava come impugnare la pistola”",
-              "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/24/news/fabio_testi_stunt_in__il_buono_il_brutto_il_cattivo__clint_eastwood_una_star_ma_amava_stare_con_noi-425822142/",
-              "source": "la Repubblica",
-              "published": "2026-12-24T04:00:00+00:00",
-              "language": "Italiano",
-              "summary": "L’attore italiano, 85 anni, ricorda le riprese di “Il buono, il brutto, il cattivo” in Spagna nel 1966. “Ero tra gli stunt, lui era chi anche noi avremmo voluto diventare. Non se la tirava, ci invitava a bere e a mangiare, cercava di…",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            },
-            {
-              "id": "bc1631bb0a880044",
-              "title": "Pensioni, stretta sulle rivalutazioni. Taglio Irpef esteso (solo per il 2027), bonus mamme e ristrutturazioni. Le misure della Manovra",
-              "url": "https://www.ilmessaggero.it/economia/schede/pensioni_rivalutazione_taglio_irpef_redditi_2027_bonus_mamme_cosa_cambia_manovra_cosa_prevede-9966502.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-24T04:35:27+00:00",
-              "language": "Italiano",
-              "author": "Jacopo Orsini",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "bc1631bb0a880044",
-              "summary": "Soltanto per il 2027 l’aliquota nella fascia di reddito tra 50mila e 55mila euro scenderà dal 43% al 33%",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "51fce89da5818fb7",
-              "title": "Famiglia nel bosco, i bambini a casa per Natale: sei giorni con i genitori per le feste",
-              "url": "https://www.adnkronos.com/cronaca/famiglia-bosco-figli-natale_74vOYdRKJglifLVkSzMdGC",
-              "source": "Adnkronos",
-              "published": "2026-12-23T18:11:25+00:00",
-              "language": "Italiano",
-              "author": "Redazione Adnkronos",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "28a6931c6da5482e",
-              "summary": "Lo annuncia l'avvocato Simone Pillon, legale di Nathan Trevallion e Catherine Birmingham. Ma gli incontri, spiega, passeranno da settimanali a quindicinali: 'Presenteremo reclamo'",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "edbde048eb91ad8d",
-              "title": "Sanità: tre trapianti di rene in 24 ore al Policlinico San Matteo di Pavia",
-              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLVB2VEVETG1LZVVSbEpxenI3NVpITXlLWDg4UXAxSmt0SlhqVzZyOG1JQWgweUhNYmNySW96TUNoRXEyTVBQc1ZvTUlkU1ltUy1sRmg0V000Q1ZwLUhMdDE2MWpfT2ZSQV9tRWZKdkZlY09KN0k1LUtXcTduejF3UktDT1o1WW03VVBrRi1SVWNPZ0kzUU1XQ2tncHlGbFVWUlVJZjRNUklibldQZzZjYzBONjFWZlBiWnZBZGxZRkJxOEo2UW9wMmQxalJrV2k3eW9HMFJtNHl1TzZyOGhjcV9KRm82UGZxUzF2ZUtYMjlrWkxYZlE0M1NlRWpwTmNsWFNjZUswenktVWU0VjNtaUZCcFpxUQ?oc=5",
-              "source": "ANSA",
-              "published": "2026-12-23T17:16:00+00:00",
-              "language": "Italiano",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "edbde048eb91ad8d"
-            },
-            {
-              "id": "065d85c79815d7ed",
-              "title": "Ecco i consigli per cambiare lavoro nel 2027",
-              "url": "https://www.avvenire.it/economia/lavoro/ecco-i-consigli-per-cambiare-lavoro-nel-2027_117508",
-              "source": "Avvenire",
-              "published": "2026-12-23T16:00:00+00:00",
-              "language": "Italiano",
-              "author": "Redazione",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "065d85c79815d7ed",
-              "summary": "Entro febbraio le imprese prevedono 1,31 milioni di ingressi. Per chi desidera una svolta professionale, le settimane a cavallo del nuovo anno possono essere strategiche per organizzare la propria ricerca",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Cultura e idee",
-          "items": [
-            {
-              "id": "223fc362991ccc14",
-              "title": "Il balletto della resistenza nel teatro della paura: lo spettacolo della vigilia all’Opera di Kiev",
-              "url": "https://www.repubblica.it/esteri/2026/12/24/news/natale_ucraina_spettacolo_teatro_opera_kiev_contro_paura-425822774/",
-              "source": "la Repubblica",
-              "published": "2026-12-24T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Riapre il palcoscenico dove morì il veterano dell’orchestra nel bombardamento russo del 2 dicembre: un luogo simbolo per la capitale ucraina",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "333c21ed53a7e19a",
-              "title": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
-              "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/addio-a-clint-eastwood.-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
-              "source": "ANSA",
-              "published": "2026-12-23T22:57:44+00:00",
-              "language": "Italiano",
-              "summary": "Omaggi e strascichi di polemiche per l'ultimo grande outsider del cinema americano",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "7c74cfb5711d46f8",
-              "title": "L'editoriale/ Disarmare le parole",
-              "url": "https://www.ilmessaggero.it/editoriali/politica/mattarella_editoriale_messaggero-9969455.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-23T23:26:09+00:00",
-              "language": "Italiano",
-              "author": "Paolo Pombeni",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "7c74cfb5711d46f8",
-              "summary": "Il limite del linguaggio. Il Presidente Mattarella l’ha richiamato nel suo discorso alle Alte Cariche lunedì scorso. “Vi sono, nell’esercizio di un’autentica...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "fcdab5dce959508c",
-              "title": "La sceicca del Qatar: «La cultura è emancipazione. Adoro l'Arte Povera. Grandiosa»",
-              "url": "https://www.corriere.it/sette/26_dicembre_23/la-sceicca-del-qatar-la-cultura-e-emancipazione-adoro-l-arte-povera-grandiosa-f25d2793-2bb7-4a5a-be8d-6a346f2d7xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-23T19:41:00+00:00",
-              "language": "Italiano",
-              "author": "Francesca Pini",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "fcdab5dce959508c",
-              "summary": "La sceicca Al-Mayassa, tra le donne più influenti nel mondo dell'arte, racconta l'impegno suo e del Qatar per la crescita della prossima generazione. E parla anche di una lettera che le ha scritto l'artista Giuseppe Penone, di cui si…",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "ebdf44f421363dfe",
-              "title": "Carceri, a Livorno l’arte presepiale che fa sentire liberi",
-              "url": "https://www.vaticannews.va/it/mondo/news/2026-12/mostra-presepi-carcere-livorno.html",
-              "source": "Vatican News",
-              "published": "2026-12-23T12:00:00+00:00",
-              "language": "Italiano",
-              "summary": "L’iniziativa è nata quattro anni fa quando nella provincia toscana trasferirono da Asti un detenuto che si era distinto per le sue capacità artistiche. Il Garante comunale Solimano: “Non solo un laboratorio passatempo, ma un’occasione…",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            }
-          ]
-        }
-      ],
-      "feeds": [
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "la Repubblica",
-          "ok": true
-        },
-        {
-          "source": "Vatican News",
-          "ok": true
-        },
-        {
-          "source": "Corriere della Sera",
-          "ok": true
-        },
-        {
-          "source": "La Stampa",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "AgenSIR",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "The Guardian",
-          "ok": true
-        }
-      ],
-      "pdf_url": "rassegne/rassegna-2026-12-24.pdf"
     }
   ]
 }
