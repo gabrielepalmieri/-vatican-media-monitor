@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-27T05:41:11.174717+00:00",
+  "updated_at": "2026-12-27T05:51:01.619756+00:00",
   "items": [
+    {
+      "id": "702ec1ca287ff995",
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGMtM3FtRmZGV3hTWXQzMWxCenpZSW5aUjhtaF91Q2xFNHBwOWlxMHh4V2kxZ1M1RTlyQTFIT2pUWUhYcURXRUdnTlh4TFFuQlR4NjFIVHFZdmpwRUFYUjBYMnpxU1pEa0ZmN0E1YWt4V1gtWkthX2lfVUdnSDlFM2JZVlU?oc=5",
+      "source": "The New York Times",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-27T05:44:43+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-25T05:10:47.622667+00:00",
+      "cluster_id": "702ec1ca287ff995",
+      "cluster_sources": [
+        "The New York Times"
+      ]
+    },
+    {
+      "id": "14a9884597a02656",
+      "title": "La semplicità, segno di Dio",
+      "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/la-semplicita-il-segno-di-dio-arte-che-consola-biblioteca-vatic.html",
+      "source": "Vatican News",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T05:39:37+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "direct",
+      "author": "Vatican News",
+      "article_url": "https://www.vaticannews.va/it/vaticano/news/2026-12/la-semplicita-il-segno-di-dio-arte-che-consola-biblioteca-vatic.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-25T10:20:54.835474+00:00",
+      "author_url": "",
+      "cluster_id": "14a9884597a02656",
+      "cluster_sources": [
+        "Vatican News"
+      ]
+    },
     {
       "id": "9e9113f74650fa77",
       "title": "Pope visit plans, Starmer's memoir, GPS hacks",
@@ -97,6 +137,24 @@
       "cluster_id": "31873bdc44e228f4",
       "cluster_sources": [
         "The Guardian"
+      ]
+    },
+    {
+      "id": "66c7e0b00b673f49",
+      "title": "Ciclismo - Noticias sobre ciclismo",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mMDdrZTE1dncxRG1NempZSmdKYXFNTmFUSWZJY1ZkTDJNQldvNGRTZHFIZW1ES0wtR1BONmdwUjdpODJOdWE5dlZXSTkzY21kcnRQVkg1ZlQ?oc=5",
+      "source": "El Mundo",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-27T05:20:31+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-25T03:01:17.102858+00:00",
+      "cluster_id": "5fe0217b4ba1ba17",
+      "cluster_sources": [
+        "El Mundo"
       ]
     },
     {
@@ -332,6 +390,7 @@
       "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-27T05:20:45.924214+00:00",
+      "author_search": true,
       "cluster_id": "191c0e87f6733b99",
       "cluster_sources": [
         "The New York Times"
@@ -354,7 +413,28 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-27T05:20:45.924214+00:00",
       "author_url": "",
-      "cluster_id": "686de3312ce48526",
+      "cluster_id": "64db5c3ca80473a7",
+      "cluster_sources": [
+        "El Confidencial"
+      ]
+    },
+    {
+      "id": "64db5c3ca80473a7",
+      "title": "Previsión de AEMET para Ponferrada hoy, domingo 27 de diciembre: ¿lluvia o sol?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR185UWxiYmxSRThlT2FYaVgtZFd2WHlPMm5URWJMeXJXTXRjZHY5MTV3OG9lZzVLUHJURlM5RnlrT194UEcyS0l0MTU5S21uYXM0aXJ2SElKNkh4b0NXdnotOUpNeDRCeG1XR0dLdzMyMzBncEphSm5Ib0d6ZGJ4WGp5VHpRU0hvSjFZX2lkdGxDWm8xMEpr?oc=5",
+      "source": "El Confidencial",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-27T05:00:56+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Daniela Tostón",
+      "article_url": "https://www.elconfidencial.com/el-tiempo/2026-12-27/el-tiempo-en-ponferrada-domingo_4427551/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T05:50:45.338445+00:00",
+      "cluster_id": "64db5c3ca80473a7",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -376,7 +456,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-27T05:20:45.924214+00:00",
       "author_url": "",
-      "cluster_id": "686de3312ce48526",
+      "cluster_id": "64db5c3ca80473a7",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -521,6 +601,7 @@
       "article_url": "https://www.repubblica.it/sport/2026/12/27/news/antonelli_doualla_protagonisti_sport_2027-425824869/",
       "author_verified": true,
       "byline_checked_at": "2026-12-27T05:40:45.712819+00:00",
+      "author_url": "",
       "cluster_id": "0821b03ed274cec4",
       "cluster_sources": [
         "la Repubblica"
@@ -805,6 +886,24 @@
       ]
     },
     {
+      "id": "75fd03244736922f",
+      "title": "más noticias de TOROS",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WaUJGWG5WNGhKT1haeDdRQmxiWEFsQVJUcGZWNXhvRXBSOGdlX2U5V0swTUJ2bWxPcmVOR2ZIU0dRam5LQjlaZkJHYjlEajM5dGQ4?oc=5",
+      "source": "El Mundo",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-27T04:41:33+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-26T07:25:28.125978+00:00",
+      "cluster_id": "75fd03244736922f",
+      "cluster_sources": [
+        "El Mundo"
+      ]
+    },
+    {
       "id": "a62b68842f92c3ed",
       "title": "De Silvia Intxaurrondo y Jordi Wild a El Rosco de ‘Pasapalabra’: los personajes televisivos que han marcado 2026",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOczdYQzJINFIzNkpCSExHeEphSEhUTnVkdi1fWWEzcWh1SXlxTmJNVGppQWxWcXZKWW1xcDZ6WDBvZzEzQmV4VmlJRTV5Y2NEZThraWNSMnFRQS1wOUo2elo1RWFyTFhyS0c2RjgtRGU4SWY2ZE41bVdtOVBnbHlzOXV5R2FoaFFvOFpWN1RlVmRwWEttbGRKZlc2eTRSUDJIS1dORTZPeWNtWldUWlJxVDlvWTlhc19vTFYtRU5qVzgxRzhJbEN2bGFWRDVXZDJHdHF0eG5UblJIWjZ0dlNjZFRrLUhpb2duN1Fz0gH_AUFVX3lxTE9mMi1YbU9NNUFrVjl4TkJsZkRrTF9wUnpkZGNIQVBfRXIwWnRNSkJxTXdvZ3JxbkVaRkNPRU9vdE9oc2syei1aVnU2RG1KeWFQSHFBdWlzNlNwaG9LLUo0UkRZTEpvRFA0M3N2VEJLbEtyMVllM2w4X2xGWlI0dTNPLXlvd3FocTluVDNKbGM4amcyOHlaMVE4M3NnUGZ1V3pxYWxaRkRxbEZ4RG5wYlZ5eXBmZGlaMXB6R3plRnpUUnE5clpjVmhjNHdMUTBJSlUxMVpSQVgwNTdJNUJEcFVVeHhSakZoTmJOM1FiUm9GNUI3Rlltb2RoSVJPQ0huOA?oc=5",
@@ -907,6 +1006,27 @@
       ]
     },
     {
+      "id": "e5483a6e452b8bf5",
+      "title": "Adiós a ICE: qué pasó con el bombero condecorado de Texas detenido por agentes de inmigración",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVV9rcTMxZ05iZ2NwMnRaZEh4SzBqOVBrLVpjekpkZUk5aGtLYVNnVVJtTF9HWG56LV9hOV93MDdORGphRHBDWjVRcWV5ZVFqc3RPUG9qODZFbkFxTFhneDh0RkJiMWp4Z0ctMlplWmdxOGs3MmxEMC1nSjZmWGhURGVNZDBQdnB2cWFTXzMtd0wyc05BNGdKajNpa29aT21rTG43N0FUMUY3aWQ2OFNSeFZkdnQ3bjNMZExlQWFJR1NfSEXSAcgBQVVfeXFMTTZzMmlrWTZuUF9tSWR0YkxDZjd4T1p3dnFOdndCa3EtRnFoS2ZlT256RU92V2s2M1JrUmsyQ1pSQXhHOEhWXzk4WXpuMWZTOGNDT1RLODBRN3p2MGQyeDdkRzBtSXZiY3VwOGhBZ3ZKbHhVQlo2b3FYSzJ1a3hCUEFNYVYxY0RrOExleXBwRmtjcTFPUmJOVXV5aGtFcXlXY1RnV0hvamZ6a0pQX3huNGlVR3BBMHQxbkVLa1luWUZTcnh6YkhOT1A?oc=5",
+      "source": "Clarin.com",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-27T04:22:45+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Redacción Clarín",
+      "article_url": "https://www.clarin.com/estados-unidos/adios-ice-paso-bombero-condecorado-texas-detenido-agentes-inmigracion_0_6GI9Q4NMJe.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T05:50:45.338445+00:00",
+      "cluster_id": "e5483a6e452b8bf5",
+      "cluster_sources": [
+        "Clarin.com"
+      ]
+    },
+    {
       "id": "81ac3076816e8034",
       "title": "Vatican News in italiano (@vaticannewsit) · Rome",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iNDlXODM3WVhiM0R4YmtlUGlzRzhmTWJERjFlMXllcXFzLW1oOFVwTlpBQ0hIZkQyTEFaVEpPR2dOeldiQnlnWEdHdldjaFJja3c?oc=5",
@@ -995,14 +1115,15 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "447cdbf0851cce90",
-      "cluster_sources": [
-        "La Stampa"
-      ],
       "author": "Adelia Pantano",
       "article_url": "https://www.lastampa.it/alessandria/2026/12/27/news/turismo_alessandria_2026_analisi_iat_alexala-15836882/amp/",
       "author_verified": true,
-      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00"
+      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00",
+      "author_url": "",
+      "cluster_id": "447cdbf0851cce90",
+      "cluster_sources": [
+        "La Stampa"
+      ]
     },
     {
       "id": "e0f07ad716688d20",
@@ -1056,14 +1177,15 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "54ae20269eaa8212",
-      "cluster_sources": [
-        "La Stampa"
-      ],
       "author": "Lorenzo Rotella",
       "article_url": "https://www.lastampa.it/novara/2026/12/27/news/insulti_razzisti_al_docente_arabo_sulla_lavagna_digitale_dell_ateneo-15837040/amp/",
       "author_verified": true,
-      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00"
+      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00",
+      "author_url": "",
+      "cluster_id": "54ae20269eaa8212",
+      "cluster_sources": [
+        "La Stampa"
+      ]
     },
     {
       "id": "8c2cce3726739192",
@@ -1133,21 +1255,104 @@
       ]
     },
     {
-      "id": "0d356de40203fc63",
-      "title": "El puente aéreo Kiev-Bogotá que ha llevado el terror de los drones armados a media Colombia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaEZmc2Y2eFpFRlR6REgwRE5vLVk1QmdUSzFnWHFKR2RIWXNMZU5TQkp4R3pmRGpVN1NCNWd4dnhLbS1oRHdGN3RkcXVVUFB1MGxOM0hGbDZZTFByUkQ4MVZjVHNnOHNNbHdKdVdFMXhjUUpuMm5IYThUdkhqVWt3SFg2elppSlVoS2l3ZmwzTFpGUTRRaERQQ3VZdDdBUG5KdnpvVERMRkJQZHpaMl90bXBpemU0SGJsWGFnU9IBwgFBVV95cUxQMW84T21KM0djck1Ea0dKYnVqamFpX0FTOHB1a2NVb2xCaEZ0QlhfaGpsMTAyanZFYWVNV1FHYVlrQzlkem5ITU9ZMkl2RUJ3bTlGV0dQbmJmZlBRekFuYU10WGo0WU9HRU85QmhxWkhpSERNQ3JIUEVJRmNfdmxjUmJpMGpOR292bFpxbV9BNi1pSlZUcDJKRElSNGlYZVl3emhrTXlfVjNHYzlkSENOZVhaN2stbTF6V0xQd2V4eEhmUQ?oc=5",
-      "source": "El Confidencial",
-      "country": "Spagna",
-      "language": "Español",
+      "id": "1484f4068a0e8f05",
+      "title": "Cogne, referendum il 14 gennaio: “Di più non potevamo ottenere”",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLTJ4enZZRy1RRFZwN00yN1ZaT2xtWVRXSTBxUDdsajEyQzIzeDJLZ2lyRGVJRFU0NXdKaE9xVEtOcTRfYTZhTkNVbTcyQ0dpcUhhUWotSk9WUjFNUkdqXzJJa1pDU3lYdXAta1dOajFxQnB1NFJGT2c1TkxoLTl6blNZbmZEalptMzFHcktjam16Z2R6eEpLU01FNHNPaE9GTnV1TS1Jb1NKRHNYQ055ajVTdDMzcHkyTGI00gG7AUFVX3lxTE4tMnh6dllHLVFEVnA3TTI3VlpPbG1ZVFdJMHFQN2xqMTJDMjN4MktnaXJEZUlEVTQ1d0poT3FUS05xNF9hNmFOQ1VtNzJDR2lxSGFRai1KT1ZSMU1SR2pfMklrWkNTeVh1cC1rV05qMXFCcHU0UkZPZzVOTGgtOXpuU1luZkRqWm0zMUdyS2NqbXpnZHp4SktTTUU0c09oT0ZOdXVNLUlvU0pEc1hDTnlqNVN0MzNweTJMYjQ?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
       "published": "2026-12-27T04:00:00+00:00",
       "topic": "Attualità",
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Alessandro Mano",
+      "article_url": "https://www.lastampa.it/aosta/2026/12/27/news/cogne_referendum_il_14_gennaio_di_piu_non_potevamo_ottenere-15836982/amp/",
+      "author_verified": true,
       "byline_checked_at": "2026-12-27T04:50:47.626796+00:00",
-      "cluster_id": "0d356de40203fc63",
+      "author_url": "",
+      "cluster_id": "1484f4068a0e8f05",
       "cluster_sources": [
-        "El Confidencial"
+        "La Stampa"
+      ]
+    },
+    {
+      "id": "9725e8260e41564e",
+      "title": "Angelo Pisani: “Sono un padre goffo, essere genitore è un viaggio che può farti dimenticare chi sei”",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnVQSXN4NGMtdVJxMmhpS0pIblh0Z01la3RTUnZOMFZqY1J4Z2NLLXZRM0hoZGswMGg2YTRfV1RpNHQ2UVlwX1hWckJmaU9rZV9mTWpiUzlvT3g1V2V3Z3daN2c1Tkl4N3BfRV94RVZPYVZxMjFQb29LbVdtUTBkdHhnNDdKS2pfdF8zVjBMY1RveXRNTEtmMXBwVEZYczI3Y3FQYldIR0lOUEY0WEpCUFpRZm1keHJiU0RCMnh5U1lBaTQ0UXJQNVZSdmFXUdIBzgFBVV95cUxOZnVQSXN4NGMtdVJxMmhpS0pIblh0Z01la3RTUnZOMFZqY1J4Z2NLLXZRM0hoZGswMGg2YTRfV1RpNHQ2UVlwX1hWckJmaU9rZV9mTWpiUzlvT3g1V2V3Z3daN2c1Tkl4N3BfRV94RVZPYVZxMjFQb29LbVdtUTBkdHhnNDdKS2pfdF8zVjBMY1RveXRNTEtmMXBwVEZYczI3Y3FQYldIR0lOUEY0WEpCUFpRZm1keHJiU0RCMnh5U1lBaTQ0UXJQNVZSdmFXUQ?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T04:00:00+00:00",
+      "topic": "Viaggi apostolici",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-27T05:01:05.977017+00:00",
+      "cluster_id": "9725e8260e41564e",
+      "cluster_sources": [
+        "La Stampa"
+      ]
+    },
+    {
+      "id": "318852e1270a472f",
+      "title": "L’altro Natale dietro le sbarre di un carcere tra solitudine e malinconia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3o2dGlHZkZkdGd5YjhUZnBOY25RZG40aU9YVThqTk5OdWdHUlNfb3VVR1VaU2hYNWVhem8xUVR4M1hNR21YczU0eUREVDhDMGxWWUtvRVRpZFJ0VDZUbkNvMFg3TjdWM2dKZmk2bWh6TkpFdXhSclVnZWl4cEF1R3NvWUFsWmZLSlBsU1JkbWlwLW44OXdBYlBVbkozNjlSOWxjcWdiZnh3UHlwT3dXaXV6WUJRZkliN0xFWU5DcUpQTkh1QWpISFBFQW00Z9IBzgFBVV95cUxPN3o2dGlHZkZkdGd5YjhUZnBOY25RZG40aU9YVThqTk5OdWdHUlNfb3VVR1VaU2hYNWVhem8xUVR4M1hNR21YczU0eUREVDhDMGxWWUtvRVRpZFJ0VDZUbkNvMFg3TjdWM2dKZmk2bWh6TkpFdXhSclVnZWl4cEF1R3NvWUFsWmZLSlBsU1JkbWlwLW44OXdBYlBVbkozNjlSOWxjcWdiZnh3UHlwT3dXaXV6WUJRZkliN0xFWU5DcUpQTkh1QWpISFBFQW00Zw?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Sandro Marotta",
+      "article_url": "https://www.lastampa.it/cuneo/2026/12/27/news/l_altro_natale_dietro_le_sbarre_di_un_carcere_tra_solitudine_e_malinconia-15836914/amp/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00",
+      "author_url": "",
+      "cluster_id": "318852e1270a472f",
+      "cluster_sources": [
+        "La Stampa"
+      ]
+    },
+    {
+      "id": "8e2f4a38f9b89aca",
+      "title": "Le lettere del 27 dicembre",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzhHZUZkWFFsaXpJcGYwZGlVZGdrVE1ZVFozUEVWZDZDRGRBYXJhd0lONHpGNmJ6b0hMN1RkcFQ2UjRUbUMxRl9aN0l6allzM3JralRzaTRwcnpWeU5PUlVOY1QxeDhVTHdFRHd4OFo4OVRFM1RoQnZvMXlUSjBSM3k2SjlXLTBRS2FEcnZYSkJHYUFLbld5aE9pemoyTEJWSW50NkRn0gGmAUFVX3lxTE93OEdlRmRYUWxpeklwZjBkaVVkZ2tUTVlUWjNQRVZkNkNEZEFhcmF3SU40ekY2YnpvSEw3VGRwVDZSNFRtQzFGX1o3SXpqWXMzcmtqVHNpNHByelZ5Tk9SVU5jVDF4OFVMd0VEd3g4Wjg5VEUzVGhCdm8xeVRKMFIzeTZKOVctMFFLYURydlhKQkdhQUtuV3loT2l6ajJMQlZJbnQ2RGc?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00",
+      "cluster_id": "8e2f4a38f9b89aca",
+      "cluster_sources": [
+        "La Stampa"
+      ]
+    },
+    {
+      "id": "e28f31a6843a751a",
+      "title": "Dalla cultura al sociale: l’impegno della Diocesi nel giorno del patrono",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaFh6SXp6aXFhZlpmV3dST2M0WURjbVhJLWpXVFBGb25tY0syQm96TXBmeEFORDNlOVhqMWhrRkxpM2hKRGcxelVtcVlyUmxhVEFVemlEOHZWZ1ZYOHYwT1oxaXQ5UHY4WnptYjQtWjVvQndsT0Q0NERFTklIVmdndlFIQzdUazRfaTVwX0E2cU41SDN4LVNrRVlqeHVJNEdESGlfS1VLYmwtY0xCS0pMQ1BUM0hnOUJFckNkYnVLTEdyRHg1VGFka2g1X2LSAcwBQVVfeXFMT2hYekl6emlxYWZaZld3Uk9jNFlEY21YSS1qV1RQRm9ubWNLMkJvek1wZnhBTkQzZTlYajFoa0ZMaTNoSkRnMXpVbXFZclJsYVRBVXppRDh2VmdWWDh2ME9aMWl0OVB2OFp6bWI0LVo1b0J3bE9ENDRERU5JSFZnZ3ZRSEM3VGs0X2k1cF9BNnFONUgzeC1Ta0VZanh1STRHREhpX0tVS2JsLWNMQktKTENQVDNIZzlCRXJDZGJ1S0xHckR4NVRhZGtoNV9i?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Silvano Esposito",
+      "article_url": "https://www.lastampa.it/biella/2026/12/27/news/dalla_cultura_al_sociale_l_impegno_della_diocesi_nel_giorno_del_patrono-15836860/amp/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T05:50:45.338445+00:00",
+      "cluster_id": "e28f31a6843a751a",
+      "cluster_sources": [
+        "La Stampa"
       ]
     },
     {
@@ -1217,50 +1422,6 @@
       ]
     },
     {
-      "id": "1484f4068a0e8f05",
-      "title": "Cogne, referendum il 14 gennaio: “Di più non potevamo ottenere”",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLTJ4enZZRy1RRFZwN00yN1ZaT2xtWVRXSTBxUDdsajEyQzIzeDJLZ2lyRGVJRFU0NXdKaE9xVEtOcTRfYTZhTkNVbTcyQ0dpcUhhUWotSk9WUjFNUkdqXzJJa1pDU3lYdXAta1dOajFxQnB1NFJGT2c1TkxoLTl6blNZbmZEalptMzFHcktjam16Z2R6eEpLU01FNHNPaE9GTnV1TS1Jb1NKRHNYQ055ajVTdDMzcHkyTGI00gG7AUFVX3lxTE4tMnh6dllHLVFEVnA3TTI3VlpPbG1ZVFdJMHFQN2xqMTJDMjN4MktnaXJEZUlEVTQ1d0poT3FUS05xNF9hNmFOQ1VtNzJDR2lxSGFRai1KT1ZSMU1SR2pfMklrWkNTeVh1cC1rV05qMXFCcHU0UkZPZzVOTGgtOXpuU1luZkRqWm0zMUdyS2NqbXpnZHp4SktTTUU0c09oT0ZOdXVNLUlvU0pEc1hDTnlqNVN0MzNweTJMYjQ?oc=5",
-      "source": "La Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T04:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Alessandro Mano",
-      "article_url": "https://www.lastampa.it/aosta/2026/12/27/news/cogne_referendum_il_14_gennaio_di_piu_non_potevamo_ottenere-15836982/amp/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T04:50:47.626796+00:00",
-      "author_url": "",
-      "cluster_id": "1484f4068a0e8f05",
-      "cluster_sources": [
-        "La Stampa"
-      ]
-    },
-    {
-      "id": "9d3dbafed6a5e236",
-      "title": "Macugnaga, ripartite le due seggiovie: in 597 il primo giorno",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdBTEMyV3BlNkd6bFhCNllfSnRtQ1gzS1dfcnFTaGNtQzRIRTF6R3FqSUlRLWc2ajFUYTRSQllReU5IbGpvbFlQTl9PSEdpNndGNUlVUEV2a1pDbzZYV1lJbUZzakwwcXVIS2w0RzdoczhnREtRVHVFU2tiWXBTeGx1Q1E3RVBMQmxzQ1pQZUh5QUZZaEZpbldlUmtpYVJSWEpXRlVHYnRvUTU3dVNaedIBsAFBVV95cUxPbEdBTEMyV3BlNkd6bFhCNllfSnRtQ1gzS1dfcnFTaGNtQzRIRTF6R3FqSUlRLWc2ajFUYTRSQllReU5IbGpvbFlQTl9PSEdpNndGNUlVUEV2a1pDbzZYV1lJbUZzakwwcXVIS2w0RzdoczhnREtRVHVFU2tiWXBTeGx1Q1E3RVBMQmxzQ1pQZUh5QUZZaEZpbldlUmtpYVJSWEpXRlVHYnRvUTU3dVNaeQ?oc=5",
-      "source": "La Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T04:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Cristina Pastore",
-      "article_url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/27/news/macugnaga_seggiovie_belvedere_aperte-15837097/amp/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T04:50:47.626796+00:00",
-      "author_url": "",
-      "cluster_id": "9d3dbafed6a5e236",
-      "cluster_sources": [
-        "La Stampa"
-      ]
-    },
-    {
       "id": "f794c5fb2d790bc4",
       "title": "Europa y América del Sur: los posibles países que puede visitar el Papa en 2027",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVklIdHNPS1RFSGIwemJhVFhXWVBYd0lLQ3prZ1VzRk54NTczWXpJT0pyejhwcWZHMlA2UUZjMmRXTmhoQzBzcTlMM3dqdmQ1dk1tZ19TNERPbmRnTlVoT0dSelVaOUcyM3JuVEZ5LXUzeXY4ck1wVmthWkJ2VE5uN1U2QkdhNkd0Ul9VTEVnckM4OURPMUdyYktzNkh6YlR3RWloSnl1MGdQLXhOM2NERWFYdXdobXNJbllZS0tzbVo0UzNqTUIySUU0ejRDcGprY0habXFldDl6Sm81TFHSAeMBQVVfeXFMT1Q1cEFvcjFOMzJSd1F2ei1nU1g1bFlmTmsxNlR5ZHo3aUFfdV92LUlBNnRfcG1SanhCbDZvcjMyYllMdFFmN2lhUnN6UDlXeVNSSkN5clZmUjBUUmRlcFBXQThrOWpNeVVVclFQNXRYd21KMkNJSlpYY0lUVEFRalNiVS1iY2RtNkxmZGdGVzZScU90MERnSXNYeEszS1JEaURfSFNMMmIzRkk1amlBSExIbXpXOHdGcXZVbEhPVE9UcWROSzQ5bU5KTk94T0ZwUTltY1NoTml2WUMtaW1tUHVDU2c?oc=5",
@@ -1276,6 +1437,24 @@
       "cluster_id": "f794c5fb2d790bc4",
       "cluster_sources": [
         "Confidencial Digital"
+      ]
+    },
+    {
+      "id": "0d356de40203fc63",
+      "title": "El puente aéreo Kiev-Bogotá que ha llevado el terror de los drones armados a media Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaEZmc2Y2eFpFRlR6REgwRE5vLVk1QmdUSzFnWHFKR2RIWXNMZU5TQkp4R3pmRGpVN1NCNWd4dnhLbS1oRHdGN3RkcXVVUFB1MGxOM0hGbDZZTFByUkQ4MVZjVHNnOHNNbHdKdVdFMXhjUUpuMm5IYThUdkhqVWt3SFg2elppSlVoS2l3ZmwzTFpGUTRRaERQQ3VZdDdBUG5KdnpvVERMRkJQZHpaMl90bXBpemU0SGJsWGFnU9IBwgFBVV95cUxQMW84T21KM0djck1Ea0dKYnVqamFpX0FTOHB1a2NVb2xCaEZ0QlhfaGpsMTAyanZFYWVNV1FHYVlrQzlkem5ITU9ZMkl2RUJ3bTlGV0dQbmJmZlBRekFuYU10WGo0WU9HRU85QmhxWkhpSERNQ3JIUEVJRmNfdmxjUmJpMGpOR292bFpxbV9BNi1pSlZUcDJKRElSNGlYZVl3emhrTXlfVjNHYzlkSENOZVhaN2stbTF6V0xQd2V4eEhmUQ?oc=5",
+      "source": "El Confidencial",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-27T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-27T04:50:47.626796+00:00",
+      "cluster_id": "0d356de40203fc63",
+      "cluster_sources": [
+        "El Confidencial"
       ]
     },
     {
@@ -1367,6 +1546,28 @@
       ]
     },
     {
+      "id": "9d3dbafed6a5e236",
+      "title": "Macugnaga, ripartite le due seggiovie: in 597 il primo giorno",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEdBTEMyV3BlNkd6bFhCNllfSnRtQ1gzS1dfcnFTaGNtQzRIRTF6R3FqSUlRLWc2ajFUYTRSQllReU5IbGpvbFlQTl9PSEdpNndGNUlVUEV2a1pDbzZYV1lJbUZzakwwcXVIS2w0RzdoczhnREtRVHVFU2tiWXBTeGx1Q1E3RVBMQmxzQ1pQZUh5QUZZaEZpbldlUmtpYVJSWEpXRlVHYnRvUTU3dVNaedIBsAFBVV95cUxPbEdBTEMyV3BlNkd6bFhCNllfSnRtQ1gzS1dfcnFTaGNtQzRIRTF6R3FqSUlRLWc2ajFUYTRSQllReU5IbGpvbFlQTl9PSEdpNndGNUlVUEV2a1pDbzZYV1lJbUZzakwwcXVIS2w0RzdoczhnREtRVHVFU2tiWXBTeGx1Q1E3RVBMQmxzQ1pQZUh5QUZZaEZpbldlUmtpYVJSWEpXRlVHYnRvUTU3dVNaeQ?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T04:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Cristina Pastore",
+      "article_url": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/27/news/macugnaga_seggiovie_belvedere_aperte-15837097/amp/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T04:50:47.626796+00:00",
+      "author_url": "",
+      "cluster_id": "9d3dbafed6a5e236",
+      "cluster_sources": [
+        "La Stampa"
+      ]
+    },
+    {
       "id": "b42fe130711f397f",
       "title": "Mancano ore di assistenza a scuola: “Così Marco non ha potuto fare la recita di Natale coi compagni”",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM2pLTHRadnhlUVVNLUh5R2ItemxjZGF6OFhFenZWY2tFb1BVaERwMDhGSFhXQTNXSzAwekxSNEJ2VU5xX2FhS3FlcG0tcVM4Y3FBYmkxZWZUdXkxdHE4SDlCMnVWMmFqeEh4TEp1cTNFRjVjVDZzQ2VjdmRTdmZFX0o5YzJTel9VdnQwZXhvRzk4dWZqcDc5eHpxNThvdzZxZGI0NzBKTl9Xd0JNbjB3ZVR0eHU1VVVVSVpwNDhsSm5NYl9yTmxPZ3BtRzU3aS1sTm92eVVwbHh1dVNoUjFKcXJyYTVRdV9UTmwzdU1B0gHuAUFVX3lxTE0zaktMdFp2eGVRVU0tSHlHYi16bGNkYXo4WEV6dlZja0VvUFVoRHAwOEZIWFdBM1dLMDB6TFI0QnZVTnFfYWFLcWVwbS1xUzhjcUFiaTFlZlR1eTF0cThIOUIydVYyYWp4SHhMSnVxM0VGNWNUNnNDZWN2ZFN2ZkVfSjljMlN6X1V2dDBleG9HOTh1ZmpwNzl4enE1OG93NnFkYjQ3MEpOX1d3Qk1uMHdlVHR4dTVVVVVJWnA0OGxKbk1iX3JObE9ncG1HNTdpLWxOb3Z5VXBseHV1U2hSMUpxcnJhNVF1X1RObDN1TUE?oc=5",
@@ -1389,45 +1590,6 @@
       ]
     },
     {
-      "id": "9725e8260e41564e",
-      "title": "Angelo Pisani: “Sono un padre goffo, essere genitore è un viaggio che può farti dimenticare chi sei”",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZnVQSXN4NGMtdVJxMmhpS0pIblh0Z01la3RTUnZOMFZqY1J4Z2NLLXZRM0hoZGswMGg2YTRfV1RpNHQ2UVlwX1hWckJmaU9rZV9mTWpiUzlvT3g1V2V3Z3daN2c1Tkl4N3BfRV94RVZPYVZxMjFQb29LbVdtUTBkdHhnNDdKS2pfdF8zVjBMY1RveXRNTEtmMXBwVEZYczI3Y3FQYldIR0lOUEY0WEpCUFpRZm1keHJiU0RCMnh5U1lBaTQ0UXJQNVZSdmFXUdIBzgFBVV95cUxOZnVQSXN4NGMtdVJxMmhpS0pIblh0Z01la3RTUnZOMFZqY1J4Z2NLLXZRM0hoZGswMGg2YTRfV1RpNHQ2UVlwX1hWckJmaU9rZV9mTWpiUzlvT3g1V2V3Z3daN2c1Tkl4N3BfRV94RVZPYVZxMjFQb29LbVdtUTBkdHhnNDdKS2pfdF8zVjBMY1RveXRNTEtmMXBwVEZYczI3Y3FQYldIR0lOUEY0WEpCUFpRZm1keHJiU0RCMnh5U1lBaTQ0UXJQNVZSdmFXUQ?oc=5",
-      "source": "La Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T04:00:00+00:00",
-      "topic": "Viaggi apostolici",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-27T05:01:05.977017+00:00",
-      "cluster_id": "9725e8260e41564e",
-      "cluster_sources": [
-        "La Stampa"
-      ]
-    },
-    {
-      "id": "318852e1270a472f",
-      "title": "L’altro Natale dietro le sbarre di un carcere tra solitudine e malinconia",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3o2dGlHZkZkdGd5YjhUZnBOY25RZG40aU9YVThqTk5OdWdHUlNfb3VVR1VaU2hYNWVhem8xUVR4M1hNR21YczU0eUREVDhDMGxWWUtvRVRpZFJ0VDZUbkNvMFg3TjdWM2dKZmk2bWh6TkpFdXhSclVnZWl4cEF1R3NvWUFsWmZLSlBsU1JkbWlwLW44OXdBYlBVbkozNjlSOWxjcWdiZnh3UHlwT3dXaXV6WUJRZkliN0xFWU5DcUpQTkh1QWpISFBFQW00Z9IBzgFBVV95cUxPN3o2dGlHZkZkdGd5YjhUZnBOY25RZG40aU9YVThqTk5OdWdHUlNfb3VVR1VaU2hYNWVhem8xUVR4M1hNR21YczU0eUREVDhDMGxWWUtvRVRpZFJ0VDZUbkNvMFg3TjdWM2dKZmk2bWh6TkpFdXhSclVnZWl4cEF1R3NvWUFsWmZLSlBsU1JkbWlwLW44OXdBYlBVbkozNjlSOWxjcWdiZnh3UHlwT3dXaXV6WUJRZkliN0xFWU5DcUpQTkh1QWpISFBFQW00Zw?oc=5",
-      "source": "La Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T04:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "318852e1270a472f",
-      "cluster_sources": [
-        "La Stampa"
-      ],
-      "author": "Sandro Marotta",
-      "article_url": "https://www.lastampa.it/cuneo/2026/12/27/news/l_altro_natale_dietro_le_sbarre_di_un_carcere_tra_solitudine_e_malinconia-15836914/amp/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00"
-    },
-    {
       "id": "ba6511da9cf9c2ca",
       "title": "Crónica de la lucha por la tierra en el granero del mundo: \"Rendirme no está en mis planes\"",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTU1M2ZWTWJoNXREZDRaUEN4enFkYXZvNDN4Zl9xWm9wa0JSZU1YUGttdzVSbGczeXNGTWlsT3NMSFZoZzJIRFlzb25RTTVnM2JTRWdCYXVUTjZfUHZObFBVSnlsLTlmZGZ5S3h3SXBmVm5Sc1NuN1NmNEVEa0FKY2FzbmhuQzkwel94bWR3QUJ1d0twQ1ZJN3Z3YUdiTFN4WFREVEZVMm5LUQ?oc=5",
@@ -1448,24 +1610,6 @@
       "cluster_sources": [
         "El Confidencial"
       ]
-    },
-    {
-      "id": "8e2f4a38f9b89aca",
-      "title": "Le lettere del 27 dicembre",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzhHZUZkWFFsaXpJcGYwZGlVZGdrVE1ZVFozUEVWZDZDRGRBYXJhd0lONHpGNmJ6b0hMN1RkcFQ2UjRUbUMxRl9aN0l6allzM3JralRzaTRwcnpWeU5PUlVOY1QxeDhVTHdFRHd4OFo4OVRFM1RoQnZvMXlUSjBSM3k2SjlXLTBRS2FEcnZYSkJHYUFLbld5aE9pemoyTEJWSW50NkRn0gGmAUFVX3lxTE93OEdlRmRYUWxpeklwZjBkaVVkZ2tUTVlUWjNQRVZkNkNEZEFhcmF3SU40ekY2YnpvSEw3VGRwVDZSNFRtQzFGX1o3SXpqWXMzcmtqVHNpNHByelZ5Tk9SVU5jVDF4OFVMd0VEd3g4Wjg5VEUzVGhCdm8xeVRKMFIzeTZKOVctMFFLYURydlhKQkdhQUtuV3loT2l6ajJMQlZJbnQ2RGc?oc=5",
-      "source": "La Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T04:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "8e2f4a38f9b89aca",
-      "cluster_sources": [
-        "La Stampa"
-      ],
-      "byline_checked_at": "2026-12-27T05:40:45.712819+00:00"
     },
     {
       "id": "21740853422e69a1",
@@ -1504,42 +1648,6 @@
       "cluster_id": "e3cf70c7694fff81",
       "cluster_sources": [
         "il Giornale"
-      ]
-    },
-    {
-      "id": "75fd03244736922f",
-      "title": "más noticias de TOROS",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WaUJGWG5WNGhKT1haeDdRQmxiWEFsQVJUcGZWNXhvRXBSOGdlX2U5V0swTUJ2bWxPcmVOR2ZIU0dRam5LQjlaZkJHYjlEajM5dGQ4?oc=5",
-      "source": "El Mundo",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-27T03:52:27+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-26T07:25:28.125978+00:00",
-      "cluster_id": "75fd03244736922f",
-      "cluster_sources": [
-        "El Mundo"
-      ]
-    },
-    {
-      "id": "66c7e0b00b673f49",
-      "title": "Ciclismo - Noticias sobre ciclismo",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mMDdrZTE1dncxRG1NempZSmdKYXFNTmFUSWZJY1ZkTDJNQldvNGRTZHFIZW1ES0wtR1BONmdwUjdpODJOdWE5dlZXSTkzY21kcnRQVkg1ZlQ?oc=5",
-      "source": "El Mundo",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-27T03:41:26+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T03:01:17.102858+00:00",
-      "cluster_id": "5fe0217b4ba1ba17",
-      "cluster_sources": [
-        "El Mundo"
       ]
     },
     {
@@ -2498,7 +2606,7 @@
       "title": "Pope Leo XIV said in his Christmas Day sermon that 'the challenges posed by artificial intelligence and technological progress' have become 'increasingly complex and urgent.' https://t.co/DYRp0PEbrO",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZzRtTXg2cV9pWjd0dXh5MUJ5SVFfNGY3d1JJVk9NTnY4MzRlWW40TnFwM1dHZjZvWEc2OVlWNFEyaFZ6SFpDX2JueHQ3MFVEeng0Z1V6Z0diQQ?oc=5",
       "source": "X",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-27T01:10:12+00:00",
       "topic": "Papa Leone XIV",
@@ -3173,6 +3281,28 @@
       ]
     },
     {
+      "id": "1bf73aadaeb0b88a",
+      "title": "Un altro Natale di foehn, altri record di effimero caldo invernale sulle Alpi",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEpfbnhsUjZWTkhWNy1DUTV6ZjFRenN1Q2Y1TzZtSTFwVmxBWW55RVlOLXJxa0tOV0lBWlFiRmZfekxXYnZkLVpsbVFYWTE2QWxyVXkxUF9XZmpyV05lTm1CN3dFUWZicGI1WmVCakxnLThVbTNKWEppMGZOM0RVeXZCbndYaWhMZXM1MWw0bWFSNzdoaFNHTTJqQ3h0enJ0em9PRm53bE1YRWptM3VMS3d4ZkpRQWdLaXNkMG8zUElMRkZHdjZyTzlzMUxEQ0dMSHfSAdIBQVVfeXFMTjBKX254bFI2Vk5IVjctQ1E1emYxUXpzdUNmNU82bUkxcFZsQVlueUVZTi1ycWtLTldJQVpRYkZmX3pMV2J2ZC1abG1RWFkxNkFsclV5MVBfV2ZqcldOZU5tQjd3RVFmYnBiNVplQmpMZy04VW0zSlhKaTBmTjNEVXl2Qm53WGloTGVzNTFsNG1hUjc3aGhTR00yakN4dHpydHpvT0Zud2xNWEVqbTN1TEt3eGZKUUFnS2lzZDBvM1BJTEZGR3Y2ck85czFMRENHTEh3?oc=5",
+      "source": "La Stampa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-27T00:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Fulvio Romano",
+      "article_url": "https://www.lastampa.it/cuneo/2026/12/27/news/un_altro_natale_di_foehn_altri_record_di_effimero_caldo_invernale_sulle_alpi-15836916/amp/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T01:20:45.122311+00:00",
+      "author_url": "",
+      "cluster_id": "1bf73aadaeb0b88a",
+      "cluster_sources": [
+        "La Stampa"
+      ]
+    },
+    {
       "id": "02de1bcd613e2a97",
       "title": "Naím: “Nessuno vuole il raid su Cuba, ma Trump è capace di tutto perché agisce con rabbia”",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFNERUlOQ1FWa3pjQzNkYk4yREIwVnI3YTJVYmhZNERhRW5tQUZ1NS10dDEyc0xtMm9YY1IzQW92UDZSRkNaOU5kQnl4V3BjZTc0VVR1aTFaS1hrRm5pR21SVXRMYU4tSzE2Z0RBelh4Mk9NSGJvX2VqcVBvT00tQjFZaVJNX0tzYmxOQ2NJSGVBeVhYeWVlQl9Qcw?oc=5",
@@ -3367,28 +3497,6 @@
       ]
     },
     {
-      "id": "1bf73aadaeb0b88a",
-      "title": "Un altro Natale di foehn, altri record di effimero caldo invernale sulle Alpi",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEpfbnhsUjZWTkhWNy1DUTV6ZjFRenN1Q2Y1TzZtSTFwVmxBWW55RVlOLXJxa0tOV0lBWlFiRmZfekxXYnZkLVpsbVFYWTE2QWxyVXkxUF9XZmpyV05lTm1CN3dFUWZicGI1WmVCakxnLThVbTNKWEppMGZOM0RVeXZCbndYaWhMZXM1MWw0bWFSNzdoaFNHTTJqQ3h0enJ0em9PRm53bE1YRWptM3VMS3d4ZkpRQWdLaXNkMG8zUElMRkZHdjZyTzlzMUxEQ0dMSHfSAdIBQVVfeXFMTjBKX254bFI2Vk5IVjctQ1E1emYxUXpzdUNmNU82bUkxcFZsQVlueUVZTi1ycWtLTldJQVpRYkZmX3pMV2J2ZC1abG1RWFkxNkFsclV5MVBfV2ZqcldOZU5tQjd3RVFmYnBiNVplQmpMZy04VW0zSlhKaTBmTjNEVXl2Qm53WGloTGVzNTFsNG1hUjc3aGhTR00yakN4dHpydHpvT0Zud2xNWEVqbTN1TEt3eGZKUUFnS2lzZDBvM1BJTEZGR3Y2ck85czFMRENHTEh3?oc=5",
-      "source": "La Stampa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Fulvio Romano",
-      "article_url": "https://www.lastampa.it/cuneo/2026/12/27/news/un_altro_natale_di_foehn_altri_record_di_effimero_caldo_invernale_sulle_alpi-15836916/amp/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T01:20:45.122311+00:00",
-      "author_url": "",
-      "cluster_id": "1bf73aadaeb0b88a",
-      "cluster_sources": [
-        "La Stampa"
-      ]
-    },
-    {
       "id": "90fed64920024462",
       "title": "Comunali a Milano, come riconquistare gli astenuti: istruzioni per l’uso",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFZPQ2MtYnpUZjV2azh3Rm9OYUc2ZVQ0blNoOUFubWpkcGNoZC1Iazkwd0ZjRlo0cDd6cjZYcmE0bE5ERWpUUHk0eTVZVEFDS0dsT3UyaGJ0MTF0QUVLYXhyRHZhMzczZ0pvZ2VyRDd0NV9UREVSQmttWGRJY1lXWUFMSWx0aUtMTUJIRkRlN2pqb2xrVVBYNzdpSkZackhFUTlmS2Z2WQ?oc=5",
@@ -3487,24 +3595,6 @@
       "cluster_id": "899ae2579a699e06",
       "cluster_sources": [
         "Alfa y Omega"
-      ]
-    },
-    {
-      "id": "702ec1ca287ff995",
-      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGMtM3FtRmZGV3hTWXQzMWxCenpZSW5aUjhtaF91Q2xFNHBwOWlxMHh4V2kxZ1M1RTlyQTFIT2pUWUhYcURXRUdnTlh4TFFuQlR4NjFIVHFZdmpwRUFYUjBYMnpxU1pEa0ZmN0E1YWt4V1gtWkthX2lfVUdnSDlFM2JZVlU?oc=5",
-      "source": "The New York Times",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-26T23:58:15+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T05:10:47.622667+00:00",
-      "cluster_id": "702ec1ca287ff995",
-      "cluster_sources": [
-        "The New York Times"
       ]
     },
     {
@@ -3692,28 +3782,6 @@
       "cluster_id": "00247cd56c3e821a",
       "cluster_sources": [
         "X"
-      ]
-    },
-    {
-      "id": "14a9884597a02656",
-      "title": "La semplicità, segno di Dio",
-      "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/la-semplicita-il-segno-di-dio-arte-che-consola-biblioteca-vatic.html",
-      "source": "Vatican News",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-26T23:36:35+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "direct",
-      "author": "Vatican News",
-      "article_url": "https://www.vaticannews.va/it/vaticano/news/2026-12/la-semplicita-il-segno-di-dio-arte-che-consola-biblioteca-vatic.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-25T10:20:54.835474+00:00",
-      "author_url": "",
-      "cluster_id": "14a9884597a02656",
-      "cluster_sources": [
-        "Vatican News"
       ]
     },
     {
@@ -8950,7 +9018,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-26T18:50:45.288562+00:00",
       "author_url": "",
-      "cluster_id": "686de3312ce48526",
+      "cluster_id": "64db5c3ca80473a7",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -8972,7 +9040,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-26T18:50:45.288562+00:00",
       "author_url": "",
-      "cluster_id": "686de3312ce48526",
+      "cluster_id": "64db5c3ca80473a7",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -14380,6 +14448,24 @@
       ]
     },
     {
+      "id": "a9c8a345d25d1865",
+      "title": "Sou de outra religião, não sou católico. O papa e outras pessoas de alto escalão ensaiam algumas das cerimônias (menos a missa, é claro) antes? Parece que todo mundo sempre sabe exatamente o que fazer.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbU16bkVzMzR1Xy1CazZQTlVld2ZqWFdFdjVFV1Z2TmFUUjcwMlFuYzJ5ekljNVEtWTQzd0dNV2xCZ0RLM282TzFGNGJya2w4WTl2TlpWUmZTeGpiUkx5QVBFQnNCVjFXUHl0cjNMaVNHbjFOa0xNbGR3bUs0cXI3WGM0Qk9Ob0MxR0s3OUtQVDlTQ0MzQW1UUlBiWExPYVhRTHNnZ1lXeXdScms?oc=5",
+      "source": "Reddit",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-26T15:00:29+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-27T05:50:52.858874+00:00",
+      "cluster_id": "a9c8a345d25d1865",
+      "cluster_sources": [
+        "Reddit"
+      ]
+    },
+    {
       "id": "4d9acf061b5cff21",
       "title": "El milagro eucarístico que el Papa León XIV defendió… y ahora calla",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmTlRMMU9XamlVcnYwUVFqUFRZbFJsLWJaRWd0SDhOVXMtQTRrU1NBYkktLUctLTEwaVpjMUJrMWJ4cEN4NzdPUzVES3lFWGNIc3RyTThn?oc=5",
@@ -19116,25 +19202,6 @@
       ]
     },
     {
-      "id": "3b867af71a13aa33",
-      "title": "Papa recorda Santo Estêvão e cristãos perseguidos pelo mundo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQVk3QmYxUjZQUHowMUlDeGRBV29tOFBiemVidU5LVE9TSlV6Qk55S0Z3WlRzclAtMGlobVY0VXlBdzNxQVMzVDgzWklfZlcxc1ZqdURybkkxUXpoMmNlb3FEZVd2WTJZTHNPUGJSRTJSSGJqa1ZDbDNkZHNTUDFhVmJyMWRQMVZINDlEVVAyMUsyWGwyek5HRDVfaHlESGxza2VKbURPbl9yTzBqVG5sa3JKcnpwU1lfN0FxdWhvSjhyZw?oc=5",
-      "source": "Notícias - Canção Nova",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-26T12:30:18+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "byline_checked_at": "2026-12-26T13:00:56.961833+00:00",
-      "cluster_id": "3b867af71a13aa33",
-      "cluster_sources": [
-        "Notícias - Canção Nova",
-        "Vatican News"
-      ]
-    },
-    {
       "id": "f2d0398d8f5749b8",
       "title": "Papa recorda Santo Estêvão e recorda cristãos perseguidos pelo mundo",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTFPc3F3cms4LTF5U1ladEtFcmhmTkpTbS1CZDJyYkFibEFLS01qOFRxSkI2Ulljdl84b3ZaeGxNaGNxcDhwdU9rU1hxVEkyd2ZicTVJMTlIRFU3LWlDVTZ0WVFYMXhxcy1Qa1U5akR1LVk1cG1HOWpRdXlsVHFqLTdTY2N4ZFBKMEJMbTB4ZkhnYzNzN3UySW4zLXNoTGVXaFF1Rmkyd3QwNW5jSWxvSWdBSzVsZnBnNlpJMFhXNXpPR01IZ01obVdaODM?oc=5",
@@ -19147,6 +19214,25 @@
       "cluster_size": 2,
       "origin": "search",
       "byline_checked_at": "2026-12-26T12:40:55.760143+00:00",
+      "cluster_id": "3b867af71a13aa33",
+      "cluster_sources": [
+        "Notícias - Canção Nova",
+        "Vatican News"
+      ]
+    },
+    {
+      "id": "3b867af71a13aa33",
+      "title": "Papa recorda Santo Estêvão e cristãos perseguidos pelo mundo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQVk3QmYxUjZQUHowMUlDeGRBV29tOFBiemVidU5LVE9TSlV6Qk55S0Z3WlRzclAtMGlobVY0VXlBdzNxQVMzVDgzWklfZlcxc1ZqdURybkkxUXpoMmNlb3FEZVd2WTJZTHNPUGJSRTJSSGJqa1ZDbDNkZHNTUDFhVmJyMWRQMVZINDlEVVAyMUsyWGwyek5HRDVfaHlESGxza2VKbURPbl9yTzBqVG5sa3JKcnpwU1lfN0FxdWhvSjhyZw?oc=5",
+      "source": "Notícias - Canção Nova",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-26T12:30:18+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 2,
+      "origin": "search",
+      "byline_checked_at": "2026-12-26T13:00:56.961833+00:00",
       "cluster_id": "3b867af71a13aa33",
       "cluster_sources": [
         "Notícias - Canção Nova",
@@ -20030,6 +20116,27 @@
       "cluster_id": "8f852efcbf9a6358",
       "cluster_sources": [
         "X"
+      ]
+    },
+    {
+      "id": "5f9f65a986ba70cc",
+      "title": "Indignación por un 'selfie' de policías israelíes frente a una anciana palestina inconsciente",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaC1TWV84cjZva1h1WTlnTlNSRGg5T0o4MUxBZnpsOTRsRVdJTENteTNYaVJrZmdmODJjNERvUTJIMHhsdVUyNG5BV3pOLUp1X3FfbVA2Wl9IWVhqZWtFR3VMWl9seHpqQzVJLUFvOE4zNXRVUThPQm14RG5oaTJ3OFNoTUF5S3RXS1JjWndiY1NBQ0VqT3E0aW9QYWZycW5OX09jZ3ZnOWdzR0M5aVBkYXRuRkItUFpJQWZsZUFIZ1hNVFpic2t2UDU3eGZ5VUo1Q3lKV19DdTAxNVlfeEwxYVN3?oc=5",
+      "source": "El Confidencial",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-26T12:04:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Lucas Proto",
+      "article_url": "https://www.elconfidencial.com/mundo/2026-12-26/indignacion-por-un-selfie-de-policias-israelies-frente-a-una-anciana-palestina-inconsciente_4494244/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T05:50:45.338445+00:00",
+      "cluster_id": "5f9f65a986ba70cc",
+      "cluster_sources": [
+        "El Confidencial"
       ]
     },
     {
@@ -23243,24 +23350,6 @@
       ]
     },
     {
-      "id": "38f73145eca0635f",
-      "title": "Leo XIV at the Angelus: faith “gives strength and comfort to all those persecuted throughout history”",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMThVX1B3Q0lYQXlaVGtMMzVRSkNCM29NVkNhLVhDNURwSUt6RE1vZ3hVSWRCTmc2Ml9fY2p3UGxuelgzTEQ2N2tRVWVmRDBWcVQ5WkJ6bGczZUZRb29kQVk0WUc2X1F5SnZPZWNobDJLQnZmX2ZZZzhkMkM1ck5yRmVtVkx5dF9pbTdpOGY2SHJRdVZZUWxCOS1nQjhFU3BReHJ4RndXZGZtWGVRZTk4V1lReUdOMGFraEUyckpodjVkRzhSVnJxNXZJTWQ3Um5wSEV3bF9VUk4zVDFw?oc=5",
-      "source": "SIR - Servizio Informazione Religiosa",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-26T11:06:00+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-26T19:10:47.794030+00:00",
-      "cluster_id": "38f73145eca0635f",
-      "cluster_sources": [
-        "SIR - Servizio Informazione Religiosa"
-      ]
-    },
-    {
       "id": "750d0a706bf79ef5",
       "title": "Leone XIV: Angelus, “con Gesù nasce la fede, che dà forza e conforto a tutti i perseguitati”",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbktZZFhRTmRoU2lkdEhZTDY5QjRNMk01UFktc19VekYwZlI2RUVHSTFBbi1fQzhxNUIyNXRmYk5pdzdIN3IxQzh5NmprRUR4Y19ZWWtSNEx1ZHg0Sy14NkhqWnJGM3VvWnUzcTNFSEwxRFplRGpUYlNXaTRoNEt0akl0eng4ejZSZjdlVXJNTTlKamM5RG9JS0tnSXJMVFhQMU5ZOU90V0lNTkZpLUhMNk5IaVAxWS16Sng0ZzlGdW1PNlFUc2FTSHlpNDZWZw?oc=5",
@@ -23279,6 +23368,24 @@
         "Avvenire",
         "SIR - Servizio Informazione Religiosa",
         "Vista Agenzia Televisiva Nazionale"
+      ]
+    },
+    {
+      "id": "38f73145eca0635f",
+      "title": "Leo XIV at the Angelus: faith “gives strength and comfort to all those persecuted throughout history”",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMThVX1B3Q0lYQXlaVGtMMzVRSkNCM29NVkNhLVhDNURwSUt6RE1vZ3hVSWRCTmc2Ml9fY2p3UGxuelgzTEQ2N2tRVWVmRDBWcVQ5WkJ6bGczZUZRb29kQVk0WUc2X1F5SnZPZWNobDJLQnZmX2ZZZzhkMkM1ck5yRmVtVkx5dF9pbTdpOGY2SHJRdVZZUWxCOS1nQjhFU3BReHJ4RndXZGZtWGVRZTk4V1lReUdOMGFraEUyckpodjVkRzhSVnJxNXZJTWQ3Um5wSEV3bF9VUk4zVDFw?oc=5",
+      "source": "SIR - Servizio Informazione Religiosa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-26T11:06:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-26T19:10:47.794030+00:00",
+      "cluster_id": "38f73145eca0635f",
+      "cluster_sources": [
+        "SIR - Servizio Informazione Religiosa"
       ]
     },
     {
@@ -27221,7 +27328,7 @@
       "id": "69a61231bf4ded0b",
       "title": "Spitzenkoch Lafer: Träume von meiner Beerdigung",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYURPME52bVB2MEtYOFg0MG44T19SdlkwUGhBeUtMRk1SR2FielpiWkc5ZjlORFZDRmtSY3I1ZHJyUW5jQzdGcGJmbUhJb25YMi0weDFBbFFDSUlURDdVdWQxN1VCWTlYc0VWRFhlNTJqdEFqZG1XTDZ5UU94dzJINWJrQmlnUGYwTkU1TThLaS10MjRhdmRyaXhYZ2RST3M?oc=5",
-      "source": "katholisch.de",
+      "source": "Katholisch.de",
       "country": "Germania",
       "language": "Deutsch",
       "published": "2026-12-26T09:22:46+00:00",
@@ -27236,7 +27343,7 @@
       "author_url": "",
       "cluster_id": "69a61231bf4ded0b",
       "cluster_sources": [
-        "katholisch.de"
+        "Katholisch.de"
       ]
     },
     {
@@ -32357,28 +32464,6 @@
       ]
     },
     {
-      "id": "707b9002ea1c200f",
-      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6UjNoN1hweXQxaEV5VmpwakY1MVZUNXREUFN2MHBBU2xyd3pUNTQ1Sk9ESlI0UE9Yd2h0MVJIMHpGN2tjSnljZzZBVXo0QVY1MzBTSHBaejl2dDRPLUJpR3hzNmthZ2kwamhrVTFrQjF0M0p6NEk1RTNoZHRYSW8?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-26T06:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Oliver Franklin-Wallis",
-      "article_url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-26T10:01:00.390213+00:00",
-      "author_url": "",
-      "cluster_id": "707b9002ea1c200f",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "4aeb4df48e3cfa31",
       "title": "„Irgendwann kommt man sich irreal vor“",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2N1OVE3UkhyZzhwa3lwZ0I2Nkd4aGREcmRHQU8zUU9sQ2xHX1d3MnZUSjZEQ19Gd1Vtci1aSGM2a093VUVCSkQ1RlIyU0pQTlVINW9adFh6YXNCcHdWNjlZMXZTNVBGcG4zUVhzU1NUWDZzQmZwd0pLaldERTBiTU9ITnRqNzF1dzlhaG5Fdm8xc0dob1hvSEtB?oc=5",
@@ -32398,6 +32483,28 @@
       "cluster_id": "4aeb4df48e3cfa31",
       "cluster_sources": [
         "die-tagespost.de"
+      ]
+    },
+    {
+      "id": "707b9002ea1c200f",
+      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6UjNoN1hweXQxaEV5VmpwakY1MVZUNXREUFN2MHBBU2xyd3pUNTQ1Sk9ESlI0UE9Yd2h0MVJIMHpGN2tjSnljZzZBVXo0QVY1MzBTSHBaejl2dDRPLUJpR3hzNmthZ2kwamhrVTFrQjF0M0p6NEk1RTNoZHRYSW8?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-26T06:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Oliver Franklin-Wallis",
+      "article_url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-26T10:01:00.390213+00:00",
+      "author_url": "",
+      "cluster_id": "707b9002ea1c200f",
+      "cluster_sources": [
+        "The Guardian"
       ]
     },
     {
@@ -35575,6 +35682,27 @@
       ]
     },
     {
+      "id": "f920a70c6f832041",
+      "title": "‘God GPT': SoCal priest plays AI-generated video during Christmas Eve homily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkVvWFQzM0VxdTJRNHQwbWNTUi1YeFVzSElYbmZJcUJkVzlfeHhzT0VEOENVX0dQRFh0bldLc0tVSi16MTNYZVVrd3IwY3VEcl8taC11aXVaQ3l6OHExaXNfYVphZzJxWmJkaHA2NVBja2ZRbmlFMWw4VzVDZ2JRN0RhanpTQ1lSVHVGY3hQR3hNRUhuVDFmMnB2NE0tQknSAacBQVVfeXFMUDdPenhQWVZoQmxaczF5RGRma204aS0yZHR0aHk5QlFqZ1RIcmFsckhCMS1UcktzeEVRdEFHNlRtRC1vS1dQQkt2UERUZ3c4YXRldHdPMFVoX0tGQy04aXNmdDZ4NGJoUmVXNzg0RDI5YjVPQ3lXaDhDbkdhNHpqWlZMU2FFRkdaZzF0dEJoYzg1UFN5a3pqMVp0c1FQdHIzRERkLTA4bjA?oc=5",
+      "source": "NBC Los Angeles",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-26T02:43:26+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Helen Jeong, Bill Feather",
+      "article_url": "https://www.nbclosangeles.com/news/local/ai-christmas-eve-catholic-church-manhattan-beach/3986366/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-27T05:50:45.338445+00:00",
+      "cluster_id": "f920a70c6f832041",
+      "cluster_sources": [
+        "NBC Los Angeles"
+      ]
+    },
+    {
       "id": "3d0646160afef321",
       "title": "Pope Leo XIV called for an awakening of the world’s conscience in his traditional Christmas Day message, lamenting “the darkness and cold” suffered by children in Ukraine, Gaza and Sudan. “Let us wake up, let us rise and let us recover our awareness of wh",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xQjBKVkM3X0xRU3hvUTQzUk91M25mN05uWkl6amRZRkVQZHdGR3ZVYy1IelJqMWRwSmlrNUdPbXNRTFdWYjNyenF0NEJWbEJpLWc?oc=5",
@@ -35843,28 +35971,6 @@
       ]
     },
     {
-      "id": "7e162b97f0a02850",
-      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood | Giant pandas",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1KbXMtYUVkbnd2VXMtN05nSHlhYkxOS3pROUx2VVBITTduRnBvaThvb3B2TlRCcGRGcF92SG96bFRqdF9LYkp2dlBzNTRZbnZwdmU2VXoxdHNDSk5YRE95aU5ISDF0UXhpN3M3NWtiVGcxT2dna3NqSlF3Vm42ZnkxXzJGc0o4YlpPd3RzNUJWcVphVDhkZGJHT0haQQ?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-26T02:30:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Chris Baraniuk",
-      "article_url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-25T17:20:50.553460+00:00",
-      "author_url": "",
-      "cluster_id": "7e162b97f0a02850",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "a82e23d34a0869bd",
       "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczl2WHVYbzZBRG1jYXJ6Y2VkUDRONm9fb01iS1Ffb1pyckxxZ1FOLXZGU2JLYXBTSGR0RmFQcmRsTVJyRy1HczN1cjU1djItNVFtUFllUVUwWmVIS0lkcnY4T2M4ZFZBZHdKdWh0cnp5bGZ0M09MWTBjVk5aYktRMmtB?oc=5",
@@ -35882,6 +35988,28 @@
       "byline_checked_at": "2026-12-25T17:50:49.204477+00:00",
       "author_url": "",
       "cluster_id": "a82e23d34a0869bd",
+      "cluster_sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "id": "5b920e2d3d577b0b",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-26T02:30:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Hannah Ellis-Petersen, Gaurav Pokharel",
+      "article_url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-25T18:40:51.389922+00:00",
+      "author_url": "",
+      "cluster_id": "5b920e2d3d577b0b",
       "cluster_sources": [
         "The Guardian"
       ]
@@ -35906,6 +36034,28 @@
       "cluster_id": "4ec9bed28fbdc1b7",
       "cluster_sources": [
         "EL PAÍS"
+      ]
+    },
+    {
+      "id": "7e162b97f0a02850",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood | Giant pandas",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOai1KbXMtYUVkbnd2VXMtN05nSHlhYkxOS3pROUx2VVBITTduRnBvaThvb3B2TlRCcGRGcF92SG96bFRqdF9LYkp2dlBzNTRZbnZwdmU2VXoxdHNDSk5YRE95aU5ISDF0UXhpN3M3NWtiVGcxT2dna3NqSlF3Vm42ZnkxXzJGc0o4YlpPd3RzNUJWcVphVDhkZGJHT0haQQ?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-26T02:30:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Chris Baraniuk",
+      "article_url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-25T17:20:50.553460+00:00",
+      "author_url": "",
+      "cluster_id": "7e162b97f0a02850",
+      "cluster_sources": [
+        "The Guardian"
       ]
     },
     {
@@ -35948,28 +36098,6 @@
       "byline_checked_at": "2026-12-25T18:40:51.389922+00:00",
       "author_url": "",
       "cluster_id": "4e62be2bf588b4b4",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
-      "id": "5b920e2d3d577b0b",
-      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-26T02:30:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Hannah Ellis-Petersen, Gaurav Pokharel",
-      "article_url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-25T18:40:51.389922+00:00",
-      "author_url": "",
-      "cluster_id": "5b920e2d3d577b0b",
       "cluster_sources": [
         "The Guardian"
       ]
@@ -43102,7 +43230,7 @@
       "title": "Pope Leo makes new call for Vatican leaders to address abuse with transparency",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkdjdnVQNzRDc0pYNlVyemduZ1QweFg1WUJ4amtNbW9mSGdicTVPVVg5dG1JcTFWenlBRnl6Ny1kZXhqbVJ4R2NnYmctVVZaS2tGU29CNDhObXZIQjB6aENqSkU2bUR1N1M1UnlzUVB4X3B2Mm81ejdvaHlQUmI0bWNqWTR0VVF6dzFDeldPNXZLbXd2R0VnakVOaTRKWDlZNG9OMWdkSVlFYkNXRmEw?oc=5",
       "source": "WNDU",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-25T21:37:00+00:00",
       "topic": "Abusi e tutela",
@@ -57070,6 +57198,24 @@
       ]
     },
     {
+      "id": "137913b23ba9c1a5",
+      "title": "[Sexta-feira grátis] Papa Leão XIV hoje durante a bênção Urbi et Orbi.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWhGajdLaFNFa0xRNHFuVDFIRG94TWRIRC1LWF9sZHRUTDR5cDdVUlNyLUxnd3RSSVpfMENRQlJ5aUNISTNkdGlyd054emF6S0dSelA4UHdDSWtoSldKT2xsTEZBTUVCVVBZV0pGeWJvc3VaQVNlNFpvMFRXeVl6b1dFaDcycTlsQVViZmcxUmVtdldaa1B1bFYzV19CM2g3Ul8zWEJBbWszNFUxRWhaRVNscw?oc=5",
+      "source": "Reddit",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-25T16:32:22+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-27T02:25:55.147104+00:00",
+      "cluster_id": "137913b23ba9c1a5",
+      "cluster_sources": [
+        "Reddit"
+      ]
+    },
+    {
       "id": "2dfeacf50fcce14e",
       "title": "[Viernes gratis] El papa León XIV hoy durante la bendición Urbi et Orbi.",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2swZFhvdGx1MHEwb29PVEJWeTh2cFdqc2dZaWxSWWxEWWxFSm81Y1czT2xLSVp5UU9uZG5xN210MHc1aFZmV19vWWVKaDRVM2F0ZWJ0bWduRFo5SjNPM1F0OGRfRzMwVGlaVko5Nlpla1ZINV9Ld0hyNkp2Tl9WLXFHbXVWMGJXSHNGcUlPU09GaFhsRjlxbDlYMkxVREUtSlNxX3VWeDA5Mm0zRk1zVUtQSkE?oc=5",
@@ -57088,24 +57234,6 @@
         "Reddit",
         "TikTok",
         "YouTube"
-      ]
-    },
-    {
-      "id": "137913b23ba9c1a5",
-      "title": "[Sexta-feira grátis] Papa Leão XIV hoje durante a bênção Urbi et Orbi.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWhGajdLaFNFa0xRNHFuVDFIRG94TWRIRC1LWF9sZHRUTDR5cDdVUlNyLUxnd3RSSVpfMENRQlJ5aUNISTNkdGlyd054emF6S0dSelA4UHdDSWtoSldKT2xsTEZBTUVCVVBZV0pGeWJvc3VaQVNlNFpvMFRXeVl6b1dFaDcycTlsQVViZmcxUmVtdldaa1B1bFYzV19CM2g3Ul8zWEJBbWszNFUxRWhaRVNscw?oc=5",
-      "source": "Reddit",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-25T16:32:22+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-27T02:25:55.147104+00:00",
-      "cluster_id": "137913b23ba9c1a5",
-      "cluster_sources": [
-        "Reddit"
       ]
     },
     {
@@ -58836,6 +58964,24 @@
       ]
     },
     {
+      "id": "eda4dc383f576ad4",
+      "title": "Papa Leão XIV: \"Não podemos acreditar em Jesus e promover a guerra. Não podemos acreditar em Jesus e matar pessoas inocentes. Não podemos acreditar em Jesus e abandonar aqueles que sofrem, que choram e que fogem da miséria.\" Sua mensagem",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFQ3czZjclhwWEdEdC1jbU5DNEZyVzNHcklsb25yUWRvYnRZRVZyUmV5YUdGQ0Y5RGVfVEFWRmhNbjJfTUVFUDVmWl9YWlpBV1d1elk0Rm0tTHYxTlJialFicC1oYUpKYWUtMEZDUXhFRzNuSHI2UEQ1cFZBQWY1Y0Z4U1ZuN2t3ek8wcW11SThxak1lMWN6NFY2cHY4VXE2dFFSQ3RPSEtxbkRL?oc=5",
+      "source": "Reddit",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-25T16:05:19+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-25T21:31:03.323416+00:00",
+      "cluster_id": "eda4dc383f576ad4",
+      "cluster_sources": [
+        "Reddit"
+      ]
+    },
+    {
       "id": "434d1c81eda4d4ad",
       "title": "Papa León XIV: «No podemos creer en Jesús y promover la guerra. No podemos creer en Jesús y matar a personas inocentes. No podemos creer en Jesús y abandonar a quienes sufren, a quienes lloran y a quienes huyen de la miseria». Su mensaje de Na",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFlVTklTVmtpRl9ta3o3LTFqVjZIT0g1NDdaLWVDNjhtM0laVGl2UzBQQVo0SVZyczJfOG11SkdLT2dMWHkwZ0FHRko1U3U0TzJOQ3A5MTlqcXpXZEhOeXFESXAtbklyX255NlhZeFpYcGtvc3BBZGpwZ2JSZGNMcEExaFlQcFI2Z19mejR1akw0YnNiQ1VXUDBObzBwaklFamZWbWcybDdCRC14a2c?oc=5",
@@ -58883,24 +59029,6 @@
       "cluster_size": 1,
       "origin": "search",
       "cluster_id": "8b4386ee8e899424",
-      "cluster_sources": [
-        "Reddit"
-      ]
-    },
-    {
-      "id": "eda4dc383f576ad4",
-      "title": "Papa Leão XIV: \"Não podemos acreditar em Jesus e promover a guerra. Não podemos acreditar em Jesus e matar pessoas inocentes. Não podemos acreditar em Jesus e abandonar aqueles que sofrem, que choram e que fogem da miséria.\" Sua mensagem",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFQ3czZjclhwWEdEdC1jbU5DNEZyVzNHcklsb25yUWRvYnRZRVZyUmV5YUdGQ0Y5RGVfVEFWRmhNbjJfTUVFUDVmWl9YWlpBV1d1elk0Rm0tTHYxTlJialFicC1oYUpKYWUtMEZDUXhFRzNuSHI2UEQ1cFZBQWY1Y0Z4U1ZuN2t3ek8wcW11SThxak1lMWN6NFY2cHY4VXE2dFFSQ3RPSEtxbkRL?oc=5",
-      "source": "Reddit",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-25T16:05:19+00:00",
-      "topic": "Pace e diplomazia",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-25T21:31:03.323416+00:00",
-      "cluster_id": "eda4dc383f576ad4",
       "cluster_sources": [
         "Reddit"
       ]
@@ -59782,7 +59910,7 @@
       "title": "Jalisco está presente en el Vaticano con tres nacimientos que llevan al mundo una muestra de la riqueza cultural y tradición de nuestro estado. Es un orgullo que el talento de las y los artesanos jaliscienses tenga presencia en espacios tan emblemáticos de",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04c1ZmSThyMkFEMGNYQVczTGwwRURVcm9ZMC1rNGthMGhVMnBDMU5EN0Z3Rk0wbEpVdE9mWElFbXl5NDExSU42MnNhQ3B6bmdrd0liQUtjTHpldFItSE1vakdVOEc0bTVQMmlyaTZ3?oc=5",
       "source": "TikTok",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-25T15:54:37+00:00",
       "topic": "Attualità",
@@ -63624,28 +63752,6 @@
       ]
     },
     {
-      "id": "6ae3d96a3dae2875",
-      "title": "Vídeo. León XIV celebra la misa de Nochebuena en el Vaticano",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWU1MzV4ajhPS0NfdFcyXzh1MUdpVUtvamgteTEtSGh2RFpnQ09meG9mS3BoakVaTXdMOUZFSU5JdVBWRDRmLTdUTDNrS0ctMXZMcmxfWjJWcnUzRzlZUU0wTXhCX2tZZ1dXOUprMzdnT2djTGRvdHhwVnpvc3E5b2JfNDN1enBqY1NkYndsX2EzRkxtMDNkdWJ1QVVkNWI4dHoyRVMzNXhkeEpXVVBmb1NzRTBvZEUwcEE?oc=5",
-      "source": "Euronews.com",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-25T15:02:10+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 5,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T16:01:06.012603+00:00",
-      "cluster_id": "36faa532b262908e",
-      "cluster_sources": [
-        "Euronews.com",
-        "Por Esto!",
-        "Prensa Mercosur",
-        "Yahoo",
-        "YouTube"
-      ]
-    },
-    {
       "id": "4d9470c0d56de756",
       "title": "Papa León XIV celebra la misa de Nochebuena en el Vaticano y pide paz mundial",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWlDcWhINVJ5RTg1MHhLZl8wYkxMWTlKb2JNUEgweGY5TGZsVGFxSjlvM09oTmM1Y3ZjUDVDb0FXQ0JOZnBXbkJwVmRiWmxOVkpfcnpHS0JLYV9pajNxcENnNUYzVGRxSm9RQ01vQ3RiVkJGVDFTV3VkZmNKd3laSHJHNWNyQQ?oc=5",
@@ -63662,6 +63768,28 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-25T16:01:06.012603+00:00",
       "author_url": "",
+      "cluster_id": "36faa532b262908e",
+      "cluster_sources": [
+        "Euronews.com",
+        "Por Esto!",
+        "Prensa Mercosur",
+        "Yahoo",
+        "YouTube"
+      ]
+    },
+    {
+      "id": "6ae3d96a3dae2875",
+      "title": "Vídeo. León XIV celebra la misa de Nochebuena en el Vaticano",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQWU1MzV4ajhPS0NfdFcyXzh1MUdpVUtvamgteTEtSGh2RFpnQ09meG9mS3BoakVaTXdMOUZFSU5JdVBWRDRmLTdUTDNrS0ctMXZMcmxfWjJWcnUzRzlZUU0wTXhCX2tZZ1dXOUprMzdnT2djTGRvdHhwVnpvc3E5b2JfNDN1enBqY1NkYndsX2EzRkxtMDNkdWJ1QVVkNWI4dHoyRVMzNXhkeEpXVVBmb1NzRTBvZEUwcEE?oc=5",
+      "source": "Euronews.com",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-25T15:02:10+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 5,
+      "origin": "search",
+      "byline_checked_at": "2026-12-25T16:01:06.012603+00:00",
       "cluster_id": "36faa532b262908e",
       "cluster_sources": [
         "Euronews.com",
@@ -63954,28 +64082,6 @@
       ]
     },
     {
-      "id": "8da0349fd409f088",
-      "title": "Video. Papst Leo XIV feiert Christmette im Vatikan und ruft zu weltweitem Frieden auf",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQTdmaVdRVlJmemc4VzZRc1lLM2FOMU1HNk9qSjJyTlVOb1I0QXplY3R4aEM2NWNrdGpycjZ1ckhGYUI5LUlIUFJvVkFrUEpYUXdDMUYzMTlReXVRRlNxX0EwZ01EaHJtaDlRV001eHduRHlpaHZOTU5NQVlJOFJ4b3V6RkNhNjFVZ2tseXZwZVBFUm1aYkdfYkZhcEdfaDVrY1BlQ1MzeTlZeWViZGNLak5oMFI4VVo3TC1Z?oc=5",
-      "source": "Euronews.com",
-      "country": "Germania",
-      "language": "Deutsch",
-      "published": "2026-12-25T15:01:10+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 5,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T16:10:46.908259+00:00",
-      "cluster_id": "0cdb43411d1aa54a",
-      "cluster_sources": [
-        "Euronews.com",
-        "Netz Trends",
-        "Yahoo Nachrichten",
-        "YouTube",
-        "upday News"
-      ]
-    },
-    {
       "id": "7d4874572e6ac801",
       "title": "Papst Leo XIV feiert Christmette im Vatikan und ruft zu weltweitem Frieden auf",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTGt5OVBNcjJ5aUFxckdZUUNSRGdKRnhMUE02ZXRVd3lOMUVlVjZSR1lTUlBmYzZUa1NMaTdCM1Q1LW1ld3NoTDd2NkRMcDZZcjFERHdGMUVUNHBYSGsxQmM5MDZJTFYyajNKeW9jZGkwZWc1c2tJSVJfSWZOd2NNZlMzcnFVWXc?oc=5",
@@ -63992,6 +64098,28 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-25T16:10:46.908259+00:00",
       "author_url": "",
+      "cluster_id": "0cdb43411d1aa54a",
+      "cluster_sources": [
+        "Euronews.com",
+        "Netz Trends",
+        "Yahoo Nachrichten",
+        "YouTube",
+        "upday News"
+      ]
+    },
+    {
+      "id": "8da0349fd409f088",
+      "title": "Video. Papst Leo XIV feiert Christmette im Vatikan und ruft zu weltweitem Frieden auf",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQTdmaVdRVlJmemc4VzZRc1lLM2FOMU1HNk9qSjJyTlVOb1I0QXplY3R4aEM2NWNrdGpycjZ1ckhGYUI5LUlIUFJvVkFrUEpYUXdDMUYzMTlReXVRRlNxX0EwZ01EaHJtaDlRV001eHduRHlpaHZOTU5NQVlJOFJ4b3V6RkNhNjFVZ2tseXZwZVBFUm1aYkdfYkZhcEdfaDVrY1BlQ1MzeTlZeWViZGNLak5oMFI4VVo3TC1Z?oc=5",
+      "source": "Euronews.com",
+      "country": "Germania",
+      "language": "Deutsch",
+      "published": "2026-12-25T15:01:10+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 5,
+      "origin": "search",
+      "byline_checked_at": "2026-12-25T16:10:46.908259+00:00",
       "cluster_id": "0cdb43411d1aa54a",
       "cluster_sources": [
         "Euronews.com",
@@ -86814,11 +86942,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-26T16:30:52.394665+00:00",
       "cluster_id": "898066c9bbd76932",
       "cluster_sources": [
         "Le Figaro TV"
-      ],
-      "byline_checked_at": "2026-12-26T16:30:52.394665+00:00"
+      ]
     },
     {
       "id": "ce8e0c0e4ceedf46",
@@ -86836,16 +86964,16 @@
       "article_url": "https://www.eldebate.com/religion/vaticano/20261225/papa-reivindica-valor-absoluto-persona-homilia-navidad-no-hay-dimension-humana-ajena-dios_495254.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-25T22:40:46.846007+00:00",
+      "author_url": "",
+      "cluster_id": "ce8e0c0e4ceedf46",
+      "cluster_sources": [
+        "El Debate"
+      ],
       "vaticanist_ids": [
         "171"
       ],
       "vaticanist_names": [
         "María Rabell García"
-      ],
-      "author_url": "",
-      "cluster_id": "ce8e0c0e4ceedf46",
-      "cluster_sources": [
-        "El Debate"
       ]
     },
     {
@@ -87302,6 +87430,25 @@
       ]
     },
     {
+      "id": "d3683db16e1c78d1",
+      "title": "Pope hopes ‘peace of Christmas’ will spread around the world Pope Leo XIV prayed for the \"peace of Christmas\" to spread around the world. He delivered this message at the Christmas Eve Mass in Saint Peter’s Basilica. The first U.S.-born pope, however, did",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90RDNYbjh6ZXFQcjdNRDNWSEhHRUxCTlctVkc3WDVNV2I5ckVXVGFFcXg4cTNJWlMwdTgwUmh2QzdGUWVic0ZaYzJfUDAyZWowNzNjOUxOZWpqb2xEUE9vTGtRcThkNGUtcnREYlJVZ21oZw?oc=5",
+      "source": "TikTok",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-25T10:30:00+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "cluster_id": "9ba36d926d2cf6b2",
+      "cluster_sources": [
+        "Channels Television",
+        "TikTok",
+        "Türkiye Today"
+      ]
+    },
+    {
       "id": "c0c753004b425c59",
       "title": "The year Trump took AI slopaganda to new levels",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVlvMk5WS204RVBFcWt3cTJNdGVMeUJyVHhCVFRGQzVHTGhNWkh3eFZoM0VPQzlrR2U1eDREMlcydkRPYmJKemdrb2hRamRUMHRVU2R3NkFXZ2NZczhvN0NKcVNtbWZKWURtWGZKb3JERVZTS3FtVjNfOU9zYk11TU1XdjJNdHpaZHNaRFhzZHFUdm5IV0tuYjNydVIwUmEy?oc=5",
@@ -87321,25 +87468,6 @@
       "cluster_id": "c0c753004b425c59",
       "cluster_sources": [
         "The Telegraph"
-      ]
-    },
-    {
-      "id": "d3683db16e1c78d1",
-      "title": "Pope hopes ‘peace of Christmas’ will spread around the world Pope Leo XIV prayed for the \"peace of Christmas\" to spread around the world. He delivered this message at the Christmas Eve Mass in Saint Peter’s Basilica. The first U.S.-born pope, however, did",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90RDNYbjh6ZXFQcjdNRDNWSEhHRUxCTlctVkc3WDVNV2I5ckVXVGFFcXg4cTNJWlMwdTgwUmh2QzdGUWVic0ZaYzJfUDAyZWowNzNjOUxOZWpqb2xEUE9vTGtRcThkNGUtcnREYlJVZ21oZw?oc=5",
-      "source": "TikTok",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-25T10:30:00+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 3,
-      "origin": "search",
-      "cluster_id": "9ba36d926d2cf6b2",
-      "cluster_sources": [
-        "Channels Television",
-        "TikTok",
-        "Türkiye Today"
       ]
     },
     {
@@ -89619,6 +89747,7 @@
       "article_url": "https://michelekettmaier.nova100.ilsole24ore.com/2026/12/25/dove-la-vedi-oggi-betlemme/",
       "author_verified": true,
       "byline_checked_at": "2026-12-27T03:30:55.789202+00:00",
+      "author_url": "",
       "cluster_id": "4b504b192e2476bf",
       "cluster_sources": [
         "Il Sole 24 ORE"
@@ -94174,24 +94303,6 @@
       ]
     },
     {
-      "id": "fe9efc14822e9ca5",
-      "title": "Una oveja negra en el pesebre del Vaticano representa un mensaje sobre las segundas oportunidades. Christopher Lamb, de CNN, informa sobre el papel de un grupo de presos en su creación.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GMWZfZlYwdURmSDNuVmJxeE9TUldpOWllRmdvZDF6UEdIUlpoYkQzYmpZSXJndXpUNWp1WWRtMkpjRDBlVjcyUWFEU3dIS2F3eTBtaXp0aUNQVU5ZMDRYSFVkTkRsdw?oc=5",
-      "source": "TikTok",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-24T22:17:16+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-26T08:36:19.588492+00:00",
-      "cluster_id": "fe9efc14822e9ca5",
-      "cluster_sources": [
-        "TikTok"
-      ]
-    },
-    {
       "id": "832cb95c8b5cf786",
       "title": "The Netherlands bans sales of Meta’s smart glasses over privacy fears",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzgzVWNSZnl3NEhuZnNRall0c2JibFdOaXBmSkNGb3IyV2xQbExVMlhXenpSeHVCRTR5RGVFMGpoRHZldUg0bnB3LVV4Zl9VTUR6U1Vub0FKZ3dqaUJDb2prc3Q1SHRYZmdpN1lxWmdhaS05eWtSYUM4WXdwUExzaVFRQWw3YmdXbGdMM0Zlel9vZEJRTE9XNnNBVjNfSF9ESFZqdW9aQzNESUU?oc=5",
@@ -94552,7 +94663,7 @@
       "title": "Navidad en el Vaticano: El papa León XIV salió a bendecir a los fieles antes de la Misa del Gallo",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDJSQlF1TjU0dFAxZEx4NlBJQjRybkFxU0RiQmZWYjdlMWNjX1NkMGxVMXN6eG9mM1ZXWGZUNUpaUkh1LU4wRWtMRjZmd2xHTmRsNHF0N2lqQ0lpU3BIX0Q4SHAtNjE4bV9JUkg3WnV3VmlVYk9Ma1cyYWFyWGpvc3IyNkdaZkRUdUZ4ams2eFRldExaUzk2aExCRDBlSjJOZV9Ud1JRcjhsSGN4NzNlYtIBtgFBVV95cUxOX3Q3UFpsU1lWeTNNMjhSb21GLXdfYy1fUFJmeF9mSlRJVE1RVUZjZWVNTXU5Z1VVdVhFbEo2SENXRjcxNUtHMWt6Ylhaa1JJZ2E4dDkzZV9hWndmRXJHSEpGUUxFeHhuQWpJNE1iQnlvdjROa2phX3pMUExUNWl0LXVlM2IyQmtjMDRWZVN1dzdLWUhMcXp2dGhPNktsODkwaFk1ODNfc3llS0U1a01WWTh5c3ZuUQ?oc=5",
       "source": "Gente de Salta",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-24T22:09:00+00:00",
       "topic": "Papa Leone XIV",
@@ -97964,20 +98075,19 @@
       "published": "2026-12-24T20:48:54+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "author": "El Tribuno",
       "article_url": "https://www.eltribuno.com/internacionales/2026-12-24-17-43-0-misa-de-gallo-del-papa-leon-xiv-en-vivo-a-que-hora-comienza-y-donde-verla-desde-argentina",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T21:20:48.493691+00:00",
       "author_url": "",
-      "cluster_id": "476ee758a70e0002",
+      "cluster_id": "6c5f2f372091006c",
       "cluster_sources": [
         "ABC",
         "El Tribuno",
         "MILENIO",
-        "Publimetro México",
-        "TV Azteca"
+        "Publimetro México"
       ]
     },
     {
@@ -98252,16 +98362,15 @@
       "published": "2026-12-24T20:38:00+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "byline_checked_at": "2026-12-24T20:50:50.125481+00:00",
-      "cluster_id": "476ee758a70e0002",
+      "cluster_id": "6c5f2f372091006c",
       "cluster_sources": [
         "ABC",
         "El Tribuno",
         "MILENIO",
-        "Publimetro México",
-        "TV Azteca"
+        "Publimetro México"
       ]
     },
     {
@@ -100397,7 +100506,7 @@
       "published": "2026-12-24T19:23:38+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "author": "Nicolás Palermo",
       "article_url": "https://tn.com.ar/politica/2026/12/24/javier-milei-pasara-nochebuena-y-navidad-en-olivos-sin-actos-publicos-ni-agenda-oficial/",
@@ -100406,7 +100515,6 @@
       "author_url": "",
       "cluster_id": "01e8468344b661b1",
       "cluster_sources": [
-        "Infobae",
         "TN"
       ]
     },
@@ -100420,7 +100528,7 @@
       "published": "2026-12-24T19:23:38+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "author": "Nicolás Palermo",
       "article_url": "https://tn.com.ar/politica/2026/12/24/javier-milei-pasara-nochebuena-y-navidad-en-olivos-sin-actos-publicos-ni-agenda-oficial/",
@@ -100429,7 +100537,6 @@
       "author_url": "",
       "cluster_id": "01e8468344b661b1",
       "cluster_sources": [
-        "Infobae",
         "TN"
       ]
     },
@@ -101136,25 +101243,6 @@
       "cluster_sources": [
         "TN"
       ]
-    },
-    {
-      "id": "c8fa533701b123cf",
-      "title": "World News - Page 2",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1MnM5S1FBcVpLbk82MEd4a1p1d2YzcGdGOEtyYzNHSVJzYU5WQ3pnS3dyX24tWDFWOTdqaW9rVmJvWEJQQklEb3RsVmd3LTJkcnlCWnI1MA?oc=5",
-      "source": "The New York Times",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-24T19:02:54+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "cluster_id": "3c40f63b497d7dc6",
-      "cluster_sources": [
-        "The New York Times",
-        "YouTube"
-      ],
-      "byline_checked_at": "2026-12-27T00:05:10.829470+00:00"
     },
     {
       "id": "53e6e81cf42cc711",
@@ -102097,7 +102185,7 @@
       "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-26T08:35:31.600567+00:00",
-      "cluster_id": "686de3312ce48526",
+      "cluster_id": "0f927adf8624df66",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -103042,20 +103130,19 @@
       "published": "2026-12-24T18:05:29+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "author": "Miguel Velázquez",
       "article_url": "https://www.publimetro.com.mx/noticias/2026/12/24/misa-gallo-leon-xiv-horario-mexico-2026/",
       "author_verified": true,
       "byline_checked_at": "2026-12-24T18:40:56.915525+00:00",
       "author_url": "",
-      "cluster_id": "476ee758a70e0002",
+      "cluster_id": "6c5f2f372091006c",
       "cluster_sources": [
         "ABC",
         "El Tribuno",
         "MILENIO",
-        "Publimetro México",
-        "TV Azteca"
+        "Publimetro México"
       ]
     },
     {
@@ -103252,17 +103339,16 @@
       "published": "2026-12-24T18:04:00+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "byline_checked_at": "2026-12-26T19:05:28.667908+00:00",
       "author_search": true,
-      "cluster_id": "476ee758a70e0002",
+      "cluster_id": "6c5f2f372091006c",
       "cluster_sources": [
         "ABC",
         "El Tribuno",
         "MILENIO",
-        "Publimetro México",
-        "TV Azteca"
+        "Publimetro México"
       ]
     },
     {
@@ -103383,24 +103469,6 @@
       ]
     },
     {
-      "id": "819bcfd519826653",
-      "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdy1kcUlzdVhZVG44bHJuUzZwZVNFdnJZMjZicUkzY25ncnpRZ1FuWkxYOVpOLXMyVV9uYmEtWTZTVTM3Sm5ONXZBSVlCQ1FRVlRIaUtXNU9kcm5Bc0pzdDlkNWp5bTRHM1VvZzluT1ZSVVB4TF81bVlWZnVMS0lvMVNZd19lbUNHbmlXUTBmamJJZnlIX2E5em1lMFg1eFRkWkExcXY5b3ctVHM1NTJoaXhn?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-24T18:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-26T09:25:01.608686+00:00",
-      "cluster_id": "819bcfd519826653",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "240907a0b5bdafc3",
       "title": "NAVIDAD EN TIERRA SANTA | PROGRAMAS ESPECIALES DE NAVIDAD 2026",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU0ZvS2pyVmpNNVRhM1pIaFA0clZNMnZvWkhsSkJKSmJCV1dvWXpoOUlQRjFjeklYd3M5amhRVDNLUVlqYnd5MFFHWWtNWVNCcGd4N1UwckJSQzgzYndPXzd4YVJlbjFHcGZGM2E1V2gzNjFPU0wxQUVUN2g4UVNVTy00ejFhTkxOSnJMZ2FsT3QzVzBQQm04ZjR4OWM1dFBUa0plOUg4czFOSGxKR1gzM0dvRHpuVzlIWTZ6cXRPMERCZGtRMnFxTm93eEZ3WUxpRm5nMnJ3OFLSAd4BQVVfeXFMT1ctVThkc1gwRXdqUGxFR3pFLURrbzJubFB6UjRBSzVPU3drTmJEdzQ2aHJEOG9MZ213cGVJUXdmS3pOQ2lIbGthUWhDVTlMT1NDNnJ5UHc1Rk95ZlJaaGIwWjEzcWc4d3NyNTFjYkdnRENuMDItQUZFaXN1REJMS1R4d0lBT3RnZHRETDE0SmZybkZnQVExTEo5eXVQcTZkS3FNSWhZRVcyQXRlVWMwZVI1a1phd1A0WkI3bGZ1TXRUN0ZXYk1GSktMRGx5SnJZMDhBU0VhNVJTVkRjZ1dB?oc=5",
@@ -103420,6 +103488,24 @@
       "cluster_id": "240907a0b5bdafc3",
       "cluster_sources": [
         "COPE"
+      ]
+    },
+    {
+      "id": "819bcfd519826653",
+      "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdy1kcUlzdVhZVG44bHJuUzZwZVNFdnJZMjZicUkzY25ncnpRZ1FuWkxYOVpOLXMyVV9uYmEtWTZTVTM3Sm5ONXZBSVlCQ1FRVlRIaUtXNU9kcm5Bc0pzdDlkNWp5bTRHM1VvZzluT1ZSVVB4TF81bVlWZnVMS0lvMVNZd19lbUNHbmlXUTBmamJJZnlIX2E5em1lMFg1eFRkWkExcXY5b3ctVHM1NTJoaXhn?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-24T18:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-26T09:25:01.608686+00:00",
+      "cluster_id": "819bcfd519826653",
+      "cluster_sources": [
+        "The Guardian"
       ]
     },
     {
@@ -106193,99 +106279,6 @@
       ]
     },
     {
-      "id": "54619beeeba74414",
-      "title": "Iglesia enciende en Navidad Una luz por Venezuela, a seis meses del doble terremoto",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSkwwWHZ4NFJqSXRuLTZJN2FNVUlBNmJ2bml6NFFmUVdvR3pDYldrb1ItRklhNzJqY002UXBuMkhfRVdrQlR0VWJiWXE4c1JaVC1KWFJOYS1xdkZjRjZYWmw2Q09hRmhZNmVjX201OGpLSzRIeWdYN0RkM0oyOEhzX25UNk1iOTJfNThNczZSQWo0ejhQNUZwN3k2NVhUb3g4TFFQZU9ORi01bnRIY0lDQjgzbEhva2owR09RVW12eVdKamxjMWc?oc=5",
-      "source": "Vida Nueva",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-24T16:39:02+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Ángel Morillo",
-      "article_url": "https://www.vidanuevadigital.com/2026/12/24/iglesia-enciende-en-navidad-una-luz-por-venezuela-a-seis-meses-del-doble-terremoto/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-24T17:20:45.788784+00:00",
-      "author_url": "",
-      "cluster_id": "54619beeeba74414",
-      "cluster_sources": [
-        "Vida Nueva"
-      ]
-    },
-    {
-      "id": "e4412413cab0bfbe",
-      "title": "Misa de Navidad en el Vaticano 2026: Fecha y hora EXACTA para ver la Misa de Gallo desde la Basílica de San Pedro con el Papa León XIV",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWkNZY2p4RmE4MkN2ZkhFNVNtUnVUSUZOUnlVcDc1cFQ3VGh6elo3WVBrTTByRVJDX0pGbkhoSGxHWE5sWVlZNFdlTkV2bERJaVUwOVNKLV9yODk4azh1a3lON3lya1d1NGFGQnNWdTZjY1p3d1dzVVFEeXJBYVpPYTExbkxpQnhHOUk5dHJmLW04Y2I2REZMT3JsUVdvX1ROVGJKYUZTdGNlbjVOQVhUQmxYNXpmUl9JZ1VCTmw5SWdJMXdGM2dEQWx5UlhLall2ZFVCRE1qYXlvZHhEYnFjWVJIQkNFSjUwTk9oNmNJaGxscFByUjZ3UXZ1dW14RUJpeENMLWd1ajVvdXhoQ3ZKeDZFWGM?oc=5",
-      "source": "TV Azteca",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-24T16:38:15+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 5,
-      "origin": "search",
-      "author": "Yulissa Jacinto",
-      "article_url": "https://www.tvazteca.com/aztecauno/especiales-azteca-uno/misa-de-navidad-en-el-vaticano-2026-hora-exacta-y-donde-ver-la-misa-de-gallo-desde-la-basilica-de-san-pedro-con-el-papa-leon-xiv/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-24T17:20:45.788784+00:00",
-      "author_url": "",
-      "cluster_id": "476ee758a70e0002",
-      "cluster_sources": [
-        "ABC",
-        "El Tribuno",
-        "MILENIO",
-        "Publimetro México",
-        "TV Azteca"
-      ]
-    },
-    {
-      "id": "476ee758a70e0002",
-      "title": "Misa de Navidad en el Vaticano 2026: HORA EXACTA y dónde ver la Misa de Gallo desde la Basílica de San Pedro con el Papa León XIV",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPWkNZY2p4RmE4MkN2ZkhFNVNtUnVUSUZOUnlVcDc1cFQ3VGh6elo3WVBrTTByRVJDX0pGbkhoSGxHWE5sWVlZNFdlTkV2bERJaVUwOVNKLV9yODk4azh1a3lON3lya1d1NGFGQnNWdTZjY1p3d1dzVVFEeXJBYVpPYTExbkxpQnhHOUk5dHJmLW04Y2I2REZMT3JsUVdvX1ROVGJKYUZTdGNlbjVOQVhUQmxYNXpmUl9JZ1VCTmw5SWdJMXdGM2dEQWx5UlhLall2ZFVCRE1qYXlvZHhEYnFjWVJIQkNFSjUwTk9oNmNJaGxscFByUjZ3UXZ1dW14RUJpeENMLWd1ajVvdXhoQ3ZKeDZFWGM?oc=5",
-      "source": "TV Azteca",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-24T16:38:15+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 5,
-      "origin": "search",
-      "author": "Yulissa Jacinto",
-      "article_url": "https://www.tvazteca.com/aztecauno/especiales-azteca-uno/misa-de-navidad-en-el-vaticano-2026-hora-exacta-y-donde-ver-la-misa-de-gallo-desde-la-basilica-de-san-pedro-con-el-papa-leon-xiv/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-24T17:20:45.788784+00:00",
-      "author_url": "",
-      "cluster_id": "476ee758a70e0002",
-      "cluster_sources": [
-        "ABC",
-        "El Tribuno",
-        "MILENIO",
-        "Publimetro México",
-        "TV Azteca"
-      ]
-    },
-    {
-      "id": "38fdf192f37cee76",
-      "title": "Milei pasa la Nochebuena y celebrará Navidad en Olivos, sin actos ni agenda oficial",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVERyaEdUY2hwaUhBQzVUeDRtSnNaMGoya05xSC1RSG9FY0UweDBTNzBVMDdRdzktWlRzdjlMSVRJX2NtZTZaYm56S1BUaUR0YURjd2FHN0s2b1lvSjZmdE5sYTZUVldlbWxGMkJVU1dGXzRJTGRLSS0za294Nl8zUUN3V3F2aFFFaWVJN3lzeWREWEl5WU1kQjBqajBGMGlGZldWcHVLeTdWNTVlYVdsYVpvd0J2OU9udm5mVWhSMNIB2gFBVV95cUxOWUhOTzdITFNVSHdpTDBUaWlKTlFYUDc2aFBOLVRUVTN2Rm5PdWg0R0w0bmFoY1pjOTRaNUFKZzFKMDRYRmdtdURRMG1OREkwQ3pmMmRHNU9iR3Y0MnkwOERwWUlEN1g3b3NPMmRxVlhrYlpKQ3hPUWZCNTFxci1tTm9aRnpEUzFRZmxxR3lLeGVvLTZJOHVMd2FrMFdHSDE1dGh3TUZOZlZFMGRZNXhyVlBqek9qeVg1am5nWENVdFhLUGlhTDBaSEliMlBFdEN6YTRlY3pma1RwZw?oc=5",
-      "source": "Infobae",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-24T16:38:03+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "byline_checked_at": "2026-12-25T02:31:00.479886+00:00",
-      "cluster_id": "01e8468344b661b1",
-      "cluster_sources": [
-        "Infobae",
-        "TN"
-      ]
-    },
-    {
       "id": "a83466028fd276ff",
       "title": "Christmas vacation? A look at Pope Leo’s festive schedule",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtNkdVMDNDVUtKT3BYT2tNM3hQSEtHS0tGQmRZaDQ0aF9jTFU0ZjNtbFJoX3RRUmVmV1YtNERxajJkektxc09mbWFMcnpwR2Y3SGJtTFRfOGlYMmhDbHVTZlNrUmRLdDVPSXN3MWNkVEtqN1Uy?oc=5",
@@ -107569,16 +107562,16 @@
       "article_url": "https://ca.news.yahoo.com/italys-opposition-agrees-common-platform-081423416.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-26T08:50:48.551111+00:00",
-      "author_url": "",
-      "cluster_id": "edfa346b82ac6c77",
-      "cluster_sources": [
-        "Yahoo News Canada"
-      ],
       "vaticanist_ids": [
         "121"
       ],
       "vaticanist_names": [
         "Angelo Amante"
+      ],
+      "author_url": "",
+      "cluster_id": "edfa346b82ac6c77",
+      "cluster_sources": [
+        "Yahoo News Canada"
       ]
     },
     {
@@ -108016,16 +108009,16 @@
       "article_url": "https://ewtnvatican.com/articles/romes-miraculous-bambinelli-the-christmas-tradition-of-the-christ-child",
       "author_verified": true,
       "byline_checked_at": "2026-12-23T16:20:52.871548+00:00",
-      "author_url": "",
-      "cluster_id": "94944152b410eefa",
-      "cluster_sources": [
-        "EWTN Vatican"
-      ],
       "vaticanist_ids": [
         "114"
       ],
       "vaticanist_names": [
         "Veronica Giacometti"
+      ],
+      "author_url": "",
+      "cluster_id": "94944152b410eefa",
+      "cluster_sources": [
+        "EWTN Vatican"
       ]
     },
     {
@@ -108117,17 +108110,17 @@
       "article_url": "https://www.die-tagespost.de/kirche/vatikan-und-papst/papst-danke-euch-allen-die-ihr-fuer-mich-gebetet-habt-art-281624",
       "author_verified": true,
       "byline_checked_at": "2026-12-21T13:20:44.332289+00:00",
-      "author_url": "",
-      "author_search": true,
-      "cluster_id": "ff378f03c15a847a",
-      "cluster_sources": [
-        "die-tagespost.de"
-      ],
       "vaticanist_ids": [
         "3"
       ],
       "vaticanist_names": [
         "Sabine Kleyboldt"
+      ],
+      "author_url": "",
+      "author_search": true,
+      "cluster_id": "ff378f03c15a847a",
+      "cluster_sources": [
+        "die-tagespost.de"
       ]
     },
     {
@@ -109672,7 +109665,7 @@
       "country": "Italia",
       "source": "La Stampa",
       "group": "Testata",
-      "count": 92,
+      "count": 93,
       "last_seen": "2026-12-27T04:08:23+00:00",
       "item_ids": [
         "22beaa87827b5d10",
@@ -109680,11 +109673,12 @@
         "54ae20269eaa8212",
         "5e180b770a548bb1",
         "1484f4068a0e8f05",
-        "9d3dbafed6a5e236",
-        "b42fe130711f397f",
         "9725e8260e41564e",
         "318852e1270a472f",
         "8e2f4a38f9b89aca",
+        "e28f31a6843a751a",
+        "9d3dbafed6a5e236",
+        "b42fe130711f397f",
         "21740853422e69a1",
         "1bf73aadaeb0b88a",
         "d9793857c008b090",
@@ -109936,8 +109930,9 @@
       "source": "Vatican News",
       "group": "Testata",
       "count": 180,
-      "last_seen": "2026-12-27T05:17:35+00:00",
+      "last_seen": "2026-12-27T05:39:37+00:00",
       "item_ids": [
+        "14a9884597a02656",
         "12c4320717622d78",
         "35a1017ff06512e3",
         "ef7dae8bfc2bbcb2",
@@ -109951,7 +109946,6 @@
         "2d518d866c2ff33e",
         "1d70160fd628a101",
         "e3e5344d3b785a47",
-        "14a9884597a02656",
         "0968678117cda694",
         "44405cb453c45b3b",
         "00045092286d25fd",
@@ -110446,7 +110440,7 @@
       "country": "Spagna",
       "source": "Vida Nueva",
       "group": "Testata",
-      "count": 27,
+      "count": 26,
       "last_seen": "2026-12-26T23:24:19+00:00",
       "item_ids": [
         "771f3b9272e4ec33",
@@ -110474,8 +110468,7 @@
         "47abab327feb4d25",
         "525166c4bf6f3791",
         "de190d30bbcd2b66",
-        "58c567e1608a2f28",
-        "54619beeeba74414"
+        "58c567e1608a2f28"
       ]
     },
     {
@@ -110633,9 +110626,10 @@
       "country": "America Latina",
       "source": "Clarín",
       "group": "Testata",
-      "count": 47,
-      "last_seen": "2026-12-27T03:00:44+00:00",
+      "count": 48,
+      "last_seen": "2026-12-27T04:22:45+00:00",
       "item_ids": [
+        "e5483a6e452b8bf5",
         "37f7c354a11cc43b",
         "5560497540142beb",
         "baaf05d714a94fef",
@@ -110695,8 +110689,8 @@
         "82295feca6e3c261",
         "55a2062d1c917c2f",
         "11e8b44f88923b28",
-        "3b867af71a13aa33",
         "f2d0398d8f5749b8",
+        "3b867af71a13aa33",
         "8f7fc3a36c98ed7b",
         "cbebbaf7517bdf0c",
         "5129b5a4e767e27d",
@@ -110799,14 +110793,14 @@
       "country": "Stati Uniti",
       "source": "The New York Times",
       "group": "Testata",
-      "count": 45,
-      "last_seen": "2026-12-27T05:15:49+00:00",
+      "count": 44,
+      "last_seen": "2026-12-27T05:44:43+00:00",
       "item_ids": [
+        "702ec1ca287ff995",
         "b2600f4b73029ec9",
         "191c0e87f6733b99",
         "78c5bcca554c0f42",
         "463e1c75b9bd7716",
-        "702ec1ca287ff995",
         "a8836672a024ac8a",
         "1705479d716acba3",
         "fda0ae7f964a0dbf",
@@ -110840,7 +110834,6 @@
         "49f2abd4c53c745c",
         "c5abe772bd760782",
         "3c40f63b497d7dc6",
-        "c8fa533701b123cf",
         "499d083a48caabdb",
         "c560c40a27414d5a",
         "e65edee42d65e54d",
@@ -111268,10 +111261,10 @@
       "source": "El Mundo",
       "group": "Testata",
       "count": 54,
-      "last_seen": "2026-12-27T03:52:27+00:00",
+      "last_seen": "2026-12-27T05:20:31+00:00",
       "item_ids": [
-        "75fd03244736922f",
         "66c7e0b00b673f49",
+        "75fd03244736922f",
         "5fe0217b4ba1ba17",
         "42a1d0da3e49d4a9",
         "80a11e57024cd90a",
@@ -111494,10 +111487,11 @@
       "country": "Spagna",
       "source": "El Confidencial",
       "group": "Testata",
-      "count": 101,
+      "count": 103,
       "last_seen": "2026-12-27T05:00:58+00:00",
       "item_ids": [
         "b133fda8fd8a53bf",
+        "64db5c3ca80473a7",
         "fcb2e06a73f01dc1",
         "f27dec1cf88109fe",
         "65c91deab64dccf4",
@@ -111539,6 +111533,7 @@
         "0fd34ff366be325d",
         "56b3dea7f9d15029",
         "6859637b15d6c251",
+        "5f9f65a986ba70cc",
         "84ef3213079c2e38",
         "bb476925fe8e07e3",
         "78f20f0378a20bd8",
@@ -111704,7 +111699,7 @@
       "country": "America Latina",
       "source": "Infobae",
       "group": "Testata",
-      "count": 124,
+      "count": 123,
       "last_seen": "2026-12-27T00:33:00+00:00",
       "item_ids": [
         "ef8940c7732900d2",
@@ -111829,8 +111824,7 @@
         "250cf2d0b3510289",
         "642cf52e6c57e611",
         "77aee187b5cfe1d7",
-        "ba784f9151446377",
-        "38fdf192f37cee76"
+        "ba784f9151446377"
       ]
     },
     {
@@ -112006,11 +112000,11 @@
         "fdc9102c64e53f94",
         "46b2bf190367cc68",
         "3466106746826a62",
-        "7e162b97f0a02850",
         "a82e23d34a0869bd",
+        "5b920e2d3d577b0b",
+        "7e162b97f0a02850",
         "3122b0ca0c9480ad",
         "4e62be2bf588b4b4",
-        "5b920e2d3d577b0b",
         "2e87710412052e84",
         "8dcd897fd50fe530",
         "4a4f58d1eba86304",
