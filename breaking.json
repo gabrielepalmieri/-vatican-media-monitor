@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-27T09:55:21.360248+00:00",
+  "updated_at": "2026-12-27T10:00:52.925701+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-27T09:55:21.360248+00:00"
+      "checked_at": "2026-12-27T10:00:52.925701+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-27T09:55:21.360248+00:00"
+      "checked_at": "2026-12-27T10:00:52.925701+00:00"
     }
   },
   "items": [
+    {
+      "id": "3723fd1fc1304a925264",
+      "source": "TGcom24",
+      "title": "Brindisi, due incidenti mortali in meno di 24 ore sulla provinciale",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/brindisi-incidenti-mortali-strada-provinciale_120567619-202602k.shtml",
+      "published": "2026-12-27T09:55:00+00:00"
+    },
     {
       "id": "fb8c14a50552ab04ee12",
       "source": "TGcom24",
@@ -138,13 +145,6 @@
       "published": "2026-12-26T23:01:00+00:00"
     },
     {
-      "id": "c759b180913dfa6d5ec5",
-      "source": "TGcom24",
-      "title": "Libano, aeroporto di Beirut bloccato dagli Hezbollah: voli sospesi",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
-      "published": "2026-12-26T21:16:00+00:00"
-    },
-    {
       "id": "ab17745cb6276b8a9300",
       "source": "BBC News",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -236,13 +236,6 @@
       "published": "2026-12-26T16:14:23+00:00"
     },
     {
-      "id": "7f3ff1b4891006b0e0e0",
-      "source": "TGcom24",
-      "title": "Libano, riprese proteste pro Hezbollah: bloccate le strade per l'aeroporto",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
-      "published": "2026-12-26T15:45:00+00:00"
-    },
-    {
       "id": "ed49d4aa43106f523d8b",
       "source": "BBC News",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -276,6 +269,13 @@
       "title": "Israele fissa al 15 aprile la scadenza per il disarmo di Hamas",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-26-dicembre_120545725-202602k.shtml",
       "published": "2026-12-26T13:45:00+00:00"
+    },
+    {
+      "id": "06c2ce11cd5ac148f27e",
+      "source": "TGcom24",
+      "title": "L'Aquila, muore travolto da uno spazzaneve in manovra a Campo Felice",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/l-aquila-uomo-muore-travolto-da-spazzaneve_120545102-202602k.shtml",
+      "published": "2026-12-26T13:15:00+00:00"
     },
     {
       "id": "dac2d73a1aecc3bf0e2b",
