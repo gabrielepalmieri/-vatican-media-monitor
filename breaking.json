@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-27T07:25:22.615142+00:00",
+  "updated_at": "2026-12-27T07:30:33.962048+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-27T07:25:22.615142+00:00"
+      "checked_at": "2026-12-27T07:30:33.962048+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-27T07:25:22.615142+00:00"
+      "checked_at": "2026-12-27T07:30:33.962048+00:00"
     }
   },
   "items": [
+    {
+      "id": "0ad884c5d135da613c96",
+      "source": "BBC News",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T07:26:19+00:00"
+    },
     {
       "id": "cd45c3d6abb3f96ca746",
       "source": "TGcom24",
@@ -45,13 +52,6 @@
       "title": "Usa, tragedia familiare in Florida: donna e tre bambini uccisi a coltellate",
       "url": "https://www.tgcom24.mediaset.it/mondo/usa-tragedia-florida-donna-bambini-uccisi_120564581-202602k.shtml",
       "published": "2026-12-27T05:30:00+00:00"
-    },
-    {
-      "id": "0ad884c5d135da613c96",
-      "source": "BBC News",
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T05:20:03+00:00"
     },
     {
       "id": "5bdc4ef16393c8f03dc4",
@@ -325,13 +325,6 @@
       "title": "Bruce Willis' wife calls for US dementia registry",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-25T21:01:04+00:00"
-    },
-    {
-      "id": "5d92789371f2a0bcdb76",
-      "source": "BBC News",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T19:26:38+00:00"
     }
   ]
 }
