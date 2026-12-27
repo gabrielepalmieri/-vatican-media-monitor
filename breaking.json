@@ -1,16 +1,30 @@
 {
-  "updated_at": "2026-12-27T20:15:25.219465+00:00",
+  "updated_at": "2026-12-27T20:20:25.652992+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-27T20:15:25.219465+00:00"
+      "checked_at": "2026-12-27T20:20:25.652992+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-27T20:15:25.219465+00:00"
+      "checked_at": "2026-12-27T20:20:25.652992+00:00"
     }
   },
   "items": [
+    {
+      "id": "bdca84f467de25a5ba8e",
+      "source": "TGcom24",
+      "title": "Crans-Montana, a bilancio 3 milioni per il golf ma zero per le vittime del rogo",
+      "url": "https://www.tgcom24.mediaset.it/mondo/crans-montana-bilancio-comune-golf-risarcimenti_120589728-202602k.shtml",
+      "published": "2026-12-27T20:20:00+00:00"
+    },
+    {
+      "id": "86658613db0c32f117f5",
+      "source": "BBC News",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T20:01:39+00:00"
+    },
     {
       "id": "6d003b2b4a5a68db8d53",
       "source": "TGcom24",
@@ -250,13 +264,6 @@
       "published": "2026-12-27T06:00:00+00:00"
     },
     {
-      "id": "cba4acf35c1d96026637",
-      "source": "TGcom24",
-      "title": "Usa, tragedia familiare in Florida: donna e tre bambini uccisi a coltellate",
-      "url": "https://www.tgcom24.mediaset.it/mondo/usa-tragedia-florida-donna-bambini-uccisi_120564581-202602k.shtml",
-      "published": "2026-12-27T05:30:00+00:00"
-    },
-    {
       "id": "94ab7f79fbfda0e35d0a",
       "source": "BBC News",
       "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
@@ -318,13 +325,6 @@
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T15:19:58+00:00"
-    },
-    {
-      "id": "dac2d73a1aecc3bf0e2b",
-      "source": "BBC News",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T13:05:14+00:00"
     }
   ]
 }
