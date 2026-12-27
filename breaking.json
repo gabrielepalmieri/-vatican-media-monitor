@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-27T13:40:29.360837+00:00",
+  "updated_at": "2026-12-27T13:45:29.381345+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-27T13:40:29.360837+00:00"
+      "checked_at": "2026-12-27T13:45:29.381345+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-27T13:40:29.360837+00:00"
+      "checked_at": "2026-12-27T13:45:29.381345+00:00"
     }
   },
   "items": [
+    {
+      "id": "dd95efde6907ac824a38",
+      "source": "BBC News",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T13:34:38+00:00"
+    },
     {
       "id": "5d8dd329bed2af2a5ce2",
       "source": "TGcom24",
@@ -278,13 +285,6 @@
       "published": "2026-12-26T15:19:58+00:00"
     },
     {
-      "id": "c62b185e478cfe3521fa",
-      "source": "BBC News",
-      "title": "US storm continues to disrupt holiday travel",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T15:12:08+00:00"
-    },
-    {
       "id": "dac2d73a1aecc3bf0e2b",
       "source": "BBC News",
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -297,13 +297,6 @@
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T12:10:29+00:00"
-    },
-    {
-      "id": "6cbf8bea25d2ceabb082",
-      "source": "BBC News",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T07:05:51+00:00"
     },
     {
       "id": "574167c52a5c6443ebe6",
