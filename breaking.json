@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-27T08:25:21.886539+00:00",
+  "updated_at": "2026-12-27T08:30:38.920894+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-27T08:25:21.886539+00:00"
+      "checked_at": "2026-12-27T08:30:38.920894+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-27T08:25:21.886539+00:00"
+      "checked_at": "2026-12-27T08:30:38.920894+00:00"
     }
   },
   "items": [
+    {
+      "id": "bd85be5b77d4a55b4a67",
+      "source": "TGcom24",
+      "title": "Bolzano, morto uno scialpinista travolto da una valanga in val d’Ultimo",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/bolzano-scialpinista-morto-valanga-val-d-ultimo_120565873-202602k.shtml",
+      "published": "2026-12-27T08:25:00+00:00"
+    },
     {
       "id": "e3e468887bf4bd6f842e",
       "source": "BBC News",
@@ -105,7 +112,7 @@
     {
       "id": "9f068a73f2fd7386cd4c",
       "source": "BBC News",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T23:03:13+00:00"
     },
