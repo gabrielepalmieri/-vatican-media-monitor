@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-27T23:10:26.498795+00:00",
+  "updated_at": "2026-12-27T23:15:25.955270+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-27T23:10:26.498795+00:00"
+      "ok": true,
+      "checked_at": "2026-12-27T23:15:25.955270+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-27T23:10:26.498795+00:00"
+      "checked_at": "2026-12-27T23:15:25.955270+00:00"
     }
   },
   "items": [
+    {
+      "id": "262b3541201ffb708157",
+      "source": "TGcom24",
+      "title": "Due scosse di terremoto al largo dell'isola di Creta: la più forte di magnitudo 5.1",
+      "url": "https://www.tgcom24.mediaset.it/mondo/due-scosse-di-terremoto-nelle-acque-al-largo-dell-isola-di-creta_120596805-202602k.shtml",
+      "published": "2026-12-27T23:14:00+00:00"
+    },
     {
       "id": "5f672381a7cfa7ea2acc",
       "source": "BBC News",
@@ -248,13 +255,6 @@
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-27T08:33:11+00:00"
-    },
-    {
-      "id": "bd85be5b77d4a55b4a67",
-      "source": "TGcom24",
-      "title": "Bolzano, morto uno scialpinista travolto da una valanga in val d'Ultimo",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/bolzano-scialpinista-morto-valanga-val-d-ultimo_120565873-202602k.shtml",
-      "published": "2026-12-27T08:25:00+00:00"
     },
     {
       "id": "1534653a0b83fe2fee00",
