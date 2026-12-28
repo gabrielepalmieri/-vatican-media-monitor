@@ -1,22 +1,43 @@
 {
-  "updated_at": "2026-12-28T02:25:24.229952+00:00",
+  "updated_at": "2026-12-28T02:30:38.466220+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-28T02:25:24.229952+00:00"
+      "checked_at": "2026-12-28T02:30:38.466220+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-28T02:25:24.229952+00:00"
+      "checked_at": "2026-12-28T02:30:38.466220+00:00"
     }
   },
   "items": [
+    {
+      "id": "58ce51a3a483860a8545",
+      "source": "BBC News",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T01:13:42+00:00"
+    },
     {
       "id": "262b3541201ffb708157",
       "source": "TGcom24",
       "title": "Due scosse di terremoto al largo dell'isola di Creta: la più forte di magnitudo 5.1",
       "url": "https://www.tgcom24.mediaset.it/mondo/due-scosse-di-terremoto-nelle-acque-al-largo-dell-isola-di-creta_120596805-202602k.shtml",
       "published": "2026-12-27T23:14:00+00:00"
+    },
+    {
+      "id": "e6216bf720d9ff199404",
+      "source": "BBC News",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T23:05:52+00:00"
+    },
+    {
+      "id": "97c973b7f433576e0aea",
+      "source": "BBC News",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T22:57:46+00:00"
     },
     {
       "id": "5f672381a7cfa7ea2acc",
@@ -38,13 +59,6 @@
       "title": "Cuba, Trump: \"Stanno costruendo droni e missili, non sono contento\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/cuba-trump-droni-missili_120592167-202602k.shtml",
       "published": "2026-12-27T22:00:00+00:00"
-    },
-    {
-      "id": "0ad884c5d135da613c96",
-      "source": "BBC News",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:55:31+00:00"
     },
     {
       "id": "86658613db0c32f117f5",
@@ -285,13 +299,6 @@
       "published": "2026-12-26T23:05:52+00:00"
     },
     {
-      "id": "ab17745cb6276b8a9300",
-      "source": "BBC News",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:45:16+00:00"
-    },
-    {
       "id": "bae3e7a8514c7c6b492c",
       "source": "BBC News",
       "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -318,13 +325,6 @@
       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-26T16:14:23+00:00"
-    },
-    {
-      "id": "ed49d4aa43106f523d8b",
-      "source": "BBC News",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T15:19:58+00:00"
     }
   ]
 }
