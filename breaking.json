@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-28T09:50:45.833436+00:00",
+  "updated_at": "2026-12-28T09:55:24.701063+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-28T09:50:45.833436+00:00"
+      "checked_at": "2026-12-28T09:55:24.701063+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-28T09:50:45.833436+00:00"
+      "checked_at": "2026-12-28T09:55:24.701063+00:00"
     }
   },
   "items": [
+    {
+      "id": "2f4e274d05611ea12597",
+      "source": "BBC News",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T09:53:59+00:00"
+    },
     {
       "id": "3f9a83f57e9d6be7b555",
       "source": "TGcom24",
@@ -19,16 +26,9 @@
       "published": "2026-12-28T09:43:00+00:00"
     },
     {
-      "id": "2f4e274d05611ea12597",
-      "source": "BBC News",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T09:26:40+00:00"
-    },
-    {
       "id": "a63ef81b393e1adf9b95",
       "source": "TGcom24",
-      "title": "Milano, donna trovata morta in un b&b: fermato un 31enne",
+      "title": "Milano, donna trovata morta in una struttura ricettiva: fermato un 31enne",
       "url": "https://www.tgcom24.mediaset.it/cronaca/milano-trovata-morta-struttura-ricettiva-fermato-31enne_120603889-202602k.shtml",
       "published": "2026-12-28T09:12:00+00:00"
     },
