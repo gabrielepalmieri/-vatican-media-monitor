@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T14:08:08.375007+00:00",
+  "updated_at": "2026-12-29T04:12:15.346260+00:00",
   "timezone": "Europe/Rome",
   "un_source": "https://unric.org/it/giornate-internazionali-onu/",
-  "un_verified_at": "2026-12-28T14:08:08.375007+00:00",
+  "un_verified_at": "2026-12-29T04:12:15.346260+00:00",
   "un_observances": [
     {
       "title": "Giornata mondiale del Braille",
@@ -1918,26 +1918,6 @@
     }
   ],
   "days": {
-    "2026-12-27": {
-      "saints": [
-        {
-          "title": "San Giovanni, apostolo ed evangelista",
-          "url": "https://www.vaticannews.va/it/santo-del-giorno/12/27/san-giovanni--apostolo-ed-evangelista.html"
-        },
-        {
-          "title": "Santa Fabiola, vedova romana, discepola di San Girolamo",
-          "url": "https://www.vaticannews.va/it/santo-del-giorno/12/27.html"
-        }
-      ],
-      "un": [
-        {
-          "title": "Giornata internazionale della preparazione alle epidemie",
-          "url": "https://www.un.org/en/observances/epidemic-preparedness-day"
-        }
-      ],
-      "un_available": true,
-      "holy_see": []
-    },
     "2026-12-28": {
       "saints": [
         {
@@ -2535,6 +2515,31 @@
       "un": [],
       "un_available": true,
       "holy_see": []
+    },
+    "2027-02-02": {
+      "saints": [
+        {
+          "title": "Santa Caterina de' Ricci, vergine domenicana di Prato",
+          "url": "https://www.vaticannews.va/it/santo-del-giorno/02/02.html"
+        },
+        {
+          "title": "San Nicola Saggio da Longobardi, laico minimo",
+          "url": "https://www.vaticannews.va/it/santo-del-giorno/02/02.html"
+        }
+      ],
+      "un": [
+        {
+          "title": "Giornata mondiale delle zone umide",
+          "url": "https://www.un.org/en/observances/world-wetlands-day"
+        }
+      ],
+      "un_available": true,
+      "holy_see": [
+        {
+          "title": "Giornata mondiale della vita consacrata",
+          "url": "https://www.vatican.va/content/leo-xiv/it/homilies/2026.html"
+        }
+      ]
     }
   }
 }
