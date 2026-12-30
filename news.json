@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:11:05.530190+00:00",
+  "updated_at": "2026-12-30T02:21:08.224403+00:00",
   "items": [
     {
       "id": "e9d2c771bcdd0be8",
@@ -8,7 +8,7 @@
       "source": "Vatican News",
       "country": "Stati Uniti",
       "language": "English",
-      "published": "2026-12-30T02:04:18+00:00",
+      "published": "2026-12-30T02:19:58+00:00",
       "topic": "Attualità",
       "kind": "news",
       "cluster_size": 10,
@@ -30,6 +30,42 @@
         "WPTA | 21Alive | Fort Wayne, IN",
         "YouTube",
         "cwibc.co.id"
+      ]
+    },
+    {
+      "id": "182dec74dbf6ddee",
+      "title": "Mgr Ulrich | L'invité politique de Nathanaël de Rincquesen",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTZTYjdnOWpHOG1IenMyM0gtbmdwRHFSakQteFlfa3lTV0Z3Q1lKMzdPT0Y2NWQ3SFZ0dVVubXlpMEctOWYxbGNONmlFV3ZDNnZDTkZyYnVfMG1IaDAxM0s3V1ZkeWxSWFF4NmhSaXBjcG1UeG4tbVNSRGZaMEhjVjVfMGdDS196S0N0Tg?oc=5",
+      "source": "rcf.fr",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2026-12-30T02:16:01+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "cluster_id": "182dec74dbf6ddee",
+      "cluster_sources": [
+        "rcf.fr"
+      ]
+    },
+    {
+      "id": "21f938a51e95c189",
+      "title": "Meet Max, the Vatican’s newest four-legged resident! The fluffy white Chow Chow puppy was gifted to Pope Leo XIV by an anonymous donor. His name is inspired by the papal title “Pontifex Maximus,” while his lion-like mane is a nod to the pope’s name. Max is being cared for by members of the papal household and has already been spotted riding along in the papal convoy.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb2c1Z1JfTndET3ZsTGRGdUlmQmNyb3A3dVd4UVVGZlNtX2ZPUEdmd3NQdGdPSmZ3RUxKaG1SaE5nN000ZWIzTUQ2blRHOHRMcXhvM2Jub2lzYjNKWnNibEhya2w3NHN4cE1Lemtfcmx1T0NXLWRMUlktTWc2MGhjTEl2dkdiM3paSmhDVl9YSnpaRk5YNEVkSnAxc1g4TFBHbVJqNkYzUEsydEdLN21uNkVpNkZSWjJNZlhmV0xvMWZwNlNOWGFSeGx2ZzNtWWl1U1A1WkZBYlhaS2Jt?oc=5",
+      "source": "Facebook",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-30T02:10:34+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-30T02:20:56.273254+00:00",
+      "cluster_id": "21f938a51e95c189",
+      "cluster_sources": [
+        "Facebook"
       ]
     },
     {
@@ -89,6 +125,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
       "cluster_id": "2b3479b24eb06584",
       "cluster_sources": [
         "la Repubblica"
@@ -111,6 +148,27 @@
       "cluster_sources": [
         "AP News",
         "The Washington Post"
+      ]
+    },
+    {
+      "id": "47566066c9dcd9d5",
+      "title": "30 dicembre: San Felice I, Papa",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcTB2Y0NsQlRIQ3RmQnc4YlJ1ZFJwZk9KaTI2VzF4dndVd2lVdnR2d1RZUUdsYzh5ZG1ocHF2T1lxRDRkakVkTmNEb3ZZdEFuM2d2V2s0STFtT09TSE5HY0dfdnpsMHNqMVFFTDZpR2NTa1U5a1VXWE9heUJxTjlBWmFGc2FHSEUtSEFfaV80eEUySFNBT3o1ZWJuZXpGZFJPSUFlOGRudTBCQUU?oc=5",
+      "source": "vaticanstate.va",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-30T02:01:28+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Maurizio Rossi",
+      "article_url": "https://vaticanstate.va/it/component/content/article/30-dicembre-san-felice-i-papa.html?catid=42&Itemid=312",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "cluster_id": "47566066c9dcd9d5",
+      "cluster_sources": [
+        "vaticanstate.va"
       ]
     },
     {
@@ -144,8 +202,9 @@
       "published": "2026-12-30T02:00:00+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
       "cluster_id": "0a13a3a19a104d89",
       "cluster_sources": [
         "Charleston Gazette-Mail",
@@ -157,6 +216,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -401,6 +461,56 @@
       ]
     },
     {
+      "id": "1c995cee3151d0b2",
+      "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo's household",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeFZkTkJ4YmpudUR5WkR5SVFaZ1ZOOFg0cWtzRFhFMmE3d0FZemx4WkZMXzdSUG1ycXUxeFUwZ0JDVmJOMXJXc1BEcmhiV3RzV0FDUkhmMlZLbzFjME52ZFZaSGVSZUdBZGF1SVpVb1dwV204eUpDc19yaE41Q253QjNaN0Fvd3ZOY045TUFEZlhFd3FuOEE3b3FObjdndWQyQ0hGX1dLdnlOZXhTdHBLSnh1RURndzUwRkVqbmdHdW9xM0tIaGtzelZDOHpyaDBvcnBFNTd3NUZQWXAzSC1fUl8tc1BRN0U0MUpTcUdURnQ1VENsWGRYUS1pbmYxdw?oc=5",
+      "source": "The Wenatchee World",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-30T01:15:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 12,
+      "origin": "search",
+      "author": "Nicole WinfieldAssociated Press",
+      "article_url": "https://www.wenatcheeworld.com/news/world/habemus-canem-vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/article_3b0cc888-a040-4504-ae69-6852a2d7f1ff.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "cluster_id": "0a13a3a19a104d89",
+      "cluster_sources": [
+        "Charleston Gazette-Mail",
+        "Durango Herald",
+        "Idaho State Journal",
+        "KDBC",
+        "OneNews.PH",
+        "San Antonio Express-News",
+        "San Mateo Daily Journal",
+        "The Independent",
+        "The Washington Post",
+        "The Wenatchee World",
+        "X",
+        "YouTube"
+      ]
+    },
+    {
+      "id": "7dbaf0e0d24ccb7d",
+      "title": "Trump v. Barbara: Supreme Court Hears Major Birthright Citizenship Case | EWTN News Nightly",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TakFzWk5wRV9sREFOaDk3cmVlRFJlOXVfelJvb1E3b1NXNE4zNVZrcXhtZ2ZmMkVEWGdfY0dxZTFGX2tkaTA5Wk1xZkROdThMR2hpWkc4Y2I?oc=5",
+      "source": "EWTN News",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-30T01:14:17+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "cluster_id": "7dbaf0e0d24ccb7d",
+      "cluster_sources": [
+        "EWTN News"
+      ]
+    },
+    {
       "id": "ef732547754cfda6",
       "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWZua1huT3dxeTI1T1ExOG5FQzlpVWdQSGRYazQyV3Z5RUNUTVFkbHpvbldXcmlhVndPVzBlTURMNi1GeV95U1NIN09CZ3NHdUR0alV1OXp4S1I1ekNFYWtaU19seHpXOVJPNGlaVXM2RzVMM2pjbVUtRUFUNEhGZFR2OWNHejJ1Ni0yWHZ1V2RQTEIwUERuS2tURW1ndlNhYWRzMURwQXBSVDRhX21ud0pwLWRBSEJuVF9FQU4wVDQyZjRkSXc?oc=5",
@@ -440,6 +550,24 @@
       "cluster_id": "58579e5aeffe2cde",
       "cluster_sources": [
         "The New York Times"
+      ]
+    },
+    {
+      "id": "a3efcaf10ca57095",
+      "title": "France 24 - Infos, news & actualités - L'information internationale en direct",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvWno3Q3EtaWpTTVJlZlk3aUE3V0tzMmRmU2EyVHZIUmQxeU16clhTRG9hY1NTLWFuX2czcmpqa05DZw?oc=5",
+      "source": "France 24",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2026-12-30T01:11:47+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T19:30:57.628249+00:00",
+      "cluster_id": "a3efcaf10ca57095",
+      "cluster_sources": [
+        "France 24"
       ]
     },
     {
@@ -489,7 +617,7 @@
       "title": "Audiencia General del Papa León XIV - 30 de diciembre de 2026",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wTGhyNDJUc2dsYnR5TTNtWlpPWTZSRXd0SVBDNGVielJsWUg1TXZRR0ZxcXp6QkctaTJHRjcxM08yMHVHb0lRakZYV3h4YkJnb1RwZnZn?oc=5",
       "source": "YouTube",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2026-12-30T01:07:51+00:00",
       "topic": "Papa Leone XIV",
@@ -522,6 +650,30 @@
       "cluster_id": "4680eaa41f0ee2c1",
       "cluster_sources": [
         "Religión Digital"
+      ]
+    },
+    {
+      "id": "298bebbdaf827dd9",
+      "title": "Israel's attorney general warns of 'dangerous' incitement against Arab population",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYl9SU3ItRGJ3V0UzdFh1dUk3Y1lFOFJvTFcyZTVxMjVtSVpTTzZuY1J2X1Z1VUJMZjlNT3NGZmJJY0tWaE9oUlZqWXdYWFc5dHNqbjZfQXFEdWtoNkdFOFdiWXhKWVpldkdLUVZ2VXVIQWxxaEJGNEhWVlpIOEVCUW5xY1VPd1ZoVVBxMUluNDJpUlpwWl9ScVM4THFmd21PV1NCdWVEUzlMT3IyTURSVWYzUnBjb3hWOXB3SjN5VGZCQ29oa1FfYzBlUGFUVXQzSTBFS29Nb0x6T2N2OHlTR1BhU0w2WC1uM3Jr?oc=5",
+      "source": "The Washington Post",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-30T01:05:35+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "news",
+      "cluster_size": 2,
+      "origin": "search",
+      "author": "Koral Saeed and Sam Mednick | AP",
+      "article_url": "https://www.washingtonpost.com/world/2026/12/29/israel-attorney-general-arabs-incitement-netanyahu-eisenkot/10322100-03aa-11f2-8f0a-79edf4db0f21_story.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-29T22:01:01.680985+00:00",
+      "author_url": "",
+      "author_search": true,
+      "cluster_id": "298bebbdaf827dd9",
+      "cluster_sources": [
+        "AP News",
+        "The Washington Post"
       ]
     },
     {
@@ -623,6 +775,42 @@
       "cluster_id": "99f2f3b271b8672d",
       "cluster_sources": [
         "Facebook"
+      ]
+    },
+    {
+      "id": "153d5e7d4ff7052a",
+      "title": "🔗 [LINK IN BIO] Pope Leo XIV has welcomed a new puppy to the papal household. Find out what’s known about the newest addition and how the pontiff introduced his four-legged companion. Full story at the link in our bio. 📺 Download 8 News+ for free on you",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MeWdXM1BKNWZMRi15TkVvOWljSnlfUzhSV2RrQnkyLWk4Y2dtTXpwcDFETmFJcXRkRk9tOUVtN19rRDNpR1ExTkhIUGlpYUxNMGc?oc=5",
+      "source": "Instagram",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-30T01:00:19+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2026-12-30T02:20:56.273254+00:00",
+      "cluster_id": "153d5e7d4ff7052a",
+      "cluster_sources": [
+        "Instagram"
+      ]
+    },
+    {
+      "id": "943d50e4b574d93e",
+      "title": "Latest news & breaking headlines | The Times and The Sunday Times",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1rUkwwNVRWQUpTalMyTmJSWVRxR2VTTHQ2RmV1amVFSzlPXzY3SUdfTzVzM0dNNXVzUzZscWV3?oc=5",
+      "source": "The Times",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-30T01:00:02+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T01:10:53.199213+00:00",
+      "cluster_id": "943d50e4b574d93e",
+      "cluster_sources": [
+        "The Times"
       ]
     },
     {
@@ -948,6 +1136,24 @@
       ]
     },
     {
+      "id": "633c7552d7dd45df",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3hVaFFDLWNwZ0pad2lDSVFRUTlFV0htZ2dxV0o3MEdXTUVqa1BxdjhxbmtXdGNsZFNVbXhjcklpdUUtMkE1T0RFakR6MEFNWms3OGZ0MmpNd3ltOGhCNGh5SWNkZERsdU5ydkNIWnVqRFBMX0Nhci0xUkFicVJ6UzRjcGEzUWVXMV8yUGh6SlF2eVFjRkpvdGxhdjlfVmlVV21IRC0ybmNxLU5FcDRvdFhLTGpyQlI0?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-30T00:30:42+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-30T01:30:53.594955+00:00",
+      "cluster_id": "633c7552d7dd45df",
+      "cluster_sources": [
+        "The Guardian"
+      ]
+    },
+    {
       "id": "d99621e4b4e0805b",
       "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3hVaFFDLWNwZ0pad2lDSVFRUTlFV0htZ2dxV0o3MEdXTUVqa1BxdjhxbmtXdGNsZFNVbXhjcklpdUUtMkE1T0RFakR6MEFNWms3OGZ0MmpNd3ltOGhCNGh5SWNkZERsdU5ydkNIWnVqRFBMX0Nhci0xUkFicVJ6UzRjcGEzUWVXMV8yUGh6SlF2eVFjRkpvdGxhdjlfVmlVV21IRC0ybmNxLU5FcDRvdFhLTGpyQlI0?oc=5",
@@ -960,7 +1166,7 @@
       "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-30T01:30:53.594955+00:00",
-      "cluster_id": "d99621e4b4e0805b",
+      "cluster_id": "633c7552d7dd45df",
       "cluster_sources": [
         "The Guardian"
       ]
@@ -1187,7 +1393,7 @@
       "title": "Max, el nuevo cachorro que vive en el Vaticano",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HYjkyQ2FxYW9jQWlrU0gwNnVhM2t0RHFoSXNzNVRtdHZXZnN0aXFyU2w0Z04zQV8wZXlXb2VWbnczT05veUZ6bGhZUFV1eTFMNVktQw?oc=5",
       "source": "YouTube",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2026-12-30T00:21:42+00:00",
       "topic": "Attualità",
@@ -1620,24 +1826,6 @@
       ]
     },
     {
-      "id": "943d50e4b574d93e",
-      "title": "Latest news & breaking headlines | The Times and The Sunday Times",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1rUkwwNVRWQUpTalMyTmJSWVRxR2VTTHQ2RmV1amVFSzlPXzY3SUdfTzVzM0dNNXVzUzZscWV3?oc=5",
-      "source": "The Times",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-30T00:02:01+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T01:10:53.199213+00:00",
-      "cluster_id": "943d50e4b574d93e",
-      "cluster_sources": [
-        "The Times"
-      ]
-    },
-    {
       "id": "93d8c83e8fc1d615",
       "title": "Um cachorro presenteado ao papa Leão 14 provocou uma controvérsia no Vaticano. O filhote Max, da raça chow-chow e com seis meses de idade, ganhou repercussão após aparecer no comboio papal durante uma transmissão da televisão italiana. A situação levantou questionamentos porque uma norma de 1976 proíbe a presença de animais de estimação no Palácio Apostólico e em propriedades da Santa Sé. Diante da repercussão, o Vaticano divulgou imagens oficiais e esclareceu que Max não é um animal de estimação particular do pontífice e que sua presença não representa uma mudança nas regras. O cachorro, que foi presenteado por um doador anônimo, está sob os cuidados de cinco freiras e dois secretários da residência papal. #bandnewstv #noticias",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb1c4RFExcEo4bGRhUk93MERjZDRNWTVONXJCMUhsR3F0bkFCNUJSMnFUWV9TWmFoMEZ6aDBPRURjYnlWRVFjNUs5Q2tlTTR5YkxSNUZNU3hYT3BFY09oQ0dvOUk3RVB6RktlcWFSMGp6ZlhjeXBhMEhLZ2xseVYxRzFRbzNqMXc1bUNXQU9zNDVFNmxGa1lqVjVneU11OTAxbDlUWllKY2c1RDhQWnBDQVhlbnNtZTNpaXBVN1l0dWNnbDlJT2xVUkdRNGI5MUtSX1JwU3RBaWV3aHljOU1tYlNR?oc=5",
@@ -1665,7 +1853,7 @@
       "published": "2026-12-30T00:01:06+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "MyNBC5",
       "author_url": "https://x.com/MyNBC5",
@@ -1681,6 +1869,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -1913,6 +2102,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Gabriele Romagnoli",
+      "article_url": "https://www.repubblica.it/cronaca/2026/12/30/news/famosi_morti_2026_eleganza-425834140/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "author_url": "",
       "cluster_id": "70b8f8d4f6cbb7f7",
       "cluster_sources": [
         "la Repubblica"
@@ -1992,6 +2186,11 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
+      "author": "Concetto Vecchio",
+      "article_url": "https://www.repubblica.it/politica/2026/12/30/news/matteo_renzi_primarie_centrosinistra_intervista-425834016/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "author_url": "",
       "cluster_id": "24ce747d4629793e",
       "cluster_sources": [
         "la Repubblica"
@@ -2073,13 +2272,12 @@
       "published": "2026-12-29T23:58:53+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "account_checked_at": "2026-12-30T01:01:27.348617+00:00",
-      "cluster_id": "1adb96c2960c2d39",
+      "cluster_id": "21f938a51e95c189",
       "cluster_sources": [
-        "Facebook",
-        "TikTok"
+        "Facebook"
       ]
     },
     {
@@ -3305,6 +3503,24 @@
       ]
     },
     {
+      "id": "5dd8ac3489bbf541",
+      "title": "Bears coach Ben Johnson thinks the NFL will 'do what's right' with Monangai sidelined by knee injury",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2JFeE1fbDAwWDJQS2Z2Y3lvdFk3LV9BVHp4em9WWk5tc2hUQlhMZzExdm1vVUVTRkRFd3R2N3pxaGp6RDUxeUdpTnMwbEJDamg4M3hTLXYxc0ZUOF9XVTlVRGhzZ0xwQWViX19xNWYwYjZxTGJkZXpSQ2Y3bC1KY2poMHNCYXpLdW5ka0xCblptZmotZ2huYVpB?oc=5",
+      "source": "AP News",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-29T23:13:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T23:21:02.921378+00:00",
+      "cluster_id": "5dd8ac3489bbf541",
+      "cluster_sources": [
+        "AP News"
+      ]
+    },
+    {
       "id": "bce3d18bb1af8632",
       "title": "A Houseboat Floated Into the Boston Airport and Got Stuck",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tRUJYamNDbi1QbTNqYnFpSFVQT2xIdGI1TmVuOEc1My1ncFRyMWFab2NDa2QyNkFfUjRPczFSVzUzM0FGMXNNTS0yWmxmdGV6aTgyN3V2TWxQcEYwSUhqV0UtaW5yajdCakcwcGlvQ3ZLYkpvWjN5WmRvOVdPQQ?oc=5",
@@ -3320,24 +3536,6 @@
       "cluster_id": "94edd585947e2187",
       "cluster_sources": [
         "The New York Times"
-      ]
-    },
-    {
-      "id": "a3efcaf10ca57095",
-      "title": "France 24 - Infos, news & actualités - L'information internationale en direct",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvWno3Q3EtaWpTTVJlZlk3aUE3V0tzMmRmU2EyVHZIUmQxeU16clhTRG9hY1NTLWFuX2czcmpqa05DZw?oc=5",
-      "source": "France 24",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2026-12-29T23:11:34+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T19:30:57.628249+00:00",
-      "cluster_id": "a3efcaf10ca57095",
-      "cluster_sources": [
-        "France 24"
       ]
     },
     {
@@ -3587,6 +3785,28 @@
       ]
     },
     {
+      "id": "26cd1082226e7d68",
+      "title": "Dominikaner: Spiritualität muss Weg in den Alltag finden",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEdJMU1ORXFsUXdDeHdYUk5WUDJYLUJGeWZoNkdlbk9mZUlld2pkY0dQdWFiV2h0YlpwenNFdHk0Mkw0SkQzd2RSR3BQalFmS3hRWDkyV0RRR0l3c0VpeGJkei1YMlVmcHNrdGoyd2RsYjVsSDRHbl81dVpENXYwbHBURDFRWnJ6YzhITFRnZmVId29uQXo0NUo5SUJwNFZTMXRucm01UQ?oc=5",
+      "source": "Katholisch.de",
+      "country": "Germania",
+      "language": "Deutsch",
+      "published": "2026-12-29T23:01:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Hilde Regeniter",
+      "article_url": "https://www.katholisch.de/kirche-in-deutschland/dominikaner-spiritualitaet-muss-weg-in-den-alltag-finden",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-29T23:21:02.921378+00:00",
+      "author_url": "",
+      "cluster_id": "26cd1082226e7d68",
+      "cluster_sources": [
+        "Katholisch.de"
+      ]
+    },
+    {
       "id": "90c1c145198c88fe",
       "title": "Menschliche Nähe geht vor allem analog",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1pVdFJNa1RvYXQ4cUVGaUszTDdwWmk3RTk5WGg2UC02R2FGNVl4b3duUzJLSlI2Z2txUVU2WmdTTXN0NmhxZkMxaS1udXEzVC1wZWpPUDlKaWNVd3JVV0d1dExfdnhoSmR0U1NydmZFSzVZSXoxeDdXS2JIVUdJWHNqakVOQkN4MlBuakM5dUFwVkNx?oc=5",
@@ -3622,28 +3842,6 @@
       "origin": "search",
       "byline_checked_at": "2026-12-29T23:21:02.921378+00:00",
       "cluster_id": "b41b924b5aedb86e",
-      "cluster_sources": [
-        "Katholisch.de"
-      ]
-    },
-    {
-      "id": "26cd1082226e7d68",
-      "title": "Dominikaner: Spiritualität muss Weg in den Alltag finden",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNEdJMU1ORXFsUXdDeHdYUk5WUDJYLUJGeWZoNkdlbk9mZUlld2pkY0dQdWFiV2h0YlpwenNFdHk0Mkw0SkQzd2RSR3BQalFmS3hRWDkyV0RRR0l3c0VpeGJkei1YMlVmcHNrdGoyd2RsYjVsSDRHbl81dVpENXYwbHBURDFRWnJ6YzhITFRnZmVId29uQXo0NUo5SUJwNFZTMXRucm01UQ?oc=5",
-      "source": "Katholisch.de",
-      "country": "Germania",
-      "language": "Deutsch",
-      "published": "2026-12-29T23:01:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Hilde Regeniter",
-      "article_url": "https://www.katholisch.de/kirche-in-deutschland/dominikaner-spiritualitaet-muss-weg-in-den-alltag-finden",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-29T23:21:02.921378+00:00",
-      "author_url": "",
-      "cluster_id": "26cd1082226e7d68",
       "cluster_sources": [
         "Katholisch.de"
       ]
@@ -4256,7 +4454,7 @@
       "published": "2026-12-29T22:48:52+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "Nicole Winfield | AP",
       "article_url": "https://www.washingtonpost.com/world/2026/12/29/pope-leo-vatican-dog-max-chow-pet/1b56e5c4-0374-11f2-8f0a-79edf4db0f21_story.html",
@@ -4280,6 +4478,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -4472,14 +4671,13 @@
       "published": "2026-12-29T22:41:35+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "author": "@pbsnews",
       "author_url": "https://www.tiktok.com/@pbsnews",
       "account_checked_at": "2026-12-29T22:50:57.450553+00:00",
       "cluster_id": "1adb96c2960c2d39",
       "cluster_sources": [
-        "Facebook",
         "TikTok"
       ]
     },
@@ -4538,7 +4736,7 @@
       "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-29T23:21:02.921378+00:00",
-      "cluster_id": "6a3490ff089c9d9c",
+      "cluster_id": "5dd8ac3489bbf541",
       "cluster_sources": [
         "AP News"
       ]
@@ -4553,7 +4751,7 @@
       "published": "2026-12-29T22:39:54+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "NICOLE WINFIELD  The Associated Press",
       "article_url": "https://www.wvgazettemail.com/ap/international/habemus-canem-vatican-confirms-chow-chow-puppy-is-part-of-pope-leo-s-household/article_3eec1abf-6efd-50b6-9ea7-f2d83cdb0629.html",
@@ -4571,6 +4769,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -5464,7 +5663,7 @@
       "title": "(AP) Meet Max, the newest four-legged member of Pope Leo XIV’s household. The Vatican confirmed Tuesday that Max, a fluffy white chow chow puppy, was given to Leo...",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rT1RQQUlmWEdSNUotWS16dnpDdG5RUGNBOVBjMWpZc0dfMF84a3p3d0FfSnZNVTViMW9zNXVBRzlmX0ZqRVQ1cE1DeERaN3U2cWhfd0poT2FDVHBfZmlxYmcxcU9mYWJ2MmhpNUV3?oc=5",
       "source": "TikTok",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-29T22:08:03+00:00",
       "topic": "Papa Leone XIV",
@@ -5690,7 +5889,7 @@
       "published": "2026-12-29T22:02:12+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "Thomas Reese, S.J.",
       "author_url": "https://x.com/ThomasReeseSJ",
@@ -5706,6 +5905,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -6261,7 +6461,7 @@
       "published": "2026-12-29T21:49:18+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "Associated Press",
       "article_url": "https://www.onenews.ph/articles/meet-max-the-chow-chow-puppy-that-is-now-part-of-pope-leo-xiv-s-household",
@@ -6279,32 +6479,9 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
-      ]
-    },
-    {
-      "id": "298bebbdaf827dd9",
-      "title": "Israel's attorney general warns of 'dangerous' incitement against Arab population",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYl9SU3ItRGJ3V0UzdFh1dUk3Y1lFOFJvTFcyZTVxMjVtSVpTTzZuY1J2X1Z1VUJMZjlNT3NGZmJJY0tWaE9oUlZqWXdYWFc5dHNqbjZfQXFEdWtoNkdFOFdiWXhKWVpldkdLUVZ2VXVIQWxxaEJGNEhWVlpIOEVCUW5xY1VPd1ZoVVBxMUluNDJpUlpwWl9ScVM4THFmd21PV1NCdWVEUzlMT3IyTURSVWYzUnBjb3hWOXB3SjN5VGZCQ29oa1FfYzBlUGFUVXQzSTBFS29Nb0x6T2N2OHlTR1BhU0w2WC1uM3Jr?oc=5",
-      "source": "The Washington Post",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-29T21:49:02+00:00",
-      "topic": "Pace e diplomazia",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "author": "Koral Saeed and Sam Mednick | AP",
-      "article_url": "https://www.washingtonpost.com/world/2026/12/29/israel-attorney-general-arabs-incitement-netanyahu-eisenkot/10322100-03aa-11f2-8f0a-79edf4db0f21_story.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-29T22:01:01.680985+00:00",
-      "author_url": "",
-      "author_search": true,
-      "cluster_id": "298bebbdaf827dd9",
-      "cluster_sources": [
-        "AP News",
-        "The Washington Post"
       ]
     },
     {
@@ -6498,7 +6675,7 @@
       "published": "2026-12-29T21:39:38+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "byline_checked_at": "2026-12-29T22:01:01.680985+00:00",
       "cluster_id": "0a13a3a19a104d89",
@@ -6512,6 +6689,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -9632,7 +9810,7 @@
       "title": "The pope got a puppy for Christmas!⁠ ⁠ Pope Leo XIV was anonymously gifted a 6-month-old Chow Chow puppy, who is named Max after \"Pontifex Maximus\" and will now be raised by the papal household.⁠ ⁠ \"The Holy Father agreed that the members of hi",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbWJtU3FKdzhYSks0ZTUwOHlnLUpPYkJFc0tIbDRsc3dEa1lJaElNTFJLWmxKMEM2T1prYmRCV1l6WGFXVlRubHJUbXFXNWtFTFE?oc=5",
       "source": "Instagram",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-29T20:21:57+00:00",
       "topic": "Papa Leone XIV",
@@ -10088,6 +10266,24 @@
       ]
     },
     {
+      "id": "551a526bf067d1e1",
+      "title": "Las mejores obras de teatro de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CS01lanpDbFJRMTEyRlM5T00xbUU4b29Gc0ZETHlvVTNJYXRvYVVuQng1eHcxLUtQSTM4bjBrX2ZTVEo2Q3N4MFdQNDRpU1pJcjd4VQ?oc=5",
+      "source": "El Mundo",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-29T20:12:10+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T23:50:41.675947+00:00",
+      "cluster_id": "551a526bf067d1e1",
+      "cluster_sources": [
+        "El Mundo"
+      ]
+    },
+    {
       "id": "d0aa51bfec2b38d0",
       "title": "El cardenal que sirvió a siete papas en el Vaticano y dejó su huella en el santuario de Torreciudad",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX2trcXJGRGNFMmc1MThHeFBXV2Y1ZHYzNWpUY3YzQkVqVW1qWTBYNkxFTG55a1hZeGpiM1lfRWsxaDQzUkNZajNONjN3THFUbnI2SVItRy1NeDNBTUZDTGh2QzFnWGg5VERsTjBSWHRWXzlNMldwUEdQS0dFbzdudV9rd3RWV3BRcnY4SEl1TnFackhvOVN2dWhtd2dhU1pMVUJCdzJrbjB4MVp4d1U2QTlTXzhMNktiX0V5dERfZnM2eF9JM0t6UlVkbG96dkhfMFlfbGVaU0tuQjRwNFUtTkIwRF8yZw?oc=5",
@@ -10252,6 +10448,29 @@
       "author_url": ""
     },
     {
+      "id": "aef42ab45f84945b",
+      "title": "Es falso que Max, el cachorro del Papa León XIV, provenga del Perú: el Vaticano aclaró su origen",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGtMZUNGWkRKdVplaWxINlA0cUhqcS1wM1laMUV5bTF6TGNkd3FNX05GSXBfQWVRbU9UbHp4bm5ZRzZmTFd6RTdGdy15VnRnWG54UHRDcEo3UXh2SFNadWxndUQ3VEZDSXBndlBTb2x2VjR5eGNJZHlYUkxFak4zRkZDU3ZIY3Fs?oc=5",
+      "source": "Yahoo",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-29T20:07:21+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "news",
+      "cluster_size": 2,
+      "origin": "search",
+      "author": "Verificador",
+      "article_url": "https://es-us.noticias.yahoo.com/falso-max-cachorro-papa-le%C3%B3n-200721783.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "author_url": "",
+      "cluster_id": "99308f9716686d36",
+      "cluster_sources": [
+        "La República",
+        "Yahoo"
+      ]
+    },
+    {
       "id": "99308f9716686d36",
       "title": "Es falso que Max, el cachorro del Papa León XIV, provenga del Perú: el Vaticano aclaró su origen",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnF0RE0yUW42YnlXQ0FwQk5JWmtmb1VZU04xSXVzVmF3bGdJS2RaaERjN2loeURXamFqM2pycDBwRVRrdmpjX0wwMVh2Q0I0SlNMYjd6TWVtcU1qZHlZOVNKZ1RtWUQzVGZXNXVmOW0wcThqUW5IZjFKYzFiZ0R2QzM1eXFVVG5hQTdHSEhFTHRzNk5yazFMV2ZLdk42Yk1IWmRtdzlvS241ckFKbkR1U0RtZlI3c2JIMjBLTlpLZkxqckIzc28xVmwydE9RaENxUUQyLVV0QlgwaW54ZFlRetIB5gFBVV95cUxQX0c3OFpPRm1EQmQzVWQ5Vlh5WkxOODJDdkEtWUI5UDVrcjZ2Y2N0dms5UmZMQjM1bUVLN2xhZ2ZaVlY0Q2NkaEF3X3lNZzdvdUlIZ2NlVkt6anJyZmRQYjZsTU8wNk5TbERhVmhPM2xjT2lOcWlSRl9fOU0yQUs4cXd6ZXUxYnFqdXBpc0NXRnNfQ3A2WVZpSU5FSENkOEhkbmdIMHNtWGc4NU5BVUFyUXByYUk2NWVDR0trZV9XRS1ndzFpM2xFSG94UG5NTmY4dnl0bi1PYXAweDB6TmhhQS1pTno5Zw?oc=5",
@@ -10261,12 +10480,13 @@
       "published": "2026-12-29T20:07:21+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 1,
+      "cluster_size": 2,
       "origin": "search",
       "byline_checked_at": "2026-12-29T20:20:50.647946+00:00",
       "cluster_id": "99308f9716686d36",
       "cluster_sources": [
-        "La República"
+        "La República",
+        "Yahoo"
       ]
     },
     {
@@ -10762,7 +10982,7 @@
       "published": "2026-12-29T19:57:37+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "account_checked_at": "2026-12-30T00:01:23.043023+00:00",
       "cluster_id": "0a13a3a19a104d89",
@@ -10776,6 +10996,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -11760,7 +11981,7 @@
       "published": "2026-12-29T19:37:35+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "New York Daily News",
       "author_url": "https://x.com/NYDailyNews",
@@ -11776,6 +11997,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -12734,7 +12956,7 @@
     {
       "id": "77c4fff0483d3ae8",
       "title": "The Vatican has welcomed a six-month-old Chow Chow named Max, who was ...",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHZUQW13ajlyRG1hdmtXcjVMTF9MdjNfYU5WRlp2WkJMZkQ4cXo0alpBdHdBZi1GRG11RTlEOG5OWEkxMk1Qc293M2QzZDJVQjl1Y3Q2QVRIejBPZUU3dVVqelEzZXhDZkZSWWViSlppWlBaNGZSRkR4UVo4SVhNUzdrZjZ5QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQ2dxSkJhM2FKSGtpeW5xVlduNU5ySGFHUU9kT2VnZEI4WnEweHpieDk3U2pNNnh4dmxmLWFkYjktM3QzNVplRzMtZC1yNEFVQVlFWENkZ1B5TEgzMEZmUHNrRGZ4SjQyQnhNdjMtTWxDN3ZtSE44?oc=5",
       "source": "TikTok",
       "country": "Stati Uniti",
       "language": "English",
@@ -12743,7 +12965,7 @@
       "kind": "social",
       "cluster_size": 1,
       "origin": "search",
-      "account_checked_at": "2026-12-30T01:20:53.146525+00:00",
+      "account_checked_at": "2026-12-30T02:20:56.273254+00:00",
       "cluster_id": "77c4fff0483d3ae8",
       "cluster_sources": [
         "TikTok"
@@ -14640,7 +14862,7 @@
       "published": "2026-12-29T18:42:52+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "darlene superville",
       "author_url": "https://x.com/dsupervilleap",
@@ -14656,6 +14878,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -15074,6 +15297,27 @@
       "cluster_sources": [
         "The Guardian",
         "The Times"
+      ]
+    },
+    {
+      "id": "a3ddd9c246ee8709",
+      "title": "AEMET y la previsión del tiempo en Melilla para mañana, miércoles 30 de diciembre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmEzNHpnRTczX3lZbjRoRHdtRzdtekVLSHpLWGN6bE11SGdKM3ZIbjJYalVIS0tSQkhiU3Yxa0ZUM285MERLRW9YeWU1WmxqUWhOMTNtb1VQLWVUUEpjR0hxZnR3SGtrakViYzhnaWctVkZGOC1KYnVBQU5HRTlVQ2pRYlN2aWNRYlFWM1c4bkFkbWVMenc?oc=5",
+      "source": "El Confidencial",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-29T18:31:58+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Daniela Tostón",
+      "article_url": "https://www.elconfidencial.com/el-tiempo/2026-12-29/el-tiempo-en-melilla-miercoles_4495927/",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00",
+      "cluster_id": "1e6501ee247421c6",
+      "cluster_sources": [
+        "El Confidencial"
       ]
     },
     {
@@ -16528,24 +16772,6 @@
         "NCNews",
         "Terra",
         "X"
-      ]
-    },
-    {
-      "id": "551a526bf067d1e1",
-      "title": "Las mejores obras de teatro de 2026",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CS01lanpDbFJRMTEyRlM5T00xbUU4b29Gc0ZETHlvVTNJYXRvYVVuQng1eHcxLUtQSTM4bjBrX2ZTVEo2Q3N4MFdQNDRpU1pJcjd4VQ?oc=5",
-      "source": "El Mundo",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-29T18:13:53+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T23:50:41.675947+00:00",
-      "cluster_id": "551a526bf067d1e1",
-      "cluster_sources": [
-        "El Mundo"
       ]
     },
     {
@@ -21262,7 +21488,7 @@
       "title": "He’s so cute, he’s so fluffy and his name is Max! ☺️🐾 Pope Leo XIV’s household has welcomed a 6-month-old chow chow, but Max isn’t the first animal the pope has received as a gift… 👀",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpM0pyMnhEUUYtN1NTUXZLdXRLbFdDbmF4TURtMVNjajYxWTJJLW1aN2JPeHI3UnlUZ19FaWpjeUJzek93WnJTY3RjSzFwZnE3YnRRVHVaYjlYbGdlUDNCTFVKM3MxWjRmaFVEYWJNYw?oc=5",
       "source": "TikTok",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2026-12-29T17:20:09+00:00",
       "topic": "Papa Leone XIV",
@@ -21765,7 +21991,7 @@
       "title": "There is a new four-legged member of Pope Leo XIV's household. The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being cared for by members of the papal household. Learn more about the Chow Ch",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4TnZrS2gwekd6N0prdEZKTGxTNFlCWG5CMVJTWUd4bFVDeWIwaG41YXk2TFlTUk5FZ1FUaWMwNTZnSTBZaUJMOWR5MVZvZWw4N2c?oc=5",
       "source": "Instagram",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-29T17:15:13+00:00",
       "topic": "Papa Leone XIV",
@@ -21848,24 +22074,6 @@
       ]
     },
     {
-      "id": "737f0b016efa8d12",
-      "title": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmpMdVNJd2t5WThwWFZ2MkV5a1I4bHZOeno2WVE3dkctZjVQOHNzV1BOSXlhNldINDRQRGR0OFQySGZ0b0ZVMWFNQ29YZ0UtdFM4MHhWYjdnQ3RyNzZKTkhEenRzOUpBaUJ0Y0Vrc0RhSHNQdHhnRUF3OWhLQVZCMTFOeU1yWTU4VjVoNlAyNDJ4cW1pRVVWNA?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-29T17:15:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T22:10:48.941364+00:00",
-      "cluster_id": "737f0b016efa8d12",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "35fdd2ac5ffa8659",
       "title": "#Fotos 📸¡Habemus canem! 😍 El Vaticano presenta a la nueva mascota del Papa León: un perrito chow chow llamado Max. Te contamos todo lo que debes saber de él 🐕👇 https://t.co/eTyGQoTVb7",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10RkZKcWtaNXd6ZDdxN3hJQWdaQndFRHpSbGJCWVU4SGZxVEwtbllyMG9wQlV5VVdlei01UE9YUVF3cjBhOUxVVS0zYnZiNTA2TXZQVmRWT2hGTjRwVFM0?oc=5",
@@ -21882,6 +22090,24 @@
       "cluster_sources": [
         "Nación321",
         "X"
+      ]
+    },
+    {
+      "id": "737f0b016efa8d12",
+      "title": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmpMdVNJd2t5WThwWFZ2MkV5a1I4bHZOeno2WVE3dkctZjVQOHNzV1BOSXlhNldINDRQRGR0OFQySGZ0b0ZVMWFNQ29YZ0UtdFM4MHhWYjdnQ3RyNzZKTkhEenRzOUpBaUJ0Y0Vrc0RhSHNQdHhnRUF3OWhLQVZCMTFOeU1yWTU4VjVoNlAyNDJ4cW1pRVVWNA?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-29T17:15:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T22:10:48.941364+00:00",
+      "cluster_id": "737f0b016efa8d12",
+      "cluster_sources": [
+        "The Guardian"
       ]
     },
     {
@@ -22450,6 +22676,24 @@
       ]
     },
     {
+      "id": "0dc42e95d8a99fab",
+      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkx5SlFNYVh4RDlIemZOYXJCQUp0T2xtc093ZnVVeEJ1c3hFdW9zNkVjYUpvdmg0ZkV6dzZ0cUR5eHd2U0h4QTAxNmJ3WFpWRkpub2ZNUU5lN0tpaW5ZX0FocHR2YkVvcTk1UEhEek5yemFQMjY5VGQwMnlJN1VDU0l6NjY4WllGSzYxMExjWVFHYTM2RzEtMWVEbUU5WFpROWotQjhybnRXVi1xT2c?oc=5",
+      "source": "AP News",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-29T17:05:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T14:10:56.319369+00:00",
+      "cluster_id": "0dc42e95d8a99fab",
+      "cluster_sources": [
+        "AP News"
+      ]
+    },
+    {
       "id": "ddf570431245ac6f",
       "title": "Israel’s attorney general warns of ‘dangerous’ incitement against Arab population",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYjNtT1c4UE55U3I5UjM1YkJLcHUxYmxsODVMNllmSENlaVRWRHJfZ1VEWFJXUVpNbEl4RGluUmNhVEZIRUh5MEwtZEpwVXd0VFhrT0Q5X0lOb19ieV9HbnJoeUJtRUdycFpSNlVscG5JUzVpNXgxUzBFa1JZV0gtM0hJWGZmdkVfTHJiOWpEaXpaRUloZXYtQ0V0SG16bTExTzhHWXNYT25pVi1EN2xfMUlpT1RLZWVMUnlZ?oc=5",
@@ -22466,24 +22710,6 @@
       "cluster_sources": [
         "AP News",
         "The Washington Post"
-      ]
-    },
-    {
-      "id": "0dc42e95d8a99fab",
-      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkx5SlFNYVh4RDlIemZOYXJCQUp0T2xtc093ZnVVeEJ1c3hFdW9zNkVjYUpvdmg0ZkV6dzZ0cUR5eHd2U0h4QTAxNmJ3WFpWRkpub2ZNUU5lN0tpaW5ZX0FocHR2YkVvcTk1UEhEek5yemFQMjY5VGQwMnlJN1VDU0l6NjY4WllGSzYxMExjWVFHYTM2RzEtMWVEbUU5WFpROWotQjhybnRXVi1xT2c?oc=5",
-      "source": "AP News",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-29T17:05:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T14:10:56.319369+00:00",
-      "cluster_id": "0dc42e95d8a99fab",
-      "cluster_sources": [
-        "AP News"
       ]
     },
     {
@@ -29344,7 +29570,7 @@
       "title": "#ATENCION | ¡El Vaticano presenta a Max, el cachorro regalado al papa León XIV! El chow chow tiene seis meses y está bajo el cuidado de los secretarios personales del pontífice y cinco religiosas. El Vaticano aclaró que no es su mascota personal. Los Det",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0M1pyNV9kcWJKNGEzMXdtdkdwQmppTWY0a1JMRWl5eUpvX1F3bFdSM1JTVngzZkVCbWltVWplYkFzdk9QUjdONWRqbmJ6cjRBcTdDOF9xc3JsTnBkcnRJV040UGU?oc=5",
       "source": "X",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-29T15:58:35+00:00",
       "topic": "Papa Leone XIV",
@@ -30057,12 +30283,6 @@
       "article_url": "https://es-us.noticias.yahoo.com/conoce-max-cachorro-chow-chow-155003695.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-29T16:20:46.438432+00:00",
-      "vaticanist_ids": [
-        "266"
-      ],
-      "vaticanist_names": [
-        "Christopher Lamb"
-      ],
       "author_url": "",
       "source_original_url": "https://cnnespanol.cnn.com/2026/12/29/mundo/max-nuevo-cachorro-papa-leon-trax",
       "cluster_id": "0229a73fd6580ba7",
@@ -30074,6 +30294,12 @@
         "Publimetro México",
         "Telefe Rosario",
         "Yahoo"
+      ],
+      "vaticanist_ids": [
+        "266"
+      ],
+      "vaticanist_names": [
+        "Christopher Lamb"
       ]
     },
     {
@@ -33728,7 +33954,7 @@
       "published": "2026-12-29T15:05:02+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "account_checked_at": "2026-12-29T15:51:04.347329+00:00",
       "cluster_id": "0a13a3a19a104d89",
@@ -33742,6 +33968,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -34107,24 +34334,6 @@
       ]
     },
     {
-      "id": "4da34df939849b12",
-      "title": "The Vatican press office has today released the first official photographs of Max, a six-month-old white Chow Chow who has become a beloved member of the papal household. After photographs of a dog in a papal vehicle sparked widespread curiosity on social media, the Vatican shared images of Max running around the Vatican Gardens and sitting in one of the rooms of the Apostolic Palace. According to Vatican News, the puppy arrived as a gift intended for Pope Leo XIV from a donor who wished to remain anonymous. However, the Vatican said, “Max is not the Pope’s personal pet, nor does the Holy Father consider him as such.” Leo XIV agreed that members of his household could keep the puppy, sharing both the joy of his companionship and the responsibility of caring for him. (Read the full story on our website via link in profile.)",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQkh3Y0NpdUl6anJwOExNZF9hX3h5VC1ONTNKLTd6cXF5Q1lRbkVMM2p6OEE3d3JTX2dIR2l3d085cnUtclFUUDdVRi1YcUtnNkQ2SVBTOHEtZGhjYXNENUg5X0ZZS0xCbk9mZ3ZQaHU2V3V3U3NkRy03cFk0c01lRFBiSVhEU0F1bmQwMUdnYlY0LXJueVkxZURfdnpreGZQa0tpUTVSRy1PeVZ5S3NmWS1oZWhBampXUUZKajNob1pYTTlpdDBVajlnTFlEeTMxeWVFcnV4UUJGY3UyMEExZw?oc=5",
-      "source": "Facebook",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-29T15:01:44+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2026-12-29T23:11:00.310415+00:00",
-      "cluster_id": "4da34df939849b12",
-      "cluster_sources": [
-        "Facebook"
-      ]
-    },
-    {
       "id": "f06b1a27fd6c3720",
       "title": "Spagna, Feijóo premier incaricato. Vox lo voterà, resta il nodo governo",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQl9LRkJwRG1JOXU0YWxHcm1KNXh3SmRsMDg0Nm5iQUJueWlaR0Z0Vi1Ec3U1STNUV2UwZE5yaXdjenZTZ1AxVEpCWEJoWFEtODExX05oWVJpaEN5Zk9jOEoxYmhDZFNHUXdZbjBWcEFIbXVaRHFFdlpWQ01vT3dWS2lIMjNyMTRsY08tdDlRM08yQUFoRFhBUml1aWlaVVdSOFkwbVVOaXNRN2tBa1F0RWItaTJhSlQwaGpJZUVxY0oya3VXa0E?oc=5",
@@ -34140,6 +34349,7 @@
       "article_url": "https://www.repubblica.it/esteri/2026/12/29/news/spagna_re_felipe_incarica_feijoo_formare_nuovo_governo_alleanza_vox-425833424/",
       "author_verified": true,
       "byline_checked_at": "2026-12-29T15:31:10.396320+00:00",
+      "author_url": "",
       "cluster_id": "f06b1a27fd6c3720",
       "cluster_sources": [
         "la Repubblica"
@@ -35310,24 +35520,6 @@
       ]
     },
     {
-      "id": "e11c467b0cae4eb4",
-      "title": "Gucci, nuovo video di De Meo: \"Clienti come mucche da mungere\"",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1RNaHZOUUIxTFFwMXRyQjNjbGo1THF0RF9GNlVEc2xhZjBSckMtRm10M21HSXo4a0hDWm5YYkkzbVFjWGNMYW04Rm1fUTFwQU1XeWZlYlhTbWV6dHJJVkN2Z2pnR0phSEhxa1FPRUJLQUQ2SENXM3dxSld3ZGxHMjllQkZxNnk5dTZoZU44Y0pQSlctYWNuamdpN0dCdUVjSHAzUXFFTlU4MjdjV1VPYk1R?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-29T14:51:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T16:01:04.190184+00:00",
-      "cluster_id": "455635f7644fd33e",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
       "id": "4dc41a4f525fcd50",
       "title": "Gran Sasso, precipita per 500 metri sul Corno Grande: morta un’escursionista",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOek9MaE9mWU93dEZ6ODRBRExtTlBiei1qclM1MkRSV25UYnNITEFDb0RjQjZ2U1B6UzZ3UHdSN0YzRmNvel9EZ2I1SkU5TGs0cTNacFJfYmJyR1RBb29DYXVncHZidGpEaHJncEEzMmZWQ1N6TVVzby1uS1JFbmxzZU5PLVlGS19DbTBMaEZTZzVTSW9iWVNWbHJvNGF1dEo4U1dQc25kUnZFcFVrX1FtcE8yUkxLUdIBtgFBVV95cUxOek9MaE9mWU93dEZ6ODRBRExtTlBiei1qclM1MkRSV25UYnNITEFDb0RjQjZ2U1B6UzZ3UHdSN0YzRmNvel9EZ2I1SkU5TGs0cTNacFJfYmJyR1RBb29DYXVncHZidGpEaHJncEEzMmZWQ1N6TVVzby1uS1JFbmxzZU5PLVlGS19DbTBMaEZTZzVTSW9iWVNWbHJvNGF1dEo4U1dQc25kUnZFcFVrX1FtcE8yUkxLUQ?oc=5",
@@ -35343,6 +35535,24 @@
       "cluster_id": "10cc9cc65c472a4f",
       "cluster_sources": [
         "La Stampa",
+        "la Repubblica"
+      ]
+    },
+    {
+      "id": "e11c467b0cae4eb4",
+      "title": "Gucci, nuovo video di De Meo: \"Clienti come mucche da mungere\"",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1RNaHZOUUIxTFFwMXRyQjNjbGo1THF0RF9GNlVEc2xhZjBSckMtRm10M21HSXo4a0hDWm5YYkkzbVFjWGNMYW04Rm1fUTFwQU1XeWZlYlhTbWV6dHJJVkN2Z2pnR0phSEhxa1FPRUJLQUQ2SENXM3dxSld3ZGxHMjllQkZxNnk5dTZoZU44Y0pQSlctYWNuamdpN0dCdUVjSHAzUXFFTlU4MjdjV1VPYk1R?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-29T14:51:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T16:01:04.190184+00:00",
+      "cluster_id": "455635f7644fd33e",
+      "cluster_sources": [
         "la Repubblica"
       ]
     },
@@ -43831,12 +44041,6 @@
       "article_url": "https://uk.news.yahoo.com/italy-hold-off-military-aid-132202428.html",
       "author_verified": true,
       "byline_checked_at": "2026-12-29T14:20:46.440135+00:00",
-      "vaticanist_ids": [
-        "121"
-      ],
-      "vaticanist_names": [
-        "Angelo Amante"
-      ],
       "author_url": "",
       "source_original_url": "https://www.yahoo.com/news/articles/italy-hold-off-military-aid-132202428.html",
       "original_captured": true,
@@ -43844,6 +44048,12 @@
       "cluster_sources": [
         "Yahoo News",
         "Yahoo News UK"
+      ],
+      "vaticanist_ids": [
+        "121"
+      ],
+      "vaticanist_names": [
+        "Angelo Amante"
       ]
     },
     {
@@ -46029,18 +46239,18 @@
       "article_url": "https://www.dailyherald.com/2026/12/29/vatican-chow-chow-puppy-pope-leo-household/",
       "author_verified": true,
       "byline_checked_at": "2026-12-29T14:20:46.440135+00:00",
-      "vaticanist_ids": [
-        "132"
-      ],
-      "vaticanist_names": [
-        "Nicole Winfield"
-      ],
       "author_url": "",
       "source_original_url": "https://www.chicagotribune.com/2026/12/29/vatican-chow-chow-puppy-pope-leo-household/",
       "cluster_id": "77d92adf179aacec",
       "cluster_sources": [
         "Daily Herald",
         "stupidDOPE"
+      ],
+      "vaticanist_ids": [
+        "132"
+      ],
+      "vaticanist_names": [
+        "Nicole Winfield"
       ]
     },
     {
@@ -46806,16 +47016,16 @@
       "article_url": "https://www.portalecce.it/index.php/gente-bona-diocesi-lecce/bona-tempora/23892-il-cucciolo-max-affidato-alla-famiglia-pontificia-non-e-l-animale-domestico-personale-del-papa",
       "author_verified": true,
       "byline_checked_at": "2026-12-29T13:01:04.140783+00:00",
+      "author_url": "",
+      "cluster_id": "d2dbe707aa1fd3db",
+      "cluster_sources": [
+        "Portalecce"
+      ],
       "vaticanist_ids": [
         "142"
       ],
       "vaticanist_names": [
         "Riccardo Benotti"
-      ],
-      "author_url": "",
-      "cluster_id": "d2dbe707aa1fd3db",
-      "cluster_sources": [
-        "Portalecce"
       ]
     },
     {
@@ -47355,7 +47565,7 @@
       "published": "2026-12-29T12:44:37+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "byline_checked_at": "2026-12-29T12:50:46.582420+00:00",
       "cluster_id": "0a13a3a19a104d89",
@@ -47369,6 +47579,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -47762,7 +47973,7 @@
       "published": "2026-12-29T12:40:58+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "NICOLE WINFIELD - Associated Press, By NICOLE WINFIELD - Associated Press",
       "article_url": "https://www.idahostatejournal.com/news/habemus-canem-vatican-confirms-chow-chow-puppy-is-part-of-pope-leo-s-household/article_3ddfd243-194e-5f64-914c-c0c19f92ab10.html",
@@ -47780,6 +47991,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -47815,7 +48027,7 @@
       "published": "2026-12-29T12:40:00+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "byline_checked_at": "2026-12-29T21:20:52.866735+00:00",
       "cluster_id": "0a13a3a19a104d89",
@@ -47829,6 +48041,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -48622,7 +48835,11 @@
         "Publimetro México",
         "Telefe Rosario",
         "Yahoo"
-      ]
+      ],
+      "author": "Telefe Rosario",
+      "article_url": "https://rosario.mitelefe.com/informacion-general/un-nuevo-integrante-en-el-vaticano-leon-xiv-tiene-un-cachorro-chow-chow-pid2575824",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-30T02:20:48.295611+00:00"
     },
     {
       "id": "6425c6d9bc50955b",
@@ -48801,7 +49018,7 @@
       "published": "2026-12-29T10:38:00+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 11,
+      "cluster_size": 12,
       "origin": "search",
       "author": "Nicole Winfield",
       "article_url": "https://www.independent.co.uk/news/vatican-rome-benedict-xvi-rai-south-america-b3109505.html",
@@ -48825,6 +49042,7 @@
         "San Mateo Daily Journal",
         "The Independent",
         "The Washington Post",
+        "The Wenatchee World",
         "X",
         "YouTube"
       ]
@@ -49729,6 +49947,23 @@
       "cluster_id": "2c416ba1183936c3",
       "cluster_sources": [
         "KTO TV"
+      ]
+    },
+    {
+      "id": "1090edf3f8e24228",
+      "title": "The external heat on Mike McCarthy is ramping up in Pittsburgh. Drew Allar can lower the temperature",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGEyOG9kU3hMR0hLdUpnNU44ekhXUkxGVHRxd0JtYUNMbnRZZVFqWVFyTkJJQXRXSHJfT1ZGN2JKVmhsTTdMdkRibGlIaXdMaXZVbUtvNDAtYTZJUExKZDMwUWw0YTQ0NW8xM0lNQzZoMEMwX1Y4S2ZNaEtYM0lIVGszZUlNclBzbVJKUk1lZUJXRUs2N1oxdw?oc=5",
+      "source": "AP News",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-28T23:34:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "1090edf3f8e24228",
+      "cluster_sources": [
+        "AP News"
       ]
     },
     {
@@ -51036,6 +51271,47 @@
       ]
     },
     {
+      "id": "f7ba92cb83a5fb10",
+      "title": "« Lumière qui se révèle aux nations » (Lc 2, 22-35)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlgzbVN2U2dxLV95Qy1HQjkwWm0tYVpKV1RUNUJTZG9kNWVjQ3QtVTVqd195Uk44aFA4c0JKT1FsSl9QdW1hNGFmenUwQ1hBY2lwdGJEeE9zNmM4ZlE4QV9kVS1CRmdVT3dSUGM1RGVNMVFsMkh4MVZTc2d6NDhsdERBcUtqOXRCYWU3ZkZmVVo2b0k?oc=5",
+      "source": "rcf.fr",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2026-12-28T23:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 2,
+      "origin": "search",
+      "byline_checked_at": "2026-12-29T10:20:46.093461+00:00",
+      "cluster_id": "41409577c9e0f477",
+      "cluster_sources": [
+        "famillechretienne.fr",
+        "rcf.fr"
+      ]
+    },
+    {
+      "id": "a54dfff0cc7c3bcb",
+      "title": "Produits africains et fêtes de fin d'année: Sweet Choco, le chocolat de Yaoundé qui séduit jusqu'à la papauté [2/5]",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOTF9JNHVYaHFWMUxwdXY3MElKb3RwdVd5SjhHZ0VHNXVNbjJNdzJZWWRJQTBaNk5MWDJQRnRhWnNYMm9UZVppQzFFQWVRdXRqS3RvdWtqdi1RRkdNcVR4WFd3SEVRUDhEQlp6OGdsekxIUkQzTjRxRjlMZGFqbnlQUlRLQ2pBV25ydEdyZjNIa0xXZ2VESnhRbG1DSl9VOUVrRGlyejk1cTJDVmJWbDVCbnBDZG41NDRzMWpDQ2ZKNDJ0RXJybVRNVFVxblJWaUpsdkltWXhhalJBWFBTQ2hlUjBkWjg3RnlJT1M1LV9YeGhDY3J3cmNpVzRRN2FmTG1DTlN2WUdSaEg4QVpLcTNfdWxaaVdyUm81MXZPNE9UMVQ5aVNnMVl1RTFCZldaUGY3OXJmSkk1M1JkUQ?oc=5",
+      "source": "RFI",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2026-12-28T23:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Emmanuel Jules Ntap",
+      "article_url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261228-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-sweet-choco-le-chocolat-de-yaound%C3%A9-qui-s%C3%A9duit-jusqu-%C3%A0-la-papaut%C3%A9-2-5",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-28T23:21:01.578521+00:00",
+      "author_url": "",
+      "cluster_id": "a54dfff0cc7c3bcb",
+      "cluster_sources": [
+        "RFI"
+      ]
+    },
+    {
       "id": "06f031e4ce0d0538",
       "title": "Demonstrators around the world rally in support of Cuba after US strikes",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDlCTFk4QjA1VkFnT1pRY0lrZHdqUFR2WXJxaXVpTFQ0d19Lc2lFWnZOMDZ1cXFxYTRIVENWMUthVUFNZmVQamROeDRWV0FLenZCMXJTTDdEZGcwM0FGVlVjREI0eXJUMjU0MVZLMGM3eG9fakdoekJabGYyRmpic1lXQVpiUmQ0cWswcE1HNTQ0TXR1RVZab0R0T0Y3RUlPTkg2dktmdS1WZWFxd0lGTlR5anhkbkRNNkZXdVp2S1hSd0hBWTUwVzZR?oc=5",
@@ -51068,47 +51344,6 @@
       "byline_checked_at": "2026-12-29T10:20:46.093461+00:00",
       "cluster_id": "e8a855ed1eb00bb7",
       "cluster_sources": [
-        "rcf.fr"
-      ]
-    },
-    {
-      "id": "a54dfff0cc7c3bcb",
-      "title": "Produits africains et fêtes de fin d'année: Sweet Choco, le chocolat de Yaoundé qui séduit jusqu'à la papauté [2/5]",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOTF9JNHVYaHFWMUxwdXY3MElKb3RwdVd5SjhHZ0VHNXVNbjJNdzJZWWRJQTBaNk5MWDJQRnRhWnNYMm9UZVppQzFFQWVRdXRqS3RvdWtqdi1RRkdNcVR4WFd3SEVRUDhEQlp6OGdsekxIUkQzTjRxRjlMZGFqbnlQUlRLQ2pBV25ydEdyZjNIa0xXZ2VESnhRbG1DSl9VOUVrRGlyejk1cTJDVmJWbDVCbnBDZG41NDRzMWpDQ2ZKNDJ0RXJybVRNVFVxblJWaUpsdkltWXhhalJBWFBTQ2hlUjBkWjg3RnlJT1M1LV9YeGhDY3J3cmNpVzRRN2FmTG1DTlN2WUdSaEg4QVpLcTNfdWxaaVdyUm81MXZPNE9UMVQ5aVNnMVl1RTFCZldaUGY3OXJmSkk1M1JkUQ?oc=5",
-      "source": "RFI",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2026-12-28T23:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Emmanuel Jules Ntap",
-      "article_url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261228-produits-africains-et-f%C3%AAtes-de-fin-d-ann%C3%A9e-sweet-choco-le-chocolat-de-yaound%C3%A9-qui-s%C3%A9duit-jusqu-%C3%A0-la-papaut%C3%A9-2-5",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-28T23:21:01.578521+00:00",
-      "author_url": "",
-      "cluster_id": "a54dfff0cc7c3bcb",
-      "cluster_sources": [
-        "RFI"
-      ]
-    },
-    {
-      "id": "f7ba92cb83a5fb10",
-      "title": "« Lumière qui se révèle aux nations » (Lc 2, 22-35)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlgzbVN2U2dxLV95Qy1HQjkwWm0tYVpKV1RUNUJTZG9kNWVjQ3QtVTVqd195Uk44aFA4c0JKT1FsSl9QdW1hNGFmenUwQ1hBY2lwdGJEeE9zNmM4ZlE4QV9kVS1CRmdVT3dSUGM1RGVNMVFsMkh4MVZTc2d6NDhsdERBcUtqOXRCYWU3ZkZmVVo2b0k?oc=5",
-      "source": "rcf.fr",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2026-12-28T23:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "byline_checked_at": "2026-12-29T10:20:46.093461+00:00",
-      "cluster_id": "41409577c9e0f477",
-      "cluster_sources": [
-        "famillechretienne.fr",
         "rcf.fr"
       ]
     },
@@ -53306,8 +53541,8 @@
       "title": "'Amigo especial' - O Papa Leão XIV quebrou o protocolo do Vaticano e adotou um cachorro de estimação, um filhote da raça chow chow que ganhou de presente nas últimas semanas, noticiaram veículos de imprensa italianos. O líder espiritual do 1,4 bilhão",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xVlRxME9YLXRuRklsX1p3ZERKZFBXNnRRSXcwdnZjMFdfMTlqSXVhWDlCNmdnMTBfTUJVZEM2anczNUdNVzNkU3ZPWlJEenlncUhPTTBrdERscXVXTVk3OGtn?oc=5",
       "source": "TikTok",
-      "country": "Spagna",
-      "language": "Español",
+      "country": "Brasile",
+      "language": "Português",
       "published": "2026-12-28T21:46:02+00:00",
       "topic": "Attualità",
       "kind": "social",
@@ -58332,23 +58567,6 @@
       ]
     },
     {
-      "id": "df96889e443642d6",
-      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3g5bXVYRVpia00zRWl5SUhuZ2xoaEMtbkdCZE5HLTFCeDBvRS1SV19faWFyei1MQWhxS2Fhb3JuQ1BvTURCTmFRQkxlZEFZNUVFckg5ZXlIZzIxQVhuS3JhUzJLSkV5OVFRSE01S3JaMXZfVGEwd1lRWUFCcWFpRFpieWd0VDlZR3B5OS1yZEo1THVOUnRmQw?oc=5",
-      "source": "AP News",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-28T19:13:10+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "df96889e443642d6",
-      "cluster_sources": [
-        "AP News"
-      ]
-    },
-    {
       "id": "99dd6d8a345a2458",
       "title": "Papa Leão XIV ganha filhote de chow-chow e quebra tradição histórica do Vaticano",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeGZOXy1RdXprTnp3STNSWTB6LWZ4T0VWR0tzR0d3U1pqczBHNTRubWw2X1Y1QzZyS19MMmt0dW5xZ2tOU2ZrUEZqWjFhQk9LSEp4bHdidjBtV0t6YTFiQThwSWthMVlQSFNocTRCRktPR0R6WUdrbEZtMktTSHVncVJyMWhDZU1JNjM1eEtveHptaXFMVlpZWDg0Q1V4ek5RN29MTHlPeXdCX09INXBQRWlscndPdXFKWHpBaXJHYlpIVXIxSEhiRlFxelRWQQ?oc=5",
@@ -59168,24 +59386,6 @@
       ]
     },
     {
-      "id": "928afec8936cec0b",
-      "title": "La incapacidad de asimilar la 'cultura del encuentro': Entrevista de Pedro Rosemblat a Javier Milei",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmw1emZObTZPajZMQzVaSjZEMHpOdjROM1NWSXhjUXlwcm5hRFBYMlFWbmh0SFVrRnBvYkNBLUR3TU90emIzMDJldGpkNHkwNi1RMW9RQ0hJWEZOTUdWREhKeW9FU0xLS0gwYzkxS1A5YXU1T3VwTFNPcTdnWkpqc3FUQmc3al9EU3ZPNC1BZVJjNHNtVVhXbm9BU2tURnd2YXUtTVN1b9IBrAFBVV95cUxQNnpQTm15aXBTZHdGVDVDUGFYTW5kX0gyUG5oQ0dKZkdmZ3hFdHd2NzVuSXFmNTZuVU91THpOVzZnbm1JSVIxaXA3cDZCUW5wUUQ2bEEzRXRjcGpGUl9QSUFCcmh6amxRTEZSWTEwTWVSMXpmb3FyN2xUUDVGamZOUGM1ekpCTUpDZWJ3NHV0a2loYXQzVmJEdEtrbmFLUE5tMHF5VHhsdFd3LWFu?oc=5",
-      "source": "Religión Digital",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-28T18:56:15+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-28T19:01:05.020423+00:00",
-      "cluster_id": "928afec8936cec0b",
-      "cluster_sources": [
-        "Religión Digital"
-      ]
-    },
-    {
       "id": "33c2d80bdaaae71c",
       "title": "Nueve mil jóvenes de toda Europa comienzan en Łódź el encuentro de Taizé",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUTVLcGdOeWZMY3FpSWR2czQ2NHFxYzJyX1FsVm01RVRqUkRYNjhtYmtEUjFxOXVPdmVBMDhUeHJBUzVPT0lMZGNidnFTQk5GUHd3VzU5aV81RDdrNDVpNThkVGFTbjU3NmxzSEtESGZXVjRMaWpNR2RNQW9uUTFOOHZJdUc2el9TQnZmQXBsLXJDRUM0OVHSAZsBQVVfeXFMUElXbW9LX1VIWHFzREczTVdXM0lMdmx6aTk1SWNwaTZTcGF4MjJQLVRidk43UFBsMkJiMnE0ZURNa3VXRVhrcENjbnJlcWI1SkpBcUhlb2kxSUNXMGtwOThUa3hmb1lobUFQeFdadU1GX1ZKb2NDU3ZnbTlSeGJmek1BSWV5YURfcTZNdjk3ZjJNWDgybWxqQ1FxWjQ?oc=5",
@@ -59199,6 +59399,24 @@
       "origin": "search",
       "byline_checked_at": "2026-12-28T19:20:48.899363+00:00",
       "cluster_id": "33c2d80bdaaae71c",
+      "cluster_sources": [
+        "Religión Digital"
+      ]
+    },
+    {
+      "id": "928afec8936cec0b",
+      "title": "La incapacidad de asimilar la 'cultura del encuentro': Entrevista de Pedro Rosemblat a Javier Milei",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmw1emZObTZPajZMQzVaSjZEMHpOdjROM1NWSXhjUXlwcm5hRFBYMlFWbmh0SFVrRnBvYkNBLUR3TU90emIzMDJldGpkNHkwNi1RMW9RQ0hJWEZOTUdWREhKeW9FU0xLS0gwYzkxS1A5YXU1T3VwTFNPcTdnWkpqc3FUQmc3al9EU3ZPNC1BZVJjNHNtVVhXbm9BU2tURnd2YXUtTVN1b9IBrAFBVV95cUxQNnpQTm15aXBTZHdGVDVDUGFYTW5kX0gyUG5oQ0dKZkdmZ3hFdHd2NzVuSXFmNTZuVU91THpOVzZnbm1JSVIxaXA3cDZCUW5wUUQ2bEEzRXRjcGpGUl9QSUFCcmh6amxRTEZSWTEwTWVSMXpmb3FyN2xUUDVGamZOUGM1ekpCTUpDZWJ3NHV0a2loYXQzVmJEdEtrbmFLUE5tMHF5VHhsdFd3LWFu?oc=5",
+      "source": "Religión Digital",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-28T18:56:15+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-28T19:01:05.020423+00:00",
+      "cluster_id": "928afec8936cec0b",
       "cluster_sources": [
         "Religión Digital"
       ]
@@ -59998,7 +60216,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T18:50:46.283069+00:00",
       "author_url": "",
-      "cluster_id": "0f751970ce1c626e",
+      "cluster_id": "1e6501ee247421c6",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60015,7 +60233,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "0f751970ce1c626e",
+      "cluster_id": "1e6501ee247421c6",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60093,7 +60311,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T18:50:46.283069+00:00",
       "author_url": "",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "0f751970ce1c626e",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60110,7 +60328,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "0f751970ce1c626e",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60132,7 +60350,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T18:50:46.283069+00:00",
       "author_url": "",
-      "cluster_id": "0f751970ce1c626e",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60154,7 +60372,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T18:50:46.283069+00:00",
       "author_url": "",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "1e6501ee247421c6",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60171,7 +60389,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "0f751970ce1c626e",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60224,7 +60442,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "0f751970ce1c626e",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60264,7 +60482,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T18:50:46.283069+00:00",
       "author_url": "",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60303,7 +60521,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60337,7 +60555,7 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60359,7 +60577,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T19:20:48.899363+00:00",
       "author_url": "",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -60381,7 +60599,7 @@
       "author_verified": true,
       "byline_checked_at": "2026-12-28T21:40:58.093532+00:00",
       "author_url": "",
-      "cluster_id": "2c0d43dfac6aee54",
+      "cluster_id": "264ced628aca4fee",
       "cluster_sources": [
         "El Confidencial"
       ]
@@ -62880,23 +63098,6 @@
       ]
     },
     {
-      "id": "6fb88e2fe9224aae",
-      "title": "Le Pape embrasse la Sainte Couronne d'épines à Notre-Dame 🇨🇵. #pope #cathedral #religion #catholic #vatican",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yQ29TT3BtTFBXYXIwQXJveVpQTmhIMHNlZnAteEVRVTlZZS1WNmVRb1p4cU9uWmFhRFdZUmw2Sk1KV0JWcDlZOFFlYnl3TGFoYjRyZ0hB?oc=5",
-      "source": "Instagram",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2026-12-28T17:36:49+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "6fb88e2fe9224aae",
-      "cluster_sources": [
-        "Instagram"
-      ]
-    },
-    {
       "id": "7d1ef849ccd742ec",
       "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWEs3RkkxRXB0bXd5UnJpM21yU1FXcFNDdzJCMUtTUzRsZW5fVGtsT0ZhaXhhRU5IM05UUjdERXhJMUtqbERYam1CTDM3VnNCZlRFV3BPMWNEQVhpV1Q1dzc3TzFtd21PNndGMjcwblk1OVVzS2FfXzczaDNnN3h5ODhJYUZ4bmJyd0VNbExBTkZVdU1mTlVVNUpWYzBvdDJWUVB0QzJzaHZXVHUxejJ3bkdzeV9YRjY2WHUtdWVyOGZkQjd2VXZoQg?oc=5",
@@ -64596,6 +64797,23 @@
       ]
     },
     {
+      "id": "904f98bdbe8daf88",
+      "title": "Starry stories to steer by | Letter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMjVpTDlSQWZkbi12ZEcxVVlpX3dxWUMtQ0VLR3B6TVl5Uk8xNVhoY0x6cHFGaXpxMEtWRmtweWN4eVJQcXVUOVNNdmxXVGhhVTlsMVZ0RmY2TlZfaDdtSExVdmN4YTBYcUNlSU91TnlvZzNGYy1VR19mOFpWcmM?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-28T17:03:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "904f98bdbe8daf88",
+      "cluster_sources": [
+        "The Guardian"
+      ]
+    },
+    {
       "id": "4326104db6eaa7f3",
       "title": "Jones has never ‘felt stronger’ about making changes amid wreckage of Cowboys’ season",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQjY5WTA4NEd2cHJSR0R3TDBTY3lIV0dWbHpvTjI1cW9uVXdVWUlLSEgwdmdZMk1PbTFpV0t2bEVxRk52aGdsVzR2WnZJZ2Fhckd4Y3o2SWRncTFvdFR4Q2lVRUhnblFSOERUbkJXZjZ1cXRGZFBaeHBmelpYa2JKNjJTaHllUHdtRk5mSTlTbnMzVDZqeTYwUWMzZkE0SzZ4N2syQnBjWUo5UVIxa3BVUVJrYmkxYmlhU2pEaEdrbE0wT3JzU0tB?oc=5",
@@ -64632,23 +64850,6 @@
       "cluster_id": "398458c44c618621",
       "cluster_sources": [
         "ACI Digital"
-      ]
-    },
-    {
-      "id": "904f98bdbe8daf88",
-      "title": "Starry stories to steer by | Letter",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMjVpTDlSQWZkbi12ZEcxVVlpX3dxWUMtQ0VLR3B6TVl5Uk8xNVhoY0x6cHFGaXpxMEtWRmtweWN4eVJQcXVUOVNNdmxXVGhhVTlsMVZ0RmY2TlZfaDdtSExVdmN4YTBYcUNlSU91TnlvZzNGYy1VR19mOFpWcmM?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-28T17:03:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "904f98bdbe8daf88",
-      "cluster_sources": [
-        "The Guardian"
       ]
     },
     {
@@ -66771,23 +66972,6 @@
       ]
     },
     {
-      "id": "e249920e4c19e25e",
-      "title": "Messi mandará donaciones a afectados por inundaciones en Argentina tras carta de una niña",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEVEOEFIcWpJUTh4elRsQTdGNVFueGhyT2lKaklINVQ4d2pjOFJfTTFzTG9oVDU0RGxJMnByYmFSUzhidGFRa0tZcEl3WVdteHlYUW5tUkhITmdvUFc4dTVxVFdxWXRHc3Nud2ljY2dBMVpvSTQwZzRQVXJRVllyQVlwUTJvQ2JyY3NIbVp1STFOaHdVY09wZHVZMkNuRThyRjBiNkFuSmxzelJveXFhMnBxNnpCWUxET2NESktsZVBnTHFSUVBrSm05ZDZweFNRUDQwZ1lWQ3BJQdIB9AFBVV95cUxOZ21jbzRXQUdrdGRYbEIzRldDRHNwMEhXTDRvSS01d2ZEa2NoMWdiUGFObmdhN3g2RVU5czVKTDBGcmlWSlA2QV8ybFhTNjRDNWtqcTAydGpybWR4bTl0TDZyVUNDYXFqVnl6cFk0eWJYa1JZZG5GaGVGMkdOZzVXcVo4NktQYTNWUHp3UEJzU1VXdm9NNjRBR0ZhWGdiWlFlYnRvS3VfNUxTdGdnNVFFX0dscmtHTTRER2tLY0V6VmljN25TMFpydlkzV1Z2MzBCUmZJM1ZTaEROTVZoTFNmV3RPZ3ZNTXU4Z3lhOVkxTXFtZVNP?oc=5",
-      "source": "Infobae",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-28T16:33:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "e249920e4c19e25e",
-      "cluster_sources": [
-        "Infobae"
-      ]
-    },
-    {
       "id": "ed02f27e0e82036d",
       "title": "Iniciativa no Rio Grande do Sul une peregrinação e espiritualidade",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZG5mejhGRm12eDZLUU5yUEE3Vl9CMnBCQmpzMkpvYkZleVZ0UnpHd2hPOVAySVl5NTVoN3hLd0J5RTNVTTlJRVZCenJPVW5oUFFHSWdvMzNEU2xBMXQ1QUFtWTAzbXhPbVFySWRPVGZTdzBnYmt1ZEZBX0NqRXJDMElMN1NrMy03SXpvbG9GZFVZS0kySXRGSjBBOTlJYkpPYl9KLWhVbG1GZw?oc=5",
@@ -66803,6 +66987,23 @@
       "cluster_id": "ed02f27e0e82036d",
       "cluster_sources": [
         "Notícias - Canção Nova"
+      ]
+    },
+    {
+      "id": "e249920e4c19e25e",
+      "title": "Messi mandará donaciones a afectados por inundaciones en Argentina tras carta de una niña",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEVEOEFIcWpJUTh4elRsQTdGNVFueGhyT2lKaklINVQ4d2pjOFJfTTFzTG9oVDU0RGxJMnByYmFSUzhidGFRa0tZcEl3WVdteHlYUW5tUkhITmdvUFc4dTVxVFdxWXRHc3Nud2ljY2dBMVpvSTQwZzRQVXJRVllyQVlwUTJvQ2JyY3NIbVp1STFOaHdVY09wZHVZMkNuRThyRjBiNkFuSmxzelJveXFhMnBxNnpCWUxET2NESktsZVBnTHFSUVBrSm05ZDZweFNRUDQwZ1lWQ3BJQdIB9AFBVV95cUxOZ21jbzRXQUdrdGRYbEIzRldDRHNwMEhXTDRvSS01d2ZEa2NoMWdiUGFObmdhN3g2RVU5czVKTDBGcmlWSlA2QV8ybFhTNjRDNWtqcTAydGpybWR4bTl0TDZyVUNDYXFqVnl6cFk0eWJYa1JZZG5GaGVGMkdOZzVXcVo4NktQYTNWUHp3UEJzU1VXdm9NNjRBR0ZhWGdiWlFlYnRvS3VfNUxTdGdnNVFFX0dscmtHTTRER2tLY0V6VmljN25TMFpydlkzV1Z2MzBCUmZJM1ZTaEROTVZoTFNmV3RPZ3ZNTXU4Z3lhOVkxTXFtZVNP?oc=5",
+      "source": "Infobae",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2026-12-28T16:33:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "e249920e4c19e25e",
+      "cluster_sources": [
+        "Infobae"
       ]
     },
     {
@@ -70163,6 +70364,23 @@
       ]
     },
     {
+      "id": "4c9319d7b794e741",
+      "title": "Lithuanian soprano rides in to rescue new Met production of Puccini's 'La Fanciulla del West'",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVU5mRE1JaXh0ZjZOVVI0MERZdEd5bzRRc3NBd25CTGFvcEtVZ3o5Qkpod252RXpHVlB6NG00VWhxZC1NXzJFcnkyeXhYTlkwM0F1cXVSQjZOc3R1UThScnRYbDhzdm9xNmpDanQ5NlctcmVkZVNoRDJXb3BDU0JBaDFfVmdudEs1anJTdzdaUXRLV05ISnc?oc=5",
+      "source": "AP News",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-28T15:21:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "4c9319d7b794e741",
+      "cluster_sources": [
+        "AP News"
+      ]
+    },
+    {
       "id": "55553314ec1087d5",
       "title": "Cuba to order US diplomats out, suspend flights returning Cubans from the US",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTW9jS19vZDU5VnMyOEV1blgyQjFVanVrMlpOYm1RSGt5WU9BTWRsTzdudVJ4a1Bab0JaQWM0RU5US0lzc21LeFJENjJaV21TMzRKN3ROVm5EeEhtR1lUUDFSdmt4NGJLWXZGRTJJUzdRaWVXaGR4Q0NXak5qeURSVExkWEZJa2c5LVkzMnRfeFJJSW1seU9UckJzeEp0RVBhMUdzeFQ1RXh1VWNvZW9RSWZidDM2NXo5aEJ3N1REMTlGeWlDaGN1VjVlcmp0dw?oc=5",
@@ -70176,23 +70394,6 @@
       "origin": "search",
       "byline_checked_at": "2026-12-28T22:50:44.803893+00:00",
       "cluster_id": "55553314ec1087d5",
-      "cluster_sources": [
-        "AP News"
-      ]
-    },
-    {
-      "id": "4c9319d7b794e741",
-      "title": "Lithuanian soprano rides in to rescue new Met production of Puccini's 'La Fanciulla del West'",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVU5mRE1JaXh0ZjZOVVI0MERZdEd5bzRRc3NBd25CTGFvcEtVZ3o5Qkpod252RXpHVlB6NG00VWhxZC1NXzJFcnkyeXhYTlkwM0F1cXVSQjZOc3R1UThScnRYbDhzdm9xNmpDanQ5NlctcmVkZVNoRDJXb3BDU0JBaDFfVmdudEs1anJTdzdaUXRLV05ISnc?oc=5",
-      "source": "AP News",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-28T15:21:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "4c9319d7b794e741",
       "cluster_sources": [
         "AP News"
       ]
@@ -70286,6 +70487,23 @@
       "cluster_id": "497e47dd09335b9e",
       "cluster_sources": [
         "The New York Times"
+      ]
+    },
+    {
+      "id": "af8eba06b07a6ea7",
+      "title": "Attacco Usa a Cuba: la voce della Chiesa all’Avana",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0dLZHNMM2JuLWdPY3FMVnBiT1BIWFZ5RGFicnYwNVBtOVNsaWticFA0T3gtcmdCb2RrQ21XclVFNm9yTmIzRTJJUk9aemZIdlZyejZxemQzbk1VS29JMzNjcWdhUW5QWTlPTnhXZkxUVE9xRUs5UEJzRkg5eDFiNGozaWlhaTQ0ZjM0Y0M5ZlNDazNYUU9TWWFkaTA5MGFDYk9aX3pwUGtDSVhudmxvczJjSmp1ZFIwYmlz?oc=5",
+      "source": "SIR - Servizio Informazione Religiosa",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-28T15:17:27+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "af8eba06b07a6ea7",
+      "cluster_sources": [
+        "SIR - Servizio Informazione Religiosa"
       ]
     },
     {
@@ -74686,7 +74904,7 @@
     {
       "id": "ff5e4314d267cede",
       "title": "Thousands of Catholics to Gather in San Antonio and Columbus, Ohio, for SEEK 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeW9jN3pOSjBFTm93Ums5MGtrbVhXQzlpcW5uQVA5eERBbUxHVU9TQW1QWjJfZXdsVlZOS0NlT1I4SERjeTh3ZHJyWF9XYWx5cHBXUHlDUi1jT1FTMVhUVVZmcmdBSUREaEpxTlhJU3BCamVjZFBjMFBLd2daUG1PV0t4bEtwd0lYUm1UNUJid2tiNzVkNXhxd0JxRFg0eGZfYXZDQnVka1IyMDZNVEpRM0dIdFl3eFlHQXd3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBZVnJ6dV9lN1Z2T3BnaFZpWmNLWkNxMjQ1RHV0UGtKQ290anZTdW9IclVXbW4wYzNLMGZuSWlRQnpJRVJkLVhma1RrWWt5THVqVmY1V1NZbWVJczQ1QjQ0dUUwVWNWQmhFcWp3ZW9zcFdIWjZxaEZSUVd0QXhXMDIydjNpcWI5ZEZsNktJVV9HUmItdUxGRnY4eDI3ekRYS0dvQ24yY3dwaFJKSDhv?oc=5",
       "source": "National Catholic Register",
       "country": "Stati Uniti",
       "language": "English",
@@ -80620,23 +80838,6 @@
       ]
     },
     {
-      "id": "dc8dd9363c40c247",
-      "title": "The party that went wrong: the birthday so embarrassing it took me 20 years to recover",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdk5EM0lKZUpDNEhOZzRxU3lhaFFtT0RkemotaENBcFYxMFRjMlRQb0wxTV94MDRPejdoS1RIS0wtMEJSUDlodXlZX1U2ckN5V0lDSDJ0QndOdVM5bE54dE5SZS1XY1ZmNnVfR3NmT2tBOHVsUWdlOFlIbUpPM19qUE1ub2tjR0hPOU13V3RfUnpUS211eVJEOHV5X3dNUFo1WV9ra1U1QlYwRU55cTJpX0w5d08xTkt1eU5SMHlhNVJCZGlHS0hsVW5oazRqM1VWek41SQ?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-28T12:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "dc8dd9363c40c247",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "eba0285c7d647b2d",
       "title": "« Hérode envoya tuer tous les enfants de Bethléem »",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VYXh2S29lU2dxb2dNcDNON04tWEllRkdRbmhJNEYwWnJ4S2lnbU1lbVJkSU5EYlBBbmtCNXRsaGRIRXFCTVIybV93VVJwcTlKdVRZUTBKM0hEUE5EdEt2cUhUMDZRb0JXZXc2Rw?oc=5",
@@ -80675,6 +80876,23 @@
       "cluster_id": "675f8d9574418304",
       "cluster_sources": [
         "domradio.de"
+      ]
+    },
+    {
+      "id": "dc8dd9363c40c247",
+      "title": "The party that went wrong: the birthday so embarrassing it took me 20 years to recover",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdk5EM0lKZUpDNEhOZzRxU3lhaFFtT0RkemotaENBcFYxMFRjMlRQb0wxTV94MDRPejdoS1RIS0wtMEJSUDlodXlZX1U2ckN5V0lDSDJ0QndOdVM5bE54dE5SZS1XY1ZmNnVfR3NmT2tBOHVsUWdlOFlIbUpPM19qUE1ub2tjR0hPOU13V3RfUnpUS211eVJEOHV5X3dNUFo1WV9ra1U1QlYwRU55cTJpX0w5d08xTkt1eU5SMHlhNVJCZGlHS0hsVW5oazRqM1VWek41SQ?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-28T12:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "dc8dd9363c40c247",
+      "cluster_sources": [
+        "The Guardian"
       ]
     },
     {
@@ -92860,23 +93078,6 @@
       ]
     },
     {
-      "id": "67a7d88ba28a6024",
-      "title": "Alicia González, psicóloga: \"Cuando una pareja habla de algo doloroso del pasado, la conversación puede necesitar algo más que repetir disculpas\"",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOExvcDNVNmRIcjBXYVhDNHU3ZGhTc1NtQld3VTFEVTZCakFELUZ6NFYyNFVseFZ2RVZhRjg2d2ptVHJyRDRkbGZWYUo0ODBWUUJ1UElIY0RlLVR1VDZlY3dvZEs4Vk1wdGUxUUtmOGFkbkF3QzdlYlB1RzRBR2s2dE5XR3VYam96dlppaGs1dDk1RHpucmRrZ2R3TnJleUlQNzExTV9CRmlPNDFVSmEyTDU2RkJ0SkRqTE44?oc=5",
-      "source": "El Confidencial",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-28T07:45:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "67a7d88ba28a6024",
-      "cluster_sources": [
-        "El Confidencial"
-      ]
-    },
-    {
       "id": "4e6efc2dcf59e271",
       "title": "US launches ‘precision strike’ against Cuba, Trump says",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3pObTVMUzJuYlZ6c0dZaVZPZ2FwTzhxQzYwdWRrOVAwcVZGeU9YTWdyR1o2YzRXVm9QUnlNbUpaTmVJQ3Z3X1FiVzJ2cEF6dUJXU1p2Z0txMWhTYjlxNUppazFGdUkyRmFNT3g0Y1VwdGphX3pkTUxlb3BhQk9LUUNnX2I?oc=5",
@@ -92898,6 +93099,23 @@
         "CNN",
         "The Guardian",
         "The Telegraph"
+      ]
+    },
+    {
+      "id": "67a7d88ba28a6024",
+      "title": "Alicia González, psicóloga: \"Cuando una pareja habla de algo doloroso del pasado, la conversación puede necesitar algo más que repetir disculpas\"",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOExvcDNVNmRIcjBXYVhDNHU3ZGhTc1NtQld3VTFEVTZCakFELUZ6NFYyNFVseFZ2RVZhRjg2d2ptVHJyRDRkbGZWYUo0ODBWUUJ1UElIY0RlLVR1VDZlY3dvZEs4Vk1wdGUxUUtmOGFkbkF3QzdlYlB1RzRBR2s2dE5XR3VYam96dlppaGs1dDk1RHpucmRrZ2R3TnJleUlQNzExTV9CRmlPNDFVSmEyTDU2RkJ0SkRqTE44?oc=5",
+      "source": "El Confidencial",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-28T07:45:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "67a7d88ba28a6024",
+      "cluster_sources": [
+        "El Confidencial"
       ]
     },
     {
@@ -97571,28 +97789,6 @@
       ]
     },
     {
-      "id": "d188daf1c51d7063",
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeTBwaWNRQk5KaGU3VlZYaHExakFxVmRGWFY2QUw2TlhGR0p1bGlaa2c0MVdxTmU3UTh5WWROMHBYMjF2VGY1dHN3d24weW41ZXJFNW91NTdhdG52WFg2Zm9Jc3NjM2tRWVd3RHJ0OF83M2JEUTJYc3QwR3NldVFUQU5YZWN4UGlNdDc2dE4zT3JkRVN2?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-27T20:46:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Sam Jones",
-      "article_url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T17:30:52.732042+00:00",
-      "author_url": "",
-      "cluster_id": "d188daf1c51d7063",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "a3ef915b7dde05fc",
       "title": "Uccide la moglie e il pm lo ferma per omicidio: 'Non ci sono elementi per il femminicidio'",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPYW0xTnFzQmQ4cGFrX1dYdFIwRGdhSXlBU1h3X0VjWmxsd3Jyby1mTVNYTm0yMzBMcmxrVi0xMUduZkZGaXJCVzBhMlU4cEllMWVvaHVxam5NM0VjU2NteTZBYkR6MHdULW42amYwdVZiWWNfMTNzVGRGLTJJQUxrSHcxS0s2cTVFbFFmV0hRX0VDQnh5VzBrbkthc2IzWlI1YnEwV3k5Y0Jnc3hsVXFkRjlvbTdwVnBhN2xMYkJZYlNYdjBBc1kweXVraU5fZ1JYdHYtYUZkOGNxRDZ0OVRFZDlZbkNqOE1GRHh5dEJSM0w4bWNFLUdIeNIB_gFBVV95cUxNSkRQbHNWNmh3TUJCUzdsY3RZYTl1S01kSW5LRUFTX0tzc0Fva2RhZFpCYW45aHNNN3VBeG9YMy1iY0UySjBNd1cyLUFrdk9YWWZoemlGVEpHYW1LUWVHZW90OVlmN2Vud1NaMlRHb2JSMXI2MVQwTFRicW10alN2Vkc5c3hWQ0tFWmxPTHRTaGlhMXpWRWZ0MFRpTTRnckdTbUttUDNrR0p6VEtsdkt0WDRIdUZPN09hMWg1RGF6NjRYUzhXOUk2R3kxRDdiZ3NYanExcWFobjVxNHQ2NXJZUlN2c1dDbC1DWmVkdF9TVS02UjludFI3SXFLekRfQQ?oc=5",
@@ -100418,24 +100614,6 @@
       ]
     },
     {
-      "id": "72c8e24561c83d8d",
-      "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjNpODU5N2RBQjlvT0V0ZEt2bUxaN1h5YkUzMDJuMnQyZVM1OURlOTBQM2ZweEZRTWltVFl6UVZCN2VsbzRlbVEyNHpNRnY4Z2x3QzJ1ZEdOOVRFLUFqVVhvRlI3dHkySjdvOWI1UUtEeWlIT1h1bDk5eEdlbVVsWF9PUnQ4ZUtISEtlMUFJLWhtQQ?oc=5",
-      "source": "AP News",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-27T18:39:39+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-27T18:50:56.971239+00:00",
-      "cluster_id": "72c8e24561c83d8d",
-      "cluster_sources": [
-        "AP News"
-      ]
-    },
-    {
       "id": "fab832d205021eb0",
       "title": "A Milano al corteo pro-Pal anche Siher: \"Ogni notte in prigione mostra che siamo sulla strada giusta”",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaEJEYzk0dVdQTjNfMGpMbFJhMFZFZVdsTV9JVVp0THYwazFfcnRaN3JZcWJ2SFZqYVo2eEEtV0JTTTkyc2N4Z2NJRTFoSkh5d0JEY3dzaDlYVExiaVhaUHZCeW9ZeWQzaDlrYzVXZjJuY1RrZ3M2dzFmOWpheFhwRjB6X2F1SDRFQXNtLWIxeFRxZFpMZHRNbDVEd1R6Ymd3NF9lX25uVzAxSGVScU9VTjVzYmVEc2JBRXZKS1pDcXNNM3I2S2VOSXVOMFRLWTY3V00tYm1iS1BKN1lxejhPajJlaF9adTNUNkpBVXJGcnVOeFJ5dTNUMFR3?oc=5",
@@ -101431,147 +101609,6 @@
       "cluster_sources": [
         "Catholic World Report",
         "iObserve"
-      ]
-    },
-    {
-      "id": "2e44da6702006107",
-      "title": "Late chaos as Celtic rescue point against Motherwell",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IcTdrU3E3ZlNOV1VDRmlrclZ5Z1B0WHdSMUtWQzBLV0l0bmpwTjNaWTBNd01IcWpDNFRpV0JPVGJMdzVSRGN6WTE5Tll1SUNHVTlRNUVoU1dLVXlh?oc=5",
-      "source": "BBC",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-27T18:02:39+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "2e44da6702006107",
-      "cluster_sources": [
-        "BBC"
-      ]
-    },
-    {
-      "id": "eed4506039d04b98",
-      "title": "Lluvias en Lima aumentarían su intensidad este lunes 28 de diciembre según Senamhi",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORE43OUVScUVodGtyQ2gzVTZYR1VjY1FiUHFvSFZQQW8walh5Z2c2LVltM3VROXJVaVc4RTBtRmFrMG5wbW0wOU85dTRuTlZYYTBFOFZseU96MXBOenpxdUZrZm9aSGhZTXRZQnVNVkNjNmxjaEdXdm9FZXduWmhwLUV3MWx4VDVGY3A3cUNZbkZSaUItOGJYN3pISHFLNXFDLThPenFJbUdjQUYtNm9sZXVONF84ZlZCRUdsQ2dzNlDSAdsBQVVfeXFMTVZ0dmpGMGJOcEZSbmlGcU8wb29PdnFva2hYTEtpM2ZwZER0dHN6VDZtUXFEQnpFcWcyWGdyODlTZ2xITU53cWtEVFJEX1F4NXVFbldTT1R2YjBha09CZGs4Wl82elRlcmNzMUNLNUpKZjJFVFpsaEVhWThISk5vdndPa1Zua0pjNWQzTWxlbG9RZzVGNkphV0R2eUhGbFVCZ1VFaWp6T0lyTmFydUx2dHB4OWZRTzd2N3ZiM3k1NGZ6cnhZT1JGRmJ2MGFRcG5jd0JhTldLRGFEOU1z?oc=5",
-      "source": "Infobae",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-27T18:02:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Renato Silva",
-      "article_url": "https://www.infobae.com/peru/2026/12/27/lluvias-en-lima-aumentarian-su-intensidad-este-lunes-28-de-diciembre-segun-senamhi/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-28T04:01:04.354564+00:00",
-      "author_url": "",
-      "cluster_id": "eed4506039d04b98",
-      "cluster_sources": [
-        "Infobae"
-      ]
-    },
-    {
-      "id": "ac62dce21ae52401",
-      "title": "'Extremely tight' - Yang denied by marginal offside call",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ab1M1Q3JkY2gxWUVQNmttSnhtVVladkk0UXR6MW9IRlpybHBIejhITU15R0JCOGxsTWQ5UVROSHh3dlE3X0lmbnFJYU1VQTVpZVF2ZkNVYU44eHJ5?oc=5",
-      "source": "BBC",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-27T18:01:41+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-27T22:01:02.621001+00:00",
-      "cluster_id": "ac62dce21ae52401",
-      "cluster_sources": [
-        "BBC"
-      ]
-    },
-    {
-      "id": "cb87620869cb2c7c",
-      "title": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcnBrUmU4Q1VrM0J2RFh5d2kyN2xndm53OEpCekc1OFlqSWVUNkF2dWliZHAxSjRWVVpQcFFiTm94TFA4RUVYOTI2RW10Z25MWW00aC1VcFdBdmtjMEtYYWY1VXNlb0lCWnMzM01GNG4ydmtBVWNhVXdGM3RqWlBtTUxMWmxpYlcwbVA2ZjdCZ2d4M1FER0dsYXljRFZnSlM1WWM2bUx4R2gxWExicXpIYTVKeHB0V1hyQzc2bW13RE4yUGRta3VxV0J6NmpySHo2aUl1b3VRMWN1bjhKcS1N0gHzAUFVX3lxTE5sNFBsT29oM1dEc0ZqS3BIZ1Jlbi0xTEhCS1ZydlM4UzhkNkVveFZSWEpqSXJNYnlyTld2SlE4NnMxVmRUX1FQQm1qcWhsQW9kdThpN0lDbzY2OF9PVUhKVFhudmZmV1ozbDVEWThsSDJWQUpILTdWX01SQXRsV3U0VVFVZFFNOTlpYVhBdW1TWFBJaW1abklnSlNKbGIwQWNLVEpYcHpzWFkwc3hJQ1JvLVQzRmtUWUk0dnZUT1RxUGRHbTU4SzRKVC1SRi1QZVQ2YzNraUhDWGpsT2RoZ0MtdUFjWU40WmJ6QnlUdzNIN2Nmaw?oc=5",
-      "source": "EL PAÍS",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-27T18:01:35+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "cb87620869cb2c7c",
-      "cluster_sources": [
-        "EL PAÍS"
-      ],
-      "byline_checked_at": "2026-12-28T22:01:04.867236+00:00"
-    },
-    {
-      "id": "32020ddcd222d66d",
-      "title": "Nancy Dupláa despidió a su papá con un conmovedor mensaje: “Ahora me pregunto qué hago”",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVd0WlZadUZrT2UwRV9TSXN5XzdKaXpZZWplUkN0bmZORGNGMnRpNmYzRFZrYzREUXFQaDNXQzkxUW1pdVV5NjU4QkZzZWx5dnJYbjRxTDlrd1IxSnJNWlhxNC1TbFpaQjEtR0M3WkNXaHNSMHc5UDVRWUI1YzQ0cFF1aExqR2lsOWVrVjNReU9xVkh1S2tLQWctSGFIWEZpUHJhdU9ROEgyallrbGZkdlg2U2h2ZXdSVmtCUm1wbEZ6Qm1BRGfSAdoBQVVfeXFMTk1fYk9rdDR5Tk1vdWpCa01NdDh1ZlAzM29xLXlpRk1kVWNQZ0IyWTd5eDdSdDl6OEE0WmFtSUlSOFdBSi1CUkNKd2NkV3c3VXZndHVjVGR4a2Y4cWdFUTZkLVo1aTZTZFNqM21Ec2ZINlYwLTMyMm1GdHVFVXhKbU9iMXpldjBQZk1nYnJselkyTm1wbDVKTmc1V2MwcUdCRG5yV1BvWjIxYVR4WDFTay1yQTlmQ1c2SVgxZk1HMFpXX0ViUThNLUJUdnZoeDB6SWVzSmVhWmRQVHc?oc=5",
-      "source": "TN",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2026-12-27T18:01:05+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Sabrina Sistro",
-      "article_url": "https://tn.com.ar/show/famosos/2026/12/27/nancy-duplaa-despidio-a-su-papa-con-un-conmovedor-mensaje-ahora-me-pregunto-que-hago/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T18:30:59.906252+00:00",
-      "author_url": "",
-      "cluster_id": "32020ddcd222d66d",
-      "cluster_sources": [
-        "TN"
-      ]
-    },
-    {
-      "id": "9ac8969eb9efd953",
-      "title": "Breviario Romano: sermone ed omelia per la festa dei Santi Innocenti Martiri",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTVqUncwbjlWRUcxeWNkWTUzZ3NqSzN1cXR3d1lnajJxNEtIcG5QUm9TNGFvQjRKdU16NzBhRFphdmpoSVZjU3h4cnFhaVdTS1p2cmFJZXRyeVIyUDgzX3o2OHphMC1ndTl1NHVCdmJTWFhRWUFVT0VHUTJUZWo3QlU5WHJBaGlJVEFQN19teDNCWVhPdWZzNGtoUkNPb0l0ZkNHckxJZVZjYUJRVWxHNDJ2b1BYRGVKcVE?oc=5",
-      "source": "Messainlatino.it",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-27T18:01:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Lorenzo V.",
-      "article_url": "https://blog.messainlatino.it/2026/12/breviario-romano-sermone-ed-omelia-per-la-festa-dei-santi-innocenti-martiri.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-27T18:30:59.906252+00:00",
-      "author_url": "",
-      "cluster_id": "9ac8969eb9efd953",
-      "cluster_sources": [
-        "Messainlatino.it"
-      ]
-    },
-    {
-      "id": "f2e43edc44c0062a",
-      "title": "¡EL PAPA LEÓN XIV CRITICA LA “HIPOCRESÍA” DE QUIENES PIDEN LA PAZ PERO QUIEREN LA GUERRA!",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdWV6X3BKX2Z0QWVZVTBRQUQ3aG1NV3N2U21lQy0taTNhZHNWOHJKdVJYckhyQk1GMWM5TWRUcDZBdkotWWJ0UlBqMGJUNnQzbW9OekMwbnlvMFh3NG5KUWlINHRlODdFX0lZTVMzRldiNnk4cG0zdkM1M0JnNTdBYVpsNXZtQ3BPVzM2U2JBQm9fTUE3cnpsVU5KMUVxdWtTZDdaeGFWQTlFTmh3LUx5WFJPYkVaT2pVeFl5eA?oc=5",
-      "source": "NOTIVER",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-27T18:00:51+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Editor86",
-      "article_url": "https://www.notiver.com/elplaneta/el-papa-leon-xiv-critica-la-hipocresia-de-quienes-piden-la-paz-pero-quieren-la-guerra/",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-28T22:30:53.365376+00:00",
-      "author_url": "",
-      "cluster_id": "f2e43edc44c0062a",
-      "cluster_sources": [
-        "NOTIVER"
       ]
     },
     {
@@ -102779,17 +102816,17 @@
       "article_url": "https://angelusnews.com/news/pope-leo-christmas-2026",
       "author_verified": true,
       "byline_checked_at": "2026-12-25T23:40:44.310968+00:00",
-      "vaticanist_ids": [
-        "138"
-      ],
-      "vaticanist_names": [
-        "Carol Glatz"
-      ],
       "author_url": "",
       "cluster_id": "076816824f72e97c",
       "cluster_sources": [
         "Angelus News",
         "CNN"
+      ],
+      "vaticanist_ids": [
+        "138"
+      ],
+      "vaticanist_names": [
+        "Carol Glatz"
       ]
     },
     {
@@ -105108,7 +105145,7 @@
       "source": "Vatican News",
       "group": "Testata",
       "count": 167,
-      "last_seen": "2026-12-30T02:04:18+00:00",
+      "last_seen": "2026-12-30T02:19:58+00:00",
       "item_ids": [
         "e9d2c771bcdd0be8",
         "1b3e5073a93f9c23",
@@ -105585,9 +105622,9 @@
       "count": 28,
       "last_seen": "2026-12-29T23:01:00+00:00",
       "item_ids": [
+        "26cd1082226e7d68",
         "90c1c145198c88fe",
         "b41b924b5aedb86e",
-        "26cd1082226e7d68",
         "a5ea54aead7fe303",
         "fd041a6c7a504229",
         "678c655cbd46c3a4",
@@ -105778,7 +105815,7 @@
       "country": "America Latina",
       "source": "TN",
       "group": "Testata",
-      "count": 57,
+      "count": 56,
       "last_seen": "2026-12-29T22:58:17+00:00",
       "item_ids": [
         "1641a4fb13c1b472",
@@ -105836,8 +105873,7 @@
         "9b9e77b50ad04b5c",
         "95f3a617a72db86a",
         "531a14c1fd5d4083",
-        "2e7a9c1a30b00622",
-        "32020ddcd222d66d"
+        "2e7a9c1a30b00622"
       ]
     },
     {
@@ -106178,6 +106214,7 @@
       "item_ids": [
         "37c0e0f1ae9c16b4",
         "ef732547754cfda6",
+        "298bebbdaf827dd9",
         "cd5e5d8fa3342ea6",
         "2b9ac6bf0e5061de",
         "61ec1ca0fd228d68",
@@ -106185,7 +106222,6 @@
         "8967f5e4bba9f3ad",
         "d512d287616a8a41",
         "b54f22c26f5d8940",
-        "298bebbdaf827dd9",
         "7effb447c203a851",
         "ccece4215653119c",
         "e36a8ab07569fab2",
@@ -106274,7 +106310,7 @@
       "country": "Italia",
       "source": "Messa in Latino",
       "group": "Testata",
-      "count": 14,
+      "count": 13,
       "last_seen": "2026-12-29T16:32:00+00:00",
       "item_ids": [
         "425a37bab5af3aa6",
@@ -106289,8 +106325,7 @@
         "db9fcb1fcad51811",
         "3ce80734426a7f4b",
         "ff232eb9cdcdd02b",
-        "79679d52e000e96d",
-        "9ac8969eb9efd953"
+        "79679d52e000e96d"
       ]
     },
     {
@@ -106493,7 +106528,7 @@
       "source": "France 24",
       "group": "Testata",
       "count": 6,
-      "last_seen": "2026-12-29T23:11:34+00:00",
+      "last_seen": "2026-12-30T01:11:47+00:00",
       "item_ids": [
         "a3efcaf10ca57095",
         "50301b9d3bc0c941",
@@ -106507,7 +106542,7 @@
       "country": "Spagna",
       "source": "El País",
       "group": "Testata",
-      "count": 84,
+      "count": 83,
       "last_seen": "2026-12-29T19:16:43+00:00",
       "item_ids": [
         "9d8b1268c07f2b40",
@@ -106592,8 +106627,7 @@
         "f923e884640ac6cf",
         "c5271a80d9483cdd",
         "ed0e820b239c1a26",
-        "4796d9b99bb53b35",
-        "cb87620869cb2c7c"
+        "4796d9b99bb53b35"
       ]
     },
     {
@@ -106733,13 +106767,14 @@
       "country": "Spagna",
       "source": "El Confidencial",
       "group": "Testata",
-      "count": 144,
+      "count": 145,
       "last_seen": "2026-12-29T22:51:00+00:00",
       "item_ids": [
         "da1d740d34926c1d",
         "9aabbefc6a74be0a",
         "e587ce0b702b3800",
         "789af2425d6a6592",
+        "a3ddd9c246ee8709",
         "3ce770fd7084fb4c",
         "1e6501ee247421c6",
         "4958983d3a3650a6",
@@ -106904,8 +106939,8 @@
         "bc0edf70a7399b06",
         "2a79004534a234e0",
         "977501fb0e046933",
-        "928afec8936cec0b",
         "33c2d80bdaaae71c",
+        "928afec8936cec0b",
         "0ddc7dd4ef745a33",
         "77cbd95b3733ff63",
         "a451f934f473c0df",
@@ -106964,7 +106999,7 @@
       "country": "America Latina",
       "source": "Infobae",
       "group": "Testata",
-      "count": 119,
+      "count": 118,
       "last_seen": "2026-12-29T21:54:00+00:00",
       "item_ids": [
         "a14a12276ddd18c9",
@@ -107083,7 +107118,6 @@
         "7d7c77d010b2a2ab",
         "1d4f1f743b677fd6",
         "f19a55b948c73953",
-        "eed4506039d04b98",
         "d3abeb22bd175705",
         "909518a530145dbb"
       ]
@@ -107092,9 +107126,10 @@
       "country": "Stati Uniti",
       "source": "EWTN News / ACI Prensa / National Catholic Register",
       "group": "Testata",
-      "count": 111,
-      "last_seen": "2026-12-30T00:38:28+00:00",
+      "count": 112,
+      "last_seen": "2026-12-30T01:14:17+00:00",
       "item_ids": [
+        "7dbaf0e0d24ccb7d",
         "baa5b03e5a44d535",
         "23b339cd6798e236",
         "763de2e8a394ae5b",
@@ -107212,7 +107247,7 @@
       "country": "Regno Unito",
       "source": "BBC",
       "group": "Testata",
-      "count": 72,
+      "count": 70,
       "last_seen": "2026-12-29T23:25:02+00:00",
       "item_ids": [
         "8fefa63075241e72",
@@ -107284,9 +107319,7 @@
         "4ab3058a5c4bf2ce",
         "a2cef6d93856d9fb",
         "78aa7b6e458af2ad",
-        "ba620ee68cd7a7db",
-        "2e44da6702006107",
-        "ac62dce21ae52401"
+        "ba620ee68cd7a7db"
       ]
     },
     {
@@ -107297,6 +107330,7 @@
       "last_seen": "2026-12-30T01:16:00+00:00",
       "item_ids": [
         "cbcf23d628a20328",
+        "633c7552d7dd45df",
         "d99621e4b4e0805b",
         "d51f4e089d4bfa3b",
         "658b79be4a56f0bb",
@@ -107396,8 +107430,8 @@
         "dfca2f810a534561",
         "43b250edfa0b3c03",
         "cda2300e84614ed3",
-        "4326104db6eaa7f3",
         "904f98bdbe8daf88",
+        "4326104db6eaa7f3",
         "221ed0d204a62391",
         "d86da72678578fe1",
         "ab986fade99594be",
@@ -107473,7 +107507,6 @@
         "98d1f48fabb0de1d",
         "47a00604a864acb8",
         "686cc2d0c82c68fc",
-        "d188daf1c51d7063",
         "6ef777e64f8bfe52",
         "3466106746826a62"
       ]
@@ -107540,7 +107573,7 @@
       "source": "The Times",
       "group": "Testata",
       "count": 117,
-      "last_seen": "2026-12-30T00:02:01+00:00",
+      "last_seen": "2026-12-30T01:00:02+00:00",
       "item_ids": [
         "943d50e4b574d93e",
         "c5f893f803b2db34",
@@ -107702,9 +107735,10 @@
       "country": "Francia",
       "source": "RCF Notre Dame",
       "group": "Testata",
-      "count": 19,
-      "last_seen": "2026-12-30T00:39:37+00:00",
+      "count": 20,
+      "last_seen": "2026-12-30T02:16:01+00:00",
       "item_ids": [
+        "182dec74dbf6ddee",
         "f0e39d601530bc20",
         "7129a126cccaf2ba",
         "e34f382f88112d8e",
@@ -107712,8 +107746,8 @@
         "3be813ca109bdcf4",
         "6cb7e4d188da0bf4",
         "4efa24f651a71dff",
-        "e8a855ed1eb00bb7",
         "f7ba92cb83a5fb10",
+        "e8a855ed1eb00bb7",
         "e50500229991f0c5",
         "d44787d833a25839",
         "7cf7d04ae7b1285d",
@@ -108192,6 +108226,7 @@
         "8b04e2e6ced204ec",
         "e6d73f22dec83afc",
         "8dc360f2f4312f7c",
+        "5dd8ac3489bbf541",
         "aee253022ab96702",
         "99dfed92647ca401",
         "4e84b40dcfad62f6",
@@ -108230,8 +108265,8 @@
         "e441ea9c2e1f881e",
         "9eab515253c3f83c",
         "badea37e3cfdb7cc",
-        "ddf570431245ac6f",
         "0dc42e95d8a99fab",
+        "ddf570431245ac6f",
         "84c3e884a5825232",
         "b24ffd19932d8e79",
         "beb10c5d3f5271da",
@@ -108255,6 +108290,7 @@
         "98e2079c4feacb44",
         "784dfe9ba829d15e",
         "0306ce64c877d370",
+        "1090edf3f8e24228",
         "39ea2bc45ac72925",
         "b3f5def7f4f24bbc",
         "e2878a5204a68cb2",
@@ -108280,7 +108316,6 @@
         "5d01d93a0cf07966",
         "bc5682561a6d7364",
         "bc0a20a282f1da01",
-        "df96889e443642d6",
         "79473b58a502e199",
         "7387ec138184a379",
         "b8f25d5a76accb22",
@@ -108303,8 +108338,8 @@
         "c74ff117c8f1b509",
         "007c1e9e27e9655c",
         "bac81d7fd04ca9a5",
-        "55553314ec1087d5",
         "4c9319d7b794e741",
+        "55553314ec1087d5",
         "8fc33da1c752ffb7",
         "3e4d6fdc4e0994da",
         "893cef36642cfcee",
@@ -108358,8 +108393,7 @@
         "85ef28e8ad74369e",
         "20722127f07826b5",
         "9d6537bc16dc1af9",
-        "c9becde250e728fc",
-        "72c8e24561c83d8d"
+        "c9becde250e728fc"
       ]
     },
     {
