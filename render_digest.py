@@ -1,6 +1,7 @@
 """Create the downloadable morning PDF with source links and Unicode fonts."""
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlparse
 from xml.sax.saxutils import escape
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
@@ -42,6 +43,9 @@ def write_pdf(edition, root):
         if number:
             story.append(PageBreak())
         story.append(Paragraph(escape(section['title']), heading))
+        if number == 0 and edition.get('editorial_note'):
+            story.append(Paragraph(escape(edition['editorial_note']), meta))
+            story.append(Spacer(1,3*mm))
         if not section['items']:
             story.append(Paragraph('Nessun articolo recente disponibile per questa sezione.', text_style))
         for item in section['items']:
@@ -50,10 +54,18 @@ def write_pdf(edition, root):
             blocks = [Paragraph(escape(byline+' · '+stamp.strftime('%d/%m, %H:%M')),meta)]
             if item.get('translation_note') or item.get('edition_note'):
                 blocks.append(Paragraph(escape(item.get('translation_note') or item['edition_note']),meta))
+            if item.get('editorial_label'):
+                blocks.append(Paragraph(escape(item['editorial_label']),meta))
             blocks.append(Paragraph(escape(item['title']),title))
             if item.get('summary'):
                 blocks.append(Paragraph(escape(item['summary']),text_style))
-            blocks.append(Paragraph('<link href="'+escape(item['url'], {'"':'&quot;'})+'" color="#173d70">Leggi l’articolo originale</link>',meta))
+            link_label = 'Apri l’articolo (Google News)' if urlparse(item['url']).hostname == 'news.google.com' else 'Leggi l’articolo originale'
+            blocks.append(Paragraph('<link href="'+escape(item['url'], {'"':'&quot;'})+'" color="#173d70">'+link_label+'</link>',meta))
+            for related in item.get('related_coverage', []):
+                if urlparse(related['url']).scheme not in {'http','https'}:
+                    continue
+                label = escape(related['source']+' — '+related['title'])
+                blocks.append(Paragraph('Altra copertura: <link href="'+escape(related['url'], {'"':'&quot;'})+'" color="#173d70">'+label+'</link>',meta))
             blocks.append(Spacer(1,4*mm))
             story.append(KeepTogether(blocks))
 

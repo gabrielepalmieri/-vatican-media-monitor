@@ -19,9 +19,12 @@ ROOT = Path(__file__).resolve().parent
 ROME = ZoneInfo('Europe/Rome')
 OUT = ROOT / 'digest.json'
 TRANSLATIONS = json.loads((ROOT/'digest_translations.json').read_text(encoding='utf-8')) if (ROOT/'digest_translations.json').exists() else {}
-SECTIONS = ('Attualità', 'Internazionale', 'Vaticano', 'Chiesa', 'Società', 'Cultura e idee')
-FORMAT_VERSION = 2
-ARTICLES_PER_SECTION = 5
+SECTIONS = ('Vaticano', 'Chiesa', 'Attualità', 'Internazionale', 'Società', 'Cultura e idee')
+# 30 headlines: 21 Vatican, 4 Church, 5 current affairs (70/13/17, close to 70/15/15).
+# These are ceilings rather than quotas: never fill an empty section with unrelated stories.
+SECTION_LIMITS = {'Vaticano': 21, 'Chiesa': 4, 'Attualità': 1, 'Internazionale': 2, 'Società': 1, 'Cultura e idee': 1}
+ARTICLES_PER_SECTION = max(SECTION_LIMITS.values())  # compatibility with older tests
+FORMAT_VERSION = 3
 PUBLISHERS = {
     'ANSA': ('ansa','agenzia ansa','ansa.it'),
     'Corriere della Sera': ('corriere della sera','corriere.it'),
@@ -49,7 +52,32 @@ PUBLISHERS = {
     'OSV News': ('osv news','our sunday visitor'),
     'The Pillar': ('the pillar','pillarcatholic.com'),
     'TGcom24': ('tgcom24',),
+    'InfoVaticana': ('infovaticana','infovaticana.com'),
+    'Silere non possum': ('silere non possum','silerenonpossum.com'),
+    'Aleteia': ('aleteia','aleteia.org'),
+    'EWTN News': ('ewtn','ewtn news','ewtnnews.com','ewtn news / aci prensa / national catholic register'),
+    'ACI Prensa': ('aci prensa','aciprensa.com'),
+    'ACI Digital': ('aci digital','acidigital.com'),
+    'National Catholic Register': ('national catholic register','ncregister.com'),
+    'National Catholic Reporter': ('national catholic reporter','ncronline.org'),
+    'Crux': ('crux','cruxnow.com'),
+    'Catholic Herald': ('catholic herald','the catholic herald','thecatholicherald.com'),
+    'Messa in Latino': ('messa in latino','messainlatino.it','blog.messainlatino.it'),
+    'Fides': ('fides','agenzia fides','fides.org'),
+    'AsiaNews': ('asianews','asianews.it'),
+    'Aiuto alla Chiesa che Soffre': ('aiuto alla chiesa che soffre','acninternational.org','acs-italia.org'),
+    'Vatican Report': ('vatican report','vaticanreport.com'),
+    'Sala Stampa della Santa Sede': ('sala stampa della santa sede','holy see press office','press.vatican.va'),
+    'EFE': ('efe','agencia efe','efe.com'),
+    'Nova': ('agenzia nova','agenzianova.com','nova'),
+    'El País': ('el país','el pais','elpais.com'),
+    'La Nación': ('la nación','la nacion','lanacion.com.ar'),
+    'Clarín': ('clarín','clarin','clarin.com'),
+    'Infobae': ('infobae','infobae.com'),
 }
+
+SPECIALIST = {'Vatican News', 'Sala Stampa della Santa Sede', 'Avvenire', 'AgenSIR', 'Famiglia Cristiana', 'I.MEDIA', 'InfoVaticana', 'Silere non possum', 'Aleteia', 'EWTN News', 'ACI Prensa', 'ACI Digital', 'National Catholic Register', 'National Catholic Reporter', 'Crux', 'The Pillar', 'Catholic Herald', 'Messa in Latino', 'Fides', 'AsiaNews', 'Aiuto alla Chiesa che Soffre', 'Vatican Report', 'La Croix', 'OSV News'}
+FOREIGN = {'Reuters','Associated Press','AFP','BBC News','The Guardian','Financial Times','The New York Times','The Washington Post','EFE','El País','La Nación','Clarín','Infobae'}
 
 def publisher_name(source):
     value = (source or '').casefold().strip()
@@ -60,6 +88,7 @@ FEEDS = (
     ('ANSA', 'Italiano', 'https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml'),
     ('la Repubblica', 'Italiano', 'https://www.repubblica.it/rss/homepage/rss2.0.xml'),
     ('Vatican News', 'Italiano', 'https://www.vaticannews.va/it.rss.xml'),
+    ('Vatican News', 'English', 'https://www.vaticannews.va/en.rss.xml'),
     ('Corriere della Sera', 'Italiano', 'https://www.corriere.it/rss/homepage.xml'),
     ('La Stampa', 'Italiano', 'https://www.lastampa.it/rss/copertina.xml'),
     ('ANSA', 'Italiano', 'https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml', 'Internazionale'),
@@ -117,21 +146,25 @@ def section_for(item):
     if item.get('kind') == 'social':
         return None
     hint = item.get('digest_hint')
+    if re.search(r'^papa\b|\b(?:vatican\w*|vatikan\w*|holy see|santa sede|pontific\w*|pope|papst|pape|prevost|leone xiv|leo xiv|leon xiv|(?:il|del|al|el|do) papa|papa (?:leone|leon|francesco)|conclave|angelus|curia|parolin|dicaster\w*|guardia svizzera|swiss guard|santa se|saint siege|saint-siege|heiligen stuhl|papa leao|leao xiv|consistor\w*|rupnik|becciu|ravelli|herranz|ratzinger|benedetto xvi|benedict xvi|benedicto xvi)\b', title):
+        return 'Vaticano'
     if re.search(r'\b(?:oroscopo|superenalotto|black friday|sconti|calciomercato|gossip|highlights|serie a|champions league|formula 1|motogp|tennis|basket|pallacanestro|pallavolo|rugby|juve|juventus|sinner|football|premier league)\b', title):
         return None
+    if re.search(r'\b(?:chiesa|chiese|church\w*|catholic\w*|cattolic\w*|vescov\w*|bishop\w*|dioces\w*|parroc\w*|sacerdot\w*|cardinal\w*|missionar\w*|sinod\w*|sinodale|religios\w*|caritas|ecumen\w*|cristian\w*|christian\w*|cei|obisp\w*|iglesia|eglise|evequ\w*|igrej\w*|bisp\w*|katholisch\w*|religious freedom)\b', title):
+        return 'Chiesa'
+    if hint == 'Chiesa':
+        return 'Chiesa'
     if hint == 'Cultura e idee' or re.search(r'\b(?:editorial\w*|filosof\w*|teolog\w*|saggio|saggi|letteratura|scrittor\w*|romanzo|romanzi|mostra|museo|musei|poesia|cultura|culturale|culturali|cinema|teatro|libri|libro|arte|artista|artisti|orchestra|essay|literature|museum\w*|philosoph\w*)\b', title):
         return 'Cultura e idee'
-    if re.search(r'\b(?:vatican\w*|vatikan\w*|holy see|santa sede|pontific\w*|pope|papst|pape|prevost|leone xiv|leo xiv|leon xiv|(?:il|del|al|el|do) papa|papa (?:leone|leon|francesco)|conclave|angelus|curia|parolin)\b', title):
-        return 'Vaticano'
-    if hint == 'Chiesa' or re.search(r'\b(?:chiesa|chiese|church\w*|catholic\w*|cattolic\w*|vescov\w*|bishop\w*|dioces\w*|parroc\w*|sacerdot\w*|cardinal\w*|missionar\w*|sinod\w*|sinodale|religios\w*|caritas|ecumen\w*|cristian\w*|christian\w*|cei|rupnik)\b', title):
-        return 'Chiesa'
     if re.search(r'\b(?:guerra|tregua|ucrain\w*|russia|putin|zelensk\w*|trump|gaza|israel\w*|hamas|libano|iran|teheran|kuwait|cina|shenzhen|siria|sudan|congo|libia|yemen|cuba|venezuela|argentina|peru|uruguay|brasile|colombia|messico|diplom\w*|unione europea|onu|nato|ceasefire|war|ukraine|china|russia|germany|france|united states|united nations|g7|g20)\b', title):
         return 'Internazionale'
     if re.search(r'\b(?:scuol\w*|student\w*|istruzione|universit\w*|sanita|salute|ospedal\w*|medic\w*|pover\w*|migrant\w*|immigra\w*|rifugiat\w*|diritt\w*|clima\w*|ambien\w*|famiglie|anzian\w*|giovan\w*|bambin\w*|disabili\w*|volontar\w*|solidar\w*|lavor\w*|pension\w*|violenza sulle donne|femminicid\w*|health|school\w*|education|poverty|refugee\w*|climate|children|rights|homeless\w*)\b', title):
         return 'Società'
-    if hint == 'Internazionale':
+    if hint == 'Internazionale' or re.search(r'/(?:esteri|mondo|world|international)/', item.get('url',''), re.I):
         return 'Internazionale'
     if re.search(r'\b(?:governo|parlament\w*|ministr\w*|premier|president\w*|elezion\w*|voto|manovra|econom\w*|pil|inflazione|giustizia|magistrat\w*|meloni|salvini|mattarella|politic\w*|election\w*|government|minister)\b', title):
+        return 'Attualità'
+    if re.search(r'\b(?:terremot\w*|alluvion\w*|incendi\w*|disastr\w*|blackout|emergenza|attentat\w*|earthquake|flood\w*|disaster|crisis|crisi)\b', title):
         return 'Attualità'
     return None
 
@@ -221,19 +254,19 @@ def select_sections(items, cutoff):
         preferred = bool(re.search(r'ansa|reuters|associated press|bbc|avvenire|corriere della sera|repubblica|vatican news|adnkronos|messaggero|tgcom', item['source'], re.I))
         repeated = min(int(item.get('cluster_size', 1)), 6)
         regional = (urlparse(item['url']).hostname or '').endswith('.repubblica.it') and (urlparse(item['url']).hostname or '') != 'www.repubblica.it'
-        return (-3 if regional else 0) + (8 if italian else 0) + (4 if preferred else 0) + (1 if item.get('summary') else 0) + repeated - age/4
+        return (-3 if regional else 0) + (3 if italian else 0) + (5 if item['source'] in SPECIALIST and item['section'] in {'Vaticano','Chiesa'} else 0) + (3 if preferred else 0) + (2 if item.get('summary') else 0) + 2*repeated - age/6
 
     source_counts = {name: {} for name in SECTIONS}
     candidates.sort(key=score, reverse=True)
-    international = next((x for x in candidates if x['section']=='Internazionale' and x['source'] in {'Reuters','Associated Press','BBC News','The Guardian','Financial Times','The New York Times','The Washington Post'}),None)
+    international = next((x for x in candidates if x['section']=='Internazionale' and x['source'] in FOREIGN),None)
     if international:
         candidates.remove(international)
         candidates.insert(0,international)
-    for source_cap in (1, 2, 3):
+    for source_cap in (1, 2, 3, 4):
         for item in candidates:
             section = item['section']
             bucket = groups[section]
-            if len(bucket) >= ARTICLES_PER_SECTION or item['url'] in seen_urls:
+            if len(bucket) >= SECTION_LIMITS[section] or item['url'] in seen_urls:
                 continue
             if source_counts[section].get(item['source'], 0) >= source_cap:
                 continue
@@ -250,6 +283,36 @@ def select_sections(items, cutoff):
             bucket.append({k: item[k] for k in ('id','title','url','source','published','language','author','summary','summary_origin','section','topic','cluster_id','original_title','original_summary','original_language','translation_note','edition_note') if k in item})
             seen_urls.add(item['url'])
             source_counts[section][item['source']] = source_counts[section].get(item['source'], 0)+1
+    # Retain alternative coverage without adding duplicate headlines to the edition.
+    for section, selected in groups.items():
+        for item in selected:
+            related, sources = [], {item['source']}
+            for other in sorted(candidates, key=lambda x: (x.get('language') != item.get('language'), x['source'] in FOREIGN), reverse=True):
+                if other['source'] in sources or other['url'] in seen_urls:
+                    continue
+                a, b = words(item['title']), words(other['title'])
+                same_cluster = bool(item.get('cluster_id') and item['cluster_id'] == other.get('cluster_id'))
+                same_title = normalized(item['title']) == normalized(other['title'])
+                overlap = len(a & b)
+                if not (same_cluster or same_title or (overlap >= 4 and overlap / max(1, min(len(a),len(b))) >= .7)):
+                    continue
+                related.append({k: other[k] for k in ('title','source','url','published')})
+                sources.add(other['source'])
+                if len(related) >= 2:
+                    break
+            if related:
+                item['related_coverage'] = related
+            title = normalized(item['title'])
+            if re.search(r'\b(?:indiscrezion\w*|anticipazion\w*|potrebbe|possibile|ipotesi|rumou?r\w*|reportedly|suena|podria|podria ser|presunto|pressent\w*)\b', title):
+                item['editorial_label'] = 'Anticipazione / da verificare'
+            elif re.search(r'\b(?:intervist\w*|editorial\w*|analisi|analysis|opinion|commento|commentary|entrevista|approfondiment\w*|dossier|saggio)\b', title):
+                item['editorial_label'] = 'Lettura consigliata · approfondimento'
+            elif re.search(r'\b(?:agenda|atteso|attesa|previsto|prevista|domani|prossim\w*|upcoming|will meet|programa)\b', title):
+                item['editorial_label'] = 'Agenda / da seguire'
+            elif section == 'Vaticano' and item['source'] == 'Sala Stampa della Santa Sede':
+                item['editorial_label'] = 'Fonte ufficiale'
+            elif re.search(r'\b(?:controvers\w*|accus\w*|polem\w*|process\w*|scandal\w*|allegation\w*)\b', title):
+                item['editorial_label'] = 'Tema critico · fonte attribuita'
     return [{'title': name, 'items': groups[name]} for name in SECTIONS]
 
 
@@ -265,7 +328,7 @@ def main(now=None):
         data = json.loads(OUT.read_text(encoding='utf-8'))
     except (OSError, ValueError):
         data = {'editions': []}
-    existing = next((e for e in data['editions'] if e.get('date') == target.isoformat() and e.get('format_version') == FORMAT_VERSION and e.get('pdf_url') and (ROOT/e['pdf_url']).is_file()), None)
+    existing = next((e for e in data['editions'] if e.get('date') == target.isoformat() and e.get('format_version', 0) >= 2 and e.get('pdf_url') and (ROOT/e['pdf_url']).is_file()), None)
     if existing:
         changed = False
         for section in existing.get('sections', []):
@@ -300,7 +363,8 @@ def main(now=None):
         list(pool.map(add_excerpt, [item for section in sections for item in section['items']]))
     edition = {'format_version':FORMAT_VERSION, 'date': target.isoformat(), 'available_at': available.isoformat(), 'prepared_at': now.isoformat(),
                'coverage_from': (cutoff-timedelta(hours=24)).isoformat(), 'coverage_to': cutoff.isoformat(),
-               'sections': sections, 'feeds': feed_status}
+               'sections': sections, 'feeds': feed_status,
+               'editorial_note': 'Selezione automatica da titoli, estratti e fonti pubbliche: priorità Vaticano (circa 70%), Chiesa (15%) e attualità (15%). Le quote sono indicative. Le altre coperture sono proposte da corrispondenze tra titoli, non conferme indipendenti.'}
     from render_digest import write_pdf
     write_pdf(edition, ROOT)
     data['editions'] = sorted([e for e in data['editions'] if e['date'] != target.isoformat()]+[edition], key=lambda e:e['date'], reverse=True)[:3]
