@@ -52,8 +52,37 @@
     }
     parent.append(document.createTextNode(value.slice(last)));
   }
+  // Editorial sections are optional: existing archived reports remain unchanged.
+  const editorialLabels = new Set([
+    'Papa, Santa Sede, Curia Romana e Vaticano',
+    'Chiesa nel mondo','Scenario internazionale','Da seguire','Letture consigliate','Limiti di verifica'
+  ]);
+  function editorialParts(report){
+    const lines=report.split(/\r?\n/), parts=[];
+    let part={heading:'',lines:[]};
+    for(const line of lines){
+      const m=line.match(/^#{2,3}\s+(.+?)\s*$/);
+      if(m&&editorialLabels.has(m[1])){
+        parts.push(part);part={heading:m[1],lines:[]};
+      }else part.lines.push(line);
+    }
+    parts.push(part);return parts;
+  }
   function reportNode(entry){
-    const el=element('div','mb-report');appendText(el,entry.report);return el;
+    const el=element('div','mb-report');
+    const parts=entry.status==='breaking'?[]:editorialParts(entry.report);
+    if(parts.length<2){appendText(el,entry.report);return el}
+    el.classList.add('mb-editorial');
+    for(const part of parts){
+      if(part.heading)el.append(element('h3','mb-editorial-heading',part.heading));
+      const body=part.lines.join('\n').trim();
+      if(body){
+        const section=element('div','mb-editorial-copy');
+        // Keep the entire report searchable, and use the existing safe link renderer.
+        appendText(section,body);el.append(section);
+      }
+    }
+    return el;
   }
   function validated(payload,date,breaking=false){
     if(!payload||payload.date!==date||!Array.isArray(payload.reports))throw Error('Invalid archive');
