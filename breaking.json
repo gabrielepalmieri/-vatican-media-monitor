@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-30T10:45:25.880068+00:00",
+  "updated_at": "2026-12-30T10:50:40.054162+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-30T10:45:25.880068+00:00"
+      "checked_at": "2026-12-30T10:50:40.054162+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-30T10:45:25.880068+00:00"
+      "checked_at": "2026-12-30T10:50:40.054162+00:00"
     }
   },
   "items": [
+    {
+      "id": "1dcb2d87cf90cb796c62",
+      "source": "BBC News",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T10:47:35+00:00"
+    },
     {
       "id": "bb93bcd02ca7c635c24a",
       "source": "BBC News",
@@ -136,13 +143,6 @@
       "title": "Hacker penetrano nella rete IA di Google e rubano il codice di Gemini",
       "url": "https://www.tgcom24.mediaset.it/tgtech/google-gemini-hacker-rubano-codice_120676600-202602k.shtml",
       "published": "2026-12-30T05:01:00+00:00"
-    },
-    {
-      "id": "1dcb2d87cf90cb796c62",
-      "source": "BBC News",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T03:43:45+00:00"
     },
     {
       "id": "1a07690c6013d6b7e4ce",
