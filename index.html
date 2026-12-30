@@ -69,6 +69,11 @@
     .mb-current{border-top:3px solid var(--gold)}
     .mb-meta{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 15px}
     .mb-report{max-width:90ch;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;font-size:15px}
+    .mb-editorial{white-space:normal}
+    .mb-editorial-copy{white-space:pre-wrap;overflow-wrap:anywhere}
+    .mb-editorial-heading{font-size:16px;line-height:1.35;color:var(--navy);margin:20px 0 8px;padding:12px 0 0;border-top:1px solid var(--line);font-weight:750}
+    .mb-editorial-heading:first-child{margin-top:0;border-top:0;padding-top:0}
+    .mb-editorial-heading + .mb-editorial-copy{margin-bottom:4px}
     .mb-report a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
     .mb-report strong{color:var(--blue)}
     .mb-badge{font-size:12px;font-weight:750;border-radius:99px;background:var(--soft);color:var(--blue);padding:4px 9px}
@@ -169,7 +174,7 @@
       </div>
       </div>
     </dialog>
-  <script src="media_briefing.js?v=3"></script>
+  <script src="media_briefing.js?v=4"></script>
   <script>
     (()=>{const dialog=document.getElementById('mediaBriefingPanel'),opener=document.getElementById('openMediaBriefing'),closer=document.getElementById('mbClose');opener.addEventListener('click',()=>{if(dialog.open)return;dialog.showModal();document.body.classList.add('mb-modal-open');window.MediaBriefing?.open()});closer.addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.classList.remove('mb-modal-open');window.MediaBriefing?.close();opener.focus()});})();
     (()=>{const more=document.getElementById('exportMore'),toggle=more.querySelector('summary');document.addEventListener('click',e=>{if(more.open&&!more.contains(e.target))more.open=false});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&more.open){more.open=false;toggle.focus();e.preventDefault()}});more.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{more.open=false;toggle.focus()}));})();
