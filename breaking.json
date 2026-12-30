@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-30T23:20:27.185358+00:00",
+  "updated_at": "2026-12-30T23:25:21.884534+00:00",
   "sources": {
     "TGcom24": {
       "ok": false,
-      "checked_at": "2026-12-30T23:20:27.185358+00:00"
+      "checked_at": "2026-12-30T23:25:21.884534+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-30T23:20:27.185358+00:00"
+      "checked_at": "2026-12-30T23:25:21.884534+00:00"
     }
   },
   "items": [
+    {
+      "id": "da4d9295b5a34aa9247e",
+      "source": "BBC News",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T23:17:53+00:00"
+    },
     {
       "id": "42520a00eee7e2389c8d",
       "source": "TGcom24",
@@ -360,13 +367,6 @@
       "title": "The end of the world? Why some experts are worried - and others aren't",
       "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T01:03:49+00:00"
-    },
-    {
-      "id": "0fbde0a62a4b700d2cd4",
-      "source": "BBC News",
-      "title": "US strike on Havana in maps and images",
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T13:34:52+00:00"
     }
   ]
 }
