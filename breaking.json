@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-31T05:00:43.580308+00:00",
+  "updated_at": "2026-12-31T05:05:23.699277+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-31T05:00:43.580308+00:00"
+      "ok": true,
+      "checked_at": "2026-12-31T05:05:23.699277+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-31T05:00:43.580308+00:00"
+      "checked_at": "2026-12-31T05:05:23.699277+00:00"
     }
   },
   "items": [
+    {
+      "id": "482f9f7bd2629451133a",
+      "source": "TGcom24",
+      "title": "Epstein, indagine in New Mexico: \"Fbi avrebbe potuto indagare abusi nel 2011\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/caso-epstein-indagine-new-mexico-fbi-indagare-abusi-2011_120713670-202602k.shtml",
+      "published": "2026-12-31T05:01:00+00:00"
+    },
     {
       "id": "866429e6665786efd1d7",
       "source": "BBC News",
@@ -339,13 +346,6 @@
       "title": "Filorussi: droni ucraini su bus e case in regione di Zaporizhzhia, due morti e 12 feriti",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-30-dicembre_120680777-202602k.shtml",
       "published": "2026-12-30T07:07:00+00:00"
-    },
-    {
-      "id": "d62b2f34e1d317d0dbb0",
-      "source": "TGcom24",
-      "title": "Arabia Saudita, raid contro la raffineria di petrolio di Jazan",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-30-dicembre_120681788-202602k.shtml",
-      "published": "2026-12-30T06:30:00+00:00"
     },
     {
       "id": "edcb991e970185fc55fa",
