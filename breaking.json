@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-31T00:50:27.495474+00:00",
+  "updated_at": "2026-12-31T00:55:22.368465+00:00",
   "sources": {
     "TGcom24": {
       "ok": false,
-      "checked_at": "2026-12-31T00:50:27.495474+00:00"
+      "checked_at": "2026-12-31T00:55:22.368465+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-31T00:50:27.495474+00:00"
+      "checked_at": "2026-12-31T00:55:22.368465+00:00"
     }
   },
   "items": [
+    {
+      "id": "2ffd4453f7997b6553f6",
+      "source": "BBC News",
+      "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T00:51:48+00:00"
+    },
     {
       "id": "da4d9295b5a34aa9247e",
       "source": "BBC News",
@@ -87,13 +94,6 @@
       "title": "Mattarella promulga la legge di Bilancio 2027",
       "url": "https://www.tgcom24.mediaset.it/politica/sergio-mattarella-promulga-legge-bilancio-manovra_120705509-202602k.shtml",
       "published": "2026-12-30T18:30:00+00:00"
-    },
-    {
-      "id": "2ffd4453f7997b6553f6",
-      "source": "BBC News",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T18:09:22+00:00"
     },
     {
       "id": "d0720bc4babc5172c920",
