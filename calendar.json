@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T12:45:44.344749+00:00",
+  "updated_at": "2026-12-31T02:35:08.731356+00:00",
   "timezone": "Europe/Rome",
   "un_source": "https://unric.org/it/giornate-internazionali-onu/",
-  "un_verified_at": "2026-12-30T12:45:44.344749+00:00",
+  "un_verified_at": "2026-12-31T02:35:08.731356+00:00",
   "un_observances": [
     {
       "title": "Giornata mondiale del Braille",
@@ -1918,17 +1918,6 @@
     }
   ],
   "days": {
-    "2026-12-29": {
-      "saints": [
-        {
-          "title": "San Tommaso Becket, vescovo di Canterbury, martire",
-          "url": "https://www.vaticannews.va/it/santo-del-giorno/12/29/san-tommaso-becket--vescovo-di-canterbury--martire.html"
-        }
-      ],
-      "un": [],
-      "un_available": true,
-      "holy_see": []
-    },
     "2026-12-30": {
       "saints": [
         {
@@ -2542,6 +2531,22 @@
         }
       ],
       "un": [],
+      "un_available": true,
+      "holy_see": []
+    },
+    "2027-02-04": {
+      "saints": [
+        {
+          "title": "San Giuseppe da Leonessa, sacerdote cappuccino",
+          "url": "https://www.vaticannews.va/it/santo-del-giorno/02/04/san-giuseppe-da-leonessa--sacerdote-cappuccino.html"
+        }
+      ],
+      "un": [
+        {
+          "title": "Giornata internazionale della fratellanza umana",
+          "url": "https://www.un.org/en/observances/human-fraternity"
+        }
+      ],
       "un_available": true,
       "holy_see": []
     }
