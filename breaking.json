@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-31T23:45:25.909722+00:00",
+  "updated_at": "2026-12-31T23:50:25.875378+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-31T23:45:25.909722+00:00"
+      "checked_at": "2026-12-31T23:50:25.875378+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-31T23:45:25.909722+00:00"
+      "checked_at": "2026-12-31T23:50:25.875378+00:00"
     }
   },
   "items": [
+    {
+      "id": "2a44e96005b7f71f2541",
+      "source": "BBC News",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T23:49:15+00:00"
+    },
     {
       "id": "914e7e66aaedeb167f52",
       "source": "TGcom24",
       "title": "Crans-Montana, un anno dopo: il minuto di silenzio di Mediaset e Rai",
       "url": "https://www.tgcom24.mediaset.it/mondo/crans-montana-un-anno-dopo-commemorazioni-2027_120738184-202602k.shtml",
       "published": "2026-12-31T23:30:00+00:00"
-    },
-    {
-      "id": "2a44e96005b7f71f2541",
-      "source": "BBC News",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T23:26:28+00:00"
     },
     {
       "id": "b4430a7bbacba1ce67e4",
@@ -402,13 +402,6 @@
       "title": "New Dune film to be released in China despite cancellation of premiere",
       "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T12:51:21+00:00"
-    },
-    {
-      "id": "15e68fb775b1b0375efc",
-      "source": "BBC News",
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T11:50:23+00:00"
     }
   ]
 }
