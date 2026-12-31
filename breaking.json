@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-31T18:05:47.025327+00:00",
+  "updated_at": "2026-12-31T18:10:21.690434+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-31T18:05:47.025327+00:00"
+      "checked_at": "2026-12-31T18:10:21.690434+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-31T18:05:47.025327+00:00"
+      "checked_at": "2026-12-31T18:10:21.690434+00:00"
     }
   },
   "items": [
+    {
+      "id": "4c9d629eb503c85e1f2b",
+      "source": "TGcom24",
+      "title": "Mattarella emana il decreto sulla proroga degli aiuti all'Ucraina",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-31-dicembre_120713887-202602k.shtml",
+      "published": "2026-12-31T18:05:00+00:00"
+    },
     {
       "id": "ad05f08bed66bdaf3221",
       "source": "BBC News",
@@ -264,13 +271,6 @@
       "published": "2026-12-31T05:30:00+00:00"
     },
     {
-      "id": "f91c6aee5363ae6f27b9",
-      "source": "TGcom24",
-      "title": "Epstein, indagine in New Mexico: \"Fbi avrebbe potuto indagare abusi nel 2011\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/caso-epstein-indagine-new-mexico-fbi-indagare-abusi-2011_120713670-202602k.shtml",
-      "published": "2026-12-31T05:00:00+00:00"
-    },
-    {
       "id": "0cbdc256ae9bba6b069a",
       "source": "BBC News",
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -409,13 +409,6 @@
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T08:25:19+00:00"
-    },
-    {
-      "id": "edcb991e970185fc55fa",
-      "source": "BBC News",
-      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T06:10:02+00:00"
     }
   ]
 }
