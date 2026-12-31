@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-31T23:05:18.659417+00:00",
+  "updated_at": "2026-12-31T23:10:21.659391+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2026-12-31T23:05:18.659417+00:00"
+      "ok": true,
+      "checked_at": "2026-12-31T23:10:21.659391+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-31T23:05:18.659417+00:00"
+      "checked_at": "2026-12-31T23:10:21.659391+00:00"
     }
   },
   "items": [
+    {
+      "id": "b4430a7bbacba1ce67e4",
+      "source": "TGcom24",
+      "title": "Serbia, niente Capodanno a Belgrado e altre città: \"Fondi destinati a Baric\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/serbia-capodanno-belgrado-baric_120738181-202602k.shtml",
+      "published": "2026-12-31T23:05:00+00:00"
+    },
     {
       "id": "d8aa83e52b44e15e5817",
       "source": "TGcom24",
@@ -262,13 +269,6 @@
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
       "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T11:08:35+00:00"
-    },
-    {
-      "id": "007a59f7fc31cfe50dae",
-      "source": "TGcom24",
-      "title": "Bologna, scontri durante lo sgombero di un rave in ex caserma: usato l'idrante",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/bologna-sgombero-rave-ex-caserma-stamoto_120724895-202602k.shtml",
-      "published": "2026-12-31T10:55:00+00:00"
     },
     {
       "id": "866429e6665786efd1d7",
