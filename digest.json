@@ -1,6 +1,543 @@
 {
   "editions": [
     {
+      "format_version": 3,
+      "date": "2026-12-31",
+      "available_at": "2026-12-31T07:00:00+01:00",
+      "prepared_at": "2026-12-31T05:40:33.121800+00:00",
+      "coverage_from": "2026-12-30T05:40:33.121800+00:00",
+      "coverage_to": "2026-12-31T05:40:33.121800+00:00",
+      "sections": [
+        {
+          "title": "Vaticano",
+          "items": [
+            {
+              "id": "6798c9e2fcd662ed",
+              "title": "Max, un cachorro acogido en la familia pontificia",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3g2emYteUt0V3I0YndpYWpqOEdieWEyMXBXbkdOenRWalIzMXNjOWk1ZFRSNUw2ZXZsS1pHbjc5b0d6ckFvNEdoMlVxRWtXdnNBdFhjQ1U1S3VXSDhReUI5MTV6b3gtWk5BV01KTm1nZEJVdTY3S3ZJNDhBVDBqU3FfY2J5cTNlR01OenBHTFVIOXBYNlpwUXE5Q3dMVDE0UGsw?oc=5",
+              "source": "Vatican News",
+              "published": "2026-12-30T21:55:00+00:00",
+              "language": "Español",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "079867950c512963"
+            },
+            {
+              "id": "fd2d1e5e9c645345",
+              "title": "Pope urges US, Cuba to put Cuban people's well-being first following missile strike",
+              "url": "https://www.ncronline.org/pope-urges-us-cuba-put-cuban-peoples-well-being-first-following-missile-strike",
+              "source": "National Catholic Reporter",
+              "published": "2026-12-30T21:00:13+00:00",
+              "language": "English",
+              "author": "Josephine Peterson",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "245a3c4676cfae51",
+              "related_coverage": [
+                {
+                  "title": "Pope urges US, Cuba to put Cuban people’s well-being first following missile strike",
+                  "source": "OSV News",
+                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDFTNXNSOXkzR2h1d3A3SElTSEFXc1Q1TTA1V3VGOHFpNWQ4SloxODhFcFVIbHMydGZrbW1vWWVYUGNqWWtPdUt6ZHg4UnNhOG1oUmstLVhuakg5dGIza2ZaRVBwcVNuay11TVlOeXZoMVpXZzcyZ2VpNTRiNnpPU3RrSk1ldVJWb1lHSVIxZDJHdEFjMUlkdXhOSEptVnNwcDFKSjhkaTJ5QQ?oc=5",
+                  "published": "2026-12-30T15:10:00+00:00"
+                }
+              ],
+              "summary": "Pope Leo XIV said he has been following the situation in Cuba with \"deep concern\" and urged the U.S. and Cuba to \"avert any initiative that could further worsen the difficult conditions of a people already severely tested by a profound…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "153eb40225512030",
+              "title": "León XIV pide a EE. UU. y Cuba un diálogo «sincero y constructivo» para evitar una escalada",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUjlhWXBMaDFWak1tdW92MXRHRTZMaFJ1cWRXU2toVVMwbXJBYVdpa3dVTDhwQTJJMlpuTlZmMHB0S1ZUX29hY1FJemI4TlBDM0NXNFJYdFQwOUVFckRid0ZTSUU5dXVLWWVFTmN4ZmNuak1JbGRFY2dkSUFVSGpuZnJrblZ3cmVWdmRJMFk4bmZnOFpjWkprYjltTzd6dlF1MGhwMC1IdTRzTDZJaVFQdHlCUzltZ1lDS2hTWm9oVVczUQ?oc=5",
+              "source": "InfoVaticana",
+              "published": "2026-12-30T19:20:00+00:00",
+              "language": "Español",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "08088482c5cb47b1"
+            },
+            {
+              "id": "7f25a0e405a6817a",
+              "title": "El Papa León XIV acepta renuncia del cardenal de Rabat, investigado por presuntos abusos",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSDZmdG1GNnhUaGRVQmdYQ1h5Mmw1OHRkTXR0d1BKWUpsSVBTTVhtMkZyTjZpVDVsMVV5YXFzVDYxc2tocm1MVWVja0I5WnBjdGRIUmZQa21oOXMtbmNlanhkeFdYVHBrV2duVF9NZl9COFQyanJMUVR2c1VFWlBtdlU3dkJyVENOdjFUNTVDUjEtXzQzX09DOERndXhobGxLNVM4QktBbElFc1Bxdl94Z2RrUkJlTFBLUl9MRHFJRDRjUQ?oc=5",
+              "source": "EWTN News",
+              "published": "2026-12-30T12:51:00+00:00",
+              "language": "Español",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "6aa74c00f19b104f",
+              "related_coverage": [
+                {
+                  "title": "El Papa acepta la renuncia del arzobispo de Rabat, investigado por abusos sexuales",
+                  "source": "El País",
+                  "url": "https://elpais.com/sociedad/2026-12-30/el-papa-acepta-la-renuncia-del-arzobispo-de-rabat-investigado-por-abusos-sexuales.html",
+                  "published": "2026-12-30T15:51:45+00:00"
+                },
+                {
+                  "title": "León XIV acepta la renuncia del español Cristóbal López Romero como arzobispo de Rabat por presuntos abusos",
+                  "source": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/30/leon-xiv-acepta-la-renuncia-del-espanol-cristobal-lopez-romero-como-arzobispo-de-rabat-por-presuntos-abusos/",
+                  "published": "2026-12-30T21:30:00+00:00"
+                }
+              ]
+            },
+            {
+              "id": "d45c4233ff7eb49a",
+              "title": "Papa Leone invita a un “dialogo costruttivo” tra Stati Uniti e Cuba",
+              "url": "https://www.ansa.it/sito/videogallery/mondo/2026/12/30/papa-leone-invita-a-un-dialogo-costruttivo-tra-stati-uniti-e-cuba_31f9542b-f09a-4b45-a6c3-39d922d33f2e.html",
+              "source": "ANSA",
+              "published": "2026-12-30T14:05:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "032bd4764b0531df",
+              "related_coverage": [
+                {
+                  "title": "Cuba, l'appello di Papa Leone XIV a Stati Uniti e L'Avana: «Urgente il dialogo, basta violenza»",
+                  "source": "Il Messaggero",
+                  "url": "https://www.ilmessaggero.it/video/vaticano/papa_leone_xiv_cuba_stati_uniti_appello_pace_dialogo-9978501.html",
+                  "published": "2026-12-30T13:01:25+00:00"
+                },
+                {
+                  "title": "Papa Leone invita a un “dialogo costruttivo” tra Stati Uniti e Cuba",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://stream24.ilsole24ore.com/video/mondo/papa-leone-invita-un-dialogo-costruttivo-stati-uniti-e-cuba/AJqL7r0C",
+                  "published": "2026-12-30T14:26:28+00:00"
+                }
+              ],
+              "summary": "\"Il bene del popolo cubano deve orientare ogni decisione\" (ANSA)",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "e7c9cd79c5797941",
+              "title": "Pope Leo XIV calls for urgent talks between the United States and Cuba",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlBJR1pXaURHM1JuUDBRdnFFRnp4N0NmT2xDTzZGbEtPVjdKa3NDeGNaRHVDWmhGRUd0V2MyUVVGSjVQU2Z3X3E5am1qbDlrcGloaUZHMEs0TkZjMXhvOHU1Ql9HMkJHTDV2SVZQQVducTl2WUtUT0xKOE1YQ0JIZDZWSFd4M0xMTjk2anhWUWJ4U1M1WV9PbGtaSXBTNzVpclBpRVVSTElEcC1XQ2ZPMzRPVXNPb0FNSGZ0ZVBiR2ZnV2ZBRWhJ?oc=5",
+              "source": "Associated Press",
+              "published": "2026-12-30T12:53:00+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "18d950434e3659f6"
+            },
+            {
+              "id": "389e53ae42beaad3",
+              "title": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE?oc=5",
+              "source": "Reuters",
+              "published": "2026-12-30T12:37:04+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "18c02026650af819",
+              "editorial_label": "Tema critico · fonte attribuita"
+            },
+            {
+              "id": "4fbf86b187d0b96e",
+              "title": "Cuba, Papa Leone XIV: «Serve dialogo, no all'escalation. ​​Il bene del popolo cubano orienti ogni decisone»",
+              "url": "https://www.ilmessaggero.it/vaticano/cuba_stati_uniti_papa_leon_xiv_no_escalation_ultime_notizie-9978495.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-30T12:57:45+00:00",
+              "language": "Italiano",
+              "author": "Redazione Web",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "2a34d8ddaf99f884",
+              "related_coverage": [
+                {
+                  "title": "Cuba, Papa: \"Bene popolo cubano orienti ogni decisione, favorire dialogo\"",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://stream24.ilsole24ore.com/video/mondo/cuba-papa-bene-popolo-cubano-orienti-ogni-decisione-favorire-dialogo/AJusLm0C",
+                  "published": "2026-12-30T14:22:14+00:00"
+                }
+              ],
+              "summary": "Papa Leone XIV si è detto profondamente preoccupato per la situazione in corso",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "2b2b3dfb2f92a088",
+              "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+              "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+              "source": "The Guardian",
+              "published": "2026-12-30T22:31:00+00:00",
+              "language": "English",
+              "author": "Rory Carroll",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "037f1957590858d7",
+              "summary": "First US pope says wellbeing of Cuban people should be prioritised, in first public response to strike on naval shipyard",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "3d15c7828d821159",
+              "title": "Obsèques du cardinal Herranz : Léon XIV rend hommage au discret serviteur de sept papes –",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdlRYaE1oYzF4Z1M5MDFhX0d4WlpmOHg0N2x6Mlp6MXRoR3AzUzYtbDJKaGsySEVmWDVOR0ZFWTZwcUtfbXZYZVRodGZpQlYzUUtXS2tfVDFPUkZ3YVV0RElHVDBiaTM1bnJENkFFdXZsZ0xnRXIwMnRLbWxuV182UzZkNVNBSG5CMmhUOXFPOVpQZk11aDVxRnVRR0V1QzZuMENYVnFpWDRTUQ?oc=5",
+              "source": "I.MEDIA",
+              "published": "2026-12-30T15:48:50+00:00",
+              "language": "Français",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "3d15c7828d821159",
+              "related_coverage": [
+                {
+                  "title": "Obsèques du cardinal Julián: Léon XIV salue un serviteur discret et dévoué de l’Église",
+                  "source": "Vatican News",
+                  "url": "https://www.vaticannews.va/fr/pape/news/2026-12/obseques-cardinal-julian-leon-xiv-salue-serviteur-discret-devoue.html",
+                  "published": "2026-12-30T16:22:50+00:00"
+                }
+              ]
+            },
+            {
+              "id": "99ea94a48d4e807e",
+              "title": "El papa León XIV recibió un regalo sorpresa: Max, un cachorro",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1Ewb19XcnNHNml5S1Zpb1ZRUG1FTllVWXNmMTl6TFlic0dSM1ZYMG5XQVlEdVE1a1pGaHZjYzh3YnZWNEZ0aFE5cTFUS3liX2I4LXhyMThGQWxaMDRhTHpHbnlmeU5FTF9ENUFxdHBSNy05NUxtamo1dDJKWTFPMHM5eFptakE?oc=5",
+              "source": "The New York Times",
+              "published": "2026-12-30T20:01:53+00:00",
+              "language": "Español",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "16705d865d91058a"
+            },
+            {
+              "id": "9ed4ac32eb72671e",
+              "title": "LE MAGNIFFICHE CRONICHE DI ROMA di mons. Eleuterio Favella: sulla donazione a Papa Leone XIV di Max, un cane di razza chow chow di sei mesi",
+              "url": "https://blog.messainlatino.it/2026/12/le-magniffiche-croniche-di-roma-di-mons-eleuterio-favella-sulla-donazione-a-papa-leone-xiv-di-max-un-cane-di-razza-chow-chow-di-sei-mesi.html",
+              "source": "Messa in Latino",
+              "published": "2026-12-30T18:31:00+00:00",
+              "language": "Italiano",
+              "author": "Lorenzo V.",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "5680c31e50a5e6ca",
+              "summary": "Per tramite del suo segretario diacono Ambrogio Fidato abbiamo ricevuto la seguente segnalazione cronichistica da S.E.R. Mons. Eleuterio Favella. La «magniffica cronica di Roma» si riferisce alla donazione destinata a Papa Leone XIV, da…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "70847a23c0c9ebb6",
+              "title": "Un secolo con Benedetto XVI. «Fu attaccato perché era originale. I suoi scritti attraggono i giovani»",
+              "url": "https://www.avvenire.it/chiesa/un-secolo-insieme-a-ratzinger-benedetto-xvi-attaccato-perche-originale-oggi-i-suoi-scritti-attraggono-i-giovani_117779",
+              "source": "Avvenire",
+              "published": "2026-12-30T11:51:00+00:00",
+              "language": "Italiano",
+              "author": "Giacomo Gambassi",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "70847a23c0c9ebb6",
+              "summary": "Domani l'anniversario della morte di Joseph Ratzinger e la Messa nella Basilica Vaticana. Al via il centenario del Pontefice teologo nato il 16 aprile 1927. Don Regoli, presidente della Fondazione vaticana a lui intitolata: «Un…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "c1f5f21e9c901425",
+              "title": "Spanish cardinal resigns post during Vatican investigation into allegations of sexual abuse",
+              "url": "https://www.osvnews.com/spanish-cardinal-resigns-post-during-vatican-investigation-into-allegations-of-sexual-abuse/",
+              "source": "OSV News",
+              "published": "2026-12-30T17:50:17+00:00",
+              "language": "English",
+              "author": "Josephine Peterson",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "343f046aed01860e",
+              "editorial_label": "Tema critico · fonte attribuita",
+              "summary": "The archbishop of Rabat, Morocco, resigned amid a Vatican investigation into allegations of sexual misconduct involving adult women.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "c7fb2b5416cbfc20",
+              "title": "Città Del Vaticano: tutte le notizie",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGNWLUk0cVdJVU5wSmNmSWlOSDV3TFNuV24xdkNRa0dvaFYwck5ZSEQ1bDRDRURGSWxQVHY4Tms0N1VodkRHVHpfVmYyYWVIZlJGcHlRb0I1VWtlY1VHOGpabXBjajhGTndvUXpxME0zWlplM3AtYTJTX1pkQVFrbjFFUGp0TmtLUnpQY3E5N3YteXpU?oc=5",
+              "source": "la Repubblica",
+              "published": "2026-12-30T19:17:42+00:00",
+              "language": "Italiano",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "5b9c14832ca0ad4d"
+            },
+            {
+              "id": "9ab31726ca2a5d3a",
+              "title": "Papa Leone all’Angelus denuncia: «Si chiede la pace",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaklFdFk0bkJnSXVCT3ZzZG91WnhJMU9xVUxPWDNxTEItUTU4anNxdjUzZXk5bTlHcWlIU1VVTEdzTElXcExKalhacm9TRHFMRFpFalk5dG1NOXYtbFlKcnRhYzhIZngySFF4YVNMUlc5NVBnVTFuaWZHYWFTMm1YM0Ita1lpZERsek4zWHlHZ1hnY0dRanRLdndQRjBoYWZYTkNBcE1DQ0xadw?oc=5",
+              "source": "Famiglia Cristiana",
+              "published": "2026-12-30T16:52:08+00:00",
+              "language": "Italiano",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "9ab31726ca2a5d3a"
+            },
+            {
+              "id": "fba04e2b02fe8307",
+              "title": "Pape Moussa Fall - Metz - Profilo | Corriere della Sera",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11OFVLM3dXellGWVRZSG1KdFdxbHRFUFhlZ25uQ2tUM1NzRGduUk1Db1JxSHgweHRaM2Q5YllQYWRwZFo1OUxUSk5uR1pNTThNX1hKSTl6ZnVaSUFTZ2Y3dGtNZGYwWWJ4cFhPRkp0aV9kZ3RJRFFPQjB0dw?oc=5",
+              "source": "Corriere della Sera",
+              "published": "2026-12-31T01:51:04+00:00",
+              "language": "Italiano",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "fba04e2b02fe8307"
+            },
+            {
+              "id": "87865b222b685d40",
+              "title": "Leone XIV ai vescovi: ricordatevi che siete padri dei vostri sacerdoti",
+              "url": "https://silerenonpossum.com/it/leone-xiv-vescovi-sacerdoti-sacerdozio/",
+              "source": "Silere non possum",
+              "published": "2026-12-30T12:33:57+00:00",
+              "language": "Italiano",
+              "author": "Silere Non Possum",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "87865b222b685d40",
+              "summary": "Nell’ultima udienza generale dell’anno, Leone XIV parla del sacerdozio, della solitudine dei preti e delle responsabilità dei vescovi verso il clero.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "c1c4685404140bdb",
+              "title": "Leão XIV aceita renúncia de arcebispo de Rabat, investigado por supostos abusos",
+              "url": "https://www.acidigital.com/noticia/71781/leao-xiv-aceita-renuncia-de-arcebispo-de-rabat-investigado-por-supostos-abusos",
+              "source": "ACI Digital",
+              "published": "2026-12-30T17:17:00+00:00",
+              "language": "Português",
+              "author": "ACI Digital, Victoria Cardiel",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "4dc275192f72e09f",
+              "summary": "O cardeal Cristóbal López Romero renunciou ao seu ministério em julho, depois de receber denúncias de suposto comportamento inadequado com mulheres adultas.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f348118a042ecdf8",
+              "title": "Pope Leo summarizes Vatican II teaching on priesthood",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVpRUFhrT3pSNU12czRCaTBUaUowaUNXODc2WmNvcG9INjF0RGdCTG9wUjdiazEyVkZjTm41U1pUZ2NPTTRkYmluUllTc3pUNHpCdHoySE1mRW5ZdEJRSFhXQTZ4RlFRTjhDZVlTa2xBbHdKUmNTUU81XzRCa1NKSmVvV0N0M3lqN2lBTnZn?oc=5",
+              "source": "Aleteia",
+              "published": "2026-12-30T12:40:34+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "d39b33243632b4c4"
+            },
+            {
+              "id": "9541ed6ae4ccf2ad",
+              "title": "Pope Leo appeals for dialogue between US and Cuba",
+              "url": "https://thecatholicherald.com/article/pope-leo-appeals-for-dialogue-between-us-and-cuba",
+              "source": "Catholic Herald",
+              "published": "2026-12-30T12:00:00+00:00",
+              "language": "English",
+              "author": "Michael Haynes ",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "9541ed6ae4ccf2ad",
+              "summary": "The Pontiff noted his ‘deep concern’ following US missile strikes on Cuba this week",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Chiesa",
+          "items": [
+            {
+              "id": "4c585e70c244450a",
+              "title": "Chi sono i 21 missionari e operatori pastorali uccisi nel 2026. L'Africa è il continente più colpito",
+              "url": "https://www.avvenire.it/chiesa/chi-sono-i-21-missionari-e-operatori-pastorali-uccisi-nel-2026-lafrica-e-il-continente-piu-colpito_117818",
+              "source": "Avvenire",
+              "published": "2026-12-30T20:10:00+00:00",
+              "language": "Italiano",
+              "author": "Tommaso Piccoli",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "2937453d2c93c6b5",
+              "summary": "Il rapporto annuale dell'Agenzia Fides fotografa le violenze contro chi è impegnato al servizio delle comunità cristiane. Tra le vittime un vescovo, nove sacerdoti, una religiosa e dieci laici. Dal 2001 sono 647 gli operatori pastorali…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f1d9a39743af2599",
+              "title": "“Donne Chiesa Mondo”: bambine soldato, due volte vittime",
+              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/donne-chiesa-mondo-bambine-soldato-osservatore-romano.html",
+              "source": "Vatican News",
+              "published": "2026-12-30T10:41:00+00:00",
+              "language": "Italiano",
+              "summary": "Il mensile de L’Osservatore Romano dedica il numero di gennaio al dramma dell’infanzia colpita dalle guerre in varie parti del pianeta. Un focus approfondisce la sorte delle ragazzine rapite dai ribelli africani, rifiutate e…",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            },
+            {
+              "id": "954b095c0f163158",
+              "title": "Fides contabiliza 21 misioneros y agentes pastorales asesinados en 2026, entre ellos el obispo de Quelimane y nueve sacerdotes",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wRGlhUWhWN1QxNUl4bDg5OWRVYTc4WTM4cklqOHJLbEQzSDZiWkZiYjJYbHZTVlBCRmFEYnA4M3BoakpKU09fcWNKX3VVT2hJY0kwdGxRMk8yMzRVWjM1VExybUNWWDRCZGJTVWNmU0M2bWpTNzZVdG9rN18?oc=5",
+              "source": "InfoVaticana",
+              "published": "2026-12-31T04:23:00+00:00",
+              "language": "Español",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "8139ed76ae7eb5a6"
+            },
+            {
+              "id": "bfa63aa49d5baace",
+              "title": "Un Vescovo statunitense esemplare, che aveva instaurato la pace liturgica nella sua Diocesi",
+              "url": "https://blog.messainlatino.it/2026/12/un-vescovo-statunitense-esemplare-che-aveva-instaurato-la-pace-liturgica-nella-sua-diocesi.html",
+              "source": "Messa in Latino",
+              "published": "2026-12-30T18:14:35+00:00",
+              "language": "Italiano",
+              "author": "Lorenzo V.",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "a225eaa6b579022d",
+              "summary": "Vi proponiamo – in nostra traduzione – la lettera 1450 pubblicata da Paix Liturgique il 29 dicembre, in cui Christian Marquant, Presidente dell’associazione Oremus-Paix Liturgique (contact@veilleurs-paris.fr), riassume e commenta…",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Attualità",
+          "items": [
+            {
+              "id": "c2f61deee0aded66",
+              "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html",
+              "source": "ANSA",
+              "published": "2026-12-31T01:29:37+00:00",
+              "language": "Italiano",
+              "summary": "Verdetto di primo grado per riciclaggio, colpevoli undici persone e undici assolte",
+              "summary_origin": "feed",
+              "section": "Attualità",
+              "topic": "Attualità"
+            }
+          ]
+        },
+        {
+          "title": "Internazionale",
+          "items": [
+            {
+              "id": "4cde75a1bd592a13",
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC News",
+              "published": "2026-12-31T05:26:06+00:00",
+              "language": "English",
+              "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "e37cd4e670d6b3dc",
+              "title": "Guterres: con l’attacco a Cuba violato il diritto internazionale",
+              "url": "https://www.vaticannews.va/it/mondo/news/2026-12/usa-cuba-consiglio-sicurezza-onu-guterres-violazione-diritto.html",
+              "source": "Vatican News",
+              "published": "2026-12-30T12:59:21+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "3e425bc4fbddb611",
+              "summary": "\"La forza della legge deve prevalere sulla legge della forza\". Il monito del segretario generale delle Nazioni Unite, António Guterres, ha aperto la ...",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Società",
+          "items": [
+            {
+              "id": "e0cd1538adf41f12",
+              "title": "Mattarella e le anticipazioni del discorso di fine anno: tra le parole fiducia, giovani e pace per il 2027",
+              "url": "https://www.ilmessaggero.it/politica/mattarella_discorso_fine_anno_anticipazioni_parole-9978974.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-30T23:12:48+00:00",
+              "language": "Italiano",
+              "author": "Andrea Bulleri",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "6e1c8a19bced0294",
+              "related_coverage": [
+                {
+                  "title": "La fiducia, i giovani e la pace: l’anticipazione del 12esimo discorso di fine 2026 di Mattarella",
+                  "source": "la Repubblica",
+                  "url": "https://www.repubblica.it/politica/2026/12/30/news/discorso_mattarella_fine_anno_temi-425836344/",
+                  "published": "2026-12-30T16:55:21+00:00"
+                },
+                {
+                  "title": "“Ritrovare la fiducia e perseguire la pace”: le anticipazioni del discorso di fine anno del Presidente Mattarella",
+                  "source": "Il Giornale",
+                  "url": "https://www.ilgiornale.it/news/quirinale/ritrovare-la-fiducia-e-perseguire-la-pace-le-anticipazioni-del-discorso-di-fine-anno-del-presidente-mattarella/",
+                  "published": "2026-12-30T20:36:59+00:00"
+                }
+              ],
+              "editorial_label": "Anticipazione / da verificare",
+              "summary": "Nel messaggio di questa sera l’appello contro le guerre e la legge del più forte. La scelta del tono «personale»",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Cultura e idee",
+          "items": [
+            {
+              "id": "60339f882bae54a1",
+              "title": "La poesia del 2027, dalle primarie che finiscono pari e patta al mare che sforna caciucco",
+              "url": "https://www.repubblica.it/cultura/2026/12/31/news/la_poesia_del_2027_michele_serra_dalle_primarie_al_mare_che_sforna_caciucco-425836506/",
+              "source": "la Repubblica",
+              "published": "2026-12-31T00:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Piccoli tiktoker crescono, la verità sulla sfida Conte-Schlein, un caldo terminale. E poi lo scenario internazionale. Ecco i versi che anticipano i prossimi dodici mesi",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            }
+          ]
+        }
+      ],
+      "feeds": [
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "la Repubblica",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Corriere della Sera",
+          "ok": true
+        },
+        {
+          "source": "La Stampa",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "AgenSIR",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "The Guardian",
+          "ok": true
+        }
+      ],
+      "editorial_note": "Selezione automatica da titoli, estratti e fonti pubbliche: priorità Vaticano (circa 70%), Chiesa (15%) e attualità (15%). Le quote sono indicative. Le altre coperture sono proposte da corrispondenze tra titoli, non conferme indipendenti.",
+      "pdf_url": "rassegne/rassegna-2026-12-31.pdf"
+    },
+    {
       "format_version": 2,
       "date": "2026-12-30",
       "available_at": "2026-12-30T07:00:00+01:00",
@@ -923,471 +1460,6 @@
         }
       ],
       "pdf_url": "rassegne/rassegna-2026-12-29.pdf"
-    },
-    {
-      "format_version": 2,
-      "date": "2026-12-28",
-      "available_at": "2026-12-28T07:00:00+01:00",
-      "prepared_at": "2026-12-28T05:40:31.659974+00:00",
-      "coverage_from": "2026-12-27T05:40:31.659974+00:00",
-      "coverage_to": "2026-12-28T05:40:31.659974+00:00",
-      "sections": [
-        {
-          "title": "Attualità",
-          "items": [
-            {
-              "id": "4646fb8f16c01877",
-              "title": "Sondaggi politici, crescono Fratelli d’Italia e Pd (e Vannacci aggancia Avs): ecco la sfida tra le coalizioni",
-              "url": "https://www.ilmessaggero.it/politica/sondaggi_politici_ultimi_dati_pd_meloni_schlein_vannacci_lega_centrodestra_campo_largo-9971543.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-28T04:57:35+00:00",
-              "language": "Italiano",
-              "author": "Marta Giusti",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "4646fb8f16c01877",
-              "summary": "L'ultima rilevazione di Termometro Politico mostra una risalita del partito di Elly Schlein, resta stabile il Movimento 5 Stelle. Sale il centrodestra",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "c2cb36eeaabcdb0a",
-              "title": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_9c035802-97dc-4345-9000-0d620356774c.html",
-              "source": "ANSA",
-              "published": "2026-12-27T20:10:20+00:00",
-              "language": "Italiano",
-              "summary": "Lo afferma la missione di osservatori Crta",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "648f10a6909c7cb0",
-              "title": "Danno erariale, scudo ai politici: “Pagheranno i contribuenti”",
-              "url": "https://www.repubblica.it/politica/2026/12/28/news/danno_erariale_scudo_politici-425829363/",
-              "source": "la Repubblica",
-              "published": "2026-12-28T00:00:00+00:00",
-              "language": "Italiano",
-              "author": "Giacomo Salvini",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "648f10a6909c7cb0"
-            },
-            {
-              "id": "9eca3a56e97edfe318b2",
-              "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
-              "url": "https://www.tgcom24.mediaset.it/politica/voto-fuorisede-in-arrivo-finestra-revoca-se-election-day_120576774-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-27T13:55:00+00:00",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "summary": "Voto fuorisede, in arrivo finestra per la revoca. Iscritti fino al 31 dicembre ma si potrà cambiare fino a 7 giorni dall'indizione.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "e8246c4f324fc1cd",
-              "title": "Il governo cerca la quadra sugli aiuti a Kiev: sì al decreto, ma stop alle nuove armi. Il nodo Lega",
-              "url": "https://www.avvenire.it/politica/decreto-ucraina-il-nodo-di-fine-anno-e-il-gelido-si-della-lega_117661",
-              "source": "Avvenire",
-              "published": "2026-12-27T09:30:00+00:00",
-              "language": "Italiano",
-              "author": "Vincenzo R. Spagnolo",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "e8246c4f324fc1cd",
-              "summary": "In vista del Cdm di martedì, il 14esimo, l’Ucraina continua a dividere anche il centrodestra. Salvini propone una formula di mediazione (con toni che paiono essersi ammorbiditi). Tajani si mostra fiducioso: «Sapremo trovare una…",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Internazionale",
-          "items": [
-            {
-              "id": "5fb0a309ed8f446c",
-              "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-28T04:52:41+00:00",
-              "language": "English",
-              "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "220db59981f54cc9",
-              "title": "Trump, la minaccia a Cuba: “Produce droni e missili, è l’occasione per liberarla”",
-              "url": "https://www.repubblica.it/esteri/2026/12/28/news/trump_minaccia_cuba_repubblicani_lo_frenano_pentagono_finisce_fondi-425829263/",
-              "source": "la Repubblica",
-              "published": "2026-12-28T00:00:00+00:00",
-              "language": "Italiano",
-              "author": "Massimo Basile",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "220db59981f54cc9"
-            },
-            {
-              "id": "0f716356725511c4",
-              "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html",
-              "source": "ANSA",
-              "published": "2026-12-27T21:48:28+00:00",
-              "language": "Italiano",
-              "summary": "'Consento però a questa sconsiderata legge di procedere'",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "382b02f1c052f4e9",
-              "title": "La guerra fredda dei chip: Trump ora teme per Taiwan. Il ruolo della Cina nei Caraibi",
-              "url": "https://www.ilmessaggero.it/mondo/guerra_fredda_chip_trump_taiwan_cina_caraibi-9973656.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-28T00:08:43+00:00",
-              "language": "Italiano",
-              "author": "Anna Guaita",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "382b02f1c052f4e9",
-              "summary": "In Florida atterrati 22 aerei cisterna. Gli Usa vogliono impedire che l’Avana diventi un avamposto di Pechino. Che potrebbe reagire occupando l’isola nel Pacifico",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "a3d1c43300c1b27c",
-              "title": "Per Meloni record longevità: da Ucraina e Iran a referendum e conti pubblici, un 2026 sulle montagne russe",
-              "url": "https://www.adnkronos.com/politica/governo-meloni-2026_lLJjM52w4Xd1MpbWh7QlU",
-              "source": "Adnkronos",
-              "published": "2026-12-27T23:04:29+00:00",
-              "language": "Italiano",
-              "author": "Redazione Adnkronos",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "a3d1c43300c1b27c",
-              "summary": "Un 2026 da 'stop and go' quello di Giorgia Meloni: da Ucraina e Iran a referendum e conti pubblici",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Vaticano",
-          "items": [
-            {
-              "id": "7c2483755966de76",
-              "title": "Il Papa ha un cane e si chiama Max: è un cucciolo di chow chow",
-              "url": "https://www.repubblica.it/vaticano/2026/12/27/news/papa_leone_cane_max_bianco_chow_chow-425829034/",
-              "source": "la Repubblica",
-              "published": "2026-12-27T18:44:00+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "093e09a4836719b8"
-            },
-            {
-              "id": "6f56c537b2c8a668",
-              "title": "Il Papa, adulti offrano ai giovani modelli di vita solidi e affidabili",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/il-papa-adulti-offrano-ai-giovani-modelli-di-vita-solidi-e-affidabili_11a587f3-fcd7-4e73-a5ea-4b5c08590bc8.html",
-              "source": "ANSA",
-              "published": "2026-12-27T16:23:00+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "1386691a753dfd1d",
-              "summary": "\"Leggere questa pagina biblica oggi\" sulla Santa Famiglia \"ci invita a riflettere su quanto è importante vivere la fede nelle nostre famiglie, e sulla responsabilità che ciò comporta per ciascuno di noi. (ANSA)",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "741c1eb610570825",
-              "title": "Anche un gattino all'Angelus di Papa Leone in Piazza San Pietro",
-              "url": "https://www.ilmessaggero.it/video/invista/anche_un_gattino_all_angelus_di_papa_leone_in_piazza_san_pietro-9973405.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-27T15:43:48+00:00",
-              "language": "Italiano",
-              "author": "Redazione Web",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "1a677ed52bb23fb9",
-              "summary": "(Agenzia Vista) Vaticano, 27 dicembre 2026 Un tenero gattino partecipa all'Angelus di Papa Francesco portato dalla sua proprietaria in Piazza San Pietro. Fonte: Agenzia Vista / Alexander Jakhnagiev",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "bc86555162fcbfe3",
-              "title": "Mattarella al Papa: il Natale ricorda che la pace è frutto di scelte consapevoli",
-              "url": "https://www.vaticannews.va/it/papa/news/2026-12/mattarella-messaggio-natale-papa-leone-xiv.html",
-              "source": "Vatican News",
-              "published": "2026-12-27T22:05:19+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "bc86555162fcbfe3",
-              "summary": "Nel messaggio inviato a Leone XIV per la Natività del Signore, il presidente della Repubblica italiano auspica che in questi giorni festosi e solenni, ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "5f2c00c061ed3268",
-              "title": "In Vaticano arriva Max, il cagnolino di papa Leone",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGZpQWhZN0FndzBDVTdoaVJCZk91QkFLRnhjMzktOHJqMU92a1FoZC1mMDUzQU9vM01wY0tqYTBQbTNadlRpMEFwbkRPNnhqY20yckIyWExHTUVTLUVfZml6ZGtTV2JsZUcySjBEVGpIbTdHbzJRaHpBTS1MYVZKSWhfcDJKeHh3MkI5d1pJLVBMSjZoWDU3dFNlRGdHQdIBaEFVX3lxTE9VdE5sRVU5UVpNU3dQRjBVSmhPdjlqZ2l1T05xVlBQeDg0eFE1YjFFdy1kNnhxTE12eWF0RGZEeUFFMUVEamdBaTRjN3U2cmN1Z2tLN24wSU1qMWIxeUJfVlFjRWhIZ0VM?oc=5",
-              "source": "TGcom24",
-              "published": "2026-12-27T19:40:56+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "5f2c00c061ed3268"
-            }
-          ]
-        },
-        {
-          "title": "Chiesa",
-          "items": [
-            {
-              "id": "0d236905b72d9dd1",
-              "title": "Il presepe in una scuola di Trastevere che unisce Cristianesimo e Islam. E fa discutere",
-              "url": "https://www.ilmessaggero.it/roma/senzarete/presepe_islam_cristianesimo_scuola_roma_trastevere-9973680.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-27T23:30:41+00:00",
-              "language": "Italiano",
-              "author": "Pietro Piovani",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "0d236905b72d9dd1",
-              "summary": "Nelle scuole romane ragazzi cattolici e musulmani sono vicini di banco, e dunque era sembrata una bella iniziativa quella della scuola media De Andrè-via Bezzi, a Trastevere. Fra i lavori...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "5a918e9c59a376bd",
-              "title": "Kharkiv, il vescovo: in tempo di guerra, la gente si stringe ai sacerdoti",
-              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/vescovo-vasyl-tuchapets-kharkiv-sacerdoti-guerra-natale.html",
-              "source": "Vatican News",
-              "published": "2026-12-27T23:04:29+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "5a918e9c59a376bd",
-              "summary": "Nella città ucraina martellata, prima della tregua natalizia dagli attacchi russi, la vita delle comunità non si ferma. Alla vigilia di Natale, il ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "5e6da0f006cfc521",
-              "title": "«Io, cardinale, ho conosciuto la miseria. Adesso aiuto seminaristi e giovani poveri»",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjAwNENZdlgzNERvb2V6WjE5UEpwdnJBY2RSVkVNV2ZHV2tKODdPWGxwcEJfaXY1SHk5ZmU0WGNhcl9EcUdTUTNkZlUtdDh5Q09TLTBWZW5va3lGR1BMdlB5bG90X0VLVDAzSTF6UTdEQmxpbzJXUjFRaXE5TnpIN0VlTjBRNEpJZS1jOU5PclpWazEydlBfZjJRVXRfT2ExVTdoalBKTlFsSEJVR2YxZ0tQeGdWSkY0M3ZrQVZaR0xTa0dVeXI3M1prN2ZQeVdSMmptODAtWmRfR28?oc=5",
-              "source": "Avvenire",
-              "published": "2026-12-27T22:56:37+00:00",
-              "language": "Italiano",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "5e6da0f006cfc521"
-            },
-            {
-              "id": "031e8a96b251e049",
-              "title": "Telepredicatori: quando il cristianesimo diventa un varietà",
-              "url": "https://www.corriere.it/spettacoli/cinema-serie-tv/26_dicembre_27/telepredicatori-quando-il-cristianesimo-diventa-un-varieta-ebacc920-ac3a-46c2-9b0d-309ae9ae6xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-27T19:26:00+00:00",
-              "language": "Italiano",
-              "author": "Aldo Grasso",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "031e8a96b251e049",
-              "summary": "Su Netflix il documentario «Primetime Preacher$» racconta quella stagione: si vende salvezza in cambio di un commercio",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "740064dccbd235b7",
-              "title": "Il Capodanno perfetto a tavola? Con le ricette di Cristiano Tomei",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFVsUTl1cXQzZlpPNEdORGw5clJfLWxCTmtvSDZ6QnJ1Zlpta3MyX1VzYVVQcTdCbzg2dS1ibmZTOW1QOWdsbW95RWdyQXZpUVNfRld1blhmM3VtdFp2YTJqSnJnWlZTZFhaUzZqdUJCdnJMc1JUV3FFVGVzUGZLQ3ZxMjZOUlZWSklabVRSOE9GUy1VM1RmamlkTnU0aWZOUGFUSEpzNEM?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-27T09:01:00+00:00",
-              "language": "Italiano",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "740064dccbd235b7"
-            }
-          ]
-        },
-        {
-          "title": "Società",
-          "items": [
-            {
-              "id": "b3e5ae7712097c7ef1af",
-              "title": "Femminicidio Torino, il marito si è consegnato spontaneamente alla polizia",
-              "url": "https://www.tgcom24.mediaset.it/cronaca/torino-donna-morta-casa-femminicidio_120591452-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-28T05:24:00+00:00",
-              "section": "Società",
-              "topic": "Società",
-              "summary": "Femminicidio a Torino, dove una donna di circa 60 anni è stata trovata senza vita in casa: il marito si è consegnato alla polizia.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "c1caa857456f951f",
-              "title": "Pensioni 2027, scatta la clausola salva-rivalutazione: come evita (e a chi) di perdere gli aumenti",
-              "url": "https://www.ilmessaggero.it/economia/schede/pensioni_clausola_salva_rivalutazione_come_funziona_aumenti_soglie-9971394.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-28T03:28:21+00:00",
-              "language": "Italiano",
-              "author": "Gi.Gio.",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "c1caa857456f951f",
-              "summary": "La manovra approvata dalla Camera conferma il meccanismo di salvaguardia per chi supera di poco le soglie della perequazione",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "6055ada1f376c01a",
-              "title": "Lite in piazza fra giovani per la droga, gravissimo un 23enne",
-              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
-              "source": "ANSA",
-              "published": "2026-12-27T22:00:00+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "0b3fbd51d369b5be",
-              "summary": "L'episodio nel cremonese. 15enne accoltellato a Forlì vicino alla pista di pattinaggio (ANSA)",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "1f997a7933cd1845",
-              "title": "Non c’è pace senza la libertà. Ai gazebo col coraggio del diritto",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjVOX3N1Y1BkcU9Oc2VkYmx3MGI2Mk1mMGxOOWZJV0d0LS1JWFVZd3dfLUFvbVJXQV9LTnVGVjMwU3BXQjBoQm94WnBCZXBMRmg1OVh2NzVnX1RGQ0QzbVZndjJicWVHeWM5dWtiaklTWUFQeHMxTjhwWW1PYmw1Z1ljRy1VQXJObTk5OXV6Qlczcko3RUpqRVl0eEFvT0FpRW9UbHI2QUFqQ0dEeDNMSWhEYw?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-28T00:00:00+00:00",
-              "language": "Italiano",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "1f997a7933cd1845"
-            },
-            {
-              "id": "f15a4c03e69c3f73",
-              "title": "Doppio femminicidio di Fatima e Fatiha, il killer della moglie e della figlia era stato ammonito dal questore",
-              "url": "https://www.corriere.it/cronache/26_dicembre_27/fatima-fatiha-killer-moglie-figlia-ammonito-questore-27df4af1-c60a-4a32-9d0f-4314150d2xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-27T23:02:00+00:00",
-              "language": "Italiano",
-              "author": "Alessio Ribaudo",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "f15a4c03e69c3f73",
-              "summary": "L’avvocata di Fatima: «Lo denunciarono, lui voleva dettare al loro posto la remissione di querela»",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Cultura e idee",
-          "items": [
-            {
-              "id": "272eaf66e1dff646",
-              "title": "Da San Salvario a Venezia Alma Noce si prende la scena del cinema italiano",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdG51N0VpSWd5MGxITnBoSEJ2Rm9UaWpDX3BRU2dTalZnVzZ2ZzhFdXI4dWZMNElPQmItR3ZyQUJHbkhkUXNvUXBMYmxCSzcxLUNGZU0wTVo5ZGRFVC1KZ1hkbEpsUVpzLUVIVWxaX05BY2xCclFpSmdVTmgydUNhdWpFTDFVaEZFR3RiUmYwLVpwTXNWYlBpN3pod28wMTJfS3J1T1AwVExiZ255YXc4dzJVVVpwMExMc2ZrMlRscll4bDJfOGZucGNhZHg0cThQMk8xaA?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-28T04:00:00+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "272eaf66e1dff646"
-            },
-            {
-              "id": "3f7b0989ad4e1473",
-              "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
-              "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-              "source": "ANSA",
-              "published": "2026-12-27T20:19:41+00:00",
-              "language": "Italiano",
-              "summary": "Cantava nel coro della Fenice, scrisse un romanzo e libri di poesia",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "2bf34fdf60c7fa39",
-              "title": "Roma eventi weekend. Musei aperti, laboratori, proiezioni, cosa fare in città per le feste di Natale",
-              "url": "https://www.ilmessaggero.it/nl/roma_weekend/roma_eventi_weekend_musei_aperti_laboratori_proiezioni_cosa_fare_in_citta_per_le_feste_di_natale-9970675.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-27T18:17:03+00:00",
-              "language": "Italiano",
-              "author": "Valeria Arnaldi",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "2bf34fdf60c7fa39",
-              "summary": "Musica, spettacoli e mostre: tanti gli appuntamenti dal 24 al 27 dicembre",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "8b4f60ae65ef2260",
-              "title": "Quel magico incontro del settembre 1982, quando il grande Rafael Alberti portò la poesia in Langa",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVFJ6d0ZNZ3h0UWZOZTlyTC01b0M5QnVLNl8xU0pqdWhFNVpNNlZvazJRZXRmaVdiMWtoNjV6MUZ4NnBzNlpCUDM4SWw0LWFvMHFudGFOanYySTBodVM2aS1salk5WlBqSUQ5NUxfZXc5el81OUhneVdVaW9TVzhaNDIwOE5tRS1fMVNEY2tZdF8tcE5KeHNucEE5bi01VmNQU2FDUjFfdE1wX3RUM3FyUzFCRFNaeXMtZ0pqMmcyY1hha3Vkc0QwOUVDb01UZWV0WGg5Z3B5Q3RUcmpUUXEyTzl3RzNZSmV3WkYzNdIB7AFBVV95cUxQVFJ6d0ZNZ3h0UWZOZTlyTC01b0M5QnVLNl8xU0pqdWhFNVpNNlZvazJRZXRmaVdiMWtoNjV6MUZ4NnBzNlpCUDM4SWw0LWFvMHFudGFOanYySTBodVM2aS1salk5WlBqSUQ5NUxfZXc5el81OUhneVdVaW9TVzhaNDIwOE5tRS1fMVNEY2tZdF8tcE5KeHNucEE5bi01VmNQU2FDUjFfdE1wX3RUM3FyUzFCRFNaeXMtZ0pqMmcyY1hha3Vkc0QwOUVDb01UZWV0WGg5Z3B5Q3RUcmpUUXEyTzl3RzNZSmV3WkYzNQ?oc=5",
-              "source": "La Stampa",
-              "published": "2026-12-28T04:00:00+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "8b4f60ae65ef2260"
-            },
-            {
-              "id": "ac2ed1f2709db32b",
-              "title": "Marisa Zattini in mostra con 200 opere sul labirinto come mappa del mondo e dell’interiorità. L’esposizione preziosa e illuminante al Museo Archeologico Nazionale di Ferrara.",
-              "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOQ2RjS25LWGlkQW1zcloxNVVOV3c4TGVjeG52dWY1ekZnNUpVUEhxZjlTUU51NVNyTURGM1ZVRjE5M0VzOGN2Mng3eHlSNnNudVFXMVBCWmUxZU5HNDVKS2NDSjRJZTdMbjVmYkRuUE5KZUhJaVZZX0g2RkgtcTlnUWtsc2piSk5PV0xLZGRnX1U2NUYtUXExSDhrcWdqMWl6c2QwREZGMzBjdEZFVklMSEFVSjBVQ3lHdEtzRVp1OXBPTXJ3LTlvUFlZYlM2TTcweFRXa01wSktBVVNEa25DQjBjVVk3OXdnT09JM0tJYXJSSWM3cVFxRklXMmd5bFRyY3pQM0FDV0w0OE9DeXJDY2JvSEJTaVVLOWVKN2NSX0tidkNlS1p5NlhncTdKVzVCS0ludTZjbS1ucmMw?oc=5",
-              "source": "Il Giornale",
-              "published": "2026-12-27T18:05:26+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "ac2ed1f2709db32b"
-            }
-          ]
-        }
-      ],
-      "feeds": [
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "la Repubblica",
-          "ok": false
-        },
-        {
-          "source": "Vatican News",
-          "ok": true
-        },
-        {
-          "source": "Corriere della Sera",
-          "ok": true
-        },
-        {
-          "source": "La Stampa",
-          "ok": false
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "AgenSIR",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "The Guardian",
-          "ok": true
-        }
-      ],
-      "pdf_url": "rassegne/rassegna-2026-12-28.pdf"
     }
   ]
 }
