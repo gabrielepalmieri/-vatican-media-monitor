@@ -1,16 +1,23 @@
 {
-  "updated_at": "2026-12-31T22:45:24.977375+00:00",
+  "updated_at": "2026-12-31T22:50:28.080527+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2026-12-31T22:45:24.977375+00:00"
+      "checked_at": "2026-12-31T22:50:28.080527+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2026-12-31T22:45:24.977375+00:00"
+      "checked_at": "2026-12-31T22:50:28.080527+00:00"
     }
   },
   "items": [
+    {
+      "id": "d8aa83e52b44e15e5817",
+      "source": "TGcom24",
+      "title": "Tirolo, tragedia sulle piste da sci: 14enne muore il giorno dopo una caduta",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/14enne-morto-tirolo-sci-innsbruck-pista-nera-caduta_120735884-202602k.shtml",
+      "published": "2026-12-31T22:45:00+00:00"
+    },
     {
       "id": "b2edc5a0ee52bc44990d",
       "source": "TGcom24",
@@ -271,13 +278,6 @@
       "published": "2026-12-31T10:52:37+00:00"
     },
     {
-      "id": "39f8364fff527427dbc5",
-      "source": "TGcom24",
-      "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale",
-      "url": "https://www.tgcom24.mediaset.it/2026/video/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_120723620-02k.shtml",
-      "published": "2026-12-31T10:30:00+00:00"
-    },
-    {
       "id": "77a543a9423843f7e72e",
       "source": "BBC News",
       "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
@@ -416,13 +416,6 @@
       "title": "Resident investigated after eight killed in German building collapse",
       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T11:30:30+00:00"
-    },
-    {
-      "id": "1dcb2d87cf90cb796c62",
-      "source": "BBC News",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T10:47:35+00:00"
     }
   ]
 }
