@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T20:35:19.838271+00:00",
+  "updated_at": "2027-01-01T20:40:22.660674+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T20:35:19.838271+00:00"
+      "checked_at": "2027-01-01T20:40:22.660674+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T20:35:19.838271+00:00"
+      "checked_at": "2027-01-01T20:40:22.660674+00:00"
     }
   },
   "items": [
+    {
+      "id": "a87c336665c2588c3dd5",
+      "source": "BBC News",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T20:38:39+00:00"
+    },
     {
       "id": "1cb7a73434c055e9c3dd",
       "source": "TGcom24",
@@ -38,13 +45,6 @@
       "title": "Media: \"Israele in allerta per un possibile attacco Usa all'Iran\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
       "published": "2027-01-01T19:34:00+00:00"
-    },
-    {
-      "id": "a87c336665c2588c3dd5",
-      "source": "BBC News",
-      "title": "Truck explosion in New York City injures eight people",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T19:12:43+00:00"
     },
     {
       "id": "cceb0cad778670b80171",
