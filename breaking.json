@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T19:10:23.888866+00:00",
+  "updated_at": "2027-01-01T19:15:27.985058+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T19:10:23.888866+00:00"
+      "checked_at": "2027-01-01T19:15:27.985058+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T19:10:23.888866+00:00"
+      "checked_at": "2027-01-01T19:15:27.985058+00:00"
     }
   },
   "items": [
+    {
+      "id": "a87c336665c2588c3dd5",
+      "source": "BBC News",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T19:12:43+00:00"
+    },
     {
       "id": "b83d0834463993133d90",
       "source": "TGcom24",
@@ -31,13 +38,6 @@
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T18:18:02+00:00"
-    },
-    {
-      "id": "a87c336665c2588c3dd5",
-      "source": "BBC News",
-      "title": "Truck explosion in New York City injures at least three",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T17:52:19+00:00"
     },
     {
       "id": "1fda9284691841b7f748",
