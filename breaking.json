@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T08:00:38.988704+00:00",
+  "updated_at": "2027-01-01T08:05:22.019140+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T08:00:38.988704+00:00"
+      "checked_at": "2027-01-01T08:05:22.019140+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T08:00:38.988704+00:00"
+      "checked_at": "2027-01-01T08:05:22.019140+00:00"
     }
   },
   "items": [
+    {
+      "id": "911eb7bfd52e99743302",
+      "source": "TGcom24",
+      "title": "Incendio in un cascinale nel Torinese: sei persone soccorse, tre pompieri feriti",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/incendio-in-un-cascinale-nel-torinese-sei-persone-soccorse-tre-vigili-del-fuoco-feriti_120742753-202702k.shtml",
+      "published": "2027-01-01T08:00:00+00:00"
+    },
     {
       "id": "452285d5de3fc9be6cca",
       "source": "BBC News",
@@ -276,13 +283,6 @@
       "title": "Pistoia, crolla il controsoffitto in un ristorante: tre feriti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/pistoia-crolla-controsoffitto-ristorante-tre-feriti_120730345-202602k.shtml",
       "published": "2026-12-31T14:50:00+00:00"
-    },
-    {
-      "id": "5681bfdb095a205126d5",
-      "source": "TGcom24",
-      "title": "Il sindaco di Kharkiv: \"Droni russi durante la tregua, ucciso un bambino\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-31-dicembre_120713887-202602k.shtml",
-      "published": "2026-12-31T14:24:00+00:00"
     },
     {
       "id": "fd8009e744b6c631351b",
