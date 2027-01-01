@@ -2,6 +2,583 @@
   "editions": [
     {
       "format_version": 3,
+      "date": "2027-01-01",
+      "available_at": "2027-01-01T07:00:00+01:00",
+      "prepared_at": "2027-01-01T05:40:29.542448+00:00",
+      "coverage_from": "2026-12-31T05:40:29.542448+00:00",
+      "coverage_to": "2027-01-01T05:40:29.542448+00:00",
+      "sections": [
+        {
+          "title": "Vaticano",
+          "items": [
+            {
+              "id": "ac276e09613670b5",
+              "title": "Leone XIV: «Investire sull’educazione per coltivare la pienezza di umanità»",
+              "url": "https://www.avvenire.it/chiesa/papa/leone-xiv-investire-sulleducazione-per-coltivare-la-pienezza-di-umanita_117826",
+              "source": "Avvenire",
+              "published": "2027-01-01T04:00:00+00:00",
+              "language": "Italiano",
+              "author": "Matteo Liut",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0aa91162a74753bf",
+              "related_coverage": [
+                {
+                  "title": "Il Papa al Te Deum: investire con rinnovato slancio sull'educazione",
+                  "source": "Vatican News",
+                  "url": "https://www.vaticannews.va/it/papa/news/2026-12/leone-xiv-te-deum.html",
+                  "published": "2026-12-31T16:41:49+00:00"
+                },
+                {
+                  "title": "Papa Leone XIV al Te Deum 2026: «Investire sull'educazione»",
+                  "source": "Silere non possum",
+                  "url": "https://silerenonpossum.com/it/leone-xiv-te-deum-2026-vespri-presepe-san-pietro/",
+                  "published": "2026-12-31T19:38:59+00:00"
+                }
+              ],
+              "summary": "Al Te Deum di fine anno il Papa invita a rilanciare l'impegno per le nuove generazioni attraverso un'alleanza tra famiglie, scuole, parrocchie e istituzioni. L'appello a guardare il mondo «con gli occhi di chi soffre» e a diventare…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "1d4ba8bd44ec504e",
+              "title": "León XIV en el Te Deum: «Con la fe de María podemos llegar a ser tejedores de esperanza»",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOHhld0FDbHVaRjJ3T2FwcG1keUZvUzZCMkgwN3Fjcm9lWlIyMXhiNkJCNV9adDM4cjI4aVBoSXdQRi0tRUVqY01sNUxOdnJRVUpHajByLXNWM2lPTGtWMXh0MzA3eWJUb0taaWxTNE5PUVpQd2tSRkE3cHljS2JzZ2h0MjZiUkhla2VrU1FfVTZLMFhja1Y1RWpjR0NvQjBMaUM5S29aUzdCcXBhcDR4aGJZbldMSFZvTlk5S1FENA?oc=5",
+              "source": "InfoVaticana",
+              "published": "2027-01-01T04:30:00+00:00",
+              "language": "Español",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1d4ba8bd44ec504e",
+              "related_coverage": [
+                {
+                  "title": "El Papa despide 2026 señalando el ejemplo de la Virgen: \"Con la fe de María podemos llegar a ser tejedores de esperanza\"",
+                  "source": "Infobae",
+                  "url": "https://www.infobae.com/america/agencias/2026/12/31/el-papa-despide-2026-senalando-el-ejemplo-de-la-virgen-con-la-fe-de-maria-podemos-llegar-a-ser-tejedores-de-esperanza/",
+                  "published": "2026-12-31T18:15:00+00:00"
+                },
+                {
+                  "title": "El Papa en el Te Deum: «Con la fe de María podemos llegar a ser tejedores de esperanza»",
+                  "source": "Vatican News",
+                  "url": "https://www.vaticannews.va/es/papa/news/2026-12/te-deum-papa-la-fe-de-maria-podemos-ser-tejedores-de-esperanza.html",
+                  "published": "2026-12-31T17:16:50+00:00"
+                }
+              ]
+            },
+            {
+              "id": "0e75fafacaf19113",
+              "title": "Cuba e Estados Unidos: o empenho da Santa Sé em prol do diálogo",
+              "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cuba-estados-unidos-america-trump-papa-vaticano-francisco-leao.html",
+              "source": "Vatican News",
+              "published": "2026-12-31T06:55:00+00:00",
+              "language": "Português",
+              "author": "Vatican News",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0d1a93b359d6a9cd",
+              "summary": "Pouco mais de dez anos após os marcos desse processo, as tensões renovadas entre Cuba e os EUA suscitam preocupação quanto ao futuro da ilha. Apesar ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f47c7e2f2ba74ca4",
+              "title": "From St. Augustine to Tolkien: In conversation with Pope Leo XIV on the papal plane",
+              "url": "https://www.osvnews.com/from-st-augustine-to-tolkien-in-conversation-with-pope-leo-xiv-on-the-papal-plane/",
+              "source": "OSV News",
+              "published": "2026-12-31T16:40:07+00:00",
+              "language": "English",
+              "author": "Courtney Mares",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "3f153fa5ad867708",
+              "summary": "Flying with Pope Leo XIV on his international apostolic journeys offers journalists the rare opportunity to speak with the pope one-on-one at 30,000 feet.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "89b1068f262254e0",
+              "title": "Il Papa al Te Deum di fine anno: «Dobbiamo guardare il mondo dal basso, con gli occhi di chi soffre»",
+              "url": "https://www.famigliacristiana.it/papa/papa-leone-te-deum-31-dicembre-2026-guardare-mondo-occhi-chi-soffre-rswxu8o3",
+              "source": "Famiglia Cristiana",
+              "published": "2026-12-31T09:26:00+00:00",
+              "language": "Italiano",
+              "author": "Antonio Sanfrancesco",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "89b1068f262254e0",
+              "related_coverage": [
+                {
+                  "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+                  "source": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_5bce1932-3715-4d6f-b1e7-13240c2be9da.html",
+                  "published": "2026-12-31T17:49:06+00:00"
+                }
+              ],
+              "summary": "Te Deum 31 dicembre 2026, l'omelia di papa Leone XIV: imparare da Maria a dire grazie, guardare il mondo dalla parte degli ultimi e diventare tessitori di speranza",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "8e27c0b89d27b40c",
+              "title": "Leone XIV: “Diventare tessitori di speranza”",
+              "url": "https://www.agensir.it/chiesa/2026/12/31/leone-xiv-diventare-tessitori-di-speranza/",
+              "source": "AgenSIR",
+              "published": "2026-12-31T17:21:29+00:00",
+              "language": "Italiano",
+              "summary": "“Mentre il mondo è attratto da ciò che è potente, ricco ed efficiente, e tende a valutare ogni cosa in base a questi criteri, la Chiesa è chiamata sempre di nuovo dalla Parola di Dio a convertire il suo modo di pensare e di giudicare…",
+              "summary_origin": "feed",
+              "section": "Vaticano",
+              "topic": "Vaticano"
+            },
+            {
+              "id": "65e55f818675a37d",
+              "title": "TEXTO COMPLETO: Homilía del Papa León XIV en las Vísperas de Santa María, Madre de Dios",
+              "url": "https://www.ewtnnews.com/es/vaticano/homilia-papa-leon-xiv-visperas-santa-maria-madre-dios",
+              "source": "EWTN News",
+              "published": "2026-12-31T18:15:00+00:00",
+              "language": "Español",
+              "author": "Papa León XIV",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1d42862da5d3c67a",
+              "related_coverage": [
+                {
+                  "title": "León XIV preside este 1 de enero la Misa de Santa María, Madre de Dios",
+                  "source": "InfoVaticana",
+                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWd6aWFVd2x1cE1ySnF5RjFfZ3B6UUw2bTM3S0pRYzc0bjVxSG5fajdPVjQzaDYwY2JMNzM5T0NJdlZDak9Jc1NyMlAtckxUbE94NHY1V3hzS3hzVEp1bnFncTBEY29naS14Xy1qSy1Cd3RUWFlWeWFzdFBQcF9USXc0dEJHYURITG1hY2s5WGJPcnB5TUdlYlZEdXBZT3NKbmlUWERzMDd4dw?oc=5",
+                  "published": "2027-01-01T04:24:00+00:00"
+                }
+              ],
+              "summary": "El Papa León XIV explicó cómo la Virgen María nos enseña a reconocer la acción de Dios en nuestras vidas y a darle gracias por el año que termina.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "741dbfa00d3a93da",
+              "title": "Papa Leone: «Roma ha un patrimonio unico, non sia solo un bene storico. Guardiamo il mondo dal basso, con gli occhi di chi soffre»",
+              "url": "https://www.ilmessaggero.it/vaticano/papa_leone_te_deum_san_pietro_oggi_roma_ultime_notizie-9980475.html",
+              "source": "Il Messaggero",
+              "published": "2026-12-31T22:52:26+00:00",
+              "language": "Italiano",
+              "author": "Redazione Web",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "741dbfa00d3a93da",
+              "related_coverage": [
+                {
+                  "title": "Il Papa: 'Guardiamo il mondo dal basso, con gli occhi di chi soffre'",
+                  "source": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/il-papa-guardiamo-il-mondo-dal-basso-con-gli-occhi-di-chi-soffre_5bce1932-3715-4d6f-b1e7-13240c2be9da.html",
+                  "published": "2026-12-31T17:49:06+00:00"
+                }
+              ],
+              "summary": "«Mentre il mondo è attratto da ciò che è potente, ricco ed efficiente, e tende a valutare ogni cosa in base a questi criteri, la Chiesa è chiamata sempre di nuovo dalla Parola di Dio a convertire il suo modo di pensare e di giudicare…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "c4aeeebdda4ca2ae",
+              "title": "Papa visita presepe in piazza San Pietro e saluta la folla - Il Tempo",
+              "url": "https://www.iltempo.it/video/askanews/papa-visita-presepe-in-piazza-san-pietro-e-saluta-la-folla/",
+              "source": "Il Tempo",
+              "published": "2027-01-01T02:06:13+00:00",
+              "language": "Italiano",
+              "author": "Askanews",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1df62e55b452a0ea",
+              "related_coverage": [
+                {
+                  "title": "Papa visita presepe in piazza San Pietro e saluta la folla",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVC1DRHBaOFZYN0xHTkdzd3ZNWkQ0cGhrT2Rjb3JLVVRCTVhvcG5DWF92OHJmTnBidHRwREoxN0xuajVjQm8yTjAwU2Z2NW45SHlDWk9RNXU1cXlSMmZabTI4MkJhQ3pDZnFXeGRzeUlDSXRNUmZnbEpiSVFSWlR5M21CTTVFbTY5MDJMR3JwWl95ZHlxSWRlQmljTHdWYjQwUnlEZDB2S3Aydw?oc=5",
+                  "published": "2026-12-31T20:14:51+00:00"
+                }
+              ],
+              "summary": "Roma, 31 dic. (askanews) - Papa Leone XIV ha visitato il presepe in piazza San Pietro, al termine dei tradizionali vespri di fine anno celebrati in Vaticano. Il pontefice ha ascoltato un'esibizione della banda musicale della Guardia…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f571d871296c9ab8",
+              "title": "En el Tedeum de fin de año, el papa León XIV pidió avanzar \"por el camino de la justicia, la fraternidad y la paz\"",
+              "url": "https://www.clarin.com/mundo/tedeum-fin-ano-papa-leon-xiv-pidio-avanzar-camino-justicia-fraternidad-paz_0_TQ0uvu2Tia.html",
+              "source": "Clarín",
+              "published": "2026-12-31T19:42:40+00:00",
+              "language": "Español",
+              "author": "Redacción Clarín",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1b6cdb18fade9eb4",
+              "summary": "Encabezó la ceremonia de Primeras Vísperas de Santa María, en la que agradeció por el año transcurrido y pidió dirigir la mirada hacia quienes sufren.Luego saludó a los fieles reunidos en la Plaza de San Pedro.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "8dab984ee42ecb59",
+              "title": "«La sua pazienza era leggendaria»: a San Pietro la Messa per Benedetto XVI",
+              "url": "https://silerenonpossum.com/it/benedetto-xvi-messa-san-pietro-quattro-anni-morte/",
+              "source": "Silere non possum",
+              "published": "2026-12-31T15:01:50+00:00",
+              "language": "Italiano",
+              "author": "Silere Non Possum",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "8dab984ee42ecb59",
+              "summary": "Quattro anni dopo la morte di Benedetto XVI, la Messa a San Pietro. Gallagher: «Abbiamo ancora molto da imparare da Joseph Ratzinger». Cosa ha detto.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "b3857b5f28d2f8a3",
+              "title": "Il Papa: 'A Cuba superare la violenza, favorire dialogo e la pace'",
+              "url": "https://www.ansa.it/vaticano/notizie/2026/12/30/il-papa-a-cuba-superare-la-violenza-favorire-dialogo-e-la-pace_82d17762-ab22-4b6a-a204-d9af4020ec27.html",
+              "source": "ANSA",
+              "published": "2026-12-31T13:12:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "741a0ecebe4ad556",
+              "summary": "Leone XIV: 'Rispettare diritti umani, libertà civili e sovranità nazionale' (ANSA)",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "cbe6048468a15c69",
+              "title": "Vêpres du 31 décembre : Léon XIV invite à « convertir notre manière de penser et de juger »",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQURuY0NUa0lBeEdYcHJ2SWd5ZFBCUHNVb2RsWkdLMDRFRkZsSWxpbnBoeUdIcFpkcWJTWFpjWFJXcVN2ZmJ5dUxkeklPTll1eURJLXZkSWlnZ3FBX3BQRlRja1k2dlFxcUh2YjNWclViTVpUSjdmOENIWExBQmNLQ3NXTVN1dnNXUEhmWmpXekp6OFZOX2hEazN5QVUySl9oblZwQkJVOThXUQ?oc=5",
+              "source": "I.MEDIA",
+              "published": "2026-12-31T17:33:39+00:00",
+              "language": "Français",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "2eea225c31cdb6c1"
+            },
+            {
+              "id": "dc9391d15962c6a0",
+              "title": "Leo XIV’s year in review: What happened in Rome in 2026?",
+              "url": "https://thecatholicherald.com/article/leo-xiv-s-year-in-review-what-happened-in-rome-in-2026",
+              "source": "Catholic Herald",
+              "published": "2026-12-31T14:00:00+00:00",
+              "language": "English",
+              "author": "Michael Haynes ",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0bf727921ea8aab5",
+              "related_coverage": [
+                {
+                  "title": "Year in review: Top 10 Catholic stories of 2026",
+                  "source": "EWTN News",
+                  "url": "https://www.ewtnnews.com/world/us/year-in-review-top-10-catholic-stories-of-2026",
+                  "published": "2026-12-31T13:00:00+00:00"
+                }
+              ],
+              "summary": "Leo's mission of unity and communion remains foremost, and as such, his yearly legacy will be judged by how well such goals have been achieved",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "38452782d121d2b8",
+              "title": "Il Papa celebra i Vespri e il Te Deum davanti a 12mila fedeli poi entra nel presepe in piazza",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNXVYcEpGYlNLSjNVSl84UUU4YmRBMUpBSWNlX1E2aEw5QWJVQmlkWlFyUGNLRW9CTjVSbndyeHpSNWthamc5YXRrTGZXVmgwWU5fU3BSU0hna25mR043SDdJVVlGeUtiTGpicXRfcFFsaEJBb3dncmZGS3pKeXpJcnlLMExsRURnMEw0eURiblNweW1USnF3OXk1QnlFSFNPdHFjMkZqbnlKMTBYN0hMWUVXUFp1b1Nyb0ZaRDNEVlFTeEFwTFpJR18zZTRfanFTT3U3Z3pucXIxTHY1bHlBUXR1VmRyRHE5MzBr?oc=5",
+              "source": "la Repubblica",
+              "published": "2026-12-31T18:47:00+00:00",
+              "language": "Italiano",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "38452782d121d2b8"
+            },
+            {
+              "id": "eb88857abb9676c8",
+              "title": "El papa lamenta un mundo que se siente atraído por lo que es \"poderoso, rico y eficiente\"",
+              "url": "https://www.infobae.com/america/agencias/2026/12/31/el-papa-lamenta-un-mundo-que-se-siente-atraido-por-lo-que-es-poderoso-rico-y-eficiente/",
+              "source": "Infobae",
+              "published": "2026-12-31T17:00:00+00:00",
+              "language": "Español",
+              "author": "Newsroom Infobae",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "4e4cf71e0e14aebc"
+            },
+            {
+              "id": "daba87cdc772e77a",
+              "title": "Leão XIV convida a contemplar o Menino Jesus ao lado de Maria",
+              "url": "https://www.acidigital.com/noticia/71811/leao-xiv-convida-a-contemplar-o-menino-jesus-ao-lado-de-maria",
+              "source": "ACI Digital",
+              "published": "2026-12-31T17:49:30+00:00",
+              "language": "Português",
+              "author": "ACI Digital, David Ramos",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "daba87cdc772e77a",
+              "summary": "Em sua homilia de fim de ano na basílica de São Pedro, o papa Leão XIV falou sobre como Maria ensina a reconhecer a ação de Deus em nossas vidas.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "ac8437e9ac767115",
+              "title": "Pope Leo visits the Nativity scene on New Year's Eve in St. Peter's Square at the Vatican",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaVh6c3ctQW1KcjV5NUxIeHhfWGhuLXBOdkdTVjdGZ1VFeEpZNmZSU1FuRERUT3hJVjl5a1c3bUlka3pBOGFkeEMyM05iS3BCMTRtTzJ5QThFYktwV2x5TnVxMFRIR2FyYVV0aTJnTmp2djBqekdFTGVHRHBPY1NxZ3QzcFROREJkVG1kVDVDYlJheENNMzNsUlAwT090bVc3Z2Z0OENBX3pQQQ?oc=5",
+              "source": "Reuters",
+              "published": "2026-12-31T17:13:00+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "7eedd1d384723097"
+            },
+            {
+              "id": "6bd842fd5d773b84",
+              "title": "Il Papa al Te Deum: “Investire sull’educazione per arrivare alla pace”",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGRmd19mRlk3cUtvUkZpZ25LT0U4TUoteEZoSjdCM2ZLMWNqYlhlaEVRbVlOLU05dXNyTWlWME8zU0Q4dnB4bTNqcjVFekJTYkxtYy1SZ2tnX015bXJpU1VldWdtdktyYzFWYmV0eHdON3E2YUI2ekJjeXU1M24zTHR1N0c5N2V6WGNNWWlUTUViZW41S2ktc2dMWWQ?oc=5",
+              "source": "La Stampa",
+              "published": "2026-12-31T16:15:00+00:00",
+              "language": "Italiano",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "6bd842fd5d773b84",
+              "related_coverage": [
+                {
+                  "title": "Papa Leone XIV al Te Deum 2026: «Investire sull'educazione»",
+                  "source": "Silere non possum",
+                  "url": "https://silerenonpossum.com/it/leone-xiv-te-deum-2026-vespri-presepe-san-pietro/",
+                  "published": "2026-12-31T19:38:59+00:00"
+                }
+              ]
+            },
+            {
+              "id": "455765232bb9d975",
+              "title": "Léon XIV en France, Fraternité Saint-Pie-X, ayatollah Khamenei… Ces 10 événements religieux qui ont marqué l’année 2026",
+              "url": "https://www.la-croix.com/religion/leon-xiv-en-france-fraternite-saint-pie-x-ayatollah-khamenei-ces-10-evenements-religieux-qui-ont-marque-l-annee-2026-20261230",
+              "source": "La Croix",
+              "published": "2026-12-31T06:15:01+00:00",
+              "language": "Français",
+              "author": "La-Croix.com, Matthieu Lasserre",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "455765232bb9d975",
+              "summary": "De la visite du pape Léon XIV en France aux 40 ans de la Rencontre interreligieuse d’Assise, de nombreux événements religieux ont émaillé l’année 2026. La Croix revient sur dix moments marquants.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "e5dbf8d1b5570d07",
+              "title": "Pope Leo cautions against steps that could worsen hardships of Cuban people",
+              "url": "https://www.washingtonpost.com/world/2026/12/30/pope-leo-calls-dialogue-following-us-strikes-cuba/",
+              "source": "The Washington Post",
+              "published": "2026-12-31T07:38:15+00:00",
+              "language": "English",
+              "author": "Stefano Pitrelli",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "e5dbf8d1b5570d07"
+            }
+          ]
+        },
+        {
+          "title": "Chiesa",
+          "items": [
+            {
+              "id": "07b1ee0fbaaef3ce",
+              "title": "CEI, oggi a Cuneo la 59.ma Marcia nazionale per la pace",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/cei-marcia-della-pace-a-cuneo.html",
+              "source": "Vatican News",
+              "published": "2026-12-31T10:55:06+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "07b1ee0fbaaef3ce",
+              "related_coverage": [
+                {
+                  "title": "A Cuneo la 59ª Marcia nazionale per la Pace. Don Bignami (Cei), “difendere il diritto internazionale significa difendere l’umanità”",
+                  "source": "AgenSIR",
+                  "url": "https://www.agensir.it/chiesa/2026/12/31/a-cuneo-la-59a-marcia-nazionale-per-la-pace-don-bignami-cei-difendere-il-diritto-internazionale-significa-difendere-lumanita/",
+                  "published": "2026-12-31T13:11:30+00:00"
+                }
+              ],
+              "summary": "Si tiene oggi nella città piemontese di Cuneo l'edizione 2026 della Marcia nazionale per la pace. La Messa sarà presieduta dal vescovo Delbosco. ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "ac5aec6deda8f0ee",
+              "title": "Cardinal Rigali remembered, laid to rest in Philadelphia",
+              "url": "https://www.osvnews.com/cardinal-rigali-remembered-laid-to-rest-in-philadelphia/",
+              "source": "OSV News",
+              "published": "2026-12-31T23:21:41+00:00",
+              "language": "English",
+              "author": "Jay Sorgi",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "2a7bc94544858619",
+              "summary": "Retired New York Archbishop Cardinal Timothy Dolan joined family and friends Dec. 30 in sending Cardinal Rigali home to his resting place.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "9fd6026e3c2fd836",
+              "title": "Pace: Certini (Fondazione La Pira), “La speranza deve diventare cultura”",
+              "url": "https://www.agensir.it/chiesa/2026/12/31/pace-certini-fondazione-la-pira-la-speranza-deve-diventare-cultura/",
+              "source": "AgenSIR",
+              "published": "2026-12-31T13:12:07+00:00",
+              "language": "Italiano",
+              "summary": "La pace non può essere affidata soltanto agli accordi diplomatici o agli equilibri tra le potenze. Ha bisogno di una cultura capace di orientare le scelte politiche, economiche e sociali, ma soprattutto di una speranza che non si…",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            },
+            {
+              "id": "a14804441c95ca37",
+              "title": "Abuse crisis will sign 2027 for the Church",
+              "url": "https://cruxnow.com/news-analysis/2026/12/abuse-crisis-will-sign-2027-for-the-church/",
+              "source": "Crux",
+              "published": "2026-12-31T18:08:15+00:00",
+              "language": "English",
+              "author": "Christopher R. Altieri",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "036964d410050418",
+              "summary": "The Vatican has a long way to go in order to make good on long-standing reform promises, and the clock is ticking.",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Attualità",
+          "items": [
+            {
+              "id": "44ffbe342fb82f3e",
+              "title": "Mattarella, discorso di fine anno 2026: il testo integrale",
+              "url": "https://www.adnkronos.com/politica/sergio-mattarella-discorso-fine-anno-integrale_2e1KZ6kqMITRLALhT1LjL9",
+              "source": "Adnkronos",
+              "published": "2026-12-31T22:36:30+00:00",
+              "language": "Italiano",
+              "author": "Redazione Adnkronos",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "3fbc737b3927b571",
+              "related_coverage": [
+                {
+                  "title": "\"La paura diventi coraggio\": il discorso di fine anno del presidente Mattarella - Integrale",
+                  "source": "la Repubblica",
+                  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOWttTkRKbExMTmJyS1JILTFpcEgxQ2oxTFB1UDJUcFFvcmRlWEE4YmRtbFVYQmpDaGJYUzRjcTJPeENPTGU4ZjdzRXhsS2l1X3F4aFE3SVdONjRoNFZMMmxxcUJRYk1vNldzOTBldmlpRUJ5NnFpTEVtc3FiTXJvcGpiSFFXN0tDcUlSSUVMMk5kTDJlbGFjbmZ3RlRZTXRsVUlQNGRqZXREamowYTlSZ1NURHRMQS1tRmFtd3BNbG4yaXJOMnN1NmtNQ2xpUzRsUmVzWTlzWTN0WEJUMDhMZDhDU3J4Zw?oc=5",
+                  "published": "2026-12-31T20:14:00+00:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Internazionale",
+          "items": [
+            {
+              "id": "af5dce6400ee4d4b",
+              "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+              "source": "Associated Press",
+              "published": "2026-12-31T20:06:00+00:00",
+              "language": "English",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "57475f9e493c4f42",
+              "related_coverage": [
+                {
+                  "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+                  "source": "The New York Times",
+                  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxbnVzY1lQak11ZHpoZGxsYVpWOWhpY1FOQ1VLbmlmNXg5Qlk5eFRzbHFBWi1iZnAtODJqWkgwSDlLWVhYT3pFem5SelhLMDUxV2p3MUZXdFJoTjQ4YUZNUXIzaWR3QjlpSG4xS2w1UjIzYU05SnQzYw?oc=5",
+                  "published": "2026-12-31T10:33:41+00:00"
+                }
+              ]
+            },
+            {
+              "id": "10c4f655dfa9f6d0",
+              "title": "Libano, continuano le proteste dei sostenitori di Hezbollah a Beirut",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeFI3QzFhZEF2V0xkV2E5c0dCM19weVQxdGNhSGIwRTR3cG82TTdlZWFNQjFzR3VsS05uREdwU05JLWU4b0tpNDJOV0xKaG1fdVA3d0U2Q04xTlNTVktpWVliSVo3OFhnVVZOT1FKb29OdUloaUtlTVRwZFZXWVJiYjFIQ1QtblNWdzMwWUYxSW1UTk5jc0ZGa0gwV0xmTUFvMEpGWVZZMTM3VWpEOVAwd2ZVZ1AyWmtIZHctSGw1TjFaYThzU3pz?oc=5",
+              "source": "la Repubblica",
+              "published": "2026-12-31T18:21:00+00:00",
+              "language": "Italiano",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "10c4f655dfa9f6d0"
+            }
+          ]
+        },
+        {
+          "title": "Società",
+          "items": [
+            {
+              "id": "5147a743d5b5c9a4",
+              "title": "Pensioni, ecco i tagli della Befana: chi non recupera l’inflazione e chi ha la clausola di garanzia",
+              "url": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2027/01/01/news/pensioni_ecco_i_tagli_della_befana_chi_non_recupera_l_inflazione_e_chi_ha_la_clausola_di_garanzia-425838775/",
+              "source": "la Repubblica",
+              "published": "2027-01-01T04:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Gli assegni in pagamento il 4 gennaio alle Poste e il 5 in banca. La stretta sulla rivalutazione vale quasi 15 miliardi in dieci anni. Cinque fasce protette per evitare che chi oggi prende di più domani prenda di meno",
+              "summary_origin": "feed",
+              "section": "Società",
+              "topic": "Società"
+            }
+          ]
+        },
+        {
+          "title": "Cultura e idee",
+          "items": [
+            {
+              "id": "8ac551059c29e657",
+              "title": "Dal secondo film di Cortellesi al biopic su Marchionne. Ecco le 7 grandi sfide del cinema del 2027",
+              "url": "https://www.repubblica.it/spettacoli/cinema/2027/01/01/news/cinema_2027_uscite_cortellesi_marchionne_scorsese-425838552/",
+              "source": "la Repubblica",
+              "published": "2027-01-01T00:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Arriveranno anche il fantasy rock di Greta Gerwig e le sfide di Scorsese e Rohrwacher. E la Venezia animata di Enrico Casarosa",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            }
+          ]
+        }
+      ],
+      "feeds": [
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "la Repubblica",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Corriere della Sera",
+          "ok": true
+        },
+        {
+          "source": "La Stampa",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "AgenSIR",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "The Guardian",
+          "ok": true
+        }
+      ],
+      "editorial_note": "Selezione automatica da titoli, estratti e fonti pubbliche: priorità Vaticano (circa 70%), Chiesa (15%) e attualità (15%). Le quote sono indicative. Le altre coperture sono proposte da corrispondenze tra titoli, non conferme indipendenti.",
+      "pdf_url": "rassegne/rassegna-2027-01-01.pdf"
+    },
+    {
+      "format_version": 3,
       "date": "2026-12-31",
       "available_at": "2026-12-31T07:00:00+01:00",
       "prepared_at": "2026-12-31T05:40:33.121800+00:00",
@@ -994,472 +1571,6 @@
         }
       ],
       "pdf_url": "rassegne/rassegna-2026-12-30.pdf"
-    },
-    {
-      "format_version": 2,
-      "date": "2026-12-29",
-      "available_at": "2026-12-29T07:00:00+01:00",
-      "prepared_at": "2026-12-29T05:40:31.515496+00:00",
-      "coverage_from": "2026-12-28T05:40:31.515496+00:00",
-      "coverage_to": "2026-12-29T05:40:31.515496+00:00",
-      "sections": [
-        {
-          "title": "Attualità",
-          "items": [
-            {
-              "id": "d36807054818ec04",
-              "title": "Il report di Cna: turismo ed esportazioni tengono in piedi l'economia umbra",
-              "url": "https://www.ilmessaggero.it/umbria/report_cna_turismo_esportazioni_tengono_piedi_economia_umbria-9975019.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-29T05:00:05+00:00",
-              "language": "Italiano",
-              "author": "Fabio Nucci",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "d36807054818ec04",
-              "summary": "PERUGIA - L’economia umbra si appresta a chiudere il 2026 con una crescita superiore a quanto previsto. Il Pil è stimato in aumento dello 0,8% (+0,9% in Italia), a fronte dello 0,3%...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "98010fa52b1e3489",
-              "title": "Dl Kiev, il no di Salvini alle armi inserito solo nella nota stampa",
-              "url": "https://www.repubblica.it/politica/2026/12/29/news/dl_kiev_armi_ucraina_salvini_nota_stampa-425831759/",
-              "source": "la Repubblica",
-              "published": "2026-12-29T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Oggi il via libera in cdm: il decreto resta uguale a quello di un anno fa. Compromesso raggiunto con il leader della Lega",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "fc74f1cfb56b6fb8",
-              "title": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html",
-              "source": "ANSA",
-              "published": "2026-12-28T20:45:18+00:00",
-              "language": "Italiano",
-              "summary": "Dalle 11 le dichiarazioni di voto in diretta tv, poi la chiama",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "718a18082e138fdc",
-              "title": "L’ultima manovra del governo Meloni: i timori del Tesoro sull’inflazione",
-              "url": "https://www.lastampa.it/economia/2026/12/29/news/manovra_governo_meloni_timori_tesoro_inflazione-15838334/",
-              "source": "La Stampa",
-              "published": "2026-12-29T03:00:00+00:00",
-              "language": "Italiano",
-              "summary": "La legge di Bilancio da 26 miliardi in aula al Senato, oggi il voto finale su un testo blindato",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "a3c74be55b131b76",
-              "title": "L'irresistibile forza (politica) dei bonus",
-              "url": "https://www.corriere.it/frammenti-ferruccio-de-bortoli/26_dicembre_28/l-irresistibile-forza-politica-dei-bonus-25ae2991-528c-4fb9-b4f8-f679e50cbxlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-28T10:52:53+00:00",
-              "language": "Italiano",
-              "author": "Ferruccio de Bortoli",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "a3c74be55b131b76",
-              "summary": "Se questa legge di Bilancio - che si avvia ad essere approvata definitivamente dal Senato - ha un merito è quello di aver fatto piazza pulita di un’illusio",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Internazionale",
-          "items": [
-            {
-              "id": "4a29f4e016f58d9a",
-              "title": "Why has the US struck Cuba and what do we know so far?",
-              "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-29T05:18:53+00:00",
-              "language": "English",
-              "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "e3902ccfcde6dd1a",
-              "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
-              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_b92d5776-a2ee-4b31-aa8f-fb66aab65d6c.html",
-              "source": "ANSA",
-              "published": "2026-12-29T04:55:04+00:00",
-              "language": "Italiano",
-              "summary": "Previsto tra mercoledì e giovedì, accordo sulla lista",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "c8fde94f50c9e07782e1",
-              "title": "Pechino: \"Sosteniamo sovranità di Cuba, no a uso arbitrario della forza\"",
-              "url": "https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-29-dicembre_120640349-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-29T05:32:00+00:00",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "summary": "Le autorita cubane hanno rafforzato la stretta su oppositori e giornalisti indipendenti. Arrestato il dissidente Manuel Cuesta Morua",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "4b4a2c3fbc700715",
-              "title": "Con Cuba Trump azzoppato cerca la grande rivincita: “Non abbiamo ancora finito”",
-              "url": "https://www.repubblica.it/esteri/2026/12/29/news/donald_trump_strategia_cuba_non_abbiamo_ancora_finito_congresso_usa-425831697/",
-              "source": "la Repubblica",
-              "published": "2026-12-29T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Il presidente Usa vuole dimostrare che dopo la sconfitta di midterm è ancora al comando. Ma il Congresso lo frenerà",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "da9ce3c506b64c34",
-              "title": "La condanna di Cina, Russia e Brasile. Anche Macron attacca ma Ue più cauta",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY196VGlwY2VFY2FNVWVNTkJQTDVDTlJESmdFcWFrdEJsTjhLR2JCeTFoSmI4LTZJOFQ4WEE5eTBxbjhlZ0tlSFBwVEZDemRsTVRUYkFKRGJ0d0FYYVBQQnE4eWJocUtNTGZGdk1Ua3ozbkdsNERkWjBWYmJ4VXJmdi1YQ01GTFhXRURXVmJtQ1luTFpDZE55dDFKQlhSZ3d2bkM1MklmeVLSAa4BQVVfeXFMTTk3VEwxenlzSW5ENl9TM2xWUDRNYS0tZnltdm1yWmhqWlEtb0xsTVVWT1MyQ2Fqb01iYUZ1ZlhZd2RhRjhGRzlfV1BLSWNWWW9iYUxna1g5d3BVUnFSMExlT25Gc1ZkcGtqNUI0UEpBY3NsWTljcWdwRzV0ell6cVRpU0VRcVlldGR5YjBnMWI4QWN4bVg1Z0dubHVSZ1cwS3BycTk0X3d2T08tUDhR?oc=5",
-              "source": "Il Messaggero",
-              "published": "2026-12-29T00:25:02+00:00",
-              "language": "Italiano",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "da9ce3c506b64c34"
-            }
-          ]
-        },
-        {
-          "title": "Vaticano",
-          "items": [
-            {
-              "id": "093e09a4836719b8",
-              "title": "Papa Leone ha un cane: si chiama Max ed è un cucciolo di chow chow. Il regalo dal Perù",
-              "url": "https://www.ilmessaggero.it/vaticano/papa_leone_xvi_cane_max-9973535.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-28T11:01:17+00:00",
-              "language": "Italiano",
-              "author": "Redazione Web",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "093e09a4836719b8",
-              "summary": "Da un pò di tempo tra le mura dei Palazzi Apostolici si aggira una presenza vivace, candida, a quattro zampe",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "ec5c7632e34695ea",
-              "title": "Leone XIV: «Ai giovani servono modelli di vita affidabili, solidi e stabili»",
-              "url": "https://www.avvenire.it/chiesa/papa/leone-xiv-ai-giovani-servono-modelli-di-vita-affidabili-solidi-e-stabili_117695",
-              "source": "Avvenire",
-              "published": "2026-12-28T10:50:19+00:00",
-              "language": "Italiano",
-              "author": "Matteo Liut",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "1386691a753dfd1d",
-              "summary": "All'Angelus nella festa della Santa Famiglia, il Papa richiama la responsabilità degli adulti nella trasmissione della fede: «Le nostre case sono un luogo privilegiato della presenza di Dio». L'invito a tutelare i bambini e ad ascoltare…",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "b4b84bae7135ad20",
-              "title": "Radio racconto 28.12.2026 - Podcast - Radio Vaticana",
-              "url": "https://www.vaticannews.va/it/podcast/rvi-programmi/radioracconto/2026/12/radio-racconto-28-12-2026.html",
-              "source": "Vatican News",
-              "published": "2026-12-28T22:35:00+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "3209a58429e08fcc",
-              "summary": "Radio racconto 28.12.2026 - Podcast - Radio Vaticana - Vatican News",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "e5f6f72eabe0a1cd",
-              "title": "Vaticano: 'Il Papa segue con attenzione la situazione a Cuba'",
-              "url": "https://www.ansa.it/vaticano/notizie/2026/12/28/vaticano-il-papa-segue-con-attenzione-la-situazione-a-cuba_186df634-1b2a-47f2-afe1-97cdde3c1a91.html",
-              "source": "ANSA",
-              "published": "2026-12-28T13:21:27+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "ba616f987648562f",
-              "summary": "Lo affermano fonti della sala stampa vaticana (ANSA)",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "bd0a78c64086ed00",
-              "title": "In Vaticano c'è anche un cane: ecco Max, il chow chow bianco regalato a papa Leone durante il viaggio in Perù",
-              "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQWlMySy14d25JaGdwY1ZVTzROU1VwUURNSU81dGRPYVhid2NXMEZHOHk0S2txWGxPd3pSel92YjFsdFRTNEZWcjhrQVlOQi1xTmU4aXNCdzFpSTZSQXdhSHFvd0RJWnp4MXBVc1JDVUZTLUNxOFhSdG04RFNSUlNXVDBLNzd5YlhPQ2kyMlhncFNkd01QX2FCYlljZUNZRXVTTF9kREpfNnZXTUhfcGY0bU1EOFZJcHJCbFZ5Z09udjlMWjIxS253V0wzOFVneEJnLXQzYk1wbmZNNm9wNDRRRGk2cWd4bWpiVmlYeFlRc2dlMkFlTE9YcklERjRLX2xWRmYwQ3VJeEs4UnkzdmVHV0M0ckhXeTNCQkVIZ2xwUzZ4NTJXZUd0VXZ5bXZ3QXfSAa8CQVVfeXFMUFpTMksteHduSWhncGNWVU80TlNVcFFETUlPNXRkT2FYYndjVzBGRzh5NEtrcVhsT3d6UnpfdmIxbHRUUzRGVnI4a0FZTkItcU5lOGlzQncxaUk2UkF3YUhxb3dESVp6eDFwVXNSQ1VGUy1DcThYUnRtOERTUlJTV1QwSzc3eWJYT0NpMjJYZ3BTZHdNUF9hQmJZY2VDWUV1U0xfZERKXzZ2V01IX3BmNG1NRDhWSXByQmxWeWdPbnY5TFoyMUtud1dMMzhVZ3hCZy10M2JNcG5mTTZvcDQ0UURpNnFneG1qYlZpWHhZUXNnZTJBZUxPWHJJREY0S19sVkZmMEN1SXhLOFJ5M3ZlR1dDNHJIV3kzQkJFSGdscFM2eDUyV2VHdFV2eW12d0F3?oc=5",
-              "source": "Corriere della Sera",
-              "published": "2026-12-28T07:42:36+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "a628e914da0aa159"
-            }
-          ]
-        },
-        {
-          "title": "Chiesa",
-          "items": [
-            {
-              "id": "87c482554a8f06a1",
-              "title": "Il Nepal a Natale ha ricevuto in dono una Diocesi",
-              "url": "https://www.avvenire.it/rubriche/sguardi-missionari/il-nepal-a-natale-ha-ricevuto-in-dono-una-diocesi_117701",
-              "source": "Avvenire",
-              "published": "2026-12-29T05:00:00+00:00",
-              "language": "Italiano",
-              "author": "Giorgio Bernardelli",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "87c482554a8f06a1",
-              "summary": "A inizio dicembre il vicariato apostolico di Kathmandu è stato \"promosso\" a diocesi da papa Leone XIV. Una festa per la piccola Chiesa cattolica del Nepal, che ha visto anche nominato il suo primo vescovo: mons. Pius Joseph Perumana",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "79d0da6cae65cef5",
-              "title": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
-              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_0eef30a7-a7d2-4414-ad58-17eaaa68c85d.html",
-              "source": "ANSA",
-              "published": "2026-12-28T17:40:50+00:00",
-              "language": "Italiano",
-              "summary": "\"Chiediamo di evitare gesti e parole che aumentino la bellicosità tra due nazioni sorelle\"",
-              "summary_origin": "feed",
-              "section": "Chiesa",
-              "topic": "Chiesa"
-            },
-            {
-              "id": "946119b8b8ee7f37",
-              "title": "Cuba-Usa, appelli dei vescovi dei due Paesi per il ritorno al dialogo",
-              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/cuba-usa-guerra-chiesa-giustizia-pacre-america.html",
-              "source": "Vatican News",
-              "published": "2026-12-28T16:42:00+00:00",
-              "language": "Italiano",
-              "summary": "Dopo l’attacco militare statunitense contro le installazioni portuali dell’Avana e la rottura delle relazioni diplomatiche tra i due Paesi, gli episcopati di Cuba e degli Stati Uniti levano la loro voce a favore della pace. Ai…",
-              "summary_origin": "feed",
-              "section": "Chiesa",
-              "topic": "Chiesa"
-            },
-            {
-              "id": "8f6d0546664ccc8e",
-              "title": "Mozambico, decapitati 34 cristiani da miliziani jihadisti. La Chiesa: «Un massacro di civili continuo»",
-              "url": "https://www.corriere.it/esteri/26_dicembre_28/mozambico-decapitati-cristiani-miliziani-jihadisti-chiesa-b15493aa-2bfe-44e9-90de-1ac24b6b5xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-28T14:53:19+00:00",
-              "language": "Italiano",
-              "author": "Redazione Online",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "8f6d0546664ccc8e",
-              "summary": "Le vittime erano tra i circa 50 rapiti durante l'attacco di qualche giorno fa a una chiesa. In dieci anni i morti sono quasi 7.000",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "de4e5921bc0587a2",
-              "title": "Lefebvriani d’Italia: viaggio tra i cattolici dissidenti dopo la scomunica",
-              "url": "https://www.repubblica.it/venerdi/2026/12/28/news/lefebvriani_italia_cattolici_dissidenti_messa_latino_scomunica-425830060/",
-              "source": "la Repubblica",
-              "published": "2026-12-28T09:33:05+00:00",
-              "language": "Italiano",
-              "author": "Andrea Gualtieri",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "de4e5921bc0587a2",
-              "summary": "Messi fuori dalla Chiesa, sono finiti fuori dalle chiese. E ora i fedeli si arrangiano negli hotel e nelle sale civiche. Tra inni in latino e altari improvvisa…",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Società",
-          "items": [
-            {
-              "id": "b12166a464968688",
-              "title": "I giovani si confidano con l’IA? C’è un motivo (Rischi e proposte)",
-              "url": "https://www.avvenire.it/rubriche/scriviamoci-tutto/i-giovani-si-confidano-con-lia-ce-un-motivo-rischi-e-proposte_117702",
-              "source": "Avvenire",
-              "published": "2026-12-29T05:00:00+00:00",
-              "language": "Italiano",
-              "author": "Andrea Lavazza",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "b12166a464968688",
-              "summary": "Demonizzare i \"compagni artificiali\" non serve. Occorre riconoscerne i limiti, prevenire le dipendenze emotive e favorire relazioni umane autentiche",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "4493d8741b69ee36",
-              "title": "Le cento mamme che salvano i neonati degli altri donando il latte alla “Banca” del Bambino Gesù",
-              "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/29/news/bambino_gesu_banca_latte_neonati_pretermine-425831802/",
-              "source": "la Repubblica",
-              "published": "2026-12-29T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Guglielmo Salvatori, responsabile della Banca del Latte: “I bambini pretermine o quelli molto malati a volte non riescono a succhiare. La generosità delle altre mamme gli salva la vita”",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            },
-            {
-              "id": "dc9780b43f0db269",
-              "title": "Pensioni, Irpef e condono: la Manovra al voto finale. Chiuso il Pnrr, l’Italia incassa l’ultima rata da 28,5 miliardi",
-              "url": "https://www.ilmessaggero.it/economia/manovra_2027_voto_finale_senato_pnrr_ultima_rata_28_4_miliardi-9975228.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-28T23:11:15+00:00",
-              "language": "Italiano",
-              "author": "Francesco Pacifico",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "abc7e8b041efd1b9",
-              "summary": "Atteso per oggi in Senato il via libera con la fiducia alla legge di Bilancio, l’ultima del governo Meloni",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "1d9366a4ca965568",
-              "title": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
-              "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_e7b05538-cb7c-4d87-8646-916fcd466ea6.html",
-              "source": "ANSA",
-              "published": "2026-12-28T18:59:01+00:00",
-              "language": "Italiano",
-              "summary": "Così il presidente di Cuba in un video pubblicato sui social",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            },
-            {
-              "id": "a2881154fe4b64c73bc8",
-              "title": "Perugia, anziana e badante trovate morte in casa: ipotesi omicidio-suicidio",
-              "url": "https://www.tgcom24.mediaset.it/cronaca/perugia-anziana-badante-morte_120627639-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-28T18:21:00+00:00",
-              "section": "Società",
-              "topic": "Società",
-              "summary": "Un'anziana e la sua badante sono state trovate morte nella casa dove vivevano, a Castiglione del Lago (Perugia): forse un omicidio-suicidio.",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Cultura e idee",
-          "items": [
-            {
-              "id": "6563b50a4ef27ce3",
-              "title": "Hit parade, Sfera Ebbasta risale in classifica e scalza Mengoni",
-              "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/hit-parade-sfera-ebbasta-risale-in-classifica-e-scalza-mengoni_dfcd2266-78cb-4dd0-8396-784dc9381bf7.html",
-              "source": "ANSA",
-              "published": "2026-12-28T19:37:51+00:00",
-              "language": "Italiano",
-              "summary": "In classifica al top gli evergreen di Natale",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "d0c5ab5ff2d487dc",
-              "title": "Elsa mostra il video inedito girato prima della strage a Crans: “Ogni attimo felice con voi”",
-              "url": "https://milano.repubblica.it/cronaca/2026/12/29/news/crans_montana_video_ragazzi_prima_strage_capodanno_elsa_ricordo_amici-425831792/",
-              "source": "la Repubblica",
-              "published": "2026-12-29T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "La giovane sopravvissuta ricorda sui social gli amici che non ci sono più: le risate gli abbracci e le partite a biliardo al Constellation. Le cicatrici come legame: “Quella notte ha rotto qualcosa dentro ognuno di noi”",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "63408afeb34a2d4c",
-              "title": "“Custodire l'umano, il nuovo libro di Francesco Cicione",
-              "url": "https://www.ilmessaggero.it/libri/custodire_l_umano_francesco_cicione_coltivare_un_intelligenza_artificiale_armonica_etica_sapiente_disarmata-9974870.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-28T15:16:12+00:00",
-              "language": "Italiano",
-              "author": "Redazione Web",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "63408afeb34a2d4c",
-              "summary": "Coltivare un'intelligenza artificiale armonica: etica, sapiente, disarmata. In uscita per Castelvecchi, il volume raccoglie una riflessione sul rapporto tra progresso e dignità della persona",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "d8b532b3d494553e",
-              "title": "Super funivie, aperitivi e musei: la montagna per chi non scia diventa una città verticale",
-              "url": "https://www.lastampa.it/cronaca/2026/12/29/news/super_funivie_aperitivi_e_musei_la_montagna_per_chi_non_scia_diventa_una_citta_verticale-15838245/",
-              "source": "La Stampa",
-              "published": "2026-12-28T23:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Il riscaldamento globale sposta la quota neve sempre più in alto. Ecco come si trasforma il business delle vacanze al freddo",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "9d1509c80f22515f",
-              "title": "Andrea Gastaldi. Un pittore intellettuale nella Torino dell’Ottocento” in mostra alla GAM di Torino",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVZhUk5sZUVSc0RTX0J1eWNjNGhCdDJFREI2cFNvZnF5cVhLeXFWTzZZU282STgtNzRrY2VIS25wbHhYMkdNOXBnMFc4LTBQRmFaeEZVU2hBVEFVRGc3b19YU0N0M0Npc2UzR0p1YXpJTDlzUGkyTkJxZGZUTnFuX3BHTDQ5Q2hsSmZrV0V3cFI5Uk9tMzdKb2sxcy0wTWs4M1d1YjRsWDJrV0F6MmxYUWNDM0g5RWhHRmJaTVlzRjRVWlY5anlIXzZNdUVjZmMxSHBSQ0ZyeGpPZw?oc=5",
-              "source": "Il Giornale",
-              "published": "2026-12-28T21:37:55+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "9d1509c80f22515f"
-            }
-          ]
-        }
-      ],
-      "feeds": [
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "la Repubblica",
-          "ok": true
-        },
-        {
-          "source": "Vatican News",
-          "ok": true
-        },
-        {
-          "source": "Corriere della Sera",
-          "ok": true
-        },
-        {
-          "source": "La Stampa",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "AgenSIR",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "The Guardian",
-          "ok": true
-        }
-      ],
-      "pdf_url": "rassegne/rassegna-2026-12-29.pdf"
     }
   ]
 }
