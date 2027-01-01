@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T16:30:29.266060+00:00",
+  "updated_at": "2027-01-01T16:35:19.716750+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T16:30:29.266060+00:00"
+      "checked_at": "2027-01-01T16:35:19.716750+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T16:30:29.266060+00:00"
+      "checked_at": "2027-01-01T16:35:19.716750+00:00"
     }
   },
   "items": [
+    {
+      "id": "03c01a209aa2b30ab1e0",
+      "source": "TGcom24",
+      "title": "Lucca, escursionista muore sulle Alpi Apuane: ferita anche una donna",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/lucca-alpi-apuane-morto-escursionista_120761565-202702k.shtml",
+      "published": "2027-01-01T16:29:00+00:00"
+    },
     {
       "id": "cbc04c4203d6943c5559",
       "source": "BBC News",
@@ -276,13 +283,6 @@
       "title": "Kiev: \"Tre morti e 11 feriti in violazioni della tregua da parte dei russi\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-31-dicembre_120713887-202602k.shtml",
       "published": "2026-12-31T21:45:00+00:00"
-    },
-    {
-      "id": "f6d63d4210f082765cae",
-      "source": "TGcom24",
-      "title": "Bari, anziana uccisa a martellate dal marito: ha confessato",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/bari-anziana-uccisa-martellate-marito_120731624-202602k.shtml",
-      "published": "2026-12-31T21:19:00+00:00"
     },
     {
       "id": "c9e937a5f41d0a292f8a",
