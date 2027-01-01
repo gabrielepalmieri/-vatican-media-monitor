@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T21:40:20.745131+00:00",
+  "updated_at": "2027-01-01T21:45:21.252013+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T21:40:20.745131+00:00"
+      "checked_at": "2027-01-01T21:45:21.252013+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T21:40:20.745131+00:00"
+      "checked_at": "2027-01-01T21:45:21.252013+00:00"
     }
   },
   "items": [
+    {
+      "id": "ba8590eaaf0bdf24e0ad",
+      "source": "BBC News",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T21:44:49+00:00"
+    },
     {
       "id": "bf273225c7dfd1f5c3f4",
       "source": "TGcom24",
@@ -115,13 +122,6 @@
       "title": "Ufficiale cubano: \"Droni nel sito bombardato dagli Usa erano a scopo difensivo\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/raul-castro-cuba-superera-ogni-ostacolo_120742978-202702k.shtml",
       "published": "2027-01-01T16:58:00+00:00"
-    },
-    {
-      "id": "ba8590eaaf0bdf24e0ad",
-      "source": "BBC News",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T16:37:30+00:00"
     },
     {
       "id": "03c01a209aa2b30ab1e0",
