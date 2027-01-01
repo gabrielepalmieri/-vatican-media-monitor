@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T20:05:18.601163+00:00",
+  "updated_at": "2027-01-01T20:10:28.491796+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T20:05:18.601163+00:00"
+      "checked_at": "2027-01-01T20:10:28.491796+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T20:05:18.601163+00:00"
+      "checked_at": "2027-01-01T20:10:28.491796+00:00"
     }
   },
   "items": [
+    {
+      "id": "cbc04c4203d6943c5559",
+      "source": "BBC News",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T20:09:27+00:00"
+    },
     {
       "id": "0760f5b9877afeb1cb5f",
       "source": "TGcom24",
@@ -94,13 +101,6 @@
       "title": "Lucca, escursionista muore sulle Alpi Apuane: ferita anche una donna",
       "url": "https://www.tgcom24.mediaset.it/cronaca/lucca-alpi-apuane-morto-escursionista_120761565-202702k.shtml",
       "published": "2027-01-01T16:29:00+00:00"
-    },
-    {
-      "id": "cbc04c4203d6943c5559",
-      "source": "BBC News",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T16:22:45+00:00"
     },
     {
       "id": "deb0000edc0468ac80ad",
