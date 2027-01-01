@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T23:00:42.225593+00:00",
+  "updated_at": "2027-01-01T23:05:20.826957+00:00",
   "sources": {
     "TGcom24": {
-      "ok": false,
-      "checked_at": "2027-01-01T23:00:42.225593+00:00"
+      "ok": true,
+      "checked_at": "2027-01-01T23:05:20.826957+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T23:00:42.225593+00:00"
+      "checked_at": "2027-01-01T23:05:20.826957+00:00"
     }
   },
   "items": [
+    {
+      "id": "8c730113438ccd878ef0",
+      "source": "TGcom24",
+      "title": "Usa e Iran hanno lanciato attacco all'Iran",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
+      "published": "2027-01-01T23:02:00+00:00"
+    },
     {
       "id": "fbdac7978dc30f308527",
       "source": "TGcom24",
@@ -262,13 +269,6 @@
       "title": "Incendio in un cascinale nel Torinese: sei persone soccorse, tre pompieri feriti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/incendio-in-un-cascinale-nel-torinese-sei-persone-soccorse-tre-vigili-del-fuoco-feriti_120742753-202702k.shtml",
       "published": "2027-01-01T08:00:00+00:00"
-    },
-    {
-      "id": "4adce5f78b3bc06c4f68",
-      "source": "TGcom24",
-      "title": "Ucraina, 6 morti e 15 feriti in \"violazioni della tregua da parte dei russi\"",
-      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-1-gennaio-2027_120742004-202702k.shtml",
-      "published": "2027-01-01T07:33:00+00:00"
     },
     {
       "id": "2a44e96005b7f71f2541",
