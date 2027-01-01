@@ -88,9 +88,12 @@ def main():
             years = json.loads((OUT / "index.json").read_text())["years"]
         except (OSError, ValueError, KeyError):
             years = list(range(2000, today.year + 1))
+    # The official year selector can lag behind on 1 January. Always try the
+    # actual current year, even when it is absent from the source or cached index.
+    years = sorted(set(years) | {today.year})
     months = [(y, m) for y in years for m in range(1, 13) if (y, m) <= (today.year, today.month)]
     if args.seed:
-        months = [(today.year, today.month), (today.year, max(1, today.month - 1)), (today.year - 1, today.month)]
+        months = sorted({(today.year, today.month), (today.year if today.month > 1 else today.year - 1, today.month - 1 if today.month > 1 else 12), (today.year - 1, today.month)})
     jobs = [(y, m) for y, m in months if not (OUT / f"{y:04d}-{m:02d}.json").exists()
             or (y, m) == (today.year, today.month)
             or today.day <= 3 and (y, m) == (today.year if today.month > 1 else today.year - 1,
@@ -113,7 +116,12 @@ def main():
     (OUT / "index.json").write_text(json.dumps(metadata, ensure_ascii=False, separators=(",", ":")) + "\n")
     current = OUT / f"{today:%Y-%m}.json"
     if not current.exists():
-        raise RuntimeError("Today's bulletin could not be collected")
+        # A new month's official listing may not exist yet, especially at the
+        # start of the year. Keep the archive and retry on the next scheduled run.
+        # Do not fabricate an empty month or mark an unchecked day as verified.
+        print(f"::warning::Official listing for {today:%Y-%m} not available; archive preserved, retry scheduled", flush=True)
+    elif f"{today:%Y-%m}" in failures:
+        print(f"::warning::Official listing for {today:%Y-%m} could not be refreshed; previous data retained", flush=True)
     print(f"Saved {len(available)} monthly indexes; {len(failures)} failures", flush=True)
 
 
