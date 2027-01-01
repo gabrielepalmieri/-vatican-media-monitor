@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T17:35:19.017520+00:00",
+  "updated_at": "2027-01-01T17:40:41.841848+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T17:35:19.017520+00:00"
+      "checked_at": "2027-01-01T17:40:41.841848+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T17:35:19.017520+00:00"
+      "checked_at": "2027-01-01T17:40:41.841848+00:00"
     }
   },
   "items": [
+    {
+      "id": "1fda9284691841b7f748",
+      "source": "BBC News",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:37:50+00:00"
+    },
     {
       "id": "29e5a385d03b6cb37154",
       "source": "TGcom24",
@@ -87,13 +94,6 @@
       "title": "Bari, colpo di arma da fuoco ferisce alla testa un 17enne: è grave",
       "url": "https://www.tgcom24.mediaset.it/cronaca/bari-giovane-ferito-colpo-arma-fuoco_120755396-202702k.shtml",
       "published": "2027-01-01T13:15:00+00:00"
-    },
-    {
-      "id": "1fda9284691841b7f748",
-      "source": "BBC News",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T13:10:09+00:00"
     },
     {
       "id": "d56e5c8e5de13d1154a3",
