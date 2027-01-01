@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T04:10:21.621341+00:00",
+  "updated_at": "2027-01-01T04:15:22.836235+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T04:10:21.621341+00:00"
+      "checked_at": "2027-01-01T04:15:22.836235+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T04:10:21.621341+00:00"
+      "checked_at": "2027-01-01T04:15:22.836235+00:00"
     }
   },
   "items": [
+    {
+      "id": "2a44e96005b7f71f2541",
+      "source": "BBC News",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T04:10:27+00:00"
+    },
     {
       "id": "ba8590eaaf0bdf24e0ad",
       "source": "BBC News",
@@ -45,13 +52,6 @@
       "title": "South Africans turn to drones to help tackle sky-high crime rate",
       "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T00:38:44+00:00"
-    },
-    {
-      "id": "2a44e96005b7f71f2541",
-      "source": "BBC News",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T23:49:15+00:00"
     },
     {
       "id": "914e7e66aaedeb167f52",
@@ -388,13 +388,6 @@
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T16:27:31+00:00"
-    },
-    {
-      "id": "ebe2b2c86faa0e473802",
-      "source": "BBC News",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T16:12:12+00:00"
     }
   ]
 }
