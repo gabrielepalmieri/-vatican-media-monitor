@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T12:05:19.231806+00:00",
+  "updated_at": "2027-01-01T12:10:22.666010+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T12:05:19.231806+00:00"
+      "checked_at": "2027-01-01T12:10:22.666010+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T12:05:19.231806+00:00"
+      "checked_at": "2027-01-01T12:10:22.666010+00:00"
     }
   },
   "items": [
@@ -19,11 +19,18 @@
       "published": "2027-01-01T11:53:42+00:00"
     },
     {
-      "id": "be0f7e804a81d42ef897",
+      "id": "576543677bf4d01bfdc5",
+      "source": "BBC News",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T11:47:07+00:00"
+    },
+    {
+      "id": "b52051d351abe65a659c",
       "source": "TGcom24",
       "title": "Capodanno, sono 294 le persone ferite in tutta Italia per i festeggiamenti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/capodanno-feriti-botti-napoli_120742380-202702k.shtml",
-      "published": "2027-01-01T11:40:00+00:00"
+      "published": "2027-01-01T11:34:00+00:00"
     },
     {
       "id": "cbc04c4203d6943c5559",
