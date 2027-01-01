@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T05:20:42.701297+00:00",
+  "updated_at": "2027-01-01T05:25:17.965933+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T05:20:42.701297+00:00"
+      "checked_at": "2027-01-01T05:25:17.965933+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T05:20:42.701297+00:00"
+      "checked_at": "2027-01-01T05:25:17.965933+00:00"
     }
   },
   "items": [
+    {
+      "id": "b451a03eb2f5bae9fc8a",
+      "source": "TGcom24",
+      "title": "Iran, Washington Post: \"Trump valuta attacchi a un importante sito nucleare\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
+      "published": "2027-01-01T05:15:00+00:00"
+    },
     {
       "id": "2a44e96005b7f71f2541",
       "source": "BBC News",
@@ -285,13 +292,6 @@
       "published": "2026-12-31T12:20:00+00:00"
     },
     {
-      "id": "556f5955df059a0e8634",
-      "source": "TGcom24",
-      "title": "Perugia, anziana e badante morte: ipotesi entrambe soffocate",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/anziana-badante-morte-ipotesi-entrambe-soffocate_120726114-202602k.shtml",
-      "published": "2026-12-31T11:55:00+00:00"
-    },
-    {
       "id": "514231099df01f0889b8",
       "source": "BBC News",
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -374,13 +374,6 @@
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T18:02:06+00:00"
-    },
-    {
-      "id": "c09b45065b2f620b2694",
-      "source": "BBC News",
-      "title": "Car leaves path of destruction in Colorado craft store crash",
-      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T17:22:24+00:00"
     }
   ]
 }
