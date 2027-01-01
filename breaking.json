@@ -1,16 +1,30 @@
 {
-  "updated_at": "2027-01-01T10:05:29.839000+00:00",
+  "updated_at": "2027-01-01T10:10:21.748187+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T10:05:29.839000+00:00"
+      "checked_at": "2027-01-01T10:10:21.748187+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T10:05:29.839000+00:00"
+      "checked_at": "2027-01-01T10:10:21.748187+00:00"
     }
   },
   "items": [
+    {
+      "id": "3f321d3cdb393f1025f4",
+      "source": "BBC News",
+      "title": "US working to get stranded Americans out of Cuba, Trump says",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T10:08:20+00:00"
+    },
+    {
+      "id": "452285d5de3fc9be6cca",
+      "source": "BBC News",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T10:06:43+00:00"
+    },
     {
       "id": "0edaa9d89b237bc1dcd2",
       "source": "TGcom24",
@@ -38,20 +52,6 @@
       "title": "Incendio in un cascinale nel Torinese: sei persone soccorse, tre pompieri feriti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/incendio-in-un-cascinale-nel-torinese-sei-persone-soccorse-tre-vigili-del-fuoco-feriti_120742753-202702k.shtml",
       "published": "2027-01-01T08:00:00+00:00"
-    },
-    {
-      "id": "452285d5de3fc9be6cca",
-      "source": "BBC News",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T07:50:49+00:00"
-    },
-    {
-      "id": "3f321d3cdb393f1025f4",
-      "source": "BBC News",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T07:43:07+00:00"
     },
     {
       "id": "4adce5f78b3bc06c4f68",
