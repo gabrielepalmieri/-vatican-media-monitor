@@ -1,16 +1,30 @@
 {
-  "updated_at": "2027-01-01T13:15:22.217769+00:00",
+  "updated_at": "2027-01-01T13:20:22.870823+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T13:15:22.217769+00:00"
+      "checked_at": "2027-01-01T13:20:22.870823+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T13:15:22.217769+00:00"
+      "checked_at": "2027-01-01T13:20:22.870823+00:00"
     }
   },
   "items": [
+    {
+      "id": "62ca3bd944089182529f",
+      "source": "TGcom24",
+      "title": "Bari, colpo di arma da fuoco ferisce alla testa un 17enne: è grave",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/bari-giovane-ferito-colpo-arma-fuoco_120755396-202702k.shtml",
+      "published": "2027-01-01T13:15:00+00:00"
+    },
+    {
+      "id": "1fda9284691841b7f748",
+      "source": "BBC News",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T13:10:09+00:00"
+    },
     {
       "id": "d56e5c8e5de13d1154a3",
       "source": "TGcom24",
@@ -31,13 +45,6 @@
       "title": "Capodanno di sangue a Gaza: 14 morti nei raid dell'Idf, 7 di un'unica famiglia",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
       "published": "2027-01-01T12:05:00+00:00"
-    },
-    {
-      "id": "452285d5de3fc9be6cca",
-      "source": "BBC News",
-      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T11:53:42+00:00"
     },
     {
       "id": "576543677bf4d01bfdc5",
@@ -285,13 +292,6 @@
       "published": "2026-12-31T20:04:00+00:00"
     },
     {
-      "id": "585e2ccb597f7dee7585",
-      "source": "TGcom24",
-      "title": "Crans-Montana, a un anno dalla tragedia si dimette il capo dei pompieri",
-      "url": "https://www.tgcom24.mediaset.it/mondo/crans-montana-dimette-capo-pompieri-_120735883-202602k.shtml",
-      "published": "2026-12-31T19:19:00+00:00"
-    },
-    {
       "id": "98a435553956035e8b51",
       "source": "BBC News",
       "title": "'This is no way to live': Cubans call for change after US strikes",
@@ -367,13 +367,6 @@
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T01:52:39+00:00"
-    },
-    {
-      "id": "d6b67ce193981b1b00f6",
-      "source": "BBC News",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T01:16:09+00:00"
     }
   ]
 }
