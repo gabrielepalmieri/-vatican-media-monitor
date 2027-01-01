@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T18:45:21.809749+00:00",
+  "updated_at": "2027-01-01T18:50:22.887885+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T18:45:21.809749+00:00"
+      "checked_at": "2027-01-01T18:50:22.887885+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T18:45:21.809749+00:00"
+      "checked_at": "2027-01-01T18:50:22.887885+00:00"
     }
   },
   "items": [
@@ -17,6 +17,13 @@
       "title": "Ancona, precipita dal balcone dopo i festeggiamenti di Capodanno: morto 49enne",
       "url": "https://www.tgcom24.mediaset.it/cronaca/ancona-marzocca-di-senigallia-morto-balcone_120763330-202702k.shtml",
       "published": "2027-01-01T18:24:00+00:00"
+    },
+    {
+      "id": "c872b1d537d6365ea402",
+      "source": "BBC News",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T18:18:02+00:00"
     },
     {
       "id": "1fda9284691841b7f748",
@@ -143,13 +150,6 @@
       "title": "Strage di migranti al largo della Tunisia: 25 morti tra cui donne e bambini",
       "url": "https://www.tgcom24.mediaset.it/mondo/strage-migranti-tunisia-morti_120750299-202702k.shtml",
       "published": "2027-01-01T10:55:00+00:00"
-    },
-    {
-      "id": "3f321d3cdb393f1025f4",
-      "source": "BBC News",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T10:41:37+00:00"
     },
     {
       "id": "cefc2f4ba5dd45da01a1",
@@ -367,13 +367,6 @@
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T07:20:23+00:00"
-    },
-    {
-      "id": "c91459c4a8ed15ab06ab",
-      "source": "BBC News",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T06:48:52+00:00"
     }
   ]
 }
