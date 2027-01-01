@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T08:40:21.973257+00:00",
+  "updated_at": "2027-01-01T08:45:24.690238+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T08:40:21.973257+00:00"
+      "checked_at": "2027-01-01T08:45:24.690238+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T08:40:21.973257+00:00"
+      "checked_at": "2027-01-01T08:45:24.690238+00:00"
     }
   },
   "items": [
+    {
+      "id": "2068beeb870b859e2633",
+      "source": "TGcom24",
+      "title": "Cuba, Raul Castro rompe il silenzio: \"Supereremo tutti gli ostacoli\"",
+      "url": "https://www.tgcom24.mediaset.it/mondo/raul-castro-cuba-superera-ogni-ostacolo_120742978-202702k.shtml",
+      "published": "2027-01-01T08:40:00+00:00"
+    },
     {
       "id": "911eb7bfd52e99743302",
       "source": "TGcom24",
@@ -52,6 +59,13 @@
       "title": "Francia, esplosione durante un falò causa una ventina di feriti",
       "url": "https://www.tgcom24.mediaset.it/mondo/francia-esplosione-durante-falo-causa-una-ventina-di-feriti_120738701-202702k.shtml",
       "published": "2027-01-01T06:30:00+00:00"
+    },
+    {
+      "id": "e2eb5c242f9d92720e15",
+      "source": "BBC News",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T06:13:43+00:00"
     },
     {
       "id": "332d25a097ef8f6c568f",
@@ -276,13 +290,6 @@
       "title": "Why has the US banned Chinese cars?",
       "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T15:16:36+00:00"
-    },
-    {
-      "id": "b504c46f3f2a67e0f787",
-      "source": "TGcom24",
-      "title": "Pistoia, crolla il controsoffitto in un ristorante: tre feriti",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/pistoia-crolla-controsoffitto-ristorante-tre-feriti_120730345-202602k.shtml",
-      "published": "2026-12-31T14:50:00+00:00"
     },
     {
       "id": "fd8009e744b6c631351b",
