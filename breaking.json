@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T15:35:17.563663+00:00",
+  "updated_at": "2027-01-01T15:40:23.351858+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T15:35:17.563663+00:00"
+      "checked_at": "2027-01-01T15:40:23.351858+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T15:35:17.563663+00:00"
+      "checked_at": "2027-01-01T15:40:23.351858+00:00"
     }
   },
   "items": [
+    {
+      "id": "cbc04c4203d6943c5559",
+      "source": "BBC News",
+      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T15:39:51+00:00"
+    },
     {
       "id": "deb0000edc0468ac80ad",
       "source": "TGcom24",
@@ -94,13 +101,6 @@
       "title": "Capodanno, sono 294 le persone ferite in tutta Italia per i festeggiamenti",
       "url": "https://www.tgcom24.mediaset.it/cronaca/capodanno-feriti-botti-napoli_120742380-202702k.shtml",
       "published": "2027-01-01T11:34:00+00:00"
-    },
-    {
-      "id": "cbc04c4203d6943c5559",
-      "source": "BBC News",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T11:03:29+00:00"
     },
     {
       "id": "437e191eeb631f98f6a6",
