@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T07:40:20.878287+00:00",
+  "updated_at": "2027-01-01T07:45:27.245885+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T07:40:20.878287+00:00"
+      "checked_at": "2027-01-01T07:45:27.245885+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T07:40:20.878287+00:00"
+      "checked_at": "2027-01-01T07:45:27.245885+00:00"
     }
   },
   "items": [
+    {
+      "id": "3f321d3cdb393f1025f4",
+      "source": "BBC News",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T07:43:07+00:00"
+    },
     {
       "id": "4adce5f78b3bc06c4f68",
       "source": "TGcom24",
@@ -24,6 +31,13 @@
       "title": "Trump: \"In Iran nulla di imminente, ma si sta comportando male\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
       "published": "2027-01-01T07:04:00+00:00"
+    },
+    {
+      "id": "22033464613eca6f24c1",
+      "source": "TGcom24",
+      "title": "Francia, esplosione durante un falò causa una ventina di feriti",
+      "url": "https://www.tgcom24.mediaset.it/mondo/francia-esplosione-durante-falo-causa-una-ventina-di-feriti_120738701-202702k.shtml",
+      "published": "2027-01-01T06:30:00+00:00"
     },
     {
       "id": "332d25a097ef8f6c568f",
@@ -122,13 +136,6 @@
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T22:01:34+00:00"
-    },
-    {
-      "id": "3f321d3cdb393f1025f4",
-      "source": "BBC News",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T21:46:27+00:00"
     },
     {
       "id": "2ce2d607d9ccf76fb9a5",
@@ -276,13 +283,6 @@
       "title": "Il sindaco di Kharkiv: \"Droni russi durante la tregua, ucciso un bambino\"",
       "url": "https://www.tgcom24.mediaset.it/mondo/guerra-russia-ucraina-ultime-notizie-31-dicembre_120713887-202602k.shtml",
       "published": "2026-12-31T14:24:00+00:00"
-    },
-    {
-      "id": "dafcdcecef94598dfaca",
-      "source": "TGcom24",
-      "title": "Crans-Montana, Meloni a parenti vittime: \"L'Italia si stringe a voi\"",
-      "url": "https://www.tgcom24.mediaset.it/politica/crans-montana-meloni-parenti-vittime-italia-con-voi_120729164-202602k.shtml",
-      "published": "2026-12-31T13:55:00+00:00"
     },
     {
       "id": "fd8009e744b6c631351b",
