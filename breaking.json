@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-01T02:40:21.667935+00:00",
+  "updated_at": "2027-01-01T02:45:22.089759+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-01T02:40:21.667935+00:00"
+      "checked_at": "2027-01-01T02:45:22.089759+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-01T02:40:21.667935+00:00"
+      "checked_at": "2027-01-01T02:45:22.089759+00:00"
     }
   },
   "items": [
+    {
+      "id": "2ffd4453f7997b6553f6",
+      "source": "BBC News",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T02:43:08+00:00"
+    },
     {
       "id": "452285d5de3fc9be6cca",
       "source": "BBC News",
@@ -150,13 +157,6 @@
       "title": "Crans-Montana, a un anno dalla tragedia si dimette il capo dei pompieri",
       "url": "https://www.tgcom24.mediaset.it/mondo/crans-montana-dimette-capo-pompieri-_120735883-202602k.shtml",
       "published": "2026-12-31T19:19:00+00:00"
-    },
-    {
-      "id": "2ffd4453f7997b6553f6",
-      "source": "BBC News",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T18:59:27+00:00"
     },
     {
       "id": "76efe3dc11eeed7c4aec",
