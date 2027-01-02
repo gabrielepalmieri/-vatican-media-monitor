@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-02T05:05:39.174651+00:00",
+  "updated_at": "2027-01-02T05:10:21.293216+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-02T05:05:39.174651+00:00"
+      "checked_at": "2027-01-02T05:10:21.293216+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-02T05:05:39.174651+00:00"
+      "checked_at": "2027-01-02T05:10:21.293216+00:00"
     }
   },
   "items": [
+    {
+      "id": "6ec6d31644b30bedc9b7",
+      "source": "TGcom24",
+      "title": "Cagliari, scontro auto-moto: morto centauro 49enne",
+      "url": "https://www.tgcom24.mediaset.it/cronaca/cagliari-morto-mauro-mulas-moto_120767580-202702k.shtml",
+      "published": "2027-01-02T05:02:00+00:00"
+    },
     {
       "id": "e682920c895632002572",
       "source": "TGcom24",
@@ -250,13 +257,6 @@
       "published": "2027-01-01T14:00:00+00:00"
     },
     {
-      "id": "62ca3bd944089182529f",
-      "source": "TGcom24",
-      "title": "Bari, colpo di arma da fuoco ferisce alla testa un 17enne: è grave",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/bari-giovane-ferito-colpo-arma-fuoco_120755396-202702k.shtml",
-      "published": "2027-01-01T13:15:00+00:00"
-    },
-    {
       "id": "ee13add75656bc5960b7",
       "source": "BBC News",
       "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
@@ -332,13 +332,6 @@
       "title": "'This is no way to live': Cubans call for change after US strikes",
       "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-31T17:51:20+00:00"
-    },
-    {
-      "id": "3a918a74644c95512afa",
-      "source": "BBC News",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T17:09:13+00:00"
     }
   ]
 }
