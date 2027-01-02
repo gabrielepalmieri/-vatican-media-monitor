@@ -2,6 +2,612 @@
   "editions": [
     {
       "format_version": 3,
+      "date": "2027-01-02",
+      "available_at": "2027-01-02T07:00:00+01:00",
+      "prepared_at": "2027-01-02T05:40:49.906663+00:00",
+      "coverage_from": "2027-01-01T05:40:49.906663+00:00",
+      "coverage_to": "2027-01-02T05:40:49.906663+00:00",
+      "sections": [
+        {
+          "title": "Vaticano",
+          "items": [
+            {
+              "id": "29abd9dc2180a9b6",
+              "title": "Leone XIV: «Profondo dolore per i cristiani uccisi in Mozambico»",
+              "url": "https://www.avvenire.it/chiesa/leone-xiv-profondo-dolore-per-i-cristiani-uccisi-in-mozambico_117849",
+              "source": "Avvenire",
+              "published": "2027-01-01T12:49:00+00:00",
+              "language": "Italiano",
+              "author": "Agnese Palmucci",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "07c7d0c78732d133",
+              "related_coverage": [
+                {
+                  "title": "Il Papa: \"Profondo dolore per i cristiani uccisi in Mozambico\"",
+                  "source": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/il-papa-profondo-dolore-per-i-cristiani-uccisi-in-mozambico_5f25907a-7f8f-403a-bc03-cdbed880cc56.html",
+                  "published": "2027-01-01T17:48:00+00:00"
+                },
+                {
+                  "title": "Papa Leone: \"Profondo dolore per i cristiani uccisi in Mozambico\"",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01MDVYZThrb1BUU2hLcEVDd0lxMDBjbktwdmRJRFU0MGpzZkkwVnpRNS1GbUFyaDQ3TXoyb293bVNtU3YtaHg4VHQyLXRfMDB3Z2Q4ZlhFN1Q3dGs?oc=5",
+                  "published": "2027-01-01T17:04:36+00:00"
+                }
+              ],
+              "summary": "Nella Solennità di Maria Santissima Madre di Dio, giorno in cui si celebra anche la 60ª Giornata mondiale della pace, al termine dell'Angelus il Papa ha ricordato la strage jihadista contro i cristiani nel Paese africano. Ha ringraziato…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "8ea68429a5382b83",
+              "title": "Papa Leone XIV nella Giornata della pace: Disarmare la tecnica, servire la pace",
+              "url": "https://www.ilmessaggero.it/video/invista/papa_leone_xiv_nella_giornata_della_pace_disarmare_la_tecnica_servire_la_pace-9980940.html",
+              "source": "Il Messaggero",
+              "published": "2027-01-01T12:41:34+00:00",
+              "language": "Italiano",
+              "author": "Redazione Web",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "2693d61cd1909d61",
+              "related_coverage": [
+                {
+                  "title": "Papa Leone XIV nella Giornata della pace: \"Disarmare la tecnica, servire la pace\"",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://stream24.ilsole24ore.com/video/mondo/papa-leone-xiv-giornata-pace-disarmare-tecnica-servire-pace/AJm4lG2C",
+                  "published": "2027-01-01T13:01:49+00:00"
+                },
+                {
+                  "title": "Papa Leone XIV, l’appello di Capodanno contro la guerra: “Disarmare la tecnica, servire la pace”",
+                  "source": "La Stampa",
+                  "url": "https://www.lastampa.it/cronaca/2027/01/01/news/papa_leone_xiv_l_appello_di_capodanno_contro_la_guerra_disarmare_la_tecnica_servire_la_pace-15840359/",
+                  "published": "2027-01-01T10:40:00+00:00"
+                }
+              ],
+              "summary": "(Agenzia Vista) Città del Vaticano, 01 gennaio 2027 In questa sessantesima Giornata mondiale della pace, affido alla Chiesa e a tutti gli uomini e le donne di buona volontà il mio messaggio che...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "6368f4c0e5179017",
+              "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+              "url": "https://www.ncronline.org/vatican/pope-new-years-message-urges-peace-and-salvation-world-dominated-worship-power",
+              "source": "National Catholic Reporter",
+              "published": "2027-01-01T14:39:46+00:00",
+              "language": "English",
+              "author": "Nicole Winfield",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "012f07b559f1b8dc",
+              "related_coverage": [
+                {
+                  "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+                  "source": "La Nación",
+                  "url": "https://www.lanacion.com.ar/usa/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of-power-nid01012027/",
+                  "published": "2027-01-01T10:30:00+00:00"
+                },
+                {
+                  "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+                  "source": "Associated Press",
+                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkhuTloxdjh2RzQxMXNzRVE2eHNEc1BzSURoSFg2MDdFOFVzNGFlVVZOQzhQVmtMXzRpRVBHOXZFb29xQk1Zc0RHeGhLeVNyU2RBemh0X0JuN05namdPaTc0QTJWVzFSNm9IMGNtUDIyUTFIVDA2alMxZDBxdmFVazRmSXlrVEtMU1lWcS1wTmlLaGlLOHM5bkE5eDQ5a0piWFo1TjZRVUtkclVVVDZyYg?oc=5",
+                  "published": "2027-01-01T11:45:00+00:00"
+                }
+              ],
+              "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power,” during his homily in the Jan. 1 Mass at St. Peter's Basilica marking the church's celebration of the World…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "538fae500ca6eb54",
+              "title": "Il Papa: potenza e tecnologia non offrono salvezza, è Gesù la via della pace",
+              "url": "https://www.vaticannews.va/it/papa/news/2027-01/papa-1-gennaio-potenza-tecnologia-salvezza-gesu-civilta-amore.html",
+              "source": "Vatican News",
+              "published": "2027-01-01T16:59:57+00:00",
+              "language": "Italiano",
+              "author": "Vatican News",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "538fae500ca6eb54",
+              "summary": "Nella Basilica Vaticana Leone XIV presiede oggi, 1 gennaio, la Messa della solennità di Maria Santissima Madre di Dio, nella ricorrenza della ...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "b285752ffd3abc08",
+              "title": "Pope warns against 'worship of power' in New Year homily",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
+              "source": "Reuters",
+              "published": "2027-01-01T15:21:27+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "5b96888754f03897"
+            },
+            {
+              "id": "e73be1a45680eb6f",
+              "title": "Papa Leone XIV benedice i fedeli in piazza San Pietro al primo Angelus del 2027",
+              "url": "https://stream24.ilsole24ore.com/video/mondo/papa-leone-xiv-benedice-fedeli-piazza-san-pietro-primo-angelus-2027/AJbq6G2C",
+              "source": "Il Sole 24 Ore",
+              "published": "2027-01-01T13:01:50+00:00",
+              "language": "Italiano",
+              "author": "Il Sole 24 ORE",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "393908966558d25d",
+              "related_coverage": [
+                {
+                  "title": "Papa Leone XIV benedice i fedeli in piazza San Pietro al primo Angelus del 2027",
+                  "source": "Il Messaggero",
+                  "url": "https://www.ilmessaggero.it/video/invista/papa_leone_xiv_benedice_i_fedeli_in_piazza_san_pietro_al_primo_angelus_del_2027-9980939.html",
+                  "published": "2027-01-01T12:41:33+00:00"
+                }
+              ],
+              "summary": "(Agenzia Vista) Papa Leone XIV ha recitato il primo Angelus del 2027 con i fedeli riuniti in piazza San Pietro, nel giorno della solennità di Maria...",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f17fa1c14998c7bf",
+              "title": "León XIV pide en el Ángelus de Año Nuevo proteger a los cristianos de Mozambique tras los ataques",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEZzc2VLTGZoQ1AwdU5JX3F0QU9aLU13YTZESEktbTduWGdoX0RuTFJmekpkRHp3MFZlbXQtTGZ4T3hER2JYZXJ4ZFZ2RjV2anF4VHBkcXRpQlRCVGQyMkJyajlrbUU5OGlqLTJ1OVJCTGtrUElzY194bjM2MVlBLUlXVE4wVEZpMmZnMTl3?oc=5",
+              "source": "InfoVaticana",
+              "published": "2027-01-01T20:05:00+00:00",
+              "language": "Español",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0822e03d16c802dc"
+            },
+            {
+              "id": "b2f8cfc4818c1a8e",
+              "title": "Capodanno a San Pietro, la visita del Papa al presepe e la Messa odierna",
+              "url": "https://www.ansa.it/sito/videogallery/italia/2027/01/01/capodanno-a-san-pietro-la-visita-del-papa-al-presepe-e-la-messa-odierna_6cda8681-ba18-42f5-81a8-79a61a04fd19.html",
+              "source": "ANSA",
+              "published": "2027-01-01T14:02:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0847752186a8e056",
+              "related_coverage": [
+                {
+                  "title": "Capodanno a San Pietro, la visita del Papa al presepe e la Messa odierna",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUk5Wei1yRmN2VTVFUVp0QzdMQlZvTV94Q1hKSXUtLTBVNnREN1M3QUtqUWlBTlpPRU9aNHMwbXVUOWU5T2xmM3pQVVVFMWhLTHNGd29zUG5ESUFzc1haUFlTT3B2OUhTRno3WjY2SUd5aGFXUTd3dlNqOHhvdzdPaW1ycEdSZmFCdmNZMGxqX1dvSEwwTzBVekJxdzRTTkV2eUw1eGVfZXZiRGtCU1U0Sw?oc=5",
+                  "published": "2027-01-01T14:55:10+00:00"
+                }
+              ],
+              "summary": "Il Pontefice ieri in piazza con le guardie svizzere, oggi il rito nella Basilica vaticana (ANSA)",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "460eec3992495a4c",
+              "title": "Il Papa alla messa di Capodanno: «Sentiamo in tutto il mondo un grande bisogno di salvezza",
+              "url": "https://video.corriere.it/cronaca/il-papa-alla-messa-di-capodanno-sentiamo-in-tutto-il-mondo-un-grande-bisogno-di-salvezza/38cd5580-dac4-440e-b815-b365e2d50xlk",
+              "source": "Corriere della Sera",
+              "published": "2027-01-01T11:40:35+00:00",
+              "language": "Italiano",
+              "author": "Corriere TV",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "148f7f739c322b60",
+              "related_coverage": [
+                {
+                  "title": "Leone XIV: “Il mondo ha un grande bisogno di salvezza”",
+                  "source": "AgenSIR",
+                  "url": "https://www.agensir.it/chiesa/2027/01/01/leone-xiv-il-mondo-ha-un-grande-bisogno-di-salvezza/",
+                  "published": "2027-01-01T11:40:12+00:00"
+                },
+                {
+                  "title": "Papa: \"Sentiamo in tutto il mondo un grande bisogno di salvezza\"",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://stream24.ilsole24ore.com/video/italia/papa-sentiamo-tutto-mondo-grande-bisogno-salvezza/AJDa5F2C",
+                  "published": "2027-01-01T12:40:02+00:00"
+                }
+              ],
+              "summary": "L'omelia di Leone XIV nella Solennità di Maria Santissima Madre di Dio",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "0be83f05b63a4ad1",
+              "title": "Pope Leo XIV appeals for release of kidnapped Christians in Mozambique after 34 Christians beheaded",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGtPQ0J2TVE1MmVqRjZ1Zmg2RlBrc3NRU2w1dGtsQ2h6QzU0SDI1YVNPTU5fOEFBSmQ4MlJvWEhuRkZ2OUc5RFVTb25MVTVpT3FCUmpMYkd0OTRpVzNkLWZRLWg4ME9CcWtjWVIzNlR2NkRFWGRSS0NwdzJDZmNINVNCdndWYzVzNEtyT2Fuc1dQTEFFVWwzNHJ2Y0hjUXFFc1dBTjBqaDRGZENMRVp5NHVpVDdoN0VUQlNyOWV0VXhUUQ?oc=5",
+              "source": "OSV News",
+              "published": "2027-01-01T16:33:44+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0be83f05b63a4ad1"
+            },
+            {
+              "id": "1cae13f76319d300",
+              "title": "Video: Pope Leo XIV Calls for Peace on New Year’s Day",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3VYaGhhc3UyMGFuN2NaTDBNX0hLSF9ZSWZoaWpHMFQ5bHg0bk82YXlkbmFGRFdJYnpRazVvbC0xNDU5Mm9SWENQUEFsVkRwRE9XUEJFZnh1R2paLTVhU25LUmxvQTdhdVJYNWE3OVV5cWpzNnhOSllaNUgyWWpVbXhNeEdHOWtael9ZUEFGY0dZY2hlYnBuc1FhNUYwdkxt?oc=5",
+              "source": "The New York Times",
+              "published": "2027-01-01T20:47:24+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "01eca1d0b092db35"
+            },
+            {
+              "id": "0bd53f54691a2e09",
+              "title": "Pope Leo XIV Deplores Attacks on Christians in Mozambique",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZDRmMHlNVHYwVXZtcTVobTFIeWxtSEhRMnVKSFYwUUpJQzJrakhQV2RwOVBkanc1ZEdGdDYyTlhlVWRiOGVPVWNvRi16LS1Wbjl2T0prSnQxVlRwc0ZLYWt0NXJLdTBWeGpGc0xJckRPT2tQX3BRYm96Y3cwTkFSRGg2ek80OG1YMk0tenNyOXB4dw?oc=5",
+              "source": "National Catholic Register",
+              "published": "2027-01-01T13:01:31+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0bd53f54691a2e09",
+              "related_coverage": [
+                {
+                  "title": "Pope Leo XIV deplores attacks on Christians in Mozambique",
+                  "source": "EWTN News",
+                  "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique",
+                  "published": "2027-01-01T12:08:00+00:00"
+                }
+              ]
+            },
+            {
+              "id": "3c7fc8175a3852cf",
+              "title": "Salerno, venerdì 8 gennaio: conferenza/catechesi «La sinodalità alla luce del pensiero di Joseph Ratzinger»",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYVFDeGNBb0d6RmcxYVlqNEFvckcxajRPdHRYaFNEQVZoUWQ5ZWt6NDE2SlFnYndGY253V3V5VndqeUFlMzI3NE16NUhkZ3E1VnJsanlULXVhN0NEU0dXcEM1N1Y1Qm42ckZLM3lVRS1KWnppc1BXWkVDRW1wUDlxQUNHSGdNRXhiTXpXZnlpd2dIWDNLYjN6eUpIX2trUmlFQ01PMlJTbDhLbTFXNjlJWFJXUnQ5anQ2RzJraGdEWWN6UFU2RXFnLUhXY0RHVXdva2lUd3NkcGZ5cndZTmg0?oc=5",
+              "source": "Messa in Latino",
+              "published": "2027-01-01T16:32:00+00:00",
+              "language": "Italiano",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "21614256431ac515"
+            },
+            {
+              "id": "1a2e7a9cce2ceb13",
+              "title": "Pope Leo XIV celebrates New Year’s Day Mass on the 60th World Day of Peace – Live",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV0pNYzhuTkp1WkFSQTY0OU9MeWVLWWVMY3F5VEhCVVVUVnNNb0g2alhpZ0Y0WDlLMVB2bV9BSzFCNERSYVZjWHdIeVpkY1dLUDJqNFV1VUoxa3JZMGVpUFJUbzdqSUhxZlEzdGl1bmNYdHFHLTdpTEN0MGZtTUFLd1JJNXFsdWdVblpxRDgwcXZIdW1ERTVzT0ZBMy1XUUdPRFV4eXpzVTItWVhZV3lwRFgzdGNucGhaYnhqc01kZm9aMHNSM2xHVWF1S2h1YTdWY3ZQQjNiTVE?oc=5",
+              "source": "la Repubblica",
+              "published": "2027-01-01T08:18:00+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1a2e7a9cce2ceb13"
+            },
+            {
+              "id": "c4aeeebdda4ca2ae",
+              "title": "Papa visita presepe in piazza San Pietro e saluta la folla - Il Tempo",
+              "url": "https://www.iltempo.it/video/askanews/papa-visita-presepe-in-piazza-san-pietro-e-saluta-la-folla/",
+              "source": "Il Tempo",
+              "published": "2027-01-01T08:06:13+00:00",
+              "language": "Italiano",
+              "author": "Askanews",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1df62e55b452a0ea",
+              "summary": "Roma, 31 dic. (askanews) - Papa Leone XIV ha visitato il presepe in piazza San Pietro, al termine dei tradizionali vespri di fine anno celebrati in Vaticano. Il pontefice ha ascoltato un'esibizione della banda musicale della Guardia…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f907b604a1db3c8f",
+              "title": "En su mensaje de Año Nuevo, el papa León XIV alertó: “El culto al poder y la tecnología no garantizan la salvación”",
+              "url": "https://www.infobae.com/america/mundo/2027/01/01/en-su-mensaje-de-ano-nuevo-el-papa-leon-xiv-alerto-el-culto-al-poder-y-la-tecnologia-no-garantizan-la-salvacion/",
+              "source": "Infobae",
+              "published": "2027-01-01T11:45:00+00:00",
+              "language": "Español",
+              "author": "INFOBAE",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "0fd103ada153cfaa",
+              "summary": "En la misa de la Solemnidad de Santa María, el pontífice instó a reconstruir los vínculos rotos y a cuidar al planeta, convencido de que “de las ruinas puede surgir una civilización del amor”",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "a8b1df383b09be84",
+              "title": "Léon XIV défend la paix comme un « don de Dieu » et dénonce les attaques contre les chrétiens au Mozambique",
+              "url": "https://www.la-croix.com/religion/leon-xiv-defend-la-paix-comme-un-don-de-dieu-et-denonce-les-attaques-contre-les-chretiens-au-mozambique-20270101",
+              "source": "La Croix",
+              "published": "2027-01-01T14:14:21+00:00",
+              "language": "Français",
+              "author": "La-Croix.com, Arnaud Bevilacqua",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "4a81c83f982ac471",
+              "summary": "Pour la 60e Journée mondiale de la paix, le pape a salué, vendredi 1er janvier 2027, solennité de sainte Marie, mère de Dieu, les nombreuses initiatives dans le monde au service du dialogue et de la réconciliation.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "98797c53d04508fe",
+              "title": "Prima che decidano le armi: il richiamo di Leone XIV alla politica",
+              "url": "https://www.agensir.it/chiesa/2027/01/01/prima-che-decidano-le-armi-il-richiamo-di-leone-xiv-alla-politica/",
+              "source": "AgenSIR",
+              "published": "2027-01-01T07:01:00+00:00",
+              "language": "Italiano",
+              "summary": "Era l’8 dicembre 1967, quando Paolo VI, istituendo la Giornata mondiale della pace, indicava tra le minacce alla pacifica convivenza mondiale la convinzione che “le controversie internazionali non siano risolvibili per le vie della…",
+              "summary_origin": "feed",
+              "section": "Vaticano",
+              "topic": "Vaticano"
+            },
+            {
+              "id": "9d93dcc8de3f87d3",
+              "title": "Leone XIV: l’omelia di Capodanno 2027 sulla pace e la tecnologia",
+              "url": "https://silerenonpossum.com/it/leone-xiv-omelia-capodanno-2027-pace-tecnologia/",
+              "source": "Silere non possum",
+              "published": "2027-01-01T13:05:44+00:00",
+              "language": "Italiano",
+              "author": "Silere Non Possum",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "9d93dcc8de3f87d3",
+              "summary": "Nell’omelia del 1° gennaio 2027, Leone XIV denuncia il culto della potenza e i limiti della tecnologia, indicando in Cristo la via della pace.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "b71516b4b623a5bd",
+              "title": "Pope Leo XIV Leads Historic Ash Wednesday Procession | EWTN News Nightly",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kZmU2bllmZUxoWVdUXzNJSnBOVUpFTHVhbjcySWFwMVRncXhMS0R4ZDFtcDRUeHAxM1U0SmhXRTNOa09lZHpySk5MN1ZpTnp6bXhuZFFkd1Y?oc=5",
+              "source": "EWTN News",
+              "published": "2027-01-02T04:04:08+00:00",
+              "language": "English",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "b71516b4b623a5bd",
+              "editorial_label": "Tema critico · fonte attribuita"
+            },
+            {
+              "id": "1975816bec147c67",
+              "title": "Papa lamenta ataques contra cristãos em Moçambique e pede que se respeite a liberdade religiosa",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTVJR29MWDdUSnlPZmhQdTlGYThVT0RqNkZ4S0s1YmFBbmRqZzM2VWpOQ21LLWxtVUZQdUtrVzVUbGpUdmtUWnJWLVNxT3ltRmlaYnlNS0ZwRTRjbnJNUDY0eTluZ2JGVFRvMXdKTmk0cjlqTkE1VkRBZHc0QWJCbmN4ZkNCMUdlUHRVUjd5SnRFalNOcG1uT1hTX0QzQUlTLW0yT0g1VUZNanVVYUhSdGdMT3dIM1ZDRHNBMHgxb1VGSHAwbEdoLWtEVEk0V1VwaUE?oc=5",
+              "source": "ACI Digital",
+              "published": "2027-01-01T14:49:00+00:00",
+              "language": "Português",
+              "section": "Vaticano",
+              "topic": "Vaticano",
+              "cluster_id": "1975816bec147c67",
+              "related_coverage": [
+                {
+                  "title": "Moçambique: Papa pede proteção aos cristãos e respeito à liberdade religiosa",
+                  "source": "Vatican News",
+                  "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-apelo-angelus-mocambique-paz-1-janeiro-2027.html",
+                  "published": "2027-01-01T11:25:36+00:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Chiesa",
+          "items": [
+            {
+              "id": "3671672e157f879e",
+              "title": "Vera Negri Zamagni: «Con lo strapotere dell'Ai torna una società feudale. I cattolici facciano discernimento»",
+              "url": "https://www.avvenire.it/attualita/vera-negri-zamagni-con-lo-strapotere-dellai-torna-una-societa-feudale-i-cattolici-facciano-discernimento_117859",
+              "source": "Avvenire",
+              "published": "2027-01-02T04:55:00+00:00",
+              "language": "Italiano",
+              "author": "Diego Motta",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "3671672e157f879e",
+              "summary": "La storica dell'economia ha curato una pubblicazione per Il Mulino e ora ragiona sugli effetti negativi della deriva tecnologica. «Occorre partecipare di più, innanzitutto nel mondo del lavoro e delle professioni. Imprenditori e…",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "f6233b08f7055466",
+              "title": "Sudan, un podcast sui missionari nel Paese in guerra",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2027-01/sudan-podcast-missionari-africa-guerra-cristiani-chiesa-pace.html",
+              "source": "Vatican News",
+              "published": "2027-01-01T09:00:00+00:00",
+              "language": "Italiano",
+              "summary": "Off the Radar inaugura il 2027 con le testimonianze di due missionari impegnati in Sudan, uno dei Paesi più colpiti dalla guerra e dalla crisi umanitaria. Da Khartoum ai Monti Nuba, padre Diego Delle Carbonare e il medico statunitense…",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            },
+            {
+              "id": "9c4e7cf4d3950f1c",
+              "title": "Cardinale Battaglia: «Maledico le armi». L’eresia della forza",
+              "url": "https://silerenonpossum.com/it/cardinale-battaglia-eresia-forza-maledico-armi-pace/",
+              "source": "Silere non possum",
+              "published": "2027-01-02T00:53:50+00:00",
+              "language": "Italiano",
+              "author": "Silere Non Possum",
+              "section": "Chiesa",
+              "topic": "Chiesa",
+              "cluster_id": "9c4e7cf4d3950f1c",
+              "summary": "Il cardinale Domenico Battaglia denuncia il culto della potenza militare, condanna il commercio delle armi e richiama i governanti alla diplomazia.",
+              "summary_origin": "publisher_metadata"
+            },
+            {
+              "id": "333c5c910dbb168c",
+              "title": "Ue a trazione lituana: priorità a difesa, allargamento e competitività",
+              "url": "https://www.agensir.it/europa/2027/01/01/ue-a-trazione-lituana-priorita-a-difesa-allargamento-e-competitivita/",
+              "source": "AgenSIR",
+              "published": "2027-01-01T07:02:00+00:00",
+              "language": "Italiano",
+              "summary": "Il 1° gennaio la Lituania assume la presidenza del Consiglio dell’Unione europea per la seconda volta dalla sua adesione, avvenuta nel 2004. Ruolo da detenere fino al 30 giugno, in una fase carica di sfide e problemi entro e fuori i…",
+              "summary_origin": "feed",
+              "section": "Chiesa",
+              "topic": "Chiesa"
+            }
+          ]
+        },
+        {
+          "title": "Attualità",
+          "items": [
+            {
+              "id": "fa6b68abe5ed1efc",
+              "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
+              "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_c436d30a-de62-489c-bab7-62bd7e39bf14.html",
+              "source": "ANSA",
+              "published": "2027-01-01T16:01:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Attualità",
+              "topic": "Attualità",
+              "cluster_id": "0d2501889671c78d",
+              "related_coverage": [
+                {
+                  "title": "Papa Leone XIV ringrazia Mattarella per il messaggio di fine anno: «Viva riconoscenza»",
+                  "source": "Corriere della Sera",
+                  "url": "https://video.corriere.it/politica/papa-leone-xiv-ringrazia-mattarella-per-il-messaggio-di-fine-anno-viva-riconoscenza/2d6ddc41-4bd9-424a-81c8-677800797xlk",
+                  "published": "2027-01-01T13:44:19+00:00"
+                },
+                {
+                  "title": "Papa Leone XIV ringrazia Mattarella per il messaggio di fine anno: Viva riconoscenza",
+                  "source": "Il Messaggero",
+                  "url": "https://www.ilmessaggero.it/video/invista/papa_leone_xiv_ringrazia_mattarella_per_il_messaggio_di_fine_anno_viva_riconoscenza-9980942.html",
+                  "published": "2027-01-01T12:41:48+00:00"
+                }
+              ],
+              "summary": "Sono stati quasi 11 milioni (10.795.217), pari al 72,1% di share, i telespettatori che hanno seguito ieri il dodicesimo messaggio di fine anno del presidente della Repubblica Sergio Mattarella. (ANSA)",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Internazionale",
+          "items": [
+            {
+              "id": "c61786dbb891ab5c",
+              "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+              "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+              "source": "BBC News",
+              "published": "2027-01-01T23:42:46+00:00",
+              "language": "English",
+              "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+              "summary_origin": "feed",
+              "section": "Internazionale",
+              "topic": "Internazionale"
+            },
+            {
+              "id": "d76964d3b9f8c57b",
+              "title": "Raul Castro rompe il silenzio: 'Cuba supererà ogni ostacolo'",
+              "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_92f8f330-7641-4aa9-ad71-838449ef4c40.html",
+              "source": "ANSA",
+              "published": "2027-01-01T16:17:00+00:00",
+              "language": "Italiano",
+              "author": "Agenzia ANSA",
+              "section": "Internazionale",
+              "topic": "Internazionale",
+              "cluster_id": "01bcab51618cfb9a",
+              "related_coverage": [
+                {
+                  "title": "Raúl Castro rompe il silenzio: “Cuba supererà ogni ostacolo”",
+                  "source": "la Repubblica",
+                  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeElHX3YwaXZXVlQyVnNiRXRYbFJXZ0VFV1hzMW1fRzY3Ti1ZWS1XNXRaazFiNFJwdnZ5VnhFZ0xrdkRwT3lIMlpqSVpBU0xPSm1FVFVEcDJuOUlWMWdvOVdTTllrSFd3a2J2b0lrWHcwSkRKQjJicV9YVEM1dTAtUjFZS1J5Y2o3ZWpOYW9SUXNhcE0?oc=5",
+                  "published": "2027-01-01T08:05:34+00:00"
+                },
+                {
+                  "title": "Raul Castro: «Cuba supererà ogni ostacolo». Trump non esclude truppe sull’isola",
+                  "source": "Il Sole 24 Ore",
+                  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUmpyVEhxd3I4VHpUMjViZUJMNWxaNGV3SC05cjhyd3A4RVpGZ2FLNkJVUFh0WnA4alMzWEV4Ym96WlBvREdVeE50REpCeFJSWUYyZF8xV1o1ZjlyQTVZMHpRN3h4OEdid255a05tSTZzOEwxT3Nwc2ljeGtJTGt0ZFJNQUZXOWhSY1NfeXV2bklmQnJOYzJoclZUVE0zMG1Ubjd3bXU3MWJXaHNTZmtJbmgwR2NlUnc?oc=5",
+                  "published": "2027-01-01T08:44:01+00:00"
+                }
+              ],
+              "summary": "L'ex leader rispunta nel 68mo anniversario della Rivoluzione. Trump: 'Andranno via'. Monito della Cia (ANSA)",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Società",
+          "items": [
+            {
+              "id": "22fc54a8f0700b24",
+              "title": "Migranti, strage di Capodanno in mare: almeno 25 morti, quasi tutti donne e bambini",
+              "url": "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/",
+              "source": "la Repubblica",
+              "published": "2027-01-01T22:06:36+00:00",
+              "language": "Italiano",
+              "author": "Alessandra Ziniti",
+              "section": "Società",
+              "topic": "Società",
+              "cluster_id": "1f55c9acd58f1c18",
+              "related_coverage": [
+                {
+                  "title": "Strage di Capodanno, morti almeno 25 migranti al largo della Tunisia",
+                  "source": "ANSA",
+                  "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/la-tragedia-di-capodanno-almeno-25-migranti-morti-al-largo-della-tunisia_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+                  "published": "2027-01-01T17:58:00+00:00"
+                },
+                {
+                  "title": "Strage di migranti nel Mediterraneo, almeno 25 morti",
+                  "source": "Vatican News",
+                  "url": "https://www.vaticannews.va/it/mondo/news/2027-01/tunisia-migranti-naufragio-morti.html",
+                  "published": "2027-01-01T11:59:50+00:00"
+                }
+              ],
+              "summary": "Il naufragio è avvenuto davanti alla piattaforma petrolifera Didon, tra Tunisia e Libia. Un barcone si è schiantato contro l’impalcatura. 79 persone sono state…",
+              "summary_origin": "publisher_metadata"
+            }
+          ]
+        },
+        {
+          "title": "Cultura e idee",
+          "items": [
+            {
+              "id": "df3cad744f2c3104",
+              "title": "Floris, 'benvenuti al nuovo tg di La7, raffronteremo le parole ai fatti'",
+              "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/floris-benvenuti-al-nuovo-tg-di-la7-raffronteremo-le-parole-ai-fatti_bf1e8ac9-ff30-4803-a298-7250c164cce6.html",
+              "source": "ANSA",
+              "published": "2027-01-01T20:06:14+00:00",
+              "language": "Italiano",
+              "summary": "\"Esporremo e poi metteremo in dubbio, perché il giornalismo non può essere fazioso\"",
+              "summary_origin": "feed",
+              "section": "Cultura e idee",
+              "topic": "Cultura e idee"
+            }
+          ]
+        }
+      ],
+      "feeds": [
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "la Repubblica",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Vatican News",
+          "ok": true
+        },
+        {
+          "source": "Corriere della Sera",
+          "ok": true
+        },
+        {
+          "source": "La Stampa",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "ANSA",
+          "ok": true
+        },
+        {
+          "source": "AgenSIR",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "BBC News",
+          "ok": true
+        },
+        {
+          "source": "The Guardian",
+          "ok": true
+        }
+      ],
+      "editorial_note": "Selezione automatica da titoli, estratti e fonti pubbliche: priorità Vaticano (circa 70%), Chiesa (15%) e attualità (15%). Le quote sono indicative. Le altre coperture sono proposte da corrispondenze tra titoli, non conferme indipendenti.",
+      "pdf_url": "rassegne/rassegna-2027-01-02.pdf"
+    },
+    {
+      "format_version": 3,
       "date": "2027-01-01",
       "available_at": "2027-01-01T07:00:00+01:00",
       "prepared_at": "2027-01-01T05:40:29.542448+00:00",
@@ -1113,464 +1719,6 @@
       ],
       "editorial_note": "Selezione automatica da titoli, estratti e fonti pubbliche: priorità Vaticano (circa 70%), Chiesa (15%) e attualità (15%). Le quote sono indicative. Le altre coperture sono proposte da corrispondenze tra titoli, non conferme indipendenti.",
       "pdf_url": "rassegne/rassegna-2026-12-31.pdf"
-    },
-    {
-      "format_version": 2,
-      "date": "2026-12-30",
-      "available_at": "2026-12-30T07:00:00+01:00",
-      "prepared_at": "2026-12-30T05:40:31.256329+00:00",
-      "coverage_from": "2026-12-29T05:40:31.256329+00:00",
-      "coverage_to": "2026-12-30T05:40:31.256329+00:00",
-      "sections": [
-        {
-          "title": "Attualità",
-          "items": [
-            {
-              "id": "2ef5e4d6cea904eb",
-              "title": "Manovra, partita rinviata per condono e idroelettrico. Il nodo dei costi",
-              "url": "https://www.repubblica.it/economia/2026/12/30/news/manovra_condono_edilizio_idroelettrico-425834418/",
-              "source": "la Repubblica",
-              "published": "2026-12-30T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Molte misure bandiera, da quota 64 per le pensioni al bollo fino al taglio fiscale, scadono nel 2027. Ma saranno usate in campagna elettorale",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "55a80f818848dba4",
-              "title": "Feijoo, 'ho accettato dal re l'incarico di formare il nuovo governo",
-              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/29/feijoo-ho-accettato-dal-re-lincarico-di-formare-il-nuovo-governo_9e1f99d4-c505-48cb-a636-789533b66d0a.html",
-              "source": "ANSA",
-              "published": "2026-12-29T14:26:00+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "4807edf152476f4c"
-            },
-            {
-              "id": "81bf3354d01603b3",
-              "title": "Sondaggi politici: il Pd scende sotto il 20%, crolla la Lega. Campo largo davanti al centrodestra",
-              "url": "https://www.ilmessaggero.it/politica/sondaggi_politici_oggi_campo_largo_vince_pd_scende_lega_crolla-9976668.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-29T16:59:23+00:00",
-              "language": "Italiano",
-              "author": "Tommaso Di Caprio",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "cluster_id": "81bf3354d01603b3",
-              "summary": "Nel sondaggio Sigma per Piave, FdI resta saldamente in testa. A destra crescono Forza Italia e Futuro Nazionale, mentre nel centrosinistra arretra il M5S. In controtendenza Avs, che sale al 5,9%.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "55d27c97ca95091c",
-              "title": "Netanyahu non cede casa: “È per sicurezza”. E il premier Eisenkot deve dormire in hotel",
-              "url": "https://www.lastampa.it/esteri/2026/12/30/news/netanyahu-premier-israele-eisenkot-gerusalemme-trasloco-15839062/",
-              "source": "La Stampa",
-              "published": "2026-12-30T03:04:00+00:00",
-              "language": "Italiano",
-              "summary": "Gerusalemme, stop al trasloco dalla residenza di Stato. La scadenza del 10 gennaio potrebbe slittare",
-              "summary_origin": "feed",
-              "section": "Attualità",
-              "topic": "Attualità"
-            },
-            {
-              "id": "dc9cf71b5386747b14b8",
-              "title": "Manovra, via libera alla fiducia in Senato: approvata la legge di Bilancio",
-              "url": "https://www.tgcom24.mediaset.it/diretta/manovra-2027-diretta-senato-fiducia-voto-finale_120648114-02l.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-29T12:05:00+00:00",
-              "section": "Attualità",
-              "topic": "Attualità",
-              "summary": "Alle 11 le dichiarazioni di voto, in serata il via libera definitivo alla legge di bilancio",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Internazionale",
-          "items": [
-            {
-              "id": "7928b3009395ca7d",
-              "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-30T05:08:30+00:00",
-              "language": "English",
-              "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "72b290ed6cda2995",
-              "title": "Raid russi nella notte su Kiev, un morto e quattro feriti",
-              "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_60f0fe30-2dcc-48e4-8dd9-f26a82b03bf1.html",
-              "source": "ANSA",
-              "published": "2026-12-30T04:01:18+00:00",
-              "language": "Italiano",
-              "summary": "Stasera entrerà in vigore la tregua di Capodanno",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "73c420604f6be6d8",
-              "title": "Trump, cena indigesta a Mar-a-Lago: invita i presidenti “amici” dell’America Latina ma in molti disertano",
-              "url": "https://www.repubblica.it/esteri/2026/12/30/news/trump_cena_mar_a_lago_cuba_presidenti_rifiutano-425834563/",
-              "source": "la Repubblica",
-              "published": "2026-12-30T03:27:23+00:00",
-              "language": "Italiano",
-              "summary": "Il tycoon all’incontro dello Shield of the Americas, l’alleanza politico-militare lanciata dal presidente Usa contro i cartelli della droga: “Colpirò di nuovo Cuba se necessario”",
-              "summary_origin": "feed",
-              "section": "Internazionale",
-              "topic": "Internazionale"
-            },
-            {
-              "id": "f8c481e01a0257b55290",
-              "title": "Trump: \"Le discussioni di Rubio con Cuba vanno bene, ma altro attacco se serve\"",
-              "url": "https://www.tgcom24.mediaset.it/mondo/crisi-usa-cuba-ultime-notizie-30-dicembre_120680561-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-30T05:29:00+00:00",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "summary": "Crisi Usa-Cuba, Trump: \"Le discussioni di Rubio con L'Avana vanno bene, ma se serve ci sarà un altro attacco\". Le notizie in tempo reale.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "31e1e8f09ba20b87",
-              "title": "Cuba, gli Stati Uniti riaprono gran parte dello spazio aereo. Ma i voli restano bloccati",
-              "url": "https://www.avvenire.it/cuba-gli-stati-uniti-riaprono-gran-parte-dello-spazio-aereo-ma-i-voli-restano-bloccati_117767",
-              "source": "Avvenire",
-              "published": "2026-12-29T22:16:00+00:00",
-              "language": "Italiano",
-              "author": "Redazione",
-              "section": "Internazionale",
-              "topic": "Internazionale",
-              "cluster_id": "31e1e8f09ba20b87",
-              "summary": "La decisione dell'autorità americana per l'aviazione civile dopo i bombardamenti sull'isola. Restano vietati i sorvoli nella parte orientale, mentre le compagnie continuano a cancellare i collegamenti. Disagi per migliaia di passeggeri",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Vaticano",
-          "items": [
-            {
-              "id": "9d50d7dbf77a6ad2",
-              "title": "CosMusic - 61 - Radio Vaticana",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXVEaGU4dUEwckxISFFqYXhpMy1mdVJJNU54RUdzem1oemM5ZkhqTU1IWnNXVjk1WXZoVHlkT0FPM2ZhcDRYUTQzdkZPLWhXTERXY1cyUmZpLXRfVUhnRzB1RGxZWlBlLS0tVkNFZnZyVFUwSXFIZHAtT0Rndkxjc1pB?oc=5",
-              "source": "Vatican News",
-              "published": "2026-12-30T03:59:37+00:00",
-              "language": "Italiano",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "9d50d7dbf77a6ad2"
-            },
-            {
-              "id": "282f3409be656200",
-              "title": "Castro, intervista a mezzanotte. L’animalismo e il cane del Papa",
-              "url": "https://www.repubblica.it/rubriche/le-lettere/2026/12/30/news/lettere_francesco_merlo_mercoledi_30_dicembre_2026-425833719/",
-              "source": "la Repubblica",
-              "published": "2026-12-29T23:01:00+00:00",
-              "language": "Italiano",
-              "author": "Francesco Merlo",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "282f3409be656200",
-              "summary": "Posta e risposta di mercoledì 30 dicembre 2026",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "ea55c3a362a169bf",
-              "title": "Lutto in Vaticano, è morto il cardinale Julián Herranz: domani i funerali saranno celebrati dal Papa",
-              "url": "https://www.adnkronos.com/cronaca/vaticano-morto-cardinale-herranz-papa-leone-funerale_2oEPNL2zUPJW2DqTEHfV7Q",
-              "source": "Adnkronos",
-              "published": "2026-12-29T12:42:11+00:00",
-              "language": "Italiano",
-              "author": "Redazione Adnkronos",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "6617de223d7ec942",
-              "summary": "Aveva 96 anni. Leone XIV ai fratelli: 'Profondo impegno al servizio del Vangelo e grande amore per la Chiesa'",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "4ca4cfa39c9456ed",
-              "title": "Un cucciolo a casa del Papa, il Vaticano diffonde le foto di Max",
-              "url": "https://www.ansa.it/vaticano/notizie/2026/12/29/il-vaticano-diffonde-le-foto-di-max_44de002d-0cf4-4b2c-b1cb-d2654202d8ef.html",
-              "source": "ANSA",
-              "published": "2026-12-29T18:04:00+00:00",
-              "language": "Italiano",
-              "author": "Agenzia ANSA",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "4ca4cfa39c9456ed",
-              "summary": "Regalato a Leone da un donatore anonimo, è curato dalla famiglia pontificia (ANSA)",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "d1534230f45a696c",
-              "title": "Il cane di Papa Leone è Max, un Chow Chow bianco: una razza particolare (oltre all'aspetto leonino)",
-              "url": "https://www.corriere.it/animali/cani/26_dicembre_29/il-cane-di-papa-leone-e-max-un-chow-chow-bianco-una-razza-particolare-oltre-all-aspetto-leonino-1162860c-2947-4260-ac9f-bfdd81855xlk.shtml",
-              "source": "Corriere della Sera",
-              "published": "2026-12-29T17:10:09+00:00",
-              "language": "Italiano",
-              "author": "Serena Palumbo",
-              "section": "Vaticano",
-              "topic": "Vaticano",
-              "cluster_id": "d1534230f45a696c",
-              "summary": "Il Chow Chow è una razza dalle origini antiche, riconoscibile per il folto mantello, la criniera e la caratteristica lingua blu-nera. Dietro l'aspetto da peluche, però, si nasconde un cane indipendente, riservato e fedele, che richiede…",
-              "summary_origin": "publisher_metadata"
-            }
-          ]
-        },
-        {
-          "title": "Chiesa",
-          "items": [
-            {
-              "id": "e93873fdb29aa696",
-              "title": "Mozambico, attaccata la comunità cristiana di Manlia: oltre 30 morti",
-              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/mozambico-africa-cristiani-perseguitati-violenza-chiesa-vescovo.html",
-              "source": "Vatican News",
-              "published": "2026-12-29T23:53:28+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "e93873fdb29aa696",
-              "summary": "\"Abbiamo ritrovato 34 di quegli uomini decapitati, mentre non sappiamo quale sia stata la sorte degli altri. È questo ciò che sta accadendo. Viviamo ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "f7d79627c4a334d6",
-              "title": "«Fermare l'escalation, basta sofferenze»: l'unanime appello dei vescovi di Cuba e Usa",
-              "url": "https://www.avvenire.it/chiesa/fermare-lescalation-basta-sofferenze-lunanime-appello-dei-vescovi-di-cuba-e-usa_117736",
-              "source": "Avvenire",
-              "published": "2026-12-29T19:39:55+00:00",
-              "language": "Italiano",
-              "author": "Redazione Catholica",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "f7d79627c4a334d6",
-              "summary": "Dopo l'attacco statunitense all'Avana, le Chiese dei due Paesi chiedono il ritorno al dialogo. Leone XIV aveva già invitato a evitare nuove sofferenze alla popolazione.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "f67b5dd9fb0ecb32",
-              "title": "Mozambico, un missionario cattolico: “Macché religione, qui la guerra c’è solo per la povertà”",
-              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWmp3MlJHTTdGS0VPaHRmdXdwRHNrQ2ZycnM4dWw3TW5VZDZEN1FZS0tORTRzRVo5N1BSN1ZZb0NFU2xNZ2hWVW8xV2xFWkdRLXl6MDZvNjhBME11OVQyMzZGQ1kzdUJER2drVHo1bURpZ1JMVGZ1ZVFqSml1QWE1RURibkxkY1hCWnpzeWVyRDhtbUxGSWIxTk15UjRiejk5MW5lLTNtLWpzbHpsZGZsRGhHTjJxQ2JoeFhsSGxkV1NiWDB5dFZac1k4RnpiVHVUS01Kd201SGhxMGhfSVg5eWNMVkNvU09FaDZwTkR5bUFWY3NKNGJr?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-29T18:37:12+00:00",
-              "language": "Italiano",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "f67b5dd9fb0ecb32"
-            },
-            {
-              "id": "fd94b7c8e10cc237",
-              "title": "Mozambico, strage di cristiani. P. Likonye (comboniano): “Gli sfollati non vogliono tornare nell’orrore”",
-              "url": "https://www.agensir.it/mondo/2026/12/29/mozambico-strage-cristiani-sfollati-likonye/",
-              "source": "AgenSIR",
-              "published": "2026-12-29T13:41:42+00:00",
-              "language": "Italiano",
-              "summary": "Un uomo sfuggito all’assalto di una chiesa, le famiglie accolte nella scuola di Meti, la richiesta di rientrare nel distretto di Nipepe mentre la paura è ancora viva. Il comboniano p. Emmanuel Likonye, parroco a Lalaua, racconta il…",
-              "summary_origin": "feed",
-              "section": "Chiesa",
-              "topic": "Chiesa"
-            },
-            {
-              "id": "338cead68b3c48c3",
-              "title": "Nuova strage dell’Isis in Mozambico: decapitati 34 cristiani",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHEtU0Q0Nk1uU1RBcVRveUxTbXhJRWxiUDA1a2lPcjN4RDAyRzFiXzhJV2pfSWdfRklnRlNheWpkaEllVlQzN3N4SU1XZmNhN3JKQXdjMFJuSXNCVDVDR1ctOEtPWDRDUmczbjN3SVotVmJGS3VudW95Tm1BZGtQUXZ0UXR1dFktaDhQVlJNZzlSTjZyam1WZWpSQW9sVWVvWkhHOEphMGxFUQ?oc=5",
-              "source": "Il Giornale",
-              "published": "2026-12-29T11:15:00+00:00",
-              "language": "Italiano",
-              "section": "Chiesa",
-              "topic": "Chiesa",
-              "cluster_id": "338cead68b3c48c3"
-            }
-          ]
-        },
-        {
-          "title": "Società",
-          "items": [
-            {
-              "id": "ab1a42c5e3886623",
-              "title": "Manovra, l’economista Emanuele Felice: “Hanno vinto lobby e ultraricchi.Boicottato l’ambiente”",
-              "url": "https://www.repubblica.it/politica/2026/12/30/news/emanuele_felice_legge_bilancio_2027_intervista-425834356/",
-              "source": "la Repubblica",
-              "published": "2026-12-30T00:00:00+00:00",
-              "language": "Italiano",
-              "summary": "“Non c’è una visione, la crescita è dimenticata. Ignorati beni pubblici come la scuola e la casa mentre a festeggiare è la sanità privata”",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            },
-            {
-              "id": "0712ef1b880b153b",
-              "title": "Manovra, le novità: taglio Irpef, condono edilizio, pensione a 64 anni, conti cointestati e carta per gli over 65",
-              "url": "https://www.ilmessaggero.it/economia/schede/manovra_novita_quali_sono_pensioni_condono_conti_cointestati-9977092.html",
-              "source": "Il Messaggero",
-              "published": "2026-12-29T23:03:34+00:00",
-              "language": "Italiano",
-              "author": "Giacomo Andreoli. Jacopo Orsini e Francesco Pacifico",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "0712ef1b880b153b",
-              "summary": "Arriva il condono edilizio per smaltire circa 4,26 milioni di pratiche arretrate delle sanatorie del 1985, 1994 e 2003",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "6c47e24cda8575a8",
-              "title": "La Fondazione Giovanni Paolo II premia l'hospice di Vilnius per l'assistenza ai malati",
-              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/vaticano-fondazione-giovanni-paolo-ii-premio-hospice-lituania.html",
-              "source": "Vatican News",
-              "published": "2026-12-29T20:58:58+00:00",
-              "language": "Italiano",
-              "author": "Vatican News",
-              "section": "Società",
-              "topic": "Società",
-              "cluster_id": "6c47e24cda8575a8",
-              "summary": "La Fondazione Vaticana comunica che il Premio San Giovanni Paolo II per l’anno 2026 è stato assegnato all’Hospice del Beato Don Michał Sopoćko di ...",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "59a2a7d1a10865cb9d8e",
-              "title": "Omicidio a Bologna, giovane trovata morta carbonizzata in un appartamento",
-              "url": "https://www.tgcom24.mediaset.it/cronaca/bologna-ragazza-trovata-morta-casa-ipotesi-omicidio_120667921-202602k.shtml",
-              "source": "TGcom24",
-              "published": "2026-12-29T18:43:00+00:00",
-              "section": "Società",
-              "topic": "Società",
-              "summary": "Ragazza morta in casa a Bologna, ipotesi omicidio. Il volto era tumefatto e il corpo, parzialmente svestito, era semicarbonizzato.",
-              "summary_origin": "publisher_metadata"
-            },
-            {
-              "id": "8cf0d4dd62e9b144",
-              "title": "Badante uccisa in casa con l’anziana: indagato il figlio, ma è irreperibile",
-              "url": "https://www.lastampa.it/cronaca/2026/12/30/news/badante_uccisa_in_casa_con_l_anziana_indagato_il_figlio_ma_e_irreperibile-15839006/",
-              "source": "La Stampa",
-              "published": "2026-12-30T03:00:00+00:00",
-              "language": "Italiano",
-              "summary": "Svolta nel giallo del lago Trasimeno, l’uomo nei giorni scorsi aveva soggiornato dalla madre. L’automobile della vittima trovata in Trentino. Gli inquirenti: usata dall’assassino per la fuga",
-              "summary_origin": "feed",
-              "section": "Società",
-              "topic": "Società"
-            }
-          ]
-        },
-        {
-          "title": "Cultura e idee",
-          "items": [
-            {
-              "id": "b7295e253a8a8ee6",
-              "title": "Eventi 30 dicembre a Bologna e dintorni: il cinema in concerto, Vito o “Il gusto degli altri”",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQk4yRHV3T3RrYzktUDBDX0s5Z0tmZm1sQ25mUGY1UXAzcGh5TmFncUxkbFdRcG51UWhiMzRseWgtN1MwaC1Ka2UwM0NKSzJLN3A3VDk3MjdxakR6dzlZQ0Nvcl95VVJCbDQ1cjJqQm9SbmFVVVE4OVY3bTg0TjV3Zy1XLVNjZ0xzVUFheEhPRHVKUzFma0NSQktRSFdhdy1sVEdLWTVPSTRBUQ?oc=5",
-              "source": "la Repubblica",
-              "published": "2026-12-30T04:00:00+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "b7295e253a8a8ee6"
-            },
-            {
-              "id": "2f218abcb4dae0b7",
-              "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-              "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-              "source": "ANSA",
-              "published": "2026-12-29T20:14:06+00:00",
-              "language": "Italiano",
-              "summary": "'Fino all'ultimo una scintilla negli occhi, mai addio ma arrivederci'",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            },
-            {
-              "id": "a423895216e5356a",
-              "title": "Rallegrati: il Natale prende vita tra cinema e musical - Dritti al cuore 29.12.2026",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnliMHZhV3M1SGdJTFlJZWMyMlZYdDhVZmYxaVR5VmJaTU1KaW9vR25QanF3WjFEeml2elh3VlRFT2JibWFuRk1mMFY1RnZZZW1COUdWYWdJcWxPRUhZeVh2ZDNGNllLSjlmeHF6LVQ1RWpzakEtODRCRFRxUkRaZzNjS01VM0ZPRzB5VVRKYTVkSGt3b1RQeHVSZVZMRDFzbW1tRnhZOXktdUU?oc=5",
-              "source": "Vatican News",
-              "published": "2026-12-29T15:27:45+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "a423895216e5356a"
-            },
-            {
-              "id": "94423135b33a8132",
-              "title": "Il Potere della Musica. Arte, corti e strumenti dal Rinascimento al Barocco. La mostra al Castello del Buonconsiglio di Trento. – Il blog di Carlo Franza",
-              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcEQzMlF2ZlNLZnlvcE5IMGM3RWtSVm5HWGZ6ei1VUGN4a3V1bUlrTGVWZG9jOHFOTTl4RUNLM2VvYVRmTTJVOXZZem1fRm1iYS1BSlBjTWMxYmI3T1NsU0RyQjc0VVcwSXVkR1BoQkEtR3dnN0Z1TXlhMUFJMmJweUx0eUE2TzJuNWR3MDF2SHJWTlFZdHZhS09TN3JkS3d0Q3JDN2w1eU5UMXFFV1VSY2k5Y2JRMkhzLXRTd0lsNEJJN3c0NV9JY0RuT0gxMkI2elN5UHBRRmNmWk1SLVNlaHRUbzFlVWFTTzdBQnJ4eEVJMWRiWUFwbW5FVUFzZw?oc=5",
-              "source": "Il Giornale",
-              "published": "2026-12-29T21:34:21+00:00",
-              "language": "Italiano",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee",
-              "cluster_id": "94423135b33a8132"
-            },
-            {
-              "id": "042f3569c7b2b0b3",
-              "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-              "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
-              "source": "BBC News",
-              "published": "2026-12-29T11:27:13+00:00",
-              "language": "English",
-              "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
-              "summary_origin": "feed",
-              "section": "Cultura e idee",
-              "topic": "Cultura e idee"
-            }
-          ]
-        }
-      ],
-      "feeds": [
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "la Repubblica",
-          "ok": true
-        },
-        {
-          "source": "Vatican News",
-          "ok": true
-        },
-        {
-          "source": "Corriere della Sera",
-          "ok": true
-        },
-        {
-          "source": "La Stampa",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "ANSA",
-          "ok": true
-        },
-        {
-          "source": "AgenSIR",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "BBC News",
-          "ok": true
-        },
-        {
-          "source": "The Guardian",
-          "ok": true
-        }
-      ],
-      "pdf_url": "rassegne/rassegna-2026-12-30.pdf"
     }
   ]
 }
