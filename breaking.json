@@ -1,16 +1,23 @@
 {
-  "updated_at": "2027-01-02T11:30:30.320790+00:00",
+  "updated_at": "2027-01-02T11:35:20.933138+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-02T11:30:30.320790+00:00"
+      "checked_at": "2027-01-02T11:35:20.933138+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-02T11:30:30.320790+00:00"
+      "checked_at": "2027-01-02T11:35:20.933138+00:00"
     }
   },
   "items": [
+    {
+      "id": "36aff44bb42bf50ade02",
+      "source": "TGcom24",
+      "title": "Iran, Meloni chiede a Costa una riunione straordinaria dei leader Ue",
+      "url": "https://www.tgcom24.mediaset.it/mondo/guerra-medio-oriente-1-gennaio_120738693-202702k.shtml",
+      "published": "2027-01-02T11:27:00+00:00"
+    },
     {
       "id": "e7f4a6c68b6a5c7a6563",
       "source": "BBC News",
@@ -269,13 +276,6 @@
       "title": "Truck explosion in New York City injures eight people",
       "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T20:38:39+00:00"
-    },
-    {
-      "id": "1cb7a73434c055e9c3dd",
-      "source": "TGcom24",
-      "title": "Petardo gli esplode fra le mani: morto un ragazzo di 28 anni a Pompei",
-      "url": "https://www.tgcom24.mediaset.it/cronaca/pompei-28enne-morto-petardo-esplosione-mani-bomba-100_120765444-202702k.shtml",
-      "published": "2027-01-01T20:16:00+00:00"
     },
     {
       "id": "23625b0d82e15000af2c",
