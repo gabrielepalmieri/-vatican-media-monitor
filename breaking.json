@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-02T10:20:26.930859+00:00",
+  "updated_at": "2027-01-02T10:25:30.128838+00:00",
   "sources": {
     "TGcom24": {
       "ok": true,
-      "checked_at": "2027-01-02T10:20:26.930859+00:00"
+      "checked_at": "2027-01-02T10:25:30.128838+00:00"
     },
     "BBC News": {
       "ok": true,
-      "checked_at": "2027-01-02T10:20:26.930859+00:00"
+      "checked_at": "2027-01-02T10:25:30.128838+00:00"
     }
   },
   "items": [
@@ -103,13 +103,6 @@
       "published": "2027-01-02T03:28:53+00:00"
     },
     {
-      "id": "d01697ac4da080ecdfc7",
-      "source": "BBC News",
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-02T02:33:52+00:00"
-    },
-    {
       "id": "e682920c895632002572",
       "source": "TGcom24",
       "title": "Iran, Trump: \"I Pasdaran volevano spruzzare fentanyl nell'aria delle grandi città\"",
@@ -199,6 +192,13 @@
       "title": "Cagliari, 48enne chiama il 112 e confessa di aver ucciso la moglie",
       "url": "https://www.tgcom24.mediaset.it/cronaca/omicidio-cagliari-uomo-fermato-chiamata-112-confessione_120766922-202702k.shtml",
       "published": "2027-01-01T22:24:00+00:00"
+    },
+    {
+      "id": "eefa537e1339ee2e6954",
+      "source": "BBC News",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T22:23:24+00:00"
     },
     {
       "id": "cbc04c4203d6943c5559",
@@ -318,13 +318,6 @@
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
       "published": "2027-01-01T01:08:55+00:00"
-    },
-    {
-      "id": "2ff75af90f45dd4c4aa7",
-      "source": "BBC News",
-      "title": "South Africans turn to drones to help tackle sky-high crime rate",
-      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T00:38:44+00:00"
     }
   ]
 }
