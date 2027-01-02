@@ -1,6 +1,57 @@
 {
-  "updated_at": "2027-01-02T01:21:04.165511+00:00",
+  "updated_at": "2027-01-02T01:31:12.200765+00:00",
   "items": [
+    {
+      "id": "e1732a7bbd1c5277",
+      "title": "Noticias de Erling Haaland",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqeExYLWRyV3NiOXd3cVhHV0VCcjdxb3Y3Z2xXV253emdmWk44SmtYNWtxR2w2LXVNSHBXM1lHT2hJZmpyYXRueFhIM2JoTjZ2OG80N1VQcmF4YmNyNHNn?oc=5",
+      "source": "Clarin.com",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2027-01-02T01:27:47+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "e1732a7bbd1c5277",
+      "cluster_sources": [
+        "Clarin.com"
+      ]
+    },
+    {
+      "id": "012f07b559f1b8dc",
+      "title": "Pope Leo Calls for Peace and Salvation in New Year's Message",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQkEtQ052VEZsdjdNcXB2WHVUMUNfNlRWV1hBdUlWR2doZ1pYX3h4dUFGOWVkc2wycHhoa1FNbjJzQkhWNG5NTjlrcDNDbnVTc2gxYjRaTmRYelU3RmpRUWtXakEtWUQ3OUhuS3JiUHpzamRZbkhCYWZ6SzhEUVF5UTNOMG14MmFfMGp4amktUHFmMTVEUkhN?oc=5",
+      "source": "Tempo.co English",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2027-01-02T01:21:49+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "news",
+      "cluster_size": 18,
+      "origin": "search",
+      "cluster_id": "012f07b559f1b8dc",
+      "cluster_sources": [
+        "Alloa Advertiser",
+        "Charleston Gazette-Mail",
+        "DW.com",
+        "Facebook",
+        "Herald-Banner",
+        "Los Angeles Times",
+        "NBC Boston",
+        "National Catholic Reporter",
+        "Spectrum News",
+        "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
+        "The Frederick News-Post",
+        "The Killeen Daily Herald",
+        "The Washington Post",
+        "X",
+        "Yahoo News UK",
+        "spectrumnewsnecn.com"
+      ]
+    },
     {
       "id": "d035ef49c7f10aef",
       "title": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed",
@@ -42,6 +93,28 @@
       "author_url": "",
       "author_search": true,
       "cluster_id": "665fe4f90b1cb906",
+      "cluster_sources": [
+        "The Washington Post"
+      ]
+    },
+    {
+      "id": "2032fd0e6d7509ab",
+      "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
+      "source": "The Washington Post",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2027-01-02T01:10:12+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Warren P. Strobel",
+      "article_url": "https://www.washingtonpost.com/national-security/2027/01/01/cuba-is-expanding-drone-programs-intelligence-chiefs-tell-congress/",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-01T19:10:40.160583+00:00",
+      "author_url": "",
+      "cluster_id": "2032fd0e6d7509ab",
       "cluster_sources": [
         "The Washington Post"
       ]
@@ -221,8 +294,8 @@
       ]
     },
     {
-      "id": "80d44b07f9df3ee8",
-      "title": "IA, l?allarme di Leone: «La tecnica non garantisce salvezza al mondo»",
+      "id": "295b8d93d7db040f",
+      "title": "IA, l’allarme di Leone: «La tecnica non garantisce salvezza al mondo»",
       "url": "https://www.ilmessaggero.it/vaticano/papa_leone_allarme_intelligenza_artificiale_guerra_cosa_ha_detto-9981345.html",
       "source": "Il Messaggero",
       "country": "Italia",
@@ -233,6 +306,7 @@
       "cluster_size": 1,
       "origin": "direct",
       "author": "Franca Giansoldati",
+      "author_url": "",
       "article_url": "https://www.ilmessaggero.it/vaticano/papa_leone_allarme_intelligenza_artificiale_guerra_cosa_ha_detto-9981345.html",
       "author_verified": true,
       "byline_checked_at": "2027-01-02T01:01:02.109432+00:00",
@@ -242,8 +316,7 @@
       "vaticanist_names": [
         "Franca Giansoldati"
       ],
-      "author_url": "",
-      "cluster_id": "80d44b07f9df3ee8",
+      "cluster_id": "295b8d93d7db040f",
       "cluster_sources": [
         "Il Messaggero"
       ]
@@ -390,28 +463,6 @@
       "cluster_id": "fd1a3a5e11ce5073",
       "cluster_sources": [
         "Il Messaggero"
-      ]
-    },
-    {
-      "id": "2032fd0e6d7509ab",
-      "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
-      "source": "The Washington Post",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2027-01-02T00:46:51+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Warren P. Strobel",
-      "article_url": "https://www.washingtonpost.com/national-security/2027/01/01/cuba-is-expanding-drone-programs-intelligence-chiefs-tell-congress/",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-01T19:10:40.160583+00:00",
-      "author_url": "",
-      "cluster_id": "2032fd0e6d7509ab",
-      "cluster_sources": [
-        "The Washington Post"
       ]
     },
     {
@@ -645,9 +696,28 @@
       "article_url": "https://www.lastampa.it/esteri/2027/01/02/news/usa_israele_cosi_e_nata_vera_alleanza_attacco_iran-15840963/amp/",
       "author_verified": true,
       "byline_checked_at": "2027-01-02T01:20:44.384468+00:00",
+      "author_url": "",
       "cluster_id": "9e1326e14e441e68",
       "cluster_sources": [
         "La Stampa"
+      ]
+    },
+    {
+      "id": "87d4981efc445b31",
+      "title": "Gruppo di Preghiera con il Santo Padre. . 🕊️ SPECIALE — L'ultimo giorno del 2026 La tenerezza di Papa Leone XIV tra i fedeli, dopo il Te Deum del 31 dicembre 2026 in San Pietro: un Papa che si ferma, ascolta e stringe le mani. «La Santa Madre di Dio ci insegna a rendere grazie»: memoria grata per il 2026, speranza per il 2027. ❓ Per che cosa rendi grazie guardando indietro al tuo 2026? Scrivilo nei commenti: preghiamo insieme. Video: astro splendente preghiere / YouTube · Omelia Te Deum: Sala Stampa della Santa Sede Gruppo di Preghiera con il Santo Padre · iniziativa non ufficiale · #TuttiInsieme 👉 Seguici su Telegram: https://t.me/GruppoPreghieraPapa",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcERxbVlybmZrT2dPMFdjYnlxeUltN2JBcWFpWmh2Um5PRlNWaTB6QmR5MUJfR25rLTNjclJneno3VmxnRUNZaGEyOGEtSjFsaHpqVWxmOURyd2dtWjc2OG42R3oxYnNwN0RhdWpfMVg2UGx2YVo1MWI5THFMemVLVFlHX2I0UUwwZHRqVHUydGdROEw2RkNGSEFUODBMeUlmam1Ea2VxTGlXcFY4eUxTMFRrd0VDdlJLQkR5eFUtM1NZbEZOQkZGVXZCZ2RxRkE1Rm1SRmxPNFVlenhReXc?oc=5",
+      "source": "Facebook",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-02T00:12:29+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2027-01-02T01:31:00.629155+00:00",
+      "cluster_id": "87d4981efc445b31",
+      "cluster_sources": [
+        "Facebook"
       ]
     },
     {
@@ -731,6 +801,90 @@
       ]
     },
     {
+      "id": "f2e235386394eb60",
+      "title": "Il Papa ringrazia i negoziatori. Zuppi: “La cultura della forza è disprezzo per i più deboli”",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDhnQm1ULVpHcS16TkFmRXEyUGlFanE5OTd1V2ZwWHlYUjNRU29rQ2FCOUtSVW1HLVd3aFVaMFM1eDM2b2tBTjE2aGVTQzRnajV6M0IxejBIYVlpV3VIQl9weEpnX0VxTHhBLU8tTHZWSVBxVnRibzlMYXhrV2JIRWJqS0FUWWlyeVdEbmstTGJHRXlsVDhZQlZ4dl9QWHJTQzJ0ODN6bw?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-02T00:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Emanuela Giampaoli",
+      "article_url": "https://bologna.repubblica.it/cronaca/2027/01/02/news/papa_leone_zuppi_mattarella_guerre_pace-425840554/",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-02T00:31:03.437972+00:00",
+      "author_url": "",
+      "cluster_id": "f2e235386394eb60",
+      "cluster_sources": [
+        "la Repubblica"
+      ]
+    },
+    {
+      "id": "2343cbaa1b5b02a4",
+      "title": "Riccardi: “Umanesimo e solidarietà accomunano Leone e Mattarella”",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOem9wU3l5QmlxckM2aGJpQjFsam9ZM1pSME1wSndBVXlBRGFleWhyeXk5djhUWklfNnZWYlhNaWpHRkNzMUMwSnc1VmExRnFEQ1dOX1V1VWEwajVHcGdhZThGMmZsNF9SblU4U084SDNteEdBSW5xMG1WWll4OWl0dUdmSUJWR2k0Q0p0MDVpZnh4TmFNeHB1VlRyb0RmSGZodjh2amtrN0NiWndyQ2pV?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-02T00:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Gabriella Cerami",
+      "article_url": "https://www.repubblica.it/politica/2027/01/02/news/andrea_riccardi_papa_leone_mattarella_intervista-425840532/",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-02T00:31:03.437972+00:00",
+      "author_url": "",
+      "cluster_id": "2343cbaa1b5b02a4",
+      "cluster_sources": [
+        "la Repubblica"
+      ]
+    },
+    {
+      "id": "af3e693caa692b02",
+      "title": "Goodness gracious, great barrels of fire — and other news in pictures",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2FGcU5xaGpJZWwzV2NwOF92eXI0bUh0aUxFUUplQWlySlNfcW1qdGZmam1OME5FcjlGWVBVbUgxWmFJaHBBd0k3dTlvMjRaaVRrUTFIbE9DNU43ME1QWU1fbDdZQnlMd1RUYi1CRy1KN0F3aWZUdFpPZVVLczRlTDFzSVJUODN2dWZUU3ZnZmt3NUNwV3QwYTlmdUo?oc=5",
+      "source": "The Times",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2027-01-02T00:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-02T00:40:55.768440+00:00",
+      "cluster_id": "af3e693caa692b02",
+      "cluster_sources": [
+        "The Times"
+      ]
+    },
+    {
+      "id": "0330858e69d98f6b",
+      "title": "La denuncia di Mattarella contro i neo colonialismi: “Non tornino le cannoniere”",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVl9QMGFuS1UyN2xvaGltUVV2VjBqcGY0aUJsZXBKNGZiTFVuOF83LWxrSFZmRWZOeEQyZUJFSHBMS2NkS0tJbXRPR3NrTTB5T01DWUlwLVlIM0NQRFM4YVBFMm5KdVZ3bzdITVBWMmsxOS1xZEZaOGg1TWNvbnpGVkVlOTBYem9iY25Eb0hTZTY4cWxRUXM5LVlsZkhTcjFkSUE?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-02T00:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Concetto Vecchio",
+      "article_url": "https://www.repubblica.it/politica/2027/01/02/news/mattarella_neo_colonialismi_cannoniere-425840565/",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-02T00:31:03.437972+00:00",
+      "author_url": "",
+      "cluster_id": "0330858e69d98f6b",
+      "cluster_sources": [
+        "la Repubblica"
+      ]
+    },
+    {
       "id": "7c00913e02bc8117",
       "title": "Cristina Donà: a light beautiful",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLUxGYlZaMHZ6M3puOWVIdXJiOVEyTkkzRmRFS2VQLTZrSVNSejRKNDFqVFQ4NVU2LTkxSmkxb01CZExxQTYyUVFlUjFpNTdnak5qdElFcXNyOGl6bmRlTGZ5LTFIdEFJN0MwWHJHV3lFVExzVjlwLUNoLWw0UEoyOHh6c2RxMVFsWGNwQWhhRy0yMWJsdHQzQ25kVlJWMng2bmxCUTFxZVdlMU0?oc=5",
@@ -768,24 +922,6 @@
       "cluster_id": "8156bb8bc520cf3f",
       "cluster_sources": [
         "la Repubblica"
-      ]
-    },
-    {
-      "id": "af3e693caa692b02",
-      "title": "Goodness gracious, great barrels of fire — and other news in pictures",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2FGcU5xaGpJZWwzV2NwOF92eXI0bUh0aUxFUUplQWlySlNfcW1qdGZmam1OME5FcjlGWVBVbUgxWmFJaHBBd0k3dTlvMjRaaVRrUTFIbE9DNU43ME1QWU1fbDdZQnlMd1RUYi1CRy1KN0F3aWZUdFpPZVVLczRlTDFzSVJUODN2dWZUU3ZnZmt3NUNwV3QwYTlmdUo?oc=5",
-      "source": "The Times",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2027-01-02T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-02T00:40:55.768440+00:00",
-      "cluster_id": "af3e693caa692b02",
-      "cluster_sources": [
-        "The Times"
       ]
     },
     {
@@ -1016,72 +1152,6 @@
       ]
     },
     {
-      "id": "f2e235386394eb60",
-      "title": "Il Papa ringrazia i negoziatori. Zuppi: “La cultura della forza è disprezzo per i più deboli”",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDhnQm1ULVpHcS16TkFmRXEyUGlFanE5OTd1V2ZwWHlYUjNRU29rQ2FCOUtSVW1HLVd3aFVaMFM1eDM2b2tBTjE2aGVTQzRnajV6M0IxejBIYVlpV3VIQl9weEpnX0VxTHhBLU8tTHZWSVBxVnRibzlMYXhrV2JIRWJqS0FUWWlyeVdEbmstTGJHRXlsVDhZQlZ4dl9QWHJTQzJ0ODN6bw?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-02T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Emanuela Giampaoli",
-      "article_url": "https://bologna.repubblica.it/cronaca/2027/01/02/news/papa_leone_zuppi_mattarella_guerre_pace-425840554/",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-02T00:31:03.437972+00:00",
-      "author_url": "",
-      "cluster_id": "f2e235386394eb60",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
-      "id": "2343cbaa1b5b02a4",
-      "title": "Riccardi: “Umanesimo e solidarietà accomunano Leone e Mattarella”",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2Z6Y0h1cWhvV1RNNEp3Q1hzSDdXWUZVSXFQVlhxeG9kRUxzLUJRTWJzQWs5V3RFbHlhZUx1MVZIdjVJMVRKR2lEREtBV0V5cy15LXRPTUlzS2RDVFZpWHliOVNtWXctOXRra0VibmhwVTlLQmhHOEZqT1FyOXZtdkdCM0dqYWZ5aElFLVlsNnRTMVo3c2dINU1jMTB3ckJMZzFsMG5LSHJtU2lONkxES1dyaDDSAbQBQVVfeXFMTk9memNIdXFob1dUTTRKd0NYc0g3V1lGVUlxUFZYcXhvZEVMcy1CUU1ic0FrOVd0RWx5YWVMdTFWSHY1STFUSkdpRERLQVdFeXMteS10T01Jc0tkQ1RWaVh5YjlTbVl3LTl0a2tFYm5ocFU5S0JoRzhGak9Rcjl2bXZHQjNHamFmeWhJRS1ZbDZ0UzFaN3NnSDVNYzEwd3JCTGcxbDBuS0hybVNpTjZMREtXcmgw?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-02T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Gabriella Cerami",
-      "article_url": "https://www.repubblica.it/politica/2027/01/02/news/andrea_riccardi_papa_leone_mattarella_intervista-425840532/",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-02T00:31:03.437972+00:00",
-      "author_url": "",
-      "cluster_id": "2343cbaa1b5b02a4",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
-      "id": "0330858e69d98f6b",
-      "title": "La denuncia di Mattarella contro i neo colonialismi: “Non tornino le cannoniere”",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVl9QMGFuS1UyN2xvaGltUVV2VjBqcGY0aUJsZXBKNGZiTFVuOF83LWxrSFZmRWZOeEQyZUJFSHBMS2NkS0tJbXRPR3NrTTB5T01DWUlwLVlIM0NQRFM4YVBFMm5KdVZ3bzdITVBWMmsxOS1xZEZaOGg1TWNvbnpGVkVlOTBYem9iY25Eb0hTZTY4cWxRUXM5LVlsZkhTcjFkSUE?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-02T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Concetto Vecchio",
-      "article_url": "https://www.repubblica.it/politica/2027/01/02/news/mattarella_neo_colonialismi_cannoniere-425840565/",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-02T00:31:03.437972+00:00",
-      "author_url": "",
-      "cluster_id": "0330858e69d98f6b",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
       "id": "5aaa4a8fa62e8957",
       "title": "“Il regime era in difficoltà, il raid ha allontanato la svolta”",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHlxLTRlNmhBUkg4TGJ6QWtDTGNEYTdOcWxzZ1c4Y3VIQ3V0OWRZZE1BdWNsX0tDNGhLRzQtOHB4OVBtbXVRV2drcDhwcUpZQUFGNEl5c18zRkNrLXVmcVhMaGJoM1lJOEFPcmZwQy11LTlRQ2QxWUt5N3dVUkZfR3RTWXJOcjhkYlVYRWpjNkMyNHFJWGYwbWZ4MUc0akdtMkhfTDQtNVBsamt0MTFycVgzbFNOdmhVSWJR?oc=5",
@@ -1097,6 +1167,24 @@
       "cluster_id": "5aaa4a8fa62e8957",
       "cluster_sources": [
         "la Repubblica"
+      ]
+    },
+    {
+      "id": "81ac3076816e8034",
+      "title": "Vatican News in italiano (@vaticannewsit) · Rome",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iNDlXODM3WVhiM0R4YmtlUGlzRzhmTWJERjFlMXllcXFzLW1oOFVwTlpBQ0hIZkQyTEFaVEpPR2dOeldiQnlnWEdHdldjaFJja3c?oc=5",
+      "source": "Instagram",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-01T23:59:54+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2027-01-01T13:40:53.207380+00:00",
+      "cluster_id": "81ac3076816e8034",
+      "cluster_sources": [
+        "Instagram"
       ]
     },
     {
@@ -1821,7 +1909,7 @@
     {
       "id": "50c566a102ebcf97",
       "title": "Noticias de España: Madrid, Cataluña, Andalucía, Comunidad Valenciana, País Vasco y Galicia",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QVDFNMEtVeDZWUHctZEdPMldkX0tLcFhBU2lqWTFjWEs0XzhZdmtIQVJqbFB1UmVoUFIwWU1Hekk5Y3B0cnRTcGxOV3ZhemVQN01XQVRYTkpha0FweGJ0Ql9pTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM1FqNWN2enRBTF93Q2tXalEySUxHWkhhN0ZTblJDa3NSZF9DNzRLSEFnei1oaDJTZHRaR0RLb2F2cHA2TzJXa2dyT19lbXVHQkR3cHlwdU9mdFBZQ0hSSXNtdE1pVkZrNjAwaTAxRkNfaUlqSWhUN2x4MlpoSnp2VXBpY0l2SnNUbnc2eVV6Z29ldW5Uam1pdTItTUJxdXIxOFo0?oc=5",
       "source": "El Confidencial",
       "country": "Spagna",
       "language": "Español",
@@ -1852,6 +1940,23 @@
       "cluster_id": "43c5f35414067ece",
       "cluster_sources": [
         "The New York Times"
+      ]
+    },
+    {
+      "id": "8432fb7ec9ad252d",
+      "title": "Libano, il lento declino di Hezbollah",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBScXItb19ES1NHS0ktSnZialVoeWgxQ3huYmhjS3NmbFBoamVndEM3Tmx4T0RweHluZWxJdExQb2Vmc3RKdmwtbG1zaWtaMjJFaDhVbldPWWZRbjJVR0tOZ1hidThZeTY5Umh2Ug?oc=5",
+      "source": "La Nuova Bussola Quotidiana",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-01T23:04:38+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "8432fb7ec9ad252d",
+      "cluster_sources": [
+        "La Nuova Bussola Quotidiana"
       ]
     },
     {
@@ -2176,7 +2281,7 @@
       "title": "\"En María encontramos un seno donde nuestra libertad madura\" Este 1 de enero, solemnidad de Santa María, Madre de Dios, y LX Jornada Mundial de la Paz, el Papa León XIV presidió la Santa Misa en la Basílica de san Pedro del Vaticano. En su homilía, e",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCOXFzN2lmSEQ1b2FIQkxzcW5TYXZOSk0tN09zckxua2JMaWpDQkdFLWdzZUxUYVVmV2dBenpSOHBhcW5VQXlMSGEzTTQyNUtmODBoeUVn?oc=5",
       "source": "Instagram",
-      "country": "America Latina",
+      "country": "Spagna",
       "language": "Español",
       "published": "2027-01-01T22:54:05+00:00",
       "topic": "Papa Leone XIV",
@@ -2218,7 +2323,7 @@
       "title": "Ángelus desde la Plaza de San Pedro con el Papa León XIV|1 ENERO",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RMngyVE1XbUg2Z0JfcFFyVnRGSVItRExrR0VDcDBsT1JKaGhiZjdoNG54QTQ1U2M4ZHhIbVNMSmZYMThPR0tZWk0wTE1helNzODgtVjNB?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T22:51:06+00:00",
       "topic": "Papa Leone XIV",
@@ -2338,16 +2443,18 @@
       "published": "2027-01-01T22:47:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "NICOLE WINFIELD - Associated Press",
       "article_url": "https://www.fredericknewspost.com/public/ap/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_4a728dcb-48c9-54f7-aa53-ab10acb42ad6.html",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T22:51:04.999965+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -2355,10 +2462,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -3109,24 +3219,6 @@
       ]
     },
     {
-      "id": "5da4bf1a3228f7c5",
-      "title": "A2A: “Violati i dati di alcuni utenti nell’attacco del 24 dicembre con l’utilizzo dell’IA”",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDhKQzllaTRGbDZvdVhRRTJGdEpEek1EVTk3b0xCS2drc2VfbldSa3lDS19sR3dOcE5FUGlXWGROVGs5SjlhLVdVaEI2SmwwVmZtR0hEYWdEQTVnbG82b0p2MVVlcW5URWVTUzJzTk9YNlJCTWZZQThGT0hwNHdoWFB4MEE5d1Y1Z0dmTThCQVk5UmJLbzUtQVY3QQ?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-01T22:06:36+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T13:01:01.860136+00:00",
-      "cluster_id": "5da4bf1a3228f7c5",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
       "id": "2bd800ec1a623c62",
       "title": "Botti di Capodanno: 300 feriti, un morto a Pompei. A Senigallia 49nne muore cadendo dal balcone",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVHBCVUtldHRhcE5Pc0NZZDdZQUE1ZTZISUp0M3MyeXlfdTZVOG5taGtIZDluSkJwT2pqT3RIc1hnaTJMRkZTaXlvaGxyV1NxSDlySnF1dzhJUFRScWhuc2owZkYtcmtuazVZbklyUk83UlhnbFFIRFpraDJ1M1Zpb19NamtwVy1Xd2FZTEkxbFllM3lIODNoU3RkSUFGdWdGa3lwSWJRYW9mVE51YTlnYUNRLXNmWWk3aXZ1a293bWtnUlAxRENXRWZB?oc=5",
@@ -3162,6 +3254,24 @@
       "byline_checked_at": "2027-01-01T01:24:20.970032+00:00",
       "author_url": "",
       "cluster_id": "a4508b0ba58b3710",
+      "cluster_sources": [
+        "la Repubblica"
+      ]
+    },
+    {
+      "id": "5da4bf1a3228f7c5",
+      "title": "A2A: “Violati i dati di alcuni utenti nell’attacco del 24 dicembre con l’utilizzo dell’IA”",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDhKQzllaTRGbDZvdVhRRTJGdEpEek1EVTk3b0xCS2drc2VfbldSa3lDS19sR3dOcE5FUGlXWGROVGs5SjlhLVdVaEI2SmwwVmZtR0hEYWdEQTVnbG82b0p2MVVlcW5URWVTUzJzTk9YNlJCTWZZQThGT0hwNHdoWFB4MEE5d1Y1Z0dmTThCQVk5UmJLbzUtQVY3QQ?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-01T22:06:36+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-01T13:01:01.860136+00:00",
+      "cluster_id": "5da4bf1a3228f7c5",
       "cluster_sources": [
         "la Repubblica"
       ]
@@ -3379,16 +3489,18 @@
       "published": "2027-01-01T21:55:09+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "NICOLE WINFIELD  The Associated Press",
       "article_url": "https://www.wvgazettemail.com/ap/international/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_a6d5cf5c-44b3-5c6b-8015-aed854346e15.html",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T22:10:40.272507+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -3396,10 +3508,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -3487,9 +3602,9 @@
       ]
     },
     {
-      "id": "7e75971c11b7bed2",
-      "title": "Il discorso di Mattarella, il richiamo forte ai diritti in un’epoca turbolenta. La sintonia con il Papa",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRDZpenhzR3lRbVlSZ1A5ZTZRNlBRWl9HRkI0bFdnbUlLODA0RUFBdm56U0x0RHREcWpxdDZWWkx1ejkzbmk1cGp2SnNXUWJ6SHFoQU1ZcjRScXEzYi1xU1h3NHFVdlZ0dlQ4SGhZV1A0SC1ablEzMVF3ZWdCVmk5QVBVOGoyRGh6WWp4RHZmMjJQbW5XSG01dlRvejJVWjVZR2JBVExqcThEOTVod000bVFfb3gxRFZPT01nMWVUay1nMXV3enJzOWRTZW9adXRKZ1pGYXZja1d4UlROcTlOT2JsU29zWkhvOUNr?oc=5",
+      "id": "68b27ea35e2bbf9d",
+      "title": "Il discorso di Mattarella, il richiamo forte ai diritti in un'epoca turbolenta. La sintonia con il Papa",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRDZpenhzR3lRbVlSZ1A5ZTZRNlBRWl9HRkI0bFdnbUlLODA0RUFBdm56U0x0RHREcWpxdDZWWkx1ejkzbmk1cGp2SnNXUWJ6SHFoQU1ZcjRScXEzYi1xU1h3NHFVdlZ0dlQ4SGhZV1A0SC1ablEzMVF3ZWdCVmk5QVBVOGoyRGh6WWp4RHZmMjJQbW5XSG01dlRvejJVWjVZR2JBVExqcThEOTVod000bVFfb3gxRFZPT01nMWVUay1nMXV3enJzOWRTZW9adXRKZ1pGYXZja1d4UlROcTlOT2JsU29zWkhvOUNr0gHwAUFVX3lxTE1mVmVocnphbVhCOHoyU2pUZXJMYjU3ZTBjMnJVMjJDT1JKdTU2N1hFM0ExemQxb1Y2STZYRGJFSzdoWHRfVDhxeXNDX09DVHJ4a2Y5UlVxNDdBTW9KVE9odGlPNEVNSGIzY1FabE9HMTRYZEpGemd3V1d3MWo5Y2RERVc1bzJUZFFIZ3ppUDJ3NXlFTGxQMFJrR2RKY0JvRmVNTFhUWVBXS0RHWUtFNjk1NTB3eWNNSGl3TDZRMmkyV3Q1a3NHTDh0U1pwa0UtQ0pTX1hMWWpYSTVpLXJEdDFHRGRDaU91NXpZTHFua0Vabg?oc=5",
       "source": "Corriere Roma",
       "country": "Italia",
       "language": "Italiano",
@@ -3499,11 +3614,11 @@
       "cluster_size": 1,
       "origin": "search",
       "author": "Monica Guerzoni",
+      "author_url": "",
       "article_url": "https://roma.corriere.it/notizie/politica/27_gennaio_01/discorso-mattarella-richiamo-forte-diritti-sintonia-papa-2ce3ab61-f277-44d5-b935-18afba983xlk.shtml",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T22:10:40.272507+00:00",
-      "author_url": "",
-      "cluster_id": "7e75971c11b7bed2",
+      "cluster_id": "68b27ea35e2bbf9d",
       "cluster_sources": [
         "Corriere Roma"
       ]
@@ -3611,24 +3726,6 @@
       "cluster_id": "b5ef34e63675efd0",
       "cluster_sources": [
         "Clarin.com"
-      ]
-    },
-    {
-      "id": "81ac3076816e8034",
-      "title": "Vatican News in italiano (@vaticannewsit) · Rome",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iNDlXODM3WVhiM0R4YmtlUGlzRzhmTWJERjFlMXllcXFzLW1oOFVwTlpBQ0hIZkQyTEFaVEpPR2dOeldiQnlnWEdHdldjaFJja3c?oc=5",
-      "source": "Instagram",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-01T21:32:39+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2027-01-01T13:40:53.207380+00:00",
-      "cluster_id": "81ac3076816e8034",
-      "cluster_sources": [
-        "Instagram"
       ]
     },
     {
@@ -4275,17 +4372,15 @@
       "published": "2027-01-01T20:47:24+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "byline_checked_at": "2027-01-01T20:50:39.498622+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -4294,11 +4389,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -4365,6 +4458,23 @@
       "cluster_id": "8c9563e39a6a55cb",
       "cluster_sources": [
         "La Stampa"
+      ]
+    },
+    {
+      "id": "8d032737ce9212e0",
+      "title": "Alpinisti in difficoltà sulla ferrata Corna delle Capre: salvataggio ad alta quota dei vigili del fuoco",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOOUtrTFlmcFV0RUJRR09uTkY0VFRVRTRORXJEOS1uLV9CaEVIY2ZMNFk1M3MwTkFqejNiT3UzNEM0UkxZc0ZWdm9tcWVuOGdWejZxRlFHMTZQaVJGc1Fya1F2NFRGWHpZT01yRk1BdlRRYkNpMk5TUjh5X2RnUzZJNzJ4RGJaZ3otNjNPUFNUdWpueTEyX3lxX1dLVG9ZcUp3cm1rMnlnaGhRQ2FJR04xNFNKeXR5Z25BTUVtQzBJOXNaM1RrOXBIUGtaUmRzMzU5TzU5MVE3c2Q1Yk0tN3MxNkdDZVlBTHJQeVN3ZVNEbmUxREY3OTM4UUV5UWlDdms?oc=5",
+      "source": "Il Messaggero - Motori",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-01T20:40:44+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "8d032737ce9212e0",
+      "cluster_sources": [
+        "Il Messaggero - Motori"
       ]
     },
     {
@@ -5465,7 +5575,7 @@
       "published": "2027-01-01T19:46:10+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Nicole Winfield | AP",
       "article_url": "https://www.washingtonpost.com/world/2027/01/01/vatican-pope-new-year-peace-artificial-intelligence/3a8ee22e-05cd-11f2-8f0a-79edf4db0f21_story.html",
@@ -5479,9 +5589,11 @@
       ],
       "author_url": "",
       "author_search": true,
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -5489,10 +5601,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -6103,6 +6218,23 @@
       ]
     },
     {
+      "id": "61496cfc068361ec",
+      "title": "Montenegro pede um ano de 2027 sem eleições",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWpIR09uX2ZBWHE1OVlRX2RGNUpkdDd2eDN0bWJPWFdCOWhrOUVfb2N2MzFNVWxHVDd5Ri15WE5UZFhBU2k0cGlMaVdRZlRWTWIwRm5yS3N6VzZiR3oyTlBJYnlMU2EwRkxNTEpjQURXRDlLaUhBcGdCc3N3UWtJclA4OW9uaUNKTzdiRDJIRE1MRHNtM21JSNIBngFBVV95cUxQcDVCTUVlVWV1Y29xazFqOWN0UUFQOTNHdWZXOUVacnhoSEp4TkRKbVlHbU5udmJTOU5OMi1OWGZUWTQ3ZWdNb01DS3p2WHFLNW9zS0hIdmhZREdDT29uaEZYT1BOLVVsNUhMREc4MTFRTWtuM1g4VXM4ekU1d2pidnhBWTJnS1FTcUZya1IwSmhORW5rR1B6RW9wdHRXUQ?oc=5",
+      "source": "Renascença",
+      "country": "Portogallo",
+      "language": "Português",
+      "published": "2027-01-01T19:20:58+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "61496cfc068361ec",
+      "cluster_sources": [
+        "Renascença"
+      ]
+    },
+    {
       "id": "0e23fa97ef6707c5",
       "title": "Fundación pontificia regala calendario 2027 con foto que refleja el espíritu misionero de León XIV",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzhSOXpCYTNrT0l1ZWd4MDdjVDI4TXhwWDZvdFMtOEo3QnlkWlV0Qlp1Ukc5QU9mUDl4M2FRU0VKaThRMzFORmxjMnQ5ZnlIdGZtUWhOclRabGszMnhjY2xUS18zVzhBR1dYc0tDSlUwUUJ5ckZQUk9hZFU0MzNpRDFFRTJpcm8?oc=5",
@@ -6319,7 +6451,7 @@
       "title": "Papa León XIV: Caminar juntos y en armonía",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JWjd3VDZlaDBDOGhZNzlVT3I0NHl5bTNWRGl2VUd1WWEzc2xQWnpvVzAzbVJ2NFl0c3V2bE1vaS12bUtIV2N2T0NOMW93X1ViUXp5Ug?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T19:13:12+00:00",
       "topic": "Papa Leone XIV",
@@ -6566,24 +6698,6 @@
       ]
     },
     {
-      "id": "3d1994781ef27612",
-      "title": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, Zuppi perplesso”",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFlRYV96cGVZRjNXUjRwN0dBamoyWVY5aDh5bGFfU1h0R2tIdVZBVVpxWjM2SGw3eFpFYXlmQVJaMVZjU0dkUXpGUmRycVpzYnVTQUdyYU56OVJqU0pEdkZUdlZQaUg5LVd3MlA5eGdfTW5Bc09ON2ZiX0dtdVRBT3lOMEhjSTZ3aUhKaEJIRlpNT1lMV2Z2X3NKNGpIV3A0bmZuOXBsSDR5ejZpLVJvSUx5a3dMUTdh?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-01T19:01:54+00:00",
-      "topic": "Nomine e Curia",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T17:30:50.900000+00:00",
-      "cluster_id": "3d1994781ef27612",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
       "id": "993ab99cc8f227cd",
       "title": "Religione: tutte le notizie",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmJNbDRBYWJpMGowd1I1WXdBZ255Zm5QWmU5cUZwZjVCWVRKMjQtcGZNX3IzSVNuMHF1cGtOcUVKSVdoYWFCNm81UU9tc2JYMHpvQjZYV0VDY29kRU9YdXJJcGw5dnR6OWYyZ2dtV0ltN2w4NXNwNlF4TnBHQVEzenhDNExOd0hPR0lKeGdNZlJhMk9Lc3dYXw?oc=5",
@@ -6599,6 +6713,24 @@
       "cluster_id": "993ab99cc8f227cd",
       "cluster_sources": [
         "La Stampa",
+        "la Repubblica"
+      ]
+    },
+    {
+      "id": "3d1994781ef27612",
+      "title": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, Zuppi perplesso”",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFlRYV96cGVZRjNXUjRwN0dBamoyWVY5aDh5bGFfU1h0R2tIdVZBVVpxWjM2SGw3eFpFYXlmQVJaMVZjU0dkUXpGUmRycVpzYnVTQUdyYU56OVJqU0pEdkZUdlZQaUg5LVd3MlA5eGdfTW5Bc09ON2ZiX0dtdVRBT3lOMEhjSTZ3aUhKaEJIRlpNT1lMV2Z2X3NKNGpIV3A0bmZuOXBsSDR5ejZpLVJvSUx5a3dMUTdh?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-01T19:01:54+00:00",
+      "topic": "Nomine e Curia",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-01T17:30:50.900000+00:00",
+      "cluster_id": "3d1994781ef27612",
+      "cluster_sources": [
         "la Repubblica"
       ]
     },
@@ -6727,28 +6859,6 @@
       ]
     },
     {
-      "id": "9000f4d1082331e3",
-      "title": "What you’ll gain and lose under 2027 student loan rules",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2ZDcWVHaUxGdS1ySG8xY3IzTy13dE9rN3dJQ0h3bDhzcWs0SXNsUGFFTXdFcUp1ejZRVGRfdmY4NzNGR1FPLS0yU0daRUF1dVNONjBLVDFSZ0ZzNVUtY1pYUWgySS0tTjBTVjZNMFQxSkpHQ1JUdjBCUmJWNFFPRnZpRTk5ZWdRU0JVdGVGNEpPYXdwb2hpc2FfRGgzNTlqQ2F2SG53?oc=5",
-      "source": "The Washington Post",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2027-01-01T19:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Danielle Douglas-Gabriel",
-      "article_url": "https://www.washingtonpost.com/education/2027/01/01/what-youll-gain-lose-under-2027-student-loan-rules/",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-01T20:10:41.916175+00:00",
-      "author_url": "",
-      "cluster_id": "9000f4d1082331e3",
-      "cluster_sources": [
-        "The Washington Post"
-      ]
-    },
-    {
       "id": "63f709636507cda0",
       "title": "How Democratic governors split on the new voucher-style federal tax credit",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZnRDRkxEZjBTM1dOUW9oajBLbVZaYTlZVE5RNGpSb0h1c2xRWTBQbmFvRFhrMXNMMTk1Z1FCanc4d3gwQnA0SnZwV1laTmYwbUR1UDdoUHJTT04wS3pROEJrYk9hYWxqRlk4bDdudldtWGJJMnRvMDRuQmJvVTdwaHZQUHBPelZ6dm5CY1VSaVVLempfWjVOZHJGWkdfa0ZDbHZXeGRYLVluMlBOUVRTMklWMkhubGtyUHRIX25xcw?oc=5",
@@ -6810,6 +6920,28 @@
       "byline_checked_at": "2027-01-01T17:21:02.385579+00:00",
       "author_url": "",
       "cluster_id": "ff807fd453eab44d",
+      "cluster_sources": [
+        "The Washington Post"
+      ]
+    },
+    {
+      "id": "9000f4d1082331e3",
+      "title": "What you’ll gain and lose under 2027 student loan rules",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2ZDcWVHaUxGdS1ySG8xY3IzTy13dE9rN3dJQ0h3bDhzcWs0SXNsUGFFTXdFcUp1ejZRVGRfdmY4NzNGR1FPLS0yU0daRUF1dVNONjBLVDFSZ0ZzNVUtY1pYUWgySS0tTjBTVjZNMFQxSkpHQ1JUdjBCUmJWNFFPRnZpRTk5ZWdRU0JVdGVGNEpPYXdwb2hpc2FfRGgzNTlqQ2F2SG53?oc=5",
+      "source": "The Washington Post",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2027-01-01T19:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Danielle Douglas-Gabriel",
+      "article_url": "https://www.washingtonpost.com/education/2027/01/01/what-youll-gain-lose-under-2027-student-loan-rules/",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-01T20:10:41.916175+00:00",
+      "author_url": "",
+      "cluster_id": "9000f4d1082331e3",
       "cluster_sources": [
         "The Washington Post"
       ]
@@ -7545,38 +7677,33 @@
       "published": "2027-01-01T18:41:03+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 18,
       "origin": "search",
       "author": "DW News",
       "article_url": "https://eastleighvoice.co.ke/world/440081/pope-leo-calls-for-peace-and-salvation-in-new-years-message",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T22:28:58.870622+00:00",
       "author_url": "",
-      "cluster_id": "01eca1d0b092db35",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
         "Alloa Advertiser",
-        "Beccles & Bungay Journal",
-        "BreakingNews.ie",
-        "CBS News",
-        "Colchester Gazette",
+        "Charleston Gazette-Mail",
         "DW.com",
-        "EDP24",
-        "HamHigh",
-        "Hexham Courant",
-        "Ilkley Gazette",
-        "Newham Recorder",
-        "North Norfolk News",
-        "STV News",
-        "The Comet",
+        "Facebook",
+        "Herald-Banner",
+        "Los Angeles Times",
+        "NBC Boston",
+        "National Catholic Reporter",
+        "Spectrum News",
+        "Sun Sentinel",
+        "Tempo.co English",
         "The Eastleigh Voice",
-        "The New York Times",
-        "Times & Star",
-        "Tottenham Independent",
+        "The Frederick News-Post",
+        "The Killeen Daily Herald",
+        "The Washington Post",
+        "X",
         "Yahoo News UK",
-        "https://www.birmingham-now.co.uk/",
-        "https://www.essexcountynews.co.uk/",
-        "seMissourian",
-        "www.christiantoday.com"
+        "spectrumnewsnecn.com"
       ]
     },
     {
@@ -8610,7 +8737,7 @@
       "title": "El papa que se escapaba del Vaticano para esquiar 😳 #shorts",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lMnRwSlNVaDlQMnhldTBKUDg4cGowWHJYVVh5ZHdXa29nTnhKRXp4NVNMTU5KZW1tbi1fd2s2YzBVU25LM0l5cWdrQjQyd2hOalFaaA?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T18:00:57+00:00",
       "topic": "Attualità",
@@ -8815,12 +8942,14 @@
       "published": "2027-01-01T18:00:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "byline_checked_at": "2027-01-02T00:50:54.110024+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -8828,10 +8957,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -8880,9 +9012,9 @@
       ]
     },
     {
-      "id": "6b4b0146efd09954",
-      "title": "Column | The 7-Minute Longevity Workout to stay strong and healthy as you age",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckc4QUdfaEJmb2Y0dmphb3pFNFpPQnlydW1XcDdIbFBwdmhpVk5WMFBIN0kwdnViQlJOQjRqci14Ny11aTdsS01QUWRDVUc5Znp3QjhIeFk4YnFkWHVESW91REhySUVmMXZFMFhWbzg5blJKMTVfTGxoWDhOdzRJaEZtdmcwWndWek1zTm40WEp5ZzJDbFJpQnVFMVhIWVVVSlpTUlM5WW5Qdw?oc=5",
+      "id": "6c8b0468c3cd1495",
+      "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG83ZS1sSWE1RVJ0NjZvVmdtRUgwb3N6V25taE4zTXlsdk5lU0RtQS1zY2NXYzFiS3dNR2RfVDFBMDhZbEtid2ZiT0FwdXk1ZGRvbDA2TlI5c2VQTXkxQWkwcElyVmwzNlBOTjVEXzBCVWh5TTlfZkZhdmdrX0R5Mzk1a3NFeFY0U2xBM3ROdkwycUZuYnNXMmVHNDVGVldsUXJWaHhzVk1YMy1rX2pPWUFpMEZ0VU0wSi1qaXFQZEYydlg4NXp3bjlaTFU?oc=5",
       "source": "The Washington Post",
       "country": "Stati Uniti",
       "language": "English",
@@ -8891,12 +9023,12 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "author": "Gretchen Reynolds",
-      "article_url": "https://www.washingtonpost.com/wellness/2027/01/01/7-minute-longevity-workout-stay-strong-healthy-you-age/",
+      "author": "Maegan Vazquez",
+      "article_url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
       "author_verified": true,
-      "byline_checked_at": "2027-01-01T20:30:52.229102+00:00",
+      "byline_checked_at": "2027-01-01T17:50:42.067106+00:00",
       "author_url": "",
-      "cluster_id": "6b4b0146efd09954",
+      "cluster_id": "6c8b0468c3cd1495",
       "cluster_sources": [
         "The Washington Post"
       ]
@@ -9074,9 +9206,9 @@
       ]
     },
     {
-      "id": "6c8b0468c3cd1495",
-      "title": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRG83ZS1sSWE1RVJ0NjZvVmdtRUgwb3N6V25taE4zTXlsdk5lU0RtQS1zY2NXYzFiS3dNR2RfVDFBMDhZbEtid2ZiT0FwdXk1ZGRvbDA2TlI5c2VQTXkxQWkwcElyVmwzNlBOTjVEXzBCVWh5TTlfZkZhdmdrX0R5Mzk1a3NFeFY0U2xBM3ROdkwycUZuYnNXMmVHNDVGVldsUXJWaHhzVk1YMy1rX2pPWUFpMEZ0VU0wSi1qaXFQZEYydlg4NXp3bjlaTFU?oc=5",
+      "id": "6b4b0146efd09954",
+      "title": "Column | The 7-Minute Longevity Workout to stay strong and healthy as you age",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPckc4QUdfaEJmb2Y0dmphb3pFNFpPQnlydW1XcDdIbFBwdmhpVk5WMFBIN0kwdnViQlJOQjRqci14Ny11aTdsS01QUWRDVUc5Znp3QjhIeFk4YnFkWHVESW91REhySUVmMXZFMFhWbzg5blJKMTVfTGxoWDhOdzRJaEZtdmcwWndWek1zTm40WEp5ZzJDbFJpQnVFMVhIWVVVSlpTUlM5WW5Qdw?oc=5",
       "source": "The Washington Post",
       "country": "Stati Uniti",
       "language": "English",
@@ -9085,12 +9217,12 @@
       "kind": "news",
       "cluster_size": 1,
       "origin": "search",
-      "author": "Maegan Vazquez",
-      "article_url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
+      "author": "Gretchen Reynolds",
+      "article_url": "https://www.washingtonpost.com/wellness/2027/01/01/7-minute-longevity-workout-stay-strong-healthy-you-age/",
       "author_verified": true,
-      "byline_checked_at": "2027-01-01T17:50:42.067106+00:00",
+      "byline_checked_at": "2027-01-01T20:30:52.229102+00:00",
       "author_url": "",
-      "cluster_id": "6c8b0468c3cd1495",
+      "cluster_id": "6b4b0146efd09954",
       "cluster_sources": [
         "The Washington Post"
       ]
@@ -9126,13 +9258,14 @@
       "published": "2027-01-01T17:58:57+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 3,
       "origin": "search",
       "account_checked_at": "2027-01-01T18:20:51.606604+00:00",
       "cluster_id": "6f157747b37e70c6",
       "cluster_sources": [
         "El Observador de la Actualidad",
-        "Facebook"
+        "Facebook",
+        "X"
       ]
     },
     {
@@ -11929,38 +12062,33 @@
       "published": "2027-01-01T16:52:45+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 18,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.alloaadvertiser.com/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T11:40:38.646904+00:00",
       "author_url": "",
-      "cluster_id": "01eca1d0b092db35",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
         "Alloa Advertiser",
-        "Beccles & Bungay Journal",
-        "BreakingNews.ie",
-        "CBS News",
-        "Colchester Gazette",
+        "Charleston Gazette-Mail",
         "DW.com",
-        "EDP24",
-        "HamHigh",
-        "Hexham Courant",
-        "Ilkley Gazette",
-        "Newham Recorder",
-        "North Norfolk News",
-        "STV News",
-        "The Comet",
+        "Facebook",
+        "Herald-Banner",
+        "Los Angeles Times",
+        "NBC Boston",
+        "National Catholic Reporter",
+        "Spectrum News",
+        "Sun Sentinel",
+        "Tempo.co English",
         "The Eastleigh Voice",
-        "The New York Times",
-        "Times & Star",
-        "Tottenham Independent",
+        "The Frederick News-Post",
+        "The Killeen Daily Herald",
+        "The Washington Post",
+        "X",
         "Yahoo News UK",
-        "https://www.birmingham-now.co.uk/",
-        "https://www.essexcountynews.co.uk/",
-        "seMissourian",
-        "www.christiantoday.com"
+        "spectrumnewsnecn.com"
       ]
     },
     {
@@ -12584,11 +12712,12 @@
       "published": "2027-01-01T16:33:59+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 1,
+      "cluster_size": 2,
       "origin": "search",
       "account_checked_at": "2027-01-01T11:40:49.297453+00:00",
-      "cluster_id": "e22535f742c02150",
+      "cluster_id": "2d143385eca438fa",
       "cluster_sources": [
+        "Facebook",
         "Instagram"
       ]
     },
@@ -12643,38 +12772,33 @@
       "published": "2027-01-01T16:32:20+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Emmy Sasipornkarn",
       "article_url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-years-message/a-80332013",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T16:30:51.879941+00:00",
       "author_url": "",
-      "cluster_id": "01eca1d0b092db35",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
         "Alloa Advertiser",
-        "Beccles & Bungay Journal",
-        "BreakingNews.ie",
-        "CBS News",
-        "Colchester Gazette",
+        "Charleston Gazette-Mail",
         "DW.com",
-        "EDP24",
-        "HamHigh",
-        "Hexham Courant",
-        "Ilkley Gazette",
-        "Newham Recorder",
-        "North Norfolk News",
-        "STV News",
-        "The Comet",
+        "Facebook",
+        "Herald-Banner",
+        "Los Angeles Times",
+        "NBC Boston",
+        "National Catholic Reporter",
+        "Spectrum News",
+        "Sun Sentinel",
+        "Tempo.co English",
         "The Eastleigh Voice",
-        "The New York Times",
-        "Times & Star",
-        "Tottenham Independent",
+        "The Frederick News-Post",
+        "The Killeen Daily Herald",
+        "The Washington Post",
+        "X",
         "Yahoo News UK",
-        "https://www.birmingham-now.co.uk/",
-        "https://www.essexcountynews.co.uk/",
-        "seMissourian",
-        "www.christiantoday.com"
+        "spectrumnewsnecn.com"
       ]
     },
     {
@@ -13246,38 +13370,33 @@
       "published": "2027-01-01T16:24:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Emmy Sasipornkarn (with Reuters, AP), Jenipher Camino Gonzalez",
       "article_url": "https://uk.news.yahoo.com/pope-leo-calls-peace-salvation-162400535.html",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T17:21:02.385579+00:00",
       "author_url": "",
-      "cluster_id": "01eca1d0b092db35",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
         "Alloa Advertiser",
-        "Beccles & Bungay Journal",
-        "BreakingNews.ie",
-        "CBS News",
-        "Colchester Gazette",
+        "Charleston Gazette-Mail",
         "DW.com",
-        "EDP24",
-        "HamHigh",
-        "Hexham Courant",
-        "Ilkley Gazette",
-        "Newham Recorder",
-        "North Norfolk News",
-        "STV News",
-        "The Comet",
+        "Facebook",
+        "Herald-Banner",
+        "Los Angeles Times",
+        "NBC Boston",
+        "National Catholic Reporter",
+        "Spectrum News",
+        "Sun Sentinel",
+        "Tempo.co English",
         "The Eastleigh Voice",
-        "The New York Times",
-        "Times & Star",
-        "Tottenham Independent",
+        "The Frederick News-Post",
+        "The Killeen Daily Herald",
+        "The Washington Post",
+        "X",
         "Yahoo News UK",
-        "https://www.birmingham-now.co.uk/",
-        "https://www.essexcountynews.co.uk/",
-        "seMissourian",
-        "www.christiantoday.com"
+        "spectrumnewsnecn.com"
       ]
     },
     {
@@ -13290,16 +13409,18 @@
       "published": "2027-01-01T16:23:04+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "NICOLE WINFIELD - Associated Press",
       "article_url": "https://kdhnews.com/news/world/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_5ce68e86-1c29-5c8c-a914-10d055ccbf5a.html",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T10:50:40.215317+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -13307,10 +13428,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -13516,6 +13640,28 @@
       "cluster_id": "487d3c2cc3298b44",
       "cluster_sources": [
         "Infobae"
+      ]
+    },
+    {
+      "id": "bb36602f1738193a",
+      "title": "El Vaticano da la bienvenida al 2027",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KLS1qTzkzXzR1bmlGOTMwX0VJbFFDdVRMZENEVnVKMGswajB6Rlg0dXFKR0JZcTJWNDdxaTVjclZkV2ViQ1Fpbm9MQmhCcFN3d2djYkhySVEyZFFZNVYyMXJR?oc=5",
+      "source": "X",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2027-01-01T16:12:51+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "author": "ARBIA MEDIOS NACIONALES",
+      "author_url": "https://x.com/ARBIAradios",
+      "account_checked_at": "2027-01-02T01:31:00.629155+00:00",
+      "cluster_id": "6f157747b37e70c6",
+      "cluster_sources": [
+        "El Observador de la Actualidad",
+        "Facebook",
+        "X"
       ]
     },
     {
@@ -14159,28 +14305,6 @@
       ]
     },
     {
-      "id": "80429a16f7df78cb",
-      "title": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnFieTBCMkRsOTZVZF8wN1FHYXRuTVZNb01NWGZlU2M3MUZVYkktZ09qMThZZzlpd1JUVV9SdnE0QUFWYUlMSHZZYTl2NlE1ekFDS2xtcENtVElTWjZtMS1yUkt6ZVRfd1puamhJYUVXWUdyWUs4bDVhTzRDS19VY09CMFBiYkRUYzhGYmlQbjFuZzNIdFNCZ1pQYnFrRU1QQzNyT0NDdUlFRWRfUUJ4WXhQU3RMdXJyMEhpLU5RVk5nUHBsUU1VajJMUjRFb1Yz0gHrAUFVX3lxTE1Lc1Z5MzZ6ME1IMVh3ejVCbUhlaHh0ZUZHXzRmQUw2ZHdudmRqTWNOWnB4UEFuZXFMclNONC1xX0c2dEdZUXBVMUVNN0FCMjNCSWtBZmVyWE93SzlFR0x0UVNoR3FWLXVwNTBzd0xZaVJUWTJTZDJMRnNNaWFyN2s5Skh2TUxhanNBaU9FWHd0Z251Y0dUTVd3dWtZU1QzRkJJMktTUExYNzdjbGFxYTI5d2lESGg1OVdjajROSVdLaHZrSXRwbDJkajcwWE12cXJlZDhsdkVTUDZ0Z2FCSHBodWtjTWRuQS1YOFU?oc=5",
-      "source": "Infobae",
-      "country": "America Latina",
-      "language": "Español",
-      "published": "2027-01-01T16:01:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Newsroom Infobae",
-      "article_url": "https://www.infobae.com/america/agencias/2027/01/01/la-borrasca-eric-pone-en-aviso-a-casi-toda-espana-por-viento-oleaje-lluvia-y-nieve/",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-01T16:30:51.879941+00:00",
-      "author_url": "",
-      "cluster_id": "80429a16f7df78cb",
-      "cluster_sources": [
-        "Infobae"
-      ]
-    },
-    {
       "id": "dfdaf95452052d41",
       "title": "Uomo barricato in casa a Catania, l'intervento di Carabinieri e Vigili del fuoco",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNTVVR1owUm13a2Qxem1ZWHhIRk40TmtRZUlTN3dOWUdQWDRXTG5UTjVnaGp2Qk1kbklUZ2llNi1ZWWs1M0VvMk1rZ2ZzVjQ4QVRUNElSQXVHNHFQQnJVcnNpN2Z3SjRLQ0NvTUhYUjRlNmNlekNTRUJ0OE53aGhuaG9Hb09sdVF4eWhNN3Y3WEFSczlZaXAxUl80djJaeVAzbnEtZ1BjanZYZG12UnloZkFrRS1Zb3FwNmRMellHcTZ2MkU0VTFxZ3JyZmxwMXZJblRpakx0eEpzT2VGR3hyeVBUWXBWS25FV1hILTJRY1c4WFN2NjV3dFM0NjVabVRWa0E?oc=5",
@@ -14202,6 +14326,28 @@
         "ANSA",
         "Il Sole 24 ORE",
         "L'Unione Sarda"
+      ]
+    },
+    {
+      "id": "80429a16f7df78cb",
+      "title": "La borrasca Eric pone en aviso a casi toda España por viento, oleaje, lluvia y nieve",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnFieTBCMkRsOTZVZF8wN1FHYXRuTVZNb01NWGZlU2M3MUZVYkktZ09qMThZZzlpd1JUVV9SdnE0QUFWYUlMSHZZYTl2NlE1ekFDS2xtcENtVElTWjZtMS1yUkt6ZVRfd1puamhJYUVXWUdyWUs4bDVhTzRDS19VY09CMFBiYkRUYzhGYmlQbjFuZzNIdFNCZ1pQYnFrRU1QQzNyT0NDdUlFRWRfUUJ4WXhQU3RMdXJyMEhpLU5RVk5nUHBsUU1VajJMUjRFb1Yz0gHrAUFVX3lxTE1Lc1Z5MzZ6ME1IMVh3ejVCbUhlaHh0ZUZHXzRmQUw2ZHdudmRqTWNOWnB4UEFuZXFMclNONC1xX0c2dEdZUXBVMUVNN0FCMjNCSWtBZmVyWE93SzlFR0x0UVNoR3FWLXVwNTBzd0xZaVJUWTJTZDJMRnNNaWFyN2s5Skh2TUxhanNBaU9FWHd0Z251Y0dUTVd3dWtZU1QzRkJJMktTUExYNzdjbGFxYTI5d2lESGg1OVdjajROSVdLaHZrSXRwbDJkajcwWE12cXJlZDhsdkVTUDZ0Z2FCSHBodWtjTWRuQS1YOFU?oc=5",
+      "source": "Infobae",
+      "country": "America Latina",
+      "language": "Español",
+      "published": "2027-01-01T16:01:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Newsroom Infobae",
+      "article_url": "https://www.infobae.com/america/agencias/2027/01/01/la-borrasca-eric-pone-en-aviso-a-casi-toda-espana-por-viento-oleaje-lluvia-y-nieve/",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-01T16:30:51.879941+00:00",
+      "author_url": "",
+      "cluster_id": "80429a16f7df78cb",
+      "cluster_sources": [
+        "Infobae"
       ]
     },
     {
@@ -14331,6 +14477,24 @@
       ]
     },
     {
+      "id": "1dd3d64bbc81d9aa",
+      "title": "Papa Leão XIV nos recorda: “A paz constrói-se no coração e a partir do coração.”",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BYVI3bXp3UGlrRnJ4d2xobjZfY01aOU84YW43WmRVN2NoTUpBQUdJc3hYTTExSlBPb3Izd05DTlpPd1hUZWhiU2h3ZkFPN3B6bi1rVTcyNnlQNHBiLXhQWUF1bXpQenJPRkpnU25ITQ?oc=5",
+      "source": "X",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2027-01-01T15:58:16+00:00",
+      "topic": "Pace e diplomazia",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2027-01-01T22:10:51.751038+00:00",
+      "cluster_id": "034571a2d7ea0693",
+      "cluster_sources": [
+        "X"
+      ]
+    },
+    {
       "id": "034571a2d7ea0693",
       "title": "Papa Leão XIV nos recorda: “A paz constrói-se no coração e a partir do coração.”",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWTmtQSnNYVmJOZmt4R0Q5SHRvOWxsN3VVWlhPbEhfM0VxSFRYdk5LdVJod3Q0MEpENmVWQUtrcER2bUgxVmtBREhsaUtXbWxmR1NvS2QtMVN4dGY4TllYazFHYUw?oc=5",
@@ -14345,24 +14509,6 @@
       "author": "Pe.Alberto Gambarini",
       "author_url": "https://x.com/PadreAlberto_",
       "account_checked_at": "2027-01-01T21:20:52.841727+00:00",
-      "cluster_id": "034571a2d7ea0693",
-      "cluster_sources": [
-        "X"
-      ]
-    },
-    {
-      "id": "1dd3d64bbc81d9aa",
-      "title": "Papa Leão XIV nos recorda: “A paz constrói-se no coração e a partir do coração.”",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BYVI3bXp3UGlrRnJ4d2xobjZfY01aOU84YW43WmRVN2NoTUpBQUdJc3hYTTExSlBPb3Izd05DTlpPd1hUZWhiU2h3ZkFPN3B6bi1rVTcyNnlQNHBiLXhQWUF1bXpQenJPRkpnU25ITQ?oc=5",
-      "source": "X",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2027-01-01T15:58:16+00:00",
-      "topic": "Pace e diplomazia",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2027-01-01T22:10:51.751038+00:00",
       "cluster_id": "034571a2d7ea0693",
       "cluster_sources": [
         "X"
@@ -14569,7 +14715,7 @@
       "published": "2027-01-01T15:54:56+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Nicole Winfield",
       "article_url": "https://www.latimes.com/world-nation/story/2027-01-01/pope-in-new-years-message-urges-peace-salvation-for-world-dominated-by-worship-of-power",
@@ -14582,9 +14728,11 @@
         "Nicole Winfield"
       ],
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -14592,10 +14740,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -14828,17 +14979,15 @@
       "published": "2027-01-01T15:50:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "byline_checked_at": "2027-01-01T16:01:00.816530+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -14847,11 +14996,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -14933,6 +15080,24 @@
       "cluster_id": "fa7804cab846de7a",
       "cluster_sources": [
         "Facebook"
+      ]
+    },
+    {
+      "id": "683dd140a4d214f8",
+      "title": "Appell von Papst Leo XIV. am Neujahrstag:",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GbnZkNEZOWE9oZndNM2xsWjc5QnZHRUs0TWF3MnhGeTZtQTlNVUNGeUtXUmoyelZQaGttZDc4QjVyRU4xMTFEV0VTMGVqbUk3dTRZejZxdjZ4Q2xSa09MMF9iUTFfNnVUQUJhbW1hYjU?oc=5",
+      "source": "X",
+      "country": "Germania",
+      "language": "Deutsch",
+      "published": "2027-01-01T15:47:34+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2027-01-02T01:31:00.629155+00:00",
+      "cluster_id": "683dd140a4d214f8",
+      "cluster_sources": [
+        "X"
       ]
     },
     {
@@ -16532,12 +16697,14 @@
       "published": "2027-01-01T15:09:04+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "account_checked_at": "2027-01-01T17:31:06.651212+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -16545,10 +16712,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -16937,16 +17107,18 @@
       "published": "2027-01-01T15:02:20+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Associated Press",
       "article_url": "https://www.sun-sentinel.com/2027/01/01/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of-power/",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T11:40:38.646904+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -16954,10 +17126,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -17185,12 +17360,14 @@
       "published": "2027-01-01T15:00:17+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "account_checked_at": "2027-01-01T15:41:07.652239+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -17198,10 +17375,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -17472,7 +17652,7 @@
       "title": "El papa León XIV y su advertencia sobre los riesgos de la \"adoración al poder\" • FRANCE 24",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wNURYNHlab1ktWjNwaEZuQUh6YnVITHl5a2ZpMUNXWkZRNnlGb0xKemtRYWRsWnBMRV85dEVaeGd2b1N5SVBFbEY3NkZsYmpEdkl4YXd3?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T14:56:27+00:00",
       "topic": "Papa Leone XIV",
@@ -18176,16 +18356,18 @@
       "published": "2027-01-01T14:43:10+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Nicole Winfield | The Associated Press",
       "article_url": "https://www.nbcboston.com/news/national-international/pope-peace-salvation-world-worship-power/4070985/",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T20:30:52.229102+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -18193,10 +18375,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ],
       "vaticanist_ids": [
@@ -18429,7 +18614,7 @@
       "published": "2027-01-01T14:39:46+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Nicole Winfield",
       "article_url": "https://www.ncronline.org/vatican/pope-new-years-message-urges-peace-and-salvation-world-dominated-worship-power",
@@ -18442,9 +18627,11 @@
         "Nicole Winfield"
       ],
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -18452,10 +18639,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -19278,11 +19468,12 @@
       "published": "2027-01-01T14:25:22+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 1,
+      "cluster_size": 2,
       "origin": "search",
       "account_checked_at": "2027-01-01T14:40:53.048984+00:00",
-      "cluster_id": "e22535f742c02150",
+      "cluster_id": "2d143385eca438fa",
       "cluster_sources": [
+        "Facebook",
         "Instagram"
       ]
     },
@@ -19557,7 +19748,7 @@
     {
       "id": "5b0c4f5216b51899",
       "title": "Naufragio di Capodanno, Linardi (Sea Watch): \"Morti in 25, gli altri aggrappati a una piattaforma\"",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV2hLNHBPUU9FR09Zb29POW1wRnhwbmxldUZteWNsUVZNRTc2eUdIM2dRZWhBREZVVzlsc2xXbVE5Tlg4ZXhObENVVTBaQUdOLWxHWHRJSTF2VE5IbWEybG44MFVuZ2tqa2NtZ3BKaE9QSFEzbXd1dFNMbnVGamtPcDJOWlpNVnI4OUNjdGRLSE9VcGp2bWVUWmcyN3RzdWVOTU01NkNZTWQ5cS1TMjFfQ2JtWTRtclNWWUNCdGVMV2tjNTF1SExEOFBZY2JYTGZjcW9BV3ZIWGtudkFwV1JwSHUyN0lxNEhQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLXVqZXZSQS02RDJ3eG1lVjE0VHltMFJaMHdWcWFhSjhSMkRlQXZaN3RxRnBOSXBUdy1DSTYtOFgxR0o1V1NWWXFGUlF2SW9FRjFlWkJlLWJUbm1rTkNNZEgxQWRoRkZVdkVNLTVFN3hLQkJ2Z2JsSThScm5OZndCTWxPSDNXTEdlRC1vbmlOYTRjWVl3RWdNcEhXRXFDQnBuRWFvQ1QwR2hramFZMEY2M0JEaVJGOWw1eFNNLXZrbW5fYmppNFRuVFpPVzZHU3hBS1R0VERYeE5aclhDbVFNZEpqUnZadlB5NEU3VWNNZ1JhNWFIeTBPUmR5QnlrM19Tc1E?oc=5",
       "source": "la Repubblica",
       "country": "Italia",
       "language": "Italiano",
@@ -19706,16 +19897,18 @@
       "published": "2027-01-01T14:15:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Associated Press",
       "article_url": "https://spectrumlocalnews.com/mo/st-louis/religion/2027/01/01/pope-leo-xiv-new-year-s-message",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T14:50:43.823270+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -19723,10 +19916,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -19758,16 +19954,18 @@
       "published": "2027-01-01T14:15:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Associated Press",
       "article_url": "https://spectrumlocalnews.com/mo/st-louis/religion/2027/01/01/pope-leo-xiv-new-year-s-message",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T14:50:43.823270+00:00",
       "author_url": "",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -19775,10 +19973,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -19842,15 +20043,17 @@
       "published": "2027-01-01T14:15:00+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "Associated Press",
       "article_url": "https://spectrumnewsnecn.com/necn/new-england/religion/2027/01/01/pope-leo-xiv-new-year-s-message",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T14:31:10.841554+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -19858,10 +20061,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -20160,6 +20366,25 @@
       ]
     },
     {
+      "id": "2d143385eca438fa",
+      "title": "\"Bienvenue, frères et sœurs, dans l’année de grâce du Seigneur\", a proclamé Léon XIV lors de la première messe de l’année 2027, célébrée ce 1er janvier dans la basilique Saint-Pierre, au Vatican. #nouvelan #eglise #LeonXIV #janvier #porte #messe",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUGJHQnNFTV93WWgtRUQ3WjdxbUJmcFhhYTA3OEhFNndBVkQtRGJYN1M2Z05abnFiZkdmRGZ4am8xX1ZaWjd6b3ZJNzJVY0RIazBoXzdEd2VRd3RFZHVFS1A5cjhFZURVcHNKQ3lWTE5hamVOUmlsZ2JocUhnZ0xsdk5CNHh5Z0JjRUFkRkJhVWYxQXh5bXNmWEM0WFktSklEV2dIWjRtSUItNTBnWENUWUxSZnpsWURhUFVjakdVRWdsVHZYOHVMX0VXVDNGNEhCVzFLekZjQ2psdmtQTnVncExRd3NaeDRydl9aMnRrNjVjX1VUckRWUFpEZVlSSGs?oc=5",
+      "source": "Facebook",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2027-01-01T14:03:13+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 2,
+      "origin": "search",
+      "account_checked_at": "2027-01-02T01:31:00.629155+00:00",
+      "cluster_id": "2d143385eca438fa",
+      "cluster_sources": [
+        "Facebook",
+        "Instagram"
+      ]
+    },
+    {
       "id": "2759d795fc02bc31",
       "title": "\"Salvation Cannot Be Achieved Through Worship of Power\"... Pope's Warning in New Year's First Mass",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ld1lXbkhNOVVaN1otY3piX1RGOUlDVjZmU2hGMmVOLWhrb3hvNFA4RU5Bb0RjMGVfLUFwbmFuSHVSdWVYbHhpWUVOM21kd2tuaDFhMEJMVU9ZNzFHWkNFQ0I0dmt1R0F3eExieGRR?oc=5",
@@ -20384,7 +20609,7 @@
       "title": "Santa Misa del Papa León XIV hoy, 1 de enero de 2027, desde el Vaticano | Año Nuevo",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXZtWENFYW9CYVUzNl9tOW9kRkNiNFUwSWdvM2FJUWJOb3FpdXRDT3BjQWNtNk5xcHB4M3RVVGdBS3FtR21VOHM5RlZHOEhEcWhKUm1FZHM0V3F1UjlDU3d3ck9TeTdpckt1UkxOYWVnbDF0Umxzb3BRX3ptOFRPczdpS1gxSTNrb3lGanlOYw?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T14:00:07+00:00",
       "topic": "Papa Leone XIV",
@@ -20510,24 +20735,6 @@
       ]
     },
     {
-      "id": "4ada9ac74cac389c",
-      "title": "Black Box: The Chatbots | The Line | Episode 5",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQndNUGdsVUt4VVJWNm4zWFMyazFMX2FiM2JEVzdtSy01TGsySUM5WGRrNGhJM01Qc3dNRHhMcTNxUF9hRm9ZUG43NmNsR2c3SlltdWhaNHBwSTlBUFFDOGlWWWlLbWRNSWZGOGFjek5NSVplM2JHTFA2d1prbGRLRVlKNTBKcHVlVzEyQW9XbG5UcnNqRFBELXlDNThUTkU?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2027-01-01T14:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T16:01:00.816530+00:00",
-      "cluster_id": "2fcc38910ccfa5db",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "4295fa6180974aea",
       "title": "Habemus perro. El Vaticano ha confirmado la llegada de Max, un chow chow de seis meses que ha recibido León XIV como regalo de un donante anónimo. Pero hay una particularidad: las normas del Vaticano restringen la presencia de mascotas en sus edif",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ad3VFeU0xMzJqZkR5QXBQbnNfS3hOTzh6a2w4QkZ3ZGxYVWIwdjMyOEdJdFdqZF9SZWRYZTMzOFRaTF91aDR2bnVYN1lkbndPd2U2cWE3R3JUWHJxTXVGeVpwc0dZUVVHZmdF?oc=5",
@@ -20545,6 +20752,24 @@
       "cluster_id": "4295fa6180974aea",
       "cluster_sources": [
         "TikTok"
+      ]
+    },
+    {
+      "id": "4ada9ac74cac389c",
+      "title": "Black Box: The Chatbots | The Line | Episode 5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQndNUGdsVUt4VVJWNm4zWFMyazFMX2FiM2JEVzdtSy01TGsySUM5WGRrNGhJM01Qc3dNRHhMcTNxUF9hRm9ZUG43NmNsR2c3SlltdWhaNHBwSTlBUFFDOGlWWWlLbWRNSWZGOGFjek5NSVplM2JHTFA2d1prbGRLRVlKNTBKcHVlVzEyQW9XbG5UcnNqRFBELXlDNThUTkU?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2027-01-01T14:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-01T16:01:00.816530+00:00",
+      "cluster_id": "2fcc38910ccfa5db",
+      "cluster_sources": [
+        "The Guardian"
       ]
     },
     {
@@ -20603,12 +20828,14 @@
       "published": "2027-01-01T13:58:19+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "account_checked_at": "2027-01-01T14:10:56.821057+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -20616,10 +20843,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -21036,7 +21266,7 @@
       "title": "El Papa León XIV denuncia los ataques contra los cristianos en Mozambique y reclama a las autoridades que protejan la vida y la libertad religiosa. Nadie debería ser perseguido por su fe. #LeónXIV #Mozambique #Cristianos",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETXNMdHk3bGFWQWZmOXZHRUZoTDg4emtpTkRQRHVvUEhBZ1Vndk5nTDN5b09wNkVoS045Q0ZhTE9KdURtNWVMMFhuN1ZoSmYzckJwRFcwYkU2bEplMl9vRy1XdEg?oc=5",
       "source": "X",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T13:47:44+00:00",
       "topic": "Papa Leone XIV",
@@ -21251,7 +21481,7 @@
       "title": "El Papa León XIV preside la misa de Año nuevo desde la Basílica de San Pedro",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Xc0xmMHlVSlNvQjQwMXZkQlByUGdGMmloWEd2aFZFNkV4aGRLVXlIb1Vsc09VMXhFNGN2akc5RlpVVjJYQ3RWOWVwbVJTS0hoT0thenZR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T13:41:34+00:00",
       "topic": "Papa Leone XIV",
@@ -21477,14 +21707,16 @@
       "published": "2027-01-01T13:36:06+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "WWL-TV",
       "author_url": "https://x.com/WWLTV",
       "account_checked_at": "2027-01-01T14:01:12.258119+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -21492,10 +21724,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -22045,7 +22280,7 @@
       "published": "2027-01-01T13:25:11+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA Media",
       "article_url": "https://news.stv.tv/world/pope-calls-for-peace-and-salvation-in-new-year-message",
@@ -22054,12 +22289,10 @@
       "author_url": "",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -22068,11 +22301,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -22482,28 +22713,6 @@
       ]
     },
     {
-      "id": "c7bdbc9e2ea142e2",
-      "title": "Résultats présidentielle 2027 : Bussus-lès-Yaucourt (80135)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNem1sWXBJME5KWjh6VzJqbWYzanhBaW9tdkthc1gwOFBBbEtVSXVxUTczVjNLRW8zeDNQY0lIWk5aajhDN0JVNHA3Q2gyQW5sR2ljSmVwN0s5U19jaWxLU2hKRWh5YjlSdUIzMVlXeEVIaUtSYmpLR1VJa2lmUjg5ZGNJVldaOERnZGxuNjhvUXFpdThhMUk2RTV5Yw?oc=5",
-      "source": "La Croix",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2027-01-01T13:15:20+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "La-Croix.com",
-      "article_url": "https://www.la-croix.com/elections/resultats-presidentielles/somme-80/bussus-les-yaucourt-80135",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-01T22:40:46.257914+00:00",
-      "author_url": "",
-      "cluster_id": "047a40cd46ecc934",
-      "cluster_sources": [
-        "La Croix"
-      ]
-    },
-    {
       "id": "c950a4651b9214d6",
       "title": "El papa León XIV preside la misa de Año nuevo desde la Basílica de San Pedro",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZkFrOXMzcFpBMTdZZ1VSSTVsWVpuTlVTY2h5Q2RMZ3JlYi1ZR3Q3bzdLUHlQczhRVkJyS1Z3SGVJU0ZCUWZ6OXF3WHJBV0FQTXNBT1ZZSzlFZ1dxZkU0X2lickRLc1RuVjdjQ3ZTdENEYkp1TWk5VHV2V2F5WWNual9WZU5oWEZoOTFLVkk5b1_SAZYBQVVfeXFMUFg0R0VtY2l3THMxbjVCbG9PcWZWYXJ2VER1OEZqWVR3Z19USlMtYW5IbVN0cENpVno4blNaZnI1aFlMNVhMcnZpQTVyX1dRbXpRTVEyY01KbzBvRTQzRkg3eEdwUjhiRUtUc2ZBb1J1Q1VXenhCZ1lubHY2QXZnUzdjRWozRDJXN21oR0ZNT29XWUthS0RB?oc=5",
@@ -22526,6 +22735,28 @@
         "Diario AS",
         "Yahoo",
         "YouTube"
+      ]
+    },
+    {
+      "id": "c7bdbc9e2ea142e2",
+      "title": "Résultats présidentielle 2027 : Bussus-lès-Yaucourt (80135)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNem1sWXBJME5KWjh6VzJqbWYzanhBaW9tdkthc1gwOFBBbEtVSXVxUTczVjNLRW8zeDNQY0lIWk5aajhDN0JVNHA3Q2gyQW5sR2ljSmVwN0s5U19jaWxLU2hKRWh5YjlSdUIzMVlXeEVIaUtSYmpLR1VJa2lmUjg5ZGNJVldaOERnZGxuNjhvUXFpdThhMUk2RTV5Yw?oc=5",
+      "source": "La Croix",
+      "country": "Francia",
+      "language": "Français",
+      "published": "2027-01-01T13:15:20+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "La-Croix.com",
+      "article_url": "https://www.la-croix.com/elections/resultats-presidentielles/somme-80/bussus-les-yaucourt-80135",
+      "author_verified": true,
+      "byline_checked_at": "2027-01-01T22:40:46.257914+00:00",
+      "author_url": "",
+      "cluster_id": "047a40cd46ecc934",
+      "cluster_sources": [
+        "La Croix"
       ]
     },
     {
@@ -22742,16 +22973,16 @@
       "article_url": "https://www.tgcom24.mediaset.it/2027/video/papa-leone-saluta-i-fedeli-per-l-angelus-di-capodanno_120753310-02k.shtml",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T13:40:39.759068+00:00",
-      "author_url": "",
-      "cluster_id": "1e0907125b978c7c",
-      "cluster_sources": [
-        "Tgcom24"
-      ],
       "vaticanist_ids": [
         "246"
       ],
       "vaticanist_names": [
         "Fabio Marchese Ragona"
+      ],
+      "author_url": "",
+      "cluster_id": "1e0907125b978c7c",
+      "cluster_sources": [
+        "Tgcom24"
       ]
     },
     {
@@ -23859,14 +24090,16 @@
       "published": "2027-01-01T12:57:01+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "TV5 News",
       "author_url": "https://x.com/TV5NewsPH",
       "account_checked_at": "2027-01-01T13:30:57.997751+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -23874,10 +24107,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -25779,12 +26015,14 @@
       "published": "2027-01-01T12:26:00+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "account_checked_at": "2027-01-01T12:30:58.405794+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -25792,10 +26030,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -26287,26 +26528,6 @@
       ]
     },
     {
-      "id": "e11769163d1d6eac",
-      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXlvM1NJNUU0LVN4MXdacUFaX1VzVDZ2TkFpbjdkcnRBUmdKNE1pMzAxQWRLUTh4bDQwS0NkYl9DS0tKd2RranRSSWNaeEJvdXJsLTNuUjRwMzVrVEZxRFZUazZJWXc0Zkk1dEN6SEtWcTJDcVRqVzRzVE52V3hhNDRHdTRNY2xyRy13YjQ0N3ZJMGVwUmp6SUhheDdmRFFJeTc0Vg?oc=5",
-      "source": "Reddit",
-      "country": "Germania",
-      "language": "Deutsch",
-      "published": "2027-01-01T12:18:13+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 3,
-      "origin": "search",
-      "account_checked_at": "2027-01-01T12:40:54.842103+00:00",
-      "cluster_id": "31ccbd85bd9ec745",
-      "cluster_sources": [
-        "Domradio.de",
-        "Reddit",
-        "tagesschau.de"
-      ]
-    },
-    {
       "id": "6a2a0cc1cafd7136",
       "title": "Chiesa cattolica: Papa Leone XIV invoca la pace a Capodanno",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTZtZnBrRWhwT1JsVHY2RXh1Y2piemRTUHA0YVUtcm1KNFo2VmdOS1ZYN3FBWUpJNlU0dWVmb2ljYlN3QVpEcWttQ25qTXpNWnpiak94TUVpQ2V4aUZwVm5haHdQYXptVXhTcGpINEF5M0JtTGVxQVRkVk1OYkZDTzRXek1FZnlmUzFwRldES0MwVzVTbFRtaFJQQW1CbDhNZG1KZjdtTVFOc1ps?oc=5",
@@ -26341,6 +26562,26 @@
       "cluster_sources": [
         "Around Prague",
         "Reddit"
+      ]
+    },
+    {
+      "id": "e11769163d1d6eac",
+      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXlvM1NJNUU0LVN4MXdacUFaX1VzVDZ2TkFpbjdkcnRBUmdKNE1pMzAxQWRLUTh4bDQwS0NkYl9DS0tKd2RranRSSWNaeEJvdXJsLTNuUjRwMzVrVEZxRFZUazZJWXc0Zkk1dEN6SEtWcTJDcVRqVzRzVE52V3hhNDRHdTRNY2xyRy13YjQ0N3ZJMGVwUmp6SUhheDdmRFFJeTc0Vg?oc=5",
+      "source": "Reddit",
+      "country": "Germania",
+      "language": "Deutsch",
+      "published": "2027-01-01T12:18:13+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "account_checked_at": "2027-01-01T12:40:54.842103+00:00",
+      "cluster_id": "31ccbd85bd9ec745",
+      "cluster_sources": [
+        "Domradio.de",
+        "Reddit",
+        "tagesschau.de"
       ]
     },
     {
@@ -26839,7 +27080,7 @@
     {
       "id": "97a2c74656a1d95e",
       "title": "Patriarca de Lisboa alerta para as dificuldades com o custo de vida",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVUs1WTN3Y3ZldW5vbTFhTkV1LUlMM3BZR3RpRlZVUDlXRjN0ZUFuU01LTUMtSWhfZUZDNjM3bFpwV2Fib3BvNXZvTTE0c0JtZDJGRnZRQ2oyNFJ1YVRoNGU1STUyMFlkQnc2WU5jcF9sQzhGNE9vYmstQklfbXlNb2YzNGhlalBrWXk2SVJFM1hET193QkdUNTBTcmh3RzdJSmpKMHFvT0F1dVcwNGdfX0hxdVhoT1JzSGFWWHFvLVcwYUZLcGEyUjJrd05YY0trYUVtNw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcldhcU02MVBVa0JpeTZ1WUpMWHN4MkhLN0FmaW1ib29pN3pWNlNvRXVYS01QWVBMOFhkeUhVZDVWSjdYU1NUUjEyVm04aXJDMl9YbDIwYl8tcTdMQ2lzT29GY0pWNTFkMTJVeThHS0EtdWstRGpFVkpybmJCamJKR2FmV1RJSlY0LXpGWDc1d2hibTU1SXBNZjlHODdUZnU0YklidXYxTUtXS2RsN3lVM0dpbUFubFNrT25BWDNn0gG-AUFVX3lxTFByV2FxTTYxUFVrQml5NnVZSkxYc3gySEs3QWZpbWJvb2k3elY2U29FdVhLTVBZUEw4WGR5SFVkNVZKN1hTU1RSMTJWbThpckMyX1hsMjBiXy1xN0xDaXNPb0ZjSlY1MWQxMlV5OEdLQS11ay1EakVWSnJuYkJqYkpHYWZXVElKVjQtekZYNzV3aGJtNTVJcE1mOUc4N1RmdTRiSWJ1djFNS1dLZGw3eVUzR2ltQW5sU2tPbkFYM2c?oc=5",
       "source": "Renascença",
       "country": "Portogallo",
       "language": "Português",
@@ -26913,6 +27154,26 @@
       "article_url": "https://www.infobae.com/america/agencias/2027/01/01/murakami-woody-allen-y-han-kang-protagonizan-un-2027-editorial-marcado-por-el-centenario-de-la-generacion-del-27/",
       "author_verified": true,
       "byline_checked_at": "2027-01-01T13:30:47.507844+00:00"
+    },
+    {
+      "id": "848887a0f5f47c62",
+      "title": "Many Years - music by Georgi Popov, Collegium OSANNA in Sant'Anna in Vaticano, 19.12.2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb0I1NmN3NGxkeUVJNHU4RFM0bjJaM2tyZjBTMkZiZlJrXzM1bmdNNE9lWkpUc2xhckpWdEl6X3I1dzc4VDNCOENRQ2tSVWZBa0JkZ2Rn?oc=5",
+      "source": "YouTube",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2027-01-01T12:14:46+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Osanna",
+      "author_url": "https://www.youtube.com/@osanna6332",
+      "account_checked_at": "2027-01-02T01:31:00.629155+00:00",
+      "cluster_id": "848887a0f5f47c62",
+      "cluster_sources": [
+        "YouTube"
+      ]
     },
     {
       "id": "f16fb12106d84877",
@@ -27961,13 +28222,14 @@
       "published": "2027-01-01T12:02:04+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 2,
+      "cluster_size": 3,
       "origin": "search",
       "byline_checked_at": "2027-01-01T12:10:55.727048+00:00",
       "cluster_id": "6f157747b37e70c6",
       "cluster_sources": [
         "El Observador de la Actualidad",
-        "Facebook"
+        "Facebook",
+        "X"
       ]
     },
     {
@@ -28020,7 +28282,7 @@
       "published": "2027-01-01T12:01:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.essexcountynews.co.uk/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
@@ -28029,12 +28291,10 @@
       "author_url": "",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -28043,11 +28303,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -28064,16 +28322,14 @@
       "published": "2027-01-01T12:01:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -28082,11 +28338,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -28104,16 +28358,14 @@
       "published": "2027-01-01T12:01:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -28122,11 +28374,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -28318,7 +28568,7 @@
       "title": "January 1 | World Day of Peace As we begin a new year, Pope Leo XIV invites us to consider what it means to build a more peaceful world. In his 2027 message for the World Day of Peace, \"Disarming Technology, Serving Peace,\" the Pope calls for an “unarmed and disarming peace,” raising important questions about the growing use of artificial intelligence in warfare and the dangers of allowing technology to determine matters of life and death. Building peace also begins with us – in the words we speak, the relationships we nurture, and the ways we practice respect, honesty, justice, and nonviolence in our daily lives. May we enter this new year committed to making peace a reality in our communities and throughout the world. We encourage you to read Pope Leo's full 2027 World Day of Peace message at the Vatican's website (vatican.va). #DominicanSistersofSpringfieldIllinois #forthelifeoftheworld",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWmQ0LXFiMlR3d3hfdFJGcVBfVXBQVVAxczU2SjMweFNQbVF2RGlfYXZjaDI5bkg3bk9wWFFZeS1vb09QQVB3SUE1cm4zNlpVRFFuMGRzbzhSUV9DeVZvNWRSd2tHblBsMVJJUXRxRnp3UWhrZ21MUE1OQ1lZc3QzY0Z5bkxDV0xxZjk5YzNYWGdCdjc2X3dNeXlyV3ZBSmFUbDFGZVV4ZDNWN2kwR0FSMmRqT1NvcUg1WE5iRjExU0h6b3FvVVluNkFMeFlYZ1ZtQXoyQVVkVGdSbWM?oc=5",
       "source": "Facebook",
-      "country": "Regno Unito",
+      "country": "Stati Uniti",
       "language": "English",
       "published": "2027-01-01T12:00:23+00:00",
       "topic": "Papa Leone XIV",
@@ -29259,7 +29509,7 @@
       "title": "El Papa León se volvió nuestra figura favorita del pesebre del Vaticano 🤣",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CX3lwMWVSeUVzbXlvV2tHQmZSRFJuNnRKc0o5Y3pIU3F2SGhQTFpvVkExbjlXR05IVFBsVkU2S0MtQ3BHSlpxNExROHNWbjBFc3FlRg?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T11:51:26+00:00",
       "topic": "Attualità",
@@ -29548,7 +29798,7 @@
       "title": "¡Una hermosa tradición para cerrar el año 2026 en el Vaticano!",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85dUZpLU1GdEZTdTh6N2lXdzNzWHBwMWV2OUpQX0c5aUoxdnEtZWlpb1d3RDc2T3NXQTNOQTF0SmY4RExSaGRaeVUwRHJtdE5PZ2F0SA?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T11:47:32+00:00",
       "topic": "Attualità",
@@ -29980,7 +30230,7 @@
       "published": "2027-01-01T11:43:58+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "Staff writer",
       "article_url": "https://www.christiantoday.com/news/pope-calls-for-peace-and-renewed-hope-in-new-year-message",
@@ -29989,12 +30239,10 @@
       "author_url": "",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -30003,11 +30251,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -30954,14 +31200,16 @@
       "published": "2027-01-01T11:30:10+00:00",
       "topic": "Papa Leone XIV",
       "kind": "social",
-      "cluster_size": 13,
+      "cluster_size": 18,
       "origin": "search",
       "author": "WMTW TV",
       "author_url": "https://x.com/WMTWTV",
       "account_checked_at": "2027-01-01T12:01:11.305027+00:00",
-      "cluster_id": "09e661e3063af6d7",
+      "cluster_id": "012f07b559f1b8dc",
       "cluster_sources": [
+        "Alloa Advertiser",
         "Charleston Gazette-Mail",
+        "DW.com",
         "Facebook",
         "Herald-Banner",
         "Los Angeles Times",
@@ -30969,10 +31217,13 @@
         "National Catholic Reporter",
         "Spectrum News",
         "Sun Sentinel",
+        "Tempo.co English",
+        "The Eastleigh Voice",
         "The Frederick News-Post",
         "The Killeen Daily Herald",
         "The Washington Post",
         "X",
+        "Yahoo News UK",
         "spectrumnewsnecn.com"
       ]
     },
@@ -31420,7 +31671,7 @@
       "title": "Ángelus, 01 enero de 2027 - Papa León XIV",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wRmxRQjQ4THZEY2NtZUNKbDA5VmhpaUktNWJZYUU4ZXBONzMwRFEwRlM0NmdiUjdoSUNpbTIxcm1WdXI1MEFPd1VfUmpuei1tQThMRERR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T11:24:52+00:00",
       "topic": "Papa Leone XIV",
@@ -33831,7 +34082,7 @@
       "title": "EN VIVO | Ángelus del Papa León XIV desde el Vaticano | Día de Año Nuevo | 1 de enero de 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mNldTU2ZUSW1sYS11bGVvTVg5c0xPUjhyY3NNUWMweENRRlo4STNyTXRwNC1KWUt4SV9ON3pRQnVMRUoxWEhrb2cwdVQtN0kxSGkwb1dn?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:55:38+00:00",
       "topic": "Papa Leone XIV",
@@ -33851,7 +34102,7 @@
       "title": "EN VIVO | Ángelus del Papa León XIV desde el Vaticano | Día de Año Nuevo | 1 de enero de 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsbVhROHhvMnFuTS1PZ1hrTzhPeElzbVZCV3YwUWZhLVBPaWVnNmo3M3dmdU5NYVNRVnRCTU9uNENWTHhIUS1uTEtXTWNsTXVWVGlDbE5n?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:55:37+00:00",
       "topic": "Papa Leone XIV",
@@ -33892,7 +34143,7 @@
       "title": "Papa León XIV encabeza el rezo del Ángelus en el Vaticano hoy 1 de enero de 2027: Fe y esperanza",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiMkJMUTFRaVl5SXE1TU9wZWJwZFh3bDljSWlsU09JWVkyUklOSEdMSkV5eDJDNzVTR09fMVRKRU1LWXE5OHlDa1ZfVmFnWTZjNjBKYWFR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:54:55+00:00",
       "topic": "Papa Leone XIV",
@@ -34059,17 +34310,15 @@
       "published": "2027-01-01T10:52:09+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "byline_checked_at": "2027-01-01T11:01:15.658056+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34078,11 +34327,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34173,7 +34420,7 @@
       "title": "Santa Misa en la Solenidad de María Santísima, 01 enero de 2027 - Papa León XIV",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45NkZvRkpMNldYVHZETzJCX2dIRTloTDdISS1ZS3hURTdBYk0tcFJqMlEtRnJUdXNMQ2dYMUJ2bHZTQnlxcDdseTIwN0hMWVliUHNCdnpR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:51:01+00:00",
       "topic": "Papa Leone XIV",
@@ -34607,7 +34854,7 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.birmingham-now.co.uk/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
@@ -34616,12 +34863,10 @@
       "author_url": "",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34630,11 +34875,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34651,16 +34894,14 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34669,11 +34910,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34694,16 +34933,14 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34712,11 +34949,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34737,16 +34972,14 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34755,11 +34988,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34780,16 +35011,14 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34798,11 +35027,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34823,7 +35050,7 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.timesandstar.co.uk/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
@@ -34832,12 +35059,10 @@
       "author_url": "",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34846,11 +35071,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34867,16 +35090,14 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34885,11 +35106,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34910,7 +35129,7 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.edp24.co.uk/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
@@ -34918,12 +35137,10 @@
       "byline_checked_at": "2027-01-01T11:01:15.658056+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34932,11 +35149,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34953,7 +35168,7 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.thetottenhamindependent.co.uk/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
@@ -34961,12 +35176,10 @@
       "byline_checked_at": "2027-01-01T10:50:40.215317+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -34975,11 +35188,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -34996,7 +35207,7 @@
       "published": "2027-01-01T10:41:52+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "author": "PA News Agency",
       "article_url": "https://www.gazette-news.co.uk/news/national/26859140.pope-calls-peace-salvation-new-year-message/",
@@ -35004,12 +35215,10 @@
       "byline_checked_at": "2027-01-01T10:50:40.215317+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -35018,11 +35227,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -35325,7 +35532,7 @@
       "title": "El papa León XIV oficia la Misa de Año Nuevo en el Vaticano | RTVE Noticias",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01TkVwb0M5WVg1cXBobng5UDg1RjdqUC1La3hHRjVxaWlWbjZlaHZFQkVjQlo4TW53MGJqdkFmdldDSU5lalJDQlQtSGd5UVVIVHc?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:37:15+00:00",
       "topic": "Papa Leone XIV",
@@ -35343,7 +35550,7 @@
       "title": "El papa León XIV oficia la Misa de Año Nuevo en el Vaticano | RTVE Noticias",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vcFZzOF8tREFwZlJaTzF1V25yakdFQ000NEMtdUVGM09jc1FoLUpHUThVUzMzd3lxLUl5SlZYUWl3OVN2RDFJdjVIanJxYTlqci1VSEZR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:37:15+00:00",
       "topic": "Papa Leone XIV",
@@ -36197,17 +36404,15 @@
       "published": "2027-01-01T10:26:11+00:00",
       "topic": "Pace e diplomazia",
       "kind": "news",
-      "cluster_size": 23,
+      "cluster_size": 19,
       "origin": "search",
       "byline_checked_at": "2027-01-01T10:30:49.601540+00:00",
       "cluster_id": "01eca1d0b092db35",
       "cluster_sources": [
-        "Alloa Advertiser",
         "Beccles & Bungay Journal",
         "BreakingNews.ie",
         "CBS News",
         "Colchester Gazette",
-        "DW.com",
         "EDP24",
         "HamHigh",
         "Hexham Courant",
@@ -36216,11 +36421,9 @@
         "North Norfolk News",
         "STV News",
         "The Comet",
-        "The Eastleigh Voice",
         "The New York Times",
         "Times & Star",
         "Tottenham Independent",
-        "Yahoo News UK",
         "https://www.birmingham-now.co.uk/",
         "https://www.essexcountynews.co.uk/",
         "seMissourian",
@@ -36469,10 +36672,10 @@
       ]
     },
     {
-      "id": "5e1b9d27502577e6",
+      "id": "aa023a72e11550d3",
       "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeHl0RW5KQjFXTUxnOXdwS05JNU1ZNktHampPSkt3WVRjMlNRQmd1UV8xbVQyeEkyb0l4MHhDVzRLTURxdFBSdEllNEVkVVd6cHdoNVVHUE5zMXBqeUswT2tlbXJkMTR6dTlLMVZuUGlYSzQ5amVIdFVfTF9GUHZTY2M5RmdzZ2lwUUU5b25VSmI0ckljV012YWxjNTQ3Q3RibFRqVlg2NmZBNmh3cFBwcGRWejMtVDJmWjRnQXJNWFhVVHZVWWx0MjFxWHdmSjdzVWRMNEpuQUYxOWM3VWNuWEVBTjdUYnVhaUpTeGhod2N2cDBhN3FQUg?oc=5",
-      "source": "Cecil Daily",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3IydXFpYklHd1dOX3Z3Uzl5aTZrTmRlUmRDUWZQRVhvNWNxbXRLaENmTVBOMTRFYVQzZW1NRjh0d0Excmp5ZkYzLWJCYWdFalBWVnF3ekJxd20zMzRNdUUtSzdDSk9HSFpOQ0ZGMVdiSkhFY2hrQ0swZlVZZlpNamxlTHg3VnFyQnFpRWFkMDdPeFNYSDkxdHRaZHFLb204ZGdMcjVzdXhackRNRC1sTF9FMFZXX2RBUjYwUGx2eDhjMml6NHp6bklpZ1Zhc0psV3FVQVVQbGEzVVhRTVJxb0FEVEtfNWF3Wk15V29TTmZlM2c3?oc=5",
+      "source": "The Star Democrat",
       "country": "Stati Uniti",
       "language": "English",
       "published": "2027-01-01T10:21:44+00:00",
@@ -36481,9 +36684,9 @@
       "cluster_size": 29,
       "origin": "search",
       "author": "NICOLE WINFIELD - Associated Press, By NICOLE WINFIELD - Associated Press",
-      "article_url": "https://www.cecildaily.com/ap/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_29054efa-7efd-5102-8d55-82d9534032be.html",
+      "article_url": "https://www.stardem.com/ap/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_fa7d66e4-285b-5780-a03c-e936402ffb11.html",
       "author_verified": true,
-      "byline_checked_at": "2027-01-01T11:50:42.723603+00:00",
+      "byline_checked_at": "2027-01-01T20:00:54.071479+00:00",
       "author_url": "",
       "cluster_id": "20abae22f5ed2d48",
       "cluster_sources": [
@@ -36519,10 +36722,10 @@
       ]
     },
     {
-      "id": "aa023a72e11550d3",
+      "id": "5e1b9d27502577e6",
       "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV3IydXFpYklHd1dOX3Z3Uzl5aTZrTmRlUmRDUWZQRVhvNWNxbXRLaENmTVBOMTRFYVQzZW1NRjh0d0Excmp5ZkYzLWJCYWdFalBWVnF3ekJxd20zMzRNdUUtSzdDSk9HSFpOQ0ZGMVdiSkhFY2hrQ0swZlVZZlpNamxlTHg3VnFyQnFpRWFkMDdPeFNYSDkxdHRaZHFLb204ZGdMcjVzdXhackRNRC1sTF9FMFZXX2RBUjYwUGx2eDhjMml6NHp6bklpZ1Zhc0psV3FVQVVQbGEzVVhRTVJxb0FEVEtfNWF3Wk15V29TTmZlM2c3?oc=5",
-      "source": "The Star Democrat",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeHl0RW5KQjFXTUxnOXdwS05JNU1ZNktHampPSkt3WVRjMlNRQmd1UV8xbVQyeEkyb0l4MHhDVzRLTURxdFBSdEllNEVkVVd6cHdoNVVHUE5zMXBqeUswT2tlbXJkMTR6dTlLMVZuUGlYSzQ5amVIdFVfTF9GUHZTY2M5RmdzZ2lwUUU5b25VSmI0ckljV012YWxjNTQ3Q3RibFRqVlg2NmZBNmh3cFBwcGRWejMtVDJmWjRnQXJNWFhVVHZVWWx0MjFxWHdmSjdzVWRMNEpuQUYxOWM3VWNuWEVBTjdUYnVhaUpTeGhod2N2cDBhN3FQUg?oc=5",
+      "source": "Cecil Daily",
       "country": "Stati Uniti",
       "language": "English",
       "published": "2027-01-01T10:21:44+00:00",
@@ -36531,9 +36734,9 @@
       "cluster_size": 29,
       "origin": "search",
       "author": "NICOLE WINFIELD - Associated Press, By NICOLE WINFIELD - Associated Press",
-      "article_url": "https://www.stardem.com/ap/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_fa7d66e4-285b-5780-a03c-e936402ffb11.html",
+      "article_url": "https://www.cecildaily.com/ap/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of/article_29054efa-7efd-5102-8d55-82d9534032be.html",
       "author_verified": true,
-      "byline_checked_at": "2027-01-01T20:00:54.071479+00:00",
+      "byline_checked_at": "2027-01-01T11:50:42.723603+00:00",
       "author_url": "",
       "cluster_id": "20abae22f5ed2d48",
       "cluster_sources": [
@@ -37644,7 +37847,7 @@
       "title": "🔴 EN VIVO | Ángelus del Papa León XIV desde el Vaticano | 3 enero 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NbHNlWERRM1pNMGo2a3BCYXZpN0czaHU2dW5Nd3Q4aEFjU3Jpa0ZNak4tS1pvMkpteUtnc1dnSE55ckFjc3VwX08xaFR1VDY0TlZ4Zmln?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:10:08+00:00",
       "topic": "Papa Leone XIV",
@@ -37809,7 +38012,7 @@
       "title": "🔴 EN VIVO | Ángelus del Papa León XIV desde el Vaticano | 3 de enero de 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56VTAyUE1Fby1ObzJtYUVseTgtWTlDZU54Tng0V3lxdlk0S0FDZ1g5Z1E1bHprbXV4YnVLMkdwWUNvb0UyajBQeFl3NWJVNFd3YzBLUmNR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:08:53+00:00",
       "topic": "Papa Leone XIV",
@@ -38023,7 +38226,7 @@
       "title": "🔴 EN DIRECTO | Ángelus del Papa León XIV desde el Vaticano | 3 enero 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rc3JIUXpsSVliM0dNSnhNa3ZoMFJYdU1SM3lrcVljS25KMTN2R2cwS00zTHU1WmhvTFFycnhZZDBZQjVTVUpFOGJqeFB4bDFoc19hUFpn?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T10:07:17+00:00",
       "topic": "Papa Leone XIV",
@@ -39267,24 +39470,6 @@
       "byline_checked_at": "2027-01-01T20:10:41.916175+00:00"
     },
     {
-      "id": "50ce60db881ba887",
-      "title": "Papst Leo XIV. warnt in seiner Neujahrspredigt vor Machtstreben. Wer danach strebe, aufzusteigen, hervorzutreten und andere zu überragen, entferne sich \"von der Erlösung, vom Frieden und von der Gerechtigkeit\". ⬇️ ©️Vatican Media",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kWjdyR2Q2TUpxT1N5c1d3ZnFYRk9DV2ZaMjlkSHVKQUYtaFJGUEVyenFQZklSSlJWVUpsX3JTS1o1VmhweVlEYXhVRTVzYTg4RWpvN09fQmQtNWhhZTFkVElEQTVjZGZHS0hCNVVPNEc?oc=5",
-      "source": "X",
-      "country": "Germania",
-      "language": "Deutsch",
-      "published": "2027-01-01T09:48:15+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2027-01-01T22:10:51.751038+00:00",
-      "cluster_id": "50ce60db881ba887",
-      "cluster_sources": [
-        "X"
-      ]
-    },
-    {
       "id": "a476b0258ef47c0c",
       "title": "Papst Leo XIV. warnt in seiner Neujahrspredigt vor Machtstreben. Wer danach strebe, aufzusteigen, hervorzutreten und andere zu überragen, entferne sich \"von der Erlösung, vom Frieden und von der Gerechtigkeit\". ⬇️ ©️Vatican Media",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zY0tzeUNRN0E5X1RyM2Q2WUFCdndWNnZuR1lRQXoxUE02bXpMVEFmT2dzVXoyTG1JMkFfaTNSaThaS3d3RW5IdlpHRGtlbjBZU1FPSENfRGpMdngxREFQWGxncDZIQQ?oc=5",
@@ -39299,6 +39484,24 @@
       "author": "Vatican News",
       "author_url": "https://x.com/vaticannews_de",
       "account_checked_at": "2027-01-01T22:29:05.420963+00:00",
+      "cluster_id": "50ce60db881ba887",
+      "cluster_sources": [
+        "X"
+      ]
+    },
+    {
+      "id": "50ce60db881ba887",
+      "title": "Papst Leo XIV. warnt in seiner Neujahrspredigt vor Machtstreben. Wer danach strebe, aufzusteigen, hervorzutreten und andere zu überragen, entferne sich \"von der Erlösung, vom Frieden und von der Gerechtigkeit\". ⬇️ ©️Vatican Media",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kWjdyR2Q2TUpxT1N5c1d3ZnFYRk9DV2ZaMjlkSHVKQUYtaFJGUEVyenFQZklSSlJWVUpsX3JTS1o1VmhweVlEYXhVRTVzYTg4RWpvN09fQmQtNWhhZTFkVElEQTVjZGZHS0hCNVVPNEc?oc=5",
+      "source": "X",
+      "country": "Germania",
+      "language": "Deutsch",
+      "published": "2027-01-01T09:48:15+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2027-01-01T22:10:51.751038+00:00",
       "cluster_id": "50ce60db881ba887",
       "cluster_sources": [
         "X"
@@ -41309,6 +41512,24 @@
       ]
     },
     {
+      "id": "1e9579a19eb70ba5",
+      "title": "Afinal, quando é que acaba o tempo de Natal?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGZVdW1DZjNSY3g2cHctWmYzWklnMEp0TFVyeC1tTGdIbWc4bzJxUmswUTJ6ZDlSckFCeGxWZmFrdUpJUFl1ZlhqX3lnQm9wS0w1cTVEdnZUczlGcVJYbE1fS0UyWi1FcG1JdTEwOEw1THNOYjg3cGJJaUpBZlJoV1BsNHBndGQ5dGxYRHhJcm9NajZHSTBZ0gGcAUFVX3lxTE1SeWpKcHNwM1g5T1ZKTy1kckNIMzgyclYyalJtRGZHWC1VUkI5aFc1MVNZQWM0MTk1U2FwYXJrQUZSVHlnbk9lVjExbDVYRFlwN3dGMFAyaDBvYzVrQU1nN1doS2I5ejNSdEhlUi1lOHp6bllfd1hMY09HbTRueGUyUERWUE9nbDIzejlJdTRyTkpONzdaZ2FqVktURA?oc=5",
+      "source": "Renascença",
+      "country": "Portogallo",
+      "language": "Português",
+      "published": "2027-01-01T09:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-01T20:50:39.498622+00:00",
+      "cluster_id": "1e9579a19eb70ba5",
+      "cluster_sources": [
+        "Renascença"
+      ]
+    },
+    {
       "id": "4415c22eec3fcf9b",
       "title": "Un fósil de dos millones de años comparte con los hombres modernos un rasgo que hoy desconcierta a la ciencia",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX3lNbi1sMFdNbG1idkxhbU1WTjVsWkpja2NfTnRvOWZRUVE4LURZcjRFTXhSem9aQkRIaTRYbm96elAxOHMyU3MxNjhuNkhEWVRIVzQwQWJjTGh3VEFrVWNTMGRSS0JWenl2LW9ITFNSc29iSWNpdUQxQ0U0OWRrd1lXeWZKeERmLXUybFNMLXBEX3J0WHJEYVhEVHVQZjN6RlJ3OS1BYlVwZGd5dmpGVDN1dXNPYkZwUUFRN0NYSEFacUExUlRDRFlnUE1WOUl3VXdlUTEyVXVleUpnVFI1R3VHMng4WFFpck12Y0tkLTdWcjIzNWRqOXluYTlhUdIBmAJBVV95cUxQTFVEYV9KZVFZdG9mSUZ2anVKYkRCWXBuMHpVOGt6Z0JsTzJMOG12NjZfQnkyWEphR1NpZTJON1cwMDQxUlVhYnVFMW5CSE1uaWd2X1Fja0FhTWhOWkFqc3Y2Njl6djBqdjk3MDNiUFF3aHY0YkFoZjcwNXFJejZlS1dIWlo0ZTV5eTQ1QlJvXzhlMGJ6ZmFzOGEyR080QktkSXdJN2N0TmJEV0puRXlOejZ6Z0p0ZXk2b2pPeFRwNVdQY2FCSm53UzR0Z2RaTXdxYTBJS2RuemJpSU1mS0R1NDMtbGZSS0pjajZtaVU2d3Y2UXdVQ29QbHh2YnhEaFZ4ZzZYamZKTi1RNEQ4emRMU1RuZHpCMllN?oc=5",
@@ -41457,24 +41678,6 @@
       "author": "Simon Wardell",
       "article_url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-films-to-watch-on-tv-this-week",
       "author_verified": true,
-      "byline_checked_at": "2027-01-01T20:50:39.498622+00:00"
-    },
-    {
-      "id": "1e9579a19eb70ba5",
-      "title": "Afinal, quando é que acaba o tempo de Natal?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGZVdW1DZjNSY3g2cHctWmYzWklnMEp0TFVyeC1tTGdIbWc4bzJxUmswUTJ6ZDlSckFCeGxWZmFrdUpJUFl1ZlhqX3lnQm9wS0w1cTVEdnZUczlGcVJYbE1fS0UyWi1FcG1JdTEwOEw1THNOYjg3cGJJaUpBZlJoV1BsNHBndGQ5dGxYRHhJcm9NajZHSTBZ0gGcAUFVX3lxTE1SeWpKcHNwM1g5T1ZKTy1kckNIMzgyclYyalJtRGZHWC1VUkI5aFc1MVNZQWM0MTk1U2FwYXJrQUZSVHlnbk9lVjExbDVYRFlwN3dGMFAyaDBvYzVrQU1nN1doS2I5ejNSdEhlUi1lOHp6bllfd1hMY09HbTRueGUyUERWUE9nbDIzejlJdTRyTkpONzdaZ2FqVktURA?oc=5",
-      "source": "Renascença",
-      "country": "Portogallo",
-      "language": "Português",
-      "published": "2027-01-01T09:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "1e9579a19eb70ba5",
-      "cluster_sources": [
-        "Renascença"
-      ],
       "byline_checked_at": "2027-01-01T20:50:39.498622+00:00"
     },
     {
@@ -41741,7 +41944,7 @@
       "title": "El papa León XIV preside la tradicional misa de Año Nuevo I EN DIRECTO",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2R2tXQXlBdlVnamU1bUlCN0t4T3BBSkx5XzZwNzY5a0FVOEhKV1dweFh1UU12ZWx6NlRWYmVXXzhxS2J2SzIzSXdlSzlETkxfeHhWN1F3?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T08:54:46+00:00",
       "topic": "Papa Leone XIV",
@@ -41905,7 +42108,7 @@
       "title": "EN VIVO | Santa Misa del Papa León en la solemnidad de María, Madre de Dios | 1 de enero de 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VUmRQMy1uQ3JYY3FFR3pfMGM0VkhFTXFmazUxTjVqQzR3R180OVNNTGJyX1dwSnVvWUFLSzl4TW0yaGl5anVzYXdzeFNLaGpkQXllSzNn?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T08:51:21+00:00",
       "topic": "Attualità",
@@ -41988,7 +42191,7 @@
       "title": "🔴 EN VIVO | Santa Misa del Papa León en la solemnidad de María, Madre de Dios | 1 de enero de 2027",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyekhWODQyTDRvNm1PRzJIVVp5bF80MmVEZVBoS2tvaUZ0dnNCUXFPOW1RU2lVV3JSbm1rSlp6U0s4Yl9XS3RZeFNhaTB4a0dmZGNoQ01R?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2027-01-01T08:50:29+00:00",
       "topic": "Attualità",
@@ -42802,6 +43005,24 @@
       "cluster_sources": [
         "La Stampa",
         "la Repubblica"
+      ]
+    },
+    {
+      "id": "1b8e46cf336e9cfe",
+      "title": "Psicólogos defendem prevenção da radicalização das crianças desde o pré-escolar",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGEycU01MW1LeXpsTEFjaDhMc2dmZHhObExBRXZscXVucksxaEdkTnFDbE1nSndFTUoxeXR4SFpRQTExZWxzY0w4MDVGVXJ3SFBWZXhvYUZZNEpNalR5SXo4eUFoTXNaRlNmVHR4U1JEYmRNME1WbjBCOWFjQWxlcjRkUG1ndnhTMWRlWGZGTGpvWUNIZUFSd25oaXVsdFl2YzZWaEdNaTUyZzVkTGtaNmlKdk1kVkNjQTVFXzhSLTBvaUtwRDVZU9IByAFBVV95cUxPNGEycU01MW1LeXpsTEFjaDhMc2dmZHhObExBRXZscXVucksxaEdkTnFDbE1nSndFTUoxeXR4SFpRQTExZWxzY0w4MDVGVXJ3SFBWZXhvYUZZNEpNalR5SXo4eUFoTXNaRlNmVHR4U1JEYmRNME1WbjBCOWFjQWxlcjRkUG1ndnhTMWRlWGZGTGpvWUNIZUFSd25oaXVsdFl2YzZWaEdNaTUyZzVkTGtaNmlKdk1kVkNjQTVFXzhSLTBvaUtwRDVZUw?oc=5",
+      "source": "Renascença",
+      "country": "Portogallo",
+      "language": "Português",
+      "published": "2027-01-01T08:30:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-01T21:00:57.159628+00:00",
+      "cluster_id": "1b8e46cf336e9cfe",
+      "cluster_sources": [
+        "Renascença"
       ]
     },
     {
@@ -43624,24 +43845,6 @@
       "cluster_id": "73cf8570d5b09ca9",
       "cluster_sources": [
         "la Repubblica"
-      ]
-    },
-    {
-      "id": "1b8e46cf336e9cfe",
-      "title": "Psicólogos defendem prevenção da radicalização das crianças desde o pré-escolar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWU0SFVIOFp0a19aOWFnQV9zaFEyaWdtME9xTU9iemlvUTIyM1ZKbGYtemFZaXRHTVUtU1RUb0U3WnpHVzJtMTRaY2FNT0hnTFB1aXk0OHY4MHB3azN5THZ2cmo0UzdZdlVneC1obVZKYlVTbFBNcUFqdFF4TDl0NHdaS0Qxc2RmdWY0M09hWm53d3BSLVJpb1ZGU0xocWNYY1NGMkxpakc1elRVeW44NWNOaEtoTHM1bkw3WFBsTGVyNknSAcgBQVVfeXFMTzRhMnFNNTFtS3l6bExBY2g4THNnZmR4TmxMQUV2bHF1bnJLMWhHZE5xQ2xNZ0p3RU1KMXl0eEhaUUExMWVsc2NMODA1RlVyd0hQVmV4b2FGWTRKTWpUeUl6OHlBaE1zWkZTZlR0eFNSRGJkTTBNVm4wQjlhY0FsZXI0ZFBtZ3Z4UzFkZVhmRkxqb1lDSGVBUnduaGl1bHRZdmM2VmhHTWk1Mmc1ZExrWjZpSnZNZFZDY0E1RV84Ui0wb2lLcEQ1WVM?oc=5",
-      "source": "Renascença",
-      "country": "Portogallo",
-      "language": "Português",
-      "published": "2027-01-01T08:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T21:00:57.159628+00:00",
-      "cluster_id": "1b8e46cf336e9cfe",
-      "cluster_sources": [
-        "Renascença"
       ]
     },
     {
@@ -47822,142 +48025,6 @@
       ]
     },
     {
-      "id": "2ddf58904c139c7a",
-      "title": "Pope Leo XIV Marks End Of 2026 With A Message For A World 'Obsessed With Power'",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fWm4zSEtwVzA3SkR3WnBGZklYenN5ZF9OVTI1NlVPbGFEMm5EVE44OHdEamdXb19teW9zUWpYMUh4cWlrRTFON0w4OUwzNXhtdGR0QmdB?oc=5",
-      "source": "YouTube",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2027-01-01T04:45:37+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Hook Global",
-      "author_url": "https://www.youtube.com/@HookGlobal",
-      "account_checked_at": "2027-01-01T11:31:12.197557+00:00",
-      "cluster_id": "2ddf58904c139c7a",
-      "cluster_sources": [
-        "YouTube"
-      ]
-    },
-    {
-      "id": "9afda0121a29ab8b",
-      "title": "Rams are still clinging to slim playoff hopes entering Sunday's game at Tampa Bay",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNHFSTjNyUnVNSmxXVlpJY2Rhb25DOXc0X0xaU2dPT3hNb1lTbWdaX3g4Qlo3cXEzNUE1RTNqaWRkUGcyVks0bkRPZTdWaHZPc3I5OXFmbEFaM1gtNUdHcG8tT1RnNVdzYjdvLTJhejlCdzRLdERWY1RIYVNlRWd4R2F4bXZRWjNDa01fZWV1NUlPNXZaaWw0TENfUUd6dFdvUE1WSzh0TVluSmlUYnpwTndzYmpOdml2cmRjUmlaSThrZw?oc=5",
-      "source": "The Washington Post",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2027-01-01T04:42:32+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "cluster_id": "45756da53c57ad21",
-      "cluster_sources": [
-        "AP News",
-        "The Washington Post"
-      ],
-      "author": "Rob Maaddi | AP",
-      "article_url": "https://www.washingtonpost.com/sports/nfl/2026/12/31/rams-buccaneers-preview/b3e57296-055a-11f2-8f0a-79edf4db0f21_story.html",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-01T21:30:46.177891+00:00"
-    },
-    {
-      "id": "117de33c749a3875",
-      "title": "Usa, Trump riesuma una legge maccartista contro chi collabora con Cuba: torna la caccia alle streghe",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGhYdjI3YlhJZUdGZlE5Wl9UYkltTmR4bVMxc0c2Ym1ldU5mamI1d193dW0xSzBEdUUydFZtSTYzM2lnRE9CMkFLVEtsWVVWLVUtVTllR2tpeWh2X25mNUJOdmZPTWhVbmV1SGIwSWtVelRUTHhPQUFQOUpieFZnZDVPM3ltenpsNU9DeXY5V1ZUWVp0Q0F6U1Zfc0FqekVQa2NN?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-01T04:41:35+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T05:10:55.510484+00:00",
-      "cluster_id": "117de33c749a3875",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
-      "id": "232b1fd1c6c93697",
-      "title": "Trump rispolvera una legge anticomunista di 70 anni fa: “Colpire chi cospira con il regime cubano”",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGhYdjI3YlhJZUdGZlE5Wl9UYkltTmR4bVMxc0c2Ym1ldU5mamI1d193dW0xSzBEdUUydFZtSTYzM2lnRE9CMkFLVEtsWVVWLVUtVTllR2tpeWh2X25mNUJOdmZPTWhVbmV1SGIwSWtVelRUTHhPQUFQOUpieFZnZDVPM3ltenpsNU9DeXY5V1ZUWVp0Q0F6U1Zfc0FqekVQa2NN?oc=5",
-      "source": "la Repubblica",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2027-01-01T04:41:35+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T05:10:55.510484+00:00",
-      "cluster_id": "232b1fd1c6c93697",
-      "cluster_sources": [
-        "la Repubblica"
-      ]
-    },
-    {
-      "id": "3944389b26f0195b",
-      "title": "Libert'Elles : une association pour défendre les femmes | 3 questions à",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KM1ZQQkhIWUx2djNyMlRHZVF5OW03cFNFMGFxNXJ4YUNIWWpaaFl0dUlnd1FCMWFWak5udUoyYzVyYUpIVVlOU0toN24zcnpvcm84MDhRUHBaVGhSQjhDc1U4Nnh4R3pFSUREMEdwcEZkVUVE?oc=5",
-      "source": "rcf.fr",
-      "country": "Francia",
-      "language": "Français",
-      "published": "2027-01-01T04:40:37+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T07:50:43.436189+00:00",
-      "cluster_id": "3944389b26f0195b",
-      "cluster_sources": [
-        "rcf.fr"
-      ]
-    },
-    {
-      "id": "d4ece7a93c5e2c12",
-      "title": "Vatican Pope",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWNyRXd4MGY3R0ZRRm54a0c5bmYyb2p6dl9XY3UzSFIxNFdQMVZveXJtbVhndTYxUzRqdzUycllQOC1wb1BzeFFuc2JoQ1RfZTNPTWNZZlB5d0Vmd3plQXZic09sNVppM2JTcUFMY051akhPWVdwc29hMmotRl9ORVZiX3FnM2JkZ0ZEMmFRTHhYVndCdG5ERUM2TVpxQVRMTWROMUtaaw?oc=5",
-      "source": "The Bakersfield Californian",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2027-01-01T04:40:21+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Alessandra Tarantino",
-      "article_url": "https://www.bakersfield.com/tbc_blox_images/vatican-pope/image_1ac4666a-f7d9-51c8-a797-064264172b78.html",
-      "author_verified": true,
-      "byline_checked_at": "2027-01-01T05:10:55.510484+00:00",
-      "author_url": "",
-      "cluster_id": "d4ece7a93c5e2c12",
-      "cluster_sources": [
-        "The Bakersfield Californian"
-      ]
-    },
-    {
-      "id": "445da2b3da16b7b9",
-      "title": "Unos 2,43 millones de fieles asistieron en 2026 a los actos de León XIV en el Vaticano, según la Prefectura de la Casa Pontificia",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQVNNaExka0Jpai0tTUF2UkQ3c2JqUkFuUGhLSW9rdDRYbzhGeWUtUUZkWjYzYUdteXd5dzhjQ2xrRm4wMElSRWhhZWNhejI5RHZtWWJDSDk1SW1nR2hvalZEcmxxWkQ2LVBKNEk3QTdBZHBOZVpJMGx5NHVveVdSa2VIc1dhTHRfeHZnZ1Z5ZHplQ3gxZjdZUGNESmlGOEE?oc=5",
-      "source": "infovaticana",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2027-01-01T04:34:33+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2027-01-01T04:40:56.908528+00:00",
-      "cluster_id": "445da2b3da16b7b9",
-      "cluster_sources": [
-        "infovaticana"
-      ]
-    },
-    {
       "id": "6b0116b421298611",
       "title": "2027, il mondo brucia e noi restiamo a guardare: Abacuc e Leone XIV ci chiedono di svegliarci",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZjZURDJycWpRbV9rY0hrbFlkUmFzOFZjSjlvVWRYcExqRVNCM1hYdndObk90TkVSenI2WlhTbFA5QUJRVDliNVVHakUxSERwb1VMR05faTlSc05VVmFTbWJweExsVVFXV0lBTFVHakNaRndVVkhWRUMxU1JzTXZfSmJFVzFPMnJ5VDRuVnRzc3lpYk5OUDNoTmctUEFYN0t0YWc?oc=5",
@@ -49263,7 +49330,7 @@
       "title": "Pope Leo XIV celebrated the first vespers for the solemnity of Mary, Mother of God, on the last day of 2026. In his homily during the evening prayer in St. Peter's Basilica Dec. 31, the pope said Christ became poor to enrich humanity. 🔗 Read more: https://ow.ly/eFUY510koGn 📸: CNS photo/ Lola Gomez",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSHNxT2ZUWFNSNm84ZWRDQjFqSzRabTM0bXRIUE5jLWNrbk8tYk9EN2xqRnU3VjBsLXpZd0p0Y3dfZTZ4NktJcFV5b3U2cmVrSzlsSkpmaklSMHZncUk2alczZnEwTV9vSXhDSW9BZGY3djJiRy1keVl0SzRnSUhFLW91Sm1QWkxTN1AxUjRseGJHRjE5U01KRmdpMEpRTUIzN0l6dkg1SXZUcWVIVFR2eDNoWFBwNEVEYUFoRkY3cGEtenA1d0YtclIycWxrbGNOWUtqM2dMblBsNGN0SDBrZ3VlTQ?oc=5",
       "source": "Facebook",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-31T23:02:18+00:00",
       "topic": "Papa Leone XIV",
@@ -50035,7 +50102,7 @@
       "title": "PAPA LEÓN XIV PIDE ORAR POR LAS VOCACIONES Y LAS FAMILIAS En su saludo de Año Nuevo, el pontífice invitó a rezar por quienes se preparan para el sacerdocio, la vida consagrada y el matrimonio, deseando que las parejas puedan formar buenas",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15X3Bzb2dGV0x3NXdrVlp0VlNKTkppLVcydmRnQ1RDQW43MmJFRXBvcFZxdE1jUG1TV3dFclJiYlhvZ3U4bWEyeGlQRGtZN1RCTDBwT3NXempxU2RIdER3R1V6aV8zS0U?oc=5",
       "source": "X",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T22:43:50+00:00",
       "topic": "Papa Leone XIV",
@@ -50770,7 +50837,7 @@
       "title": "Informe desde Ciudad del Vaticano: León XIV hace un llamado a la paz de cara al 2027 • FRANCE 24",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JNHJFMjNoOG9ORkNGam5XMmNUbW13dVJ6YlJZZ2tqY2s0MVJ4Unhqa2ZsV0VqY0hTN3poN3Q2VWktQWxmSmd6UkE3NkNFVjNMTGRuSjhn?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T22:18:32+00:00",
       "topic": "Papa Leone XIV",
@@ -52232,7 +52299,7 @@
       "title": "Los acontecimientos más importantes de la Iglesia y el Papa León XIV en 2026",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1takxOMVVCd3lSS3dEeUlRY3BUb2dvM3FEbkEyQm5nblpKbWdSRUtzZzV6Q09jTzFyUjF5Z0M4T2J4eEFZZV9MYi1NNjM0YWFpY0tVbGJR?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T21:27:15+00:00",
       "topic": "Papa Leone XIV",
@@ -52776,23 +52843,6 @@
       ]
     },
     {
-      "id": "81eecb46834204d0",
-      "title": "El papa León XIV visitó el belén de la plaza de San Pedro en Nochevieja, tras las tradicionales vísperas de fin de año en el Vaticano. La visita estuvo acompañada por la banda de metales de la Guardia Suiza y saludos al personal de seguridad.",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSkxYYWdYMHl2YVRxZkVGSjIyZWdrWVlxcXFURlVOZnpsU2NtNEs1eDJDYjc4c25CbVZVSGMtLS1MSl92cnBKSUk3a0t6ZzYzSlF2dkJmQVZBUUxKM09pTkZCdHZQQ1JXM20tQUc0c21Gc192LUZZMkNCaWM1V2h4Y055Nmtnd3ZCZS1rWUtnTnNHWVFzbmVXSFlaVjhfUE5qbEwwQzIyNzlORjhncFFjQmVDczN0YkRwMW1WbTFaU256QzhGUGlGQjBqeWh6QXRNcExkeGRzaHJaWXVGMU1UcTVSZTMzVHc?oc=5",
-      "source": "Facebook",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-31T21:10:40+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "81eecb46834204d0",
-      "cluster_sources": [
-        "Facebook"
-      ]
-    },
-    {
       "id": "25a350fb63982fae",
       "title": "Mattarella ai giovani: «Il mondo ha bisogno della vostra libertà, dei vostri sogni e sbagli»",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHdyWmdQUGFsQU5IY1NfVlZxb01SS2s3Tk03QTRudTR5T3VlMzExSDh5Q2xLNUFVS1BkYzg4UXdXUWJ1X3NnTlRVQk83eHltbl9VLVV3aEN6MzRvTUhselgwRmxTWmFrZVIyMVBpNkg5YUZRMEtJSml2ODhKSE9ieGtqRW83OWhnckFzVEdURm5ObzlZandXN1RJTjYwTlR3enN2b0ZWdUxoTHVUWWNZM2xYZzVtTHJRTXhLWE13NmVtYXPSAbwBQVVfeXFMT0ZGZFhnSjh2M0FYRWFUVFYycWV4VTR2eE1ZZjdFOE1hdHJERnM3YWs2Nl93ZUZOSDA4T3BaQUlOOE9ZcXhCSmtOSERyOVBvdldaTlY1RHlTVmdNSTRTa2lMVTdTWFliOWhoclpjWWM0Yy1pdXNua2Zva0FZX0Q3OVdvaTNucDhybldNcjRzR0NWMVJDNlFMUXFHSUFRbXNKamtFOGgtM1ZqYk5CV1I4c1gxdTdGNjBxN20zR1g?oc=5",
@@ -53098,32 +53148,11 @@
       "published": "2026-12-31T21:00:03+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 4,
+      "cluster_size": 3,
       "origin": "search",
       "account_checked_at": "2027-01-01T21:50:54.796413+00:00",
       "cluster_id": "020eadf4cdf52343",
       "cluster_sources": [
-        "Facebook",
-        "Instagram",
-        "TikTok",
-        "X"
-      ]
-    },
-    {
-      "id": "722d66308fb559b2",
-      "title": "InfoMoney. . VATICANO Na véspera de Ano Novo, o Papa Leão exortou as pessoas a enxergarem o mundo \"pelos olhos daqueles que sofrem\", destacando as divisões entre ricos e pobres. A fala foi feita durante as vésperas de fim de ano na Basílica de São Pedro, no Vaticano. Em sua homilia, o pontífice expressou esperança de que os povos avancem pelo caminho da justiça, da fraternidade e da paz na chegada de 2027. Após a celebração, visitou o presépio na Praça de São Pedro e cumprimentou fiéis reunidos do lado de fora da basílica. Leia no InfoMoney. Imagens: Matteo Negri/Reuters #Internacional #Vaticano #PapaLeão #AnoNovo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSzJDQjg5ckRjMWVCalZsdlJMTkZ5YWNrTnpjeHJvMU9yaGh5bnNCcDJYVWE3RHBaRndLSGhFWEo0MDdIQ1BhWFNkMEl5ZnlTdG1JaTh0V2NjazRfZHRaUUdOcXNHYUtfTldTZWd6UnpjUm54dzRpSTZCOHZibmRDdW4yNzQtNXB1UFBuWWJLbldDRDJj?oc=5",
-      "source": "Facebook",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-31T21:00:01+00:00",
-      "topic": "Pace e diplomazia",
-      "kind": "social",
-      "cluster_size": 4,
-      "origin": "search",
-      "cluster_id": "020eadf4cdf52343",
-      "cluster_sources": [
-        "Facebook",
         "Instagram",
         "TikTok",
         "X"
@@ -53139,37 +53168,13 @@
       "published": "2026-12-31T21:00:01+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 4,
+      "cluster_size": 3,
       "origin": "search",
       "author": "@infomoney",
       "author_url": "https://www.tiktok.com/@infomoney",
       "account_checked_at": "2026-12-31T21:11:04.151313+00:00",
       "cluster_id": "020eadf4cdf52343",
       "cluster_sources": [
-        "Facebook",
-        "Instagram",
-        "TikTok",
-        "X"
-      ]
-    },
-    {
-      "id": "ce5ec6b8c2425a59",
-      "title": "VATICANO Na véspera de Ano Novo, o Papa Leão exortou as pessoas a enxergarem o mundo \"pelos olhos daqueles que sofrem\", destacando as divisões entre ricos e pobres. A fala foi feita durante as vésperas de fim de ano na Basílica de São Pedro, no V",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jQWVpYmRKM0U1UHRiOTd4eDVOM1NodUlFcVV4MlJDTXNBY19nZGZuS2pZd0RPMmZSTk1fZ2lVWXhZTUJBekMtbk5LLXJGcnpKRWlFRnk2Vlh5U2pPQ0g4?oc=5",
-      "source": "X",
-      "country": "Brasile",
-      "language": "Português",
-      "published": "2026-12-31T21:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 4,
-      "origin": "search",
-      "author": "InfoMoney",
-      "author_url": "https://x.com/infomoney",
-      "account_checked_at": "2027-01-01T12:20:50.186511+00:00",
-      "cluster_id": "020eadf4cdf52343",
-      "cluster_sources": [
-        "Facebook",
         "Instagram",
         "TikTok",
         "X"
@@ -53185,12 +53190,33 @@
       "published": "2026-12-31T21:00:00+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 4,
+      "cluster_size": 3,
       "origin": "search",
       "account_checked_at": "2027-01-01T04:31:01.989688+00:00",
       "cluster_id": "020eadf4cdf52343",
       "cluster_sources": [
-        "Facebook",
+        "Instagram",
+        "TikTok",
+        "X"
+      ]
+    },
+    {
+      "id": "ce5ec6b8c2425a59",
+      "title": "VATICANO Na véspera de Ano Novo, o Papa Leão exortou as pessoas a enxergarem o mundo \"pelos olhos daqueles que sofrem\", destacando as divisões entre ricos e pobres. A fala foi feita durante as vésperas de fim de ano na Basílica de São Pedro, no V",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jQWVpYmRKM0U1UHRiOTd4eDVOM1NodUlFcVV4MlJDTXNBY19nZGZuS2pZd0RPMmZSTk1fZ2lVWXhZTUJBekMtbk5LLXJGcnpKRWlFRnk2Vlh5U2pPQ0g4?oc=5",
+      "source": "X",
+      "country": "Brasile",
+      "language": "Português",
+      "published": "2026-12-31T21:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 3,
+      "origin": "search",
+      "author": "InfoMoney",
+      "author_url": "https://x.com/infomoney",
+      "account_checked_at": "2027-01-01T12:20:50.186511+00:00",
+      "cluster_id": "020eadf4cdf52343",
+      "cluster_sources": [
         "Instagram",
         "TikTok",
         "X"
@@ -53686,12 +53712,11 @@
       "published": "2026-12-31T20:41:00+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "cluster_id": "45756da53c57ad21",
       "cluster_sources": [
-        "AP News",
-        "The Washington Post"
+        "AP News"
       ],
       "byline_checked_at": "2027-01-02T01:20:44.384468+00:00"
     },
@@ -54011,6 +54036,23 @@
       "cluster_id": "2758ba029ed7d046",
       "cluster_sources": [
         "YouTube"
+      ]
+    },
+    {
+      "id": "cad10e79977be086",
+      "title": "Opinion | I’m betting on big surprises in 2027. Can you guess what they are?",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3JPd2YyaVNvS1RkV1VQaGhpNUlVaGctbHdRRTdMZ3RGMFhGNHdMRWRZX0lMcmlSQ2JMdTlwWG15bjd4aXNGcUZBWnk3MkR5TjRxVHhydDFzeTFWSE9jaEdSNUJDcktoV0thbHVtXzNsdHRWUHAyOHpsczRJUExYWjRJNmttN3IxaGVOcHJrSXBwN0FxU0E4YnRxSm1sWUZzMlNvd0VNOHpBcDZJWDlVd3RTbVhWNWM?oc=5",
+      "source": "The Washington Post",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-31T20:30:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "cad10e79977be086",
+      "cluster_sources": [
+        "The Washington Post"
       ]
     },
     {
@@ -54473,7 +54515,7 @@
       "title": "Papa León XIV despide el 2026 con vista al nacimiento",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4UHhWZHoxR2p5WkN2SmlLSU91UTlvWFRtclY3WHRFTXpoQnl1Q0NTZnZzM2hkOVZFQVFfbk15N3VQb1k1eFZqa21nTExtMGdHX1FCaQ?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T20:21:12+00:00",
       "topic": "Papa Leone XIV",
@@ -54693,6 +54735,23 @@
       "cluster_sources": [
         "Il Messaggero",
         "SIR - Servizio Informazione Religiosa"
+      ]
+    },
+    {
+      "id": "f658495602119339",
+      "title": "Opinion | 2026's best-performing stock might surprise you",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVgzQXR3ZEVQUmZFQThIVldvUmlHY3pGa1hsOUdYWGphdGxjU3NUSFhYenRramN1SEtrTUZBYlk5Q2twR2FxMVpscVhYNFhGeXB3c2hCTWM0SUIwRnhNZGM2TTY5Q2pTdXRMdHB5MnZOaVctQS1HNGgxR3huSVFyRHF5M0xTTm81QmNuUjdRbFdrUkJLNDRfQV9INWR1UjZRRF9IVk83ZUQyMElTMHlLWA?oc=5",
+      "source": "The Washington Post",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-31T20:15:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "f658495602119339",
+      "cluster_sources": [
+        "The Washington Post"
       ]
     },
     {
@@ -55912,7 +55971,7 @@
       "title": "Homilía del Papa León XIV en las Vísperas de Santa María, Madre de Dios 2026",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55Tlh6Vkh3SkFVejJDcmVDRUVPSkdnWjJpOEx5V2ZwVVp3VTNWYl9MRTVmSDk4eHJRdVpDWXJHSDNMTFlyaHhBNk1QYkpQZnFEbjVwUUVn?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T19:41:33+00:00",
       "topic": "Papa Leone XIV",
@@ -57314,7 +57373,7 @@
       "title": "Te Deum completo con el Papa León XIV | Indulgencia plenaria en Nochevieja | 31 de diciembre de 2026",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Jd0Z6N0NOUEJocG1wZnRYVzFCXzZqcVdpYXllVDN4QUgzN2llblUwRDlWU0dXS2ZnT2FyOHo2TFB6TUdVd012cWpLTWJWU09YQkJFbkJ3?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T19:00:50+00:00",
       "topic": "Papa Leone XIV",
@@ -59165,6 +59224,23 @@
       ]
     },
     {
+      "id": "824fffd2981e02c9",
+      "title": "Pope Leo's little Christmas adventure. 😂❤ #popeleoxiv #robertprevost #PopeLeoXIV #catholic #love",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81V0swZkpFWTMzbXBsVUlOb0c5cHZta0lwa05OMjAyXzFUcWt0aWNPeFRjUVFDeDhaYW9hMzA5WElBYXQ5ZDc2eWY0Q0VCRGk5QTd4TTMwZnFDc2NJUDNqdFh6RkJlWnh4VEhIc2sxeVVIR3NJZGIyWjZ3?oc=5",
+      "source": "TikTok",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-31T18:24:31+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "824fffd2981e02c9",
+      "cluster_sources": [
+        "TikTok"
+      ]
+    },
+    {
       "id": "f1654d582b144ac9",
       "title": "Le pape Léon XIV célèbre le Te Deum à Saint-Pierre et appelle à soutenir les plus vulnérables",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZzZVZ2ZfNGdoTWprQ2xhdnNWTjZDQ09tV0FUc0JaU2RySUV3VF95SXVjaUsxbjRjQU1qTVBxZVppeDZqWWF0Y1phaE9neVpkTVNOOE1CeTdjb3d0S3NIc242c1dkTmgzWjAtd3ZxN05PY1NOeDJldnhrQm9CTm5OTDJZbTJycFU?oc=5",
@@ -59553,24 +59629,6 @@
       ]
     },
     {
-      "id": "646f4b0f4b49ad17",
-      "title": "Papa Leone XIV ha aperto il Te Deum di fine anno in San Pietro con un invito: «Apriamo il cuore alla benedizione e al rendimento di grazie per tutti i benefici ricevuti». Al termine dei Primi Vespri della solennità di Maria Santissima Madre di Dio, il Pontefice ha",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UOXlnX1R2a1duMUt5NW5nZkR5bi1NdmVVSEtSUkN1eDl1c0l4aE1OaWdWYldidmItUlQxNDAwZ3pJeUVQbW50NnRNYVk0LW1lMW0yTEh3OXRkeC1EdkZtQUZIUmpnTEJjdGM4RF9hUEx5Zw?oc=5",
-      "source": "X",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-31T18:17:03+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "account_checked_at": "2027-01-01T19:01:12.870041+00:00",
-      "cluster_id": "646f4b0f4b49ad17",
-      "cluster_sources": [
-        "X"
-      ]
-    },
-    {
       "id": "69ccfc59d6df76d0",
       "title": "Papa Leone XIV ha aperto il Te Deum di fine anno in San Pietro con un invito: «Apriamo il cuore alla benedizione e al rendimento di grazie per tutti i benefici ricevuti». Al termine dei Primi Vespri della solennità di Maria Santissima Madre di Dio, il Pontefice ha",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lOFFBTTFGdmlBWlA0ZXdmX25WOXlETHJ6SW9sWmZnd1pGWDBXSmNoMWJjV2JnVE01WGk2YzN0XzMzdkhqQXRvc3pSd3AtWmpuWHRKS3RHcmJtaE5QWS13blJoT0g4elk?oc=5",
@@ -59585,6 +59643,24 @@
       "author": "Vatican Report",
       "author_url": "https://x.com/VaticanReportIt",
       "account_checked_at": "2026-12-31T19:01:05.090195+00:00",
+      "cluster_id": "646f4b0f4b49ad17",
+      "cluster_sources": [
+        "X"
+      ]
+    },
+    {
+      "id": "646f4b0f4b49ad17",
+      "title": "Papa Leone XIV ha aperto il Te Deum di fine anno in San Pietro con un invito: «Apriamo il cuore alla benedizione e al rendimento di grazie per tutti i benefici ricevuti». Al termine dei Primi Vespri della solennità di Maria Santissima Madre di Dio, il Pontefice ha",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UOXlnX1R2a1duMUt5NW5nZkR5bi1NdmVVSEtSUkN1eDl1c0l4aE1OaWdWYldidmItUlQxNDAwZ3pJeUVQbW50NnRNYVk0LW1lMW0yTEh3OXRkeC1EdkZtQUZIUmpnTEJjdGM4RF9hUEx5Zw?oc=5",
+      "source": "X",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-31T18:17:03+00:00",
+      "topic": "Papa Leone XIV",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "account_checked_at": "2027-01-01T19:01:12.870041+00:00",
       "cluster_id": "646f4b0f4b49ad17",
       "cluster_sources": [
         "X"
@@ -59659,7 +59735,7 @@
       "title": "El Papa León cierra el 2026 con una visita al pesebre del Vaticano",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hYm5JODRsUXo1MUVpWmUwUnRvVllhbXFKcGp2YlUzN0pzVlpPX1FZV0R2WWZzaGZuMUVLUEJqWGhkMnFUclRKX3A2TUJXa3BTSVh6Yg?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T18:16:01+00:00",
       "topic": "Viaggi apostolici",
@@ -60971,7 +61047,7 @@
       "title": "Vísperas y Te Deum, 31 de diciembre de 2026 - Papa León XIV",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vMnNOS21JOVN0ZnJsb3JnYXZIbFF0Tkg3S3dfSkgxWnhYZFZCLXJHYmN1LU4xWU5IWFlGQ05qMFREUmk4LUllVWNydTNMUU1uVW9xQlJB?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T17:56:06+00:00",
       "topic": "Papa Leone XIV",
@@ -62477,7 +62553,7 @@
       "title": "Vísperas y Te Deum, 31 de diciembre de 2026 - Papa León XIV LSE",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jS1dVY0loSWdHWTNlNjJHWGt4czhrNmd6VXZWdnR0RWVLUVVSUWlWSHBtaTlDcTBWTElIcDJXclBhVUxXN2pjbkEzbzR6NXZwRzg5RjJiTGVOU01INXZoMkxFNVg2N3RuVXNROQ?oc=5",
       "source": "YouTube",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-31T17:33:32+00:00",
       "topic": "Papa Leone XIV",
@@ -66554,6 +66630,25 @@
       ]
     },
     {
+      "id": "622db2ded713f544",
+      "title": "Intelligenza Artificiale: tutte le notizie",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT09ZN3BxNnI0dHJKbWNDWm1lVnhPWlNCdWk1ZUY0UjRfSmczOFBrM19BR3lxTnlNOUhBZHNsa3c4VnVNQmowSk5GeXRxdmNrWUY2dDZtS2NxalRNWHdTUmlvWS1qRWRJTEpkUTFzQ2Yxb0VrTkQ2Rmo1Y3VwNEVuNm1TOWFwbllsMUlURXJUYWxBWkVL?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-31T16:04:08+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 2,
+      "origin": "search",
+      "byline_checked_at": "2026-12-31T22:10:44.039573+00:00",
+      "cluster_id": "622db2ded713f544",
+      "cluster_sources": [
+        "La Stampa",
+        "la Repubblica"
+      ]
+    },
+    {
       "id": "b790ea09dffa6159",
       "title": "2026, une année d’actualités B1 - Annexe",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXB1aXlKcl83c0xTOVd6SFA3bTNKWHB4SFpaWHN1SkR0Zkhsb2RDZGxQZVQ2aGpDUy1ucURnNW1SZXYtMnZVcGc0SFVlc1NZSXVMbnpsTy1qVGlOc3BSY2hOd1F4NU9QcEdjRzgyMU1GeUJyZTRDTVUxUjJfTno5aVpXMTluLS1OQUoxeHdPUVl1cWtnb29rWV9iR3lxX3RYSXBkVEdUMy03TVJSdkttUjEtVkdoWnFHZmhmVll3?oc=5",
@@ -69495,6 +69590,24 @@
       "byline_checked_at": "2027-01-02T01:20:44.384468+00:00"
     },
     {
+      "id": "2c9dcbe4b29645fe",
+      "title": "A Milano una via per Giulio Regeni vicino all’università Statale: la prima in una grande città",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnJyai1XVUFfcGlOcXF1X1dNS0ZXSWR2cm81aFBsNi1lRW9JcDhRX1NxZDFkaUJMem1STnl5NHl0WHREZVl6eW5UVWlHUUZWdTFzektlTVVacjJCTWRFX1hvaWhLcGNseGt2QmxFT2VEeXVxekpJUHRCcnhZdzBIRzFMeHctbnFUcGtjZ2lNZWV5czN5blUyWDhYSGkteGM?oc=5",
+      "source": "la Repubblica",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-31T14:59:57+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2027-01-02T01:20:44.384468+00:00",
+      "cluster_id": "2c9dcbe4b29645fe",
+      "cluster_sources": [
+        "la Repubblica"
+      ]
+    },
+    {
       "id": "3f7e95a30d054e4a",
       "title": "El papa León XIV confía en que el Año Santo compostelano sea un «revulsivo espiritual» para la Iglesia",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFVDY0FNeFZIQkk2cnpPNmFIbldoMXpERVFfSDYxc0ZDVF8wbUtDNVNZV3FJYjVkc2N0ZEpfMzh3b1p4OEYtUkZ2M1dHSmoyaURXWFEyZUQ5ZTJPbHB2OFVxT1ZQSWQ1aVVnM2tGY0ZERE01aV9HRDIweHdFWjBKZzZSUEdRRmItZW9VSTNoUVROcWpI0gGaAUFVX3lxTE9aVHd0V2txMm56c19DUzdRVWQyVkg4eFBCN25FTDJMNGR1YmlvYmpiQUdZRmtBY2M0S0FBRUdZSzRxNk9fSXUzMlV6YlZDRHVTS3hFcEU2LVhwYnZrcG5Va212SlZvVjJtbU9LQU1STGZrcS1RNUFlTTBXUGZERXQ0QXdsZXlPMkdybXBGX210MWQyQkRqbXhYSnc?oc=5",
@@ -70909,6 +71022,23 @@
       "cluster_id": "7b62eaa4481f2f9d",
       "cluster_sources": [
         "EL PAÍS"
+      ]
+    },
+    {
+      "id": "b78b0d3d787d73c7",
+      "title": "Thank you. For walking Rome — and beyond — with me in 2026. 🙏 This year you stood with me before the bones of St. Francis of Assisi, exposed extraordinarily for his jubilee. You met the little lambs of St. Agnes, blessed by the Pope on her feast day. And on",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nYVZjdjNPVDFyRXJrNm56WWhZc19TWmRZTE5wTXMxOFJwQnZpMGhZR0pOenFDLWloTUt6VnAwRmxoY1dzQWxDaFlUNFNmakVId2psQUF4VVJqbEt4aXp4bVYyRDRTNVhJTE5laW12ci1kZkE?oc=5",
+      "source": "TikTok",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-31T14:25:49+00:00",
+      "topic": "Attualità",
+      "kind": "social",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "b78b0d3d787d73c7",
+      "cluster_sources": [
+        "TikTok"
       ]
     },
     {
@@ -72977,7 +73107,7 @@
       "published": "2026-12-31T13:30:33+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "byline_checked_at": "2026-12-31T14:00:58.828562+00:00",
       "cluster_id": "472e1f900c2526d6",
@@ -72985,8 +73115,7 @@
         "FOX 17 West Michigan News",
         "KOAA News 5",
         "NBC26",
-        "News Channel 5 Nashville",
-        "TMJ4 News"
+        "News Channel 5 Nashville"
       ]
     },
     {
@@ -73118,26 +73247,6 @@
       ]
     },
     {
-      "id": "ac9bb8c0da3ae1c8",
-      "title": "During 2026, Pope Leo XIV travelled across three continents, published his first encyclical, underwent surgery on his lung, and consolidated his mission as a messenger of unity and peace in a wounded world. https://t.co/3jZMDvE7ZI",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96X0U3TG1BSFgyc3RYOEhCTWlPcFdOUUdVNzlwNG04WVdpVzFLOXFYckR1dDJ5dDFhcEhkUUgxRnNsTEdXSWNmb3A4cFBIcURYbk5SbG1MVFg2cUtEWmZWYzlB?oc=5",
-      "source": "X",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-31T13:29:00+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "social",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Vatican News",
-      "author_url": "https://x.com/VaticanNews",
-      "account_checked_at": "2026-12-31T13:41:32.998754+00:00",
-      "cluster_id": "ac9bb8c0da3ae1c8",
-      "cluster_sources": [
-        "X"
-      ]
-    },
-    {
       "id": "37ed9b224678692c",
       "title": "Sternsinger in Rom: Nah am Papst zum Jahreswechsel",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVRHMEJLbUtySmpqLXM5aGF3Y2NwX3cxTDFYMnpIQTFfb0xpclhEN00zRlU3cFVhVHZZYWFFaC1PalgxWm4weHIweElaZ0d2cTN5VFlCTnZXY3A0TjU0ZHZTNHExTTczUUljU1k0WEFrRjlDRXFiQlBuT3IzS1VWcGs2ei1SQTRIYXNDclcxd2NDb3dUOURTR2E0MFgyOXRFUGl3Qzl1Y04?oc=5",
@@ -73230,13 +73339,12 @@
       "published": "2026-12-31T13:26:00+00:00",
       "topic": "Attualità",
       "kind": "social",
-      "cluster_size": 2,
+      "cluster_size": 1,
       "origin": "search",
       "account_checked_at": "2027-01-01T13:50:55.579869+00:00",
-      "cluster_id": "2835e22382610189",
+      "cluster_id": "51bd0ae30b712225",
       "cluster_sources": [
-        "Instagram",
-        "X"
+        "Instagram"
       ]
     },
     {
@@ -73273,27 +73381,6 @@
       "cluster_id": "01227ae76a58265b",
       "cluster_sources": [
         "ABC"
-      ]
-    },
-    {
-      "id": "2835e22382610189",
-      "title": "Il 2026 di Papa Leone scandito da numerosi viaggi. Nel pomeriggio il pontefice in Vaticano per il Te Deum Segui tutte le edizioni su Rai 2 alle 8.30, alle 10.55, alle 13, alle 18.15 e alle 20.30, o in diretta su RaiPlay",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlZEZiSEd5dDQyWG9FbWRsc0N2QTJpWHVoTUJidnVTRGFnWnQwMTlXRWktS0ZjX09Hdng2Ul9qejRiWnh4SG84dkxBRkNscThBRXdiOGxROEpkZ1E?oc=5",
-      "source": "X",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-31T13:25:29+00:00",
-      "topic": "Attualità",
-      "kind": "social",
-      "cluster_size": 2,
-      "origin": "search",
-      "author": "Tg2",
-      "author_url": "https://x.com/tg2rai",
-      "account_checked_at": "2026-12-31T13:50:47.063562+00:00",
-      "cluster_id": "2835e22382610189",
-      "cluster_sources": [
-        "Instagram",
-        "X"
       ]
     },
     {
@@ -78523,7 +78610,7 @@
       "published": "2026-12-31T11:27:42+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "byline_checked_at": "2026-12-31T11:40:47.425621+00:00",
       "cluster_id": "472e1f900c2526d6",
@@ -78531,8 +78618,7 @@
         "FOX 17 West Michigan News",
         "KOAA News 5",
         "NBC26",
-        "News Channel 5 Nashville",
-        "TMJ4 News"
+        "News Channel 5 Nashville"
       ]
     },
     {
@@ -83291,17 +83377,17 @@
       "article_url": "https://www.corrierecesenate.it/diario-vaticano-sabato-si-parla-di-pace/",
       "author_verified": true,
       "byline_checked_at": "2026-12-31T14:10:48.921777+00:00",
-      "author_url": "",
-      "cluster_id": "8d760cd927daa068",
-      "cluster_sources": [
-        "- Corriere Cesenate",
-        "Risveglio Duemila"
-      ],
       "vaticanist_ids": [
         "130"
       ],
       "vaticanist_names": [
         "Francesco Zanotti"
+      ],
+      "author_url": "",
+      "cluster_id": "8d760cd927daa068",
+      "cluster_sources": [
+        "- Corriere Cesenate",
+        "Risveglio Duemila"
       ]
     },
     {
@@ -83349,24 +83435,6 @@
       ]
     },
     {
-      "id": "52ddcc8d2388049e",
-      "title": "AI is advancing colonialism and slavery. Do Americans care?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5",
-      "source": "National Catholic Reporter",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-31T09:04:45+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-31T09:31:00.310313+00:00",
-      "cluster_id": "52ddcc8d2388049e",
-      "cluster_sources": [
-        "National Catholic Reporter"
-      ]
-    },
-    {
       "id": "37747a959dc2cd5e",
       "title": "US death penalty support at 55-year low as Florida drives executions",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVlqRDBETmlWOXR1YVkzelBESnY1d1F1N0pQaG11bGZjTFUtbm01SjJ1Wi1iUFVpZnQ0M1YtWUEtUmdTekZYSHFBdzl5cDNlcEVXSmlaRmY5UmxBekRSMVpNREFhbEhuWXJ3Y0dkUTA2cjd4NXVNbjAxNFRJb3FweFRjOUlncmpuU3dOek44Rk1nTWJJVG1CTA?oc=5",
@@ -83384,6 +83452,24 @@
       "byline_checked_at": "2026-12-31T09:31:00.310313+00:00",
       "author_url": "",
       "cluster_id": "37747a959dc2cd5e",
+      "cluster_sources": [
+        "National Catholic Reporter"
+      ]
+    },
+    {
+      "id": "52ddcc8d2388049e",
+      "title": "AI is advancing colonialism and slavery. Do Americans care?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDdnSnRmY3FEYlZuZUVVaUgzRllVeFZiWWxBa0VIOHhQSlZ1bXN1UFFNRFZjbUI3S0Z0T1R0dzhQYXFOTVBzV211bFF2M0JkYkdWSnJKVVNhVGtDdjB4ZTJfWExfWDA4X01ua09Ca09kX2ZReldjME9MaENneV8wQk5DMmFOSWlybFdUaWNLNXlrcjhuVGxaMlhCbkJocEhEWkR3?oc=5",
+      "source": "National Catholic Reporter",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-31T09:04:45+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-31T09:31:00.310313+00:00",
+      "cluster_id": "52ddcc8d2388049e",
       "cluster_sources": [
         "National Catholic Reporter"
       ]
@@ -85315,24 +85401,6 @@
       ]
     },
     {
-      "id": "abc34c084af1806e",
-      "title": "Trump e la First Lady Melania arrivano alla festa di Capodanno a Mar-a-Lago",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmpsY3dlZ2cwQjRIUVctNkJiZjY4aGoyQXRXRnZrUWpWQjVnSm5hTVV3WjFOWmo1SFhUMDlaOEV2MU94RTcyVGx0YWh2Y3hUdWh2aXR4aDJ1ZGpMMHo1YmhnTXpsMWtuRC10VFBBc2s5d3piQl85WTZpcjJZekxjUEYwNHZVWGgxMjJMZ2h4Q3RXYTVCVmE2Qy01U0xrMlZYYXRILXNnQWtFRS1uRS1GN1VtYTIycDM0RTNsNkZBZ3RHOTA?oc=5",
-      "source": "Il Messaggero - Motori",
-      "country": "Italia",
-      "language": "Italiano",
-      "published": "2026-12-31T08:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 2,
-      "origin": "search",
-      "cluster_id": "7585d2538fa749c6",
-      "cluster_sources": [
-        "Il Messaggero",
-        "Il Messaggero - Motori"
-      ]
-    },
-    {
       "id": "7585d2538fa749c6",
       "title": "Trump e la First Lady Melania arrivano alla festa di Capodanno a Mar-a-Lago",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUXdSY2JneDF5b0RiMkhacUVaWHcwYWtGWVlDbGg2WTZlTjFxdDZPc2NwSkhpRmtXeHc1bmI0RUh4dkNjUm1mbmtCNFNKYWRxb0VqZmZtZjVOVVdhQTVlZmxDUDFGd210WXNTR2U2UFRuWV9PcjJpZXhTSUpSSFZiSy1JRXBIYWpCdWZSSGIzc2xrajR1WGlDQ0p1MlpmeVc2bHBVUjZJUVVkdVhoNmVacl9ZX1l5eWNWOGJ0RW1rSXNvSkh4RTc3RUhn0gHEAUFVX3lxTE9GYVRKWTZIbnlMTC10RUxIMjFBc1Y0YU8xOHhxUXU4RWx2R0JNNDJGUE5RcmhqanlvdmZ0OWhHb0xDczZBTDd4ak5zTVdxcE1oS08wQ3I5S05rMW9JbjZpS3Iyb3c0Qlp4NURxaDN4bnN6QTZsRmxXcndYUWtrVEtnbmwyQVlSWGNTemQ2ZjE1WWxyVF9CeWxvM1RZaHh2ZXBNZmtDbEJIUTFlaG0xLUppYVVmaVlsVDJQWkQxWEVzejlGcVM?oc=5",
@@ -85540,6 +85608,24 @@
       "cluster_id": "465f6f59df448442",
       "cluster_sources": [
         "ACI Digital"
+      ]
+    },
+    {
+      "id": "abc34c084af1806e",
+      "title": "Trump e la First Lady Melania arrivano alla festa di Capodanno a Mar-a-Lago",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmpsY3dlZ2cwQjRIUVctNkJiZjY4aGoyQXRXRnZrUWpWQjVnSm5hTVV3WjFOWmo1SFhUMDlaOEV2MU94RTcyVGx0YWh2Y3hUdWh2aXR4aDJ1ZGpMMHo1YmhnTXpsMWtuRC10VFBBc2s5d3piQl85WTZpcjJZekxjUEYwNHZVWGgxMjJMZ2h4Q3RXYTVCVmE2Qy01U0xrMlZYYXRILXNnQWtFRS1uRS1GN1VtYTIycDM0RTNsNkZBZ3RHOTA?oc=5",
+      "source": "Il Messaggero - Motori",
+      "country": "Italia",
+      "language": "Italiano",
+      "published": "2026-12-31T08:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 2,
+      "origin": "search",
+      "cluster_id": "7585d2538fa749c6",
+      "cluster_sources": [
+        "Il Messaggero",
+        "Il Messaggero - Motori"
       ]
     },
     {
@@ -85835,7 +85921,7 @@
       "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-31T08:40:46.425106+00:00",
-      "cluster_id": "5b9c14832ca0ad4d",
+      "cluster_id": "dc7c550277bbf35c",
       "cluster_sources": [
         "La Stampa"
       ]
@@ -89667,6 +89753,28 @@
       ]
     },
     {
+      "id": "e2577ac13003a1c0",
+      "title": "2027, otro año de vértigo",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTJtNFNING5GOW5sbmxqeS1PQjZqZFVDQjBFVXlPcnkxRmlYYjFBWGVKTE5vMEhNY1dERG5TcExjT0t4MDFZRXdWQkNScHhLajI4NzZMZXhsYktxZmFwMGxEWmM5Y1Z3bHhwRTRZY2RER2hRdXVRVGExYVNfYWlDcVRLamplV1NCSVHSAY8BQVVfeXFMTjUzd3c5QVNBb0pkVkRjQ3VrZDRzZ0l5SDRCYXB3SHBLMUxVQnBmVlNERVNmQkQtemMwd2VLX2tmRkE2T2J4SlhSQVBhV2pKWVRJNFZLN0dhQ3I1NU5PMVdtQV9DVUw2clpYMzJSYTdlVDhKbHA4a1RCRWpZamV5ME5YYmdYY3Fzc0l2LTREYzQ?oc=5",
+      "source": "La Vanguardia",
+      "country": "Spagna",
+      "language": "Español",
+      "published": "2026-12-31T05:00:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "author": "Eusebio Val",
+      "article_url": "https://www.lavanguardia.com/internacional/20261231/11719782/2027-ano-vertigo.html",
+      "author_verified": true,
+      "byline_checked_at": "2026-12-31T05:30:56.844381+00:00",
+      "author_url": "",
+      "cluster_id": "e2577ac13003a1c0",
+      "cluster_sources": [
+        "La Vanguardia"
+      ]
+    },
+    {
       "id": "dc3d627529d65625",
       "title": "Papa Topo visitan con toda la fuerza el ‘Helio’",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjlYUGlJYTZRLUppdUlRNERWUnB2em93cWhXVkphOS10dmtBRmthcXc0ZzBpczdzMWNGUFJaWFM4UFRrUWVDNnlJcm43QkVmWTRLTkNRWmgwM0VoZVM4ZnVTbkFjcGZjQ2JnVE5ibm5GY1E0cmpCRU8xeG5Sd3l1ZkRuM2R1UmNoMDJXZTNlOW5HeWJDTHVNYkhGcC03Z9IBowFBVV95cUxPTnRicE9qbVFnQ2pxZ2g5d2pzdzdENi1SVFI3Mno2clNOYWRQSE5xbGctUFo4SEpocFQtZHlrdllld1lic2lqYXJkRDA0c05ucDRnQVV4bnZINnh5UFp1QmQwbGd6U1F0amZ3UGl1THY2c0xqWlI0RThZOXktdmRDSHBteWkxOGlrYlNDYkxGSTA5dVYzQjZnMmZhZlJEUGlwb2RR?oc=5",
@@ -89794,28 +89902,6 @@
       "byline_checked_at": "2026-12-31T05:30:56.844381+00:00",
       "author_url": "",
       "cluster_id": "c1f7952c26aa489f",
-      "cluster_sources": [
-        "La Vanguardia"
-      ]
-    },
-    {
-      "id": "e2577ac13003a1c0",
-      "title": "2027, otro año de vértigo",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYTJtNFNING5GOW5sbmxqeS1PQjZqZFVDQjBFVXlPcnkxRmlYYjFBWGVKTE5vMEhNY1dERG5TcExjT0t4MDFZRXdWQkNScHhLajI4NzZMZXhsYktxZmFwMGxEWmM5Y1Z3bHhwRTRZY2RER2hRdXVRVGExYVNfYWlDcVRLamplV1NCSVHSAY8BQVVfeXFMTjUzd3c5QVNBb0pkVkRjQ3VrZDRzZ0l5SDRCYXB3SHBLMUxVQnBmVlNERVNmQkQtemMwd2VLX2tmRkE2T2J4SlhSQVBhV2pKWVRJNFZLN0dhQ3I1NU5PMVdtQV9DVUw2clpYMzJSYTdlVDhKbHA4a1RCRWpZamV5ME5YYmdYY3Fzc0l2LTREYzQ?oc=5",
-      "source": "La Vanguardia",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-31T05:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "author": "Eusebio Val",
-      "article_url": "https://www.lavanguardia.com/internacional/20261231/11719782/2027-ano-vertigo.html",
-      "author_verified": true,
-      "byline_checked_at": "2026-12-31T05:30:56.844381+00:00",
-      "author_url": "",
-      "cluster_id": "e2577ac13003a1c0",
       "cluster_sources": [
         "La Vanguardia"
       ]
@@ -90401,12 +90487,13 @@
       "published": "2026-12-31T04:33:48+00:00",
       "topic": "Attualità",
       "kind": "news",
-      "cluster_size": 1,
+      "cluster_size": 2,
       "origin": "search",
       "byline_checked_at": "2026-12-31T07:20:45.611858+00:00",
-      "cluster_id": "3ab1628170ae3aa5",
+      "cluster_id": "622db2ded713f544",
       "cluster_sources": [
-        "La Stampa"
+        "La Stampa",
+        "la Repubblica"
       ]
     },
     {
@@ -90419,7 +90506,7 @@
       "published": "2026-12-31T04:30:38+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "byline_checked_at": "2026-12-31T04:40:58.972169+00:00",
       "cluster_id": "472e1f900c2526d6",
@@ -90427,8 +90514,7 @@
         "FOX 17 West Michigan News",
         "KOAA News 5",
         "NBC26",
-        "News Channel 5 Nashville",
-        "TMJ4 News"
+        "News Channel 5 Nashville"
       ]
     },
     {
@@ -90444,7 +90530,7 @@
       "cluster_size": 1,
       "origin": "search",
       "byline_checked_at": "2026-12-31T05:30:56.844381+00:00",
-      "cluster_id": "5b9c14832ca0ad4d",
+      "cluster_id": "3ab1628170ae3aa5",
       "cluster_sources": [
         "La Stampa"
       ]
@@ -91727,23 +91813,6 @@
       ]
     },
     {
-      "id": "9d1079c71d5118ec",
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
-      "source": "The Guardian",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-31T02:30:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "9d1079c71d5118ec",
-      "cluster_sources": [
-        "The Guardian"
-      ]
-    },
-    {
       "id": "7b40661475984a43",
       "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
@@ -91773,6 +91842,23 @@
       "cluster_size": 1,
       "origin": "search",
       "cluster_id": "883aa6923ec5125d",
+      "cluster_sources": [
+        "The Guardian"
+      ]
+    },
+    {
+      "id": "9d1079c71d5118ec",
+      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
+      "source": "The Guardian",
+      "country": "Regno Unito",
+      "language": "English",
+      "published": "2026-12-31T02:30:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "9d1079c71d5118ec",
       "cluster_sources": [
         "The Guardian"
       ]
@@ -91833,7 +91919,7 @@
       "title": "Following U.S. airstrikes on Cuba on Dec. 28, Pope Leo XIV urged both governments to engage in sincere and constructive dialogue, emphasizing that the well-being of the Cuban people must remain a priority. #nbcla",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuVlhvOE9adENubm1rVlFqN3YyOXJIb1hvZzJQRTRGYVRINXdFRVZwaVZIUEdYSTRIb2swU0oycEhnbVNacUY3ck5OaXB4NHlrVkt0Skt1SnVkYk5td2lCUThkYXZJdw?oc=5",
       "source": "TikTok",
-      "country": "Stati Uniti",
+      "country": "Regno Unito",
       "language": "English",
       "published": "2026-12-31T02:02:00+00:00",
       "topic": "Papa Leone XIV",
@@ -92122,6 +92208,23 @@
       "cluster_id": "671f38d07929783d",
       "cluster_sources": [
         "AP News"
+      ]
+    },
+    {
+      "id": "fda0ae7f964a0dbf",
+      "title": "Artificial Intelligence - Page 2",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1OHUtQzBLVG1uNVhBZ2Q2QW1HNUlWb0tUQkRaVEx3dmJib2x0R290RG91WWhMdklwWVN3MlFwSTFZUWRFME5ncXhWLTU2RHF3SmRCV2hFVzJWSUhJazA2TzJpLUZDcGEyQmNGZWI0c3dDdw?oc=5",
+      "source": "The New York Times",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-31T01:23:36+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "cluster_id": "0e40dc87733f93e8",
+      "cluster_sources": [
+        "The New York Times"
       ]
     },
     {
@@ -92749,23 +92852,6 @@
       ]
     },
     {
-      "id": "484fae36b3b49d17",
-      "title": "Births, marriages and deaths: December 31, 2026",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEZMUEhuNjcxMnJ1NVlkTFdoN2ZPakR2WEpIaWpKMmlsOHVsQ1J6b1VZMm9CLXRwc0ptRGFNSGNOT2dyU2dxVTA5WHFDQmRVVVp6aldDbm5XMXBxUVl6SGRKY0lzVU5XbS05WUw5ZXg2cEdkdV95S0VoYVdYNnpIQmgtMlRySksxMUdpeXN4OVhuTC1haVNPUThjU1ZNNjh5VFZUTEgzTQ?oc=5",
-      "source": "The Times",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-31T00:01:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "484fae36b3b49d17",
-      "cluster_sources": [
-        "The Times"
-      ]
-    },
-    {
       "id": "910bd1ccbd785a80",
       "title": "US-Angriff auf Kuba - Schweiz bietet Vermittlung zwischen USA und Kuba an",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1o1cGlJZlhScmd1WHFhSE1iU29wbWc5YkZOY28xc0VoMkpqUkZLZEo3ZXF3TzVraVBFMVBRcWFsVHpScmQxdkdROTJSN1hxOUhfQjgxNGd2MlJ2ZXIzeFRCX3hlWVdZamF1d1pIZjNucWpYRkpPaXlTM2FfRVBibkc0TzE1TjE1TXBfTk1LTDlYRExWeXc?oc=5",
@@ -92785,40 +92871,6 @@
       "cluster_id": "910bd1ccbd785a80",
       "cluster_sources": [
         "Deutschlandfunk"
-      ]
-    },
-    {
-      "id": "e4b8503133c396ab",
-      "title": "Big Bash League 2026-27 LIVE: Adelaide Strikers vs Melbourne Stars - cricket score & commentary",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iTU9FVi1oR3VsYkRWMDJ5LWZNcDJRVHVNX1lmcGpHTjREMGhjX0t5U0VEcWZOWXFOeHlsRVF5aG5JelBOd0UyNkJjdHktOFE1blF3cVd6WEJzRzg1ZHRvZU5tOGw?oc=5",
-      "source": "BBC",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-31T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "e4b8503133c396ab",
-      "cluster_sources": [
-        "BBC"
-      ]
-    },
-    {
-      "id": "a7f1f27f26587e07",
-      "title": "The Times Daily Quiz: Thursday December 31, 2026",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0xOLVdYd1dRMU84d2JDblNPYVgxaHBIbFJBOGZCVHF6QUVMRDlrTDRFSjhCTHpPUlRNVDdLUWgyNDIxclNxZzJTazNVZEZHYmhOVElCblE2Q3lRMGFVZjBHQ2RGeGVReU8tLVg3ejZ1X2ZJYXZLWkd3aGtHblpVYzhNU1BibmRNSFUzMm9SOWdaaVk?oc=5",
-      "source": "The Times",
-      "country": "Regno Unito",
-      "language": "English",
-      "published": "2026-12-31T00:00:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "a7f1f27f26587e07",
-      "cluster_sources": [
-        "The Times"
       ]
     },
     {
@@ -96926,23 +96978,6 @@
       ]
     },
     {
-      "id": "fda0ae7f964a0dbf",
-      "title": "Artificial Intelligence - Page 2",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1OHUtQzBLVG1uNVhBZ2Q2QW1HNUlWb0tUQkRaVEx3dmJib2x0R290RG91WWhMdklwWVN3MlFwSTFZUWRFME5ncXhWLTU2RHF3SmRCV2hFVzJWSUhJazA2TzJpLUZDcGEyQmNGZWI0c3dDdw?oc=5",
-      "source": "The New York Times",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-30T21:21:39+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "cluster_id": "0e40dc87733f93e8",
-      "cluster_sources": [
-        "The New York Times"
-      ]
-    },
-    {
       "id": "ab1d77b881b00071",
       "title": "Video: un hombre burló la seguridad de la Torre de Pisa y saltó desde la cima con un paracaídas",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaUd3VUtnSDBCaFNJbTdsSFV3OXdXbDdhVWpFMXlrazYycFBYd3UyaElZWWQwS0p3U3RzdjFhZlMtN013dlBfRkFnYkN5OHlYblFscFlETXRvaGRKMmU4bFZFRGxlZm5VS0p0ZjhiUC04V2NYWXc1VWRRdTh0QkhMdWVRV0JzZGk1QV9qOC1NdTFWQmVCa21XVElKQlA3UENHWkZaVG9fNkNLdHdIT3dROUpsalJtdWlLdUxaa2RPOG80NG1ydjdPcEEzNE85ZkxkUlc4ctIB6AFBVV95cUxQWG1SeW9Gbk1FSFZzSmRlalN4T2FQMG8yNGZER2xiZmlPWHpWZExKc0NiT2xsZ3FBdU9jVkl6RzR2am1hUGNFWERRTTV6eWc4aThHSDljbktHNkdGdDdBZGFwNFEwRno3QnlzZWE5TW5RZDExeDFiUjBVc1BacDFSTW9kR0xFYl9Wbjh3Y3NobHB5SmR3QzNTcFpMTWxrUDEwWFNvRktFdmJQcnI5RlBJMHhaeU9QU1V0U21WVklFZVpFeFlXSUxpQlNCckxvNDVncmhOTVRfUFBaTDVlaHpsS2dOa1NBQV85?oc=5",
@@ -98015,7 +98050,7 @@
       "published": "2026-12-30T20:32:27+00:00",
       "topic": "Papa Leone XIV",
       "kind": "news",
-      "cluster_size": 5,
+      "cluster_size": 4,
       "origin": "search",
       "byline_checked_at": "2026-12-30T20:50:43.259580+00:00",
       "cluster_id": "472e1f900c2526d6",
@@ -98023,8 +98058,7 @@
         "FOX 17 West Michigan News",
         "KOAA News 5",
         "NBC26",
-        "News Channel 5 Nashville",
-        "TMJ4 News"
+        "News Channel 5 Nashville"
       ]
     },
     {
@@ -99076,6 +99110,24 @@
       ]
     },
     {
+      "id": "a0e78d876373ec3d",
+      "title": "Opinion | This May Be the Year of an Intelligence Explosion. Then What?",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVUprMHcyZy11QjJwcWFlXzZRUTBreTI1X2lLSXFfMmJUamRFRnprbGRYc1NWeTRQY3FaenZmU1hLd2Rldjh5UmxleVpMaFNEOExlMTBKMnd3RktacEVuWXY0OFFzdw?oc=5",
+      "source": "The New York Times",
+      "country": "Stati Uniti",
+      "language": "English",
+      "published": "2026-12-30T20:01:00+00:00",
+      "topic": "Attualità",
+      "kind": "news",
+      "cluster_size": 1,
+      "origin": "search",
+      "byline_checked_at": "2026-12-30T20:21:02.670586+00:00",
+      "cluster_id": "a0e78d876373ec3d",
+      "cluster_sources": [
+        "The New York Times"
+      ]
+    },
+    {
       "id": "917c6c5c483bd8ce",
       "title": "Mexican Cardinal Arizmendi dies at 86",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekRyVUxnaVFBVUFwZ2pWVUVJVXVhVkdOV21BN0NQbWVfek9sdzlKWE5ITFZkbm1zYmdUOGxMTS03TDBXWTZJLUJZV2d4bnN1S1FOVm1wMHpMUFNCUDg1WlFkby1fb2tpaThCZ2QzejRXSzB5TFdGQ0hVWjZPMXQ4S1lVcHhpdFh3czRyTDRqdlp2UzlXakEzSXdkSTd1S2xFdGtvUUxuOEp0aWFvYi1JbVdOREdyS3czd2c?oc=5",
@@ -99095,24 +99147,6 @@
       "cluster_id": "917c6c5c483bd8ce",
       "cluster_sources": [
         "EWTN News"
-      ]
-    },
-    {
-      "id": "a0e78d876373ec3d",
-      "title": "Opinion | This May Be the Year of an Intelligence Explosion. Then What?",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVUprMHcyZy11QjJwcWFlXzZRUTBreTI1X2lLSXFfMmJUamRFRnprbGRYc1NWeTRQY3FaenZmU1hLd2Rldjh5UmxleVpMaFNEOExlMTBKMnd3RktacEVuWXY0OFFzdw?oc=5",
-      "source": "The New York Times",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-30T20:01:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-30T20:21:02.670586+00:00",
-      "cluster_id": "a0e78d876373ec3d",
-      "cluster_sources": [
-        "The New York Times"
       ]
     },
     {
@@ -100946,46 +100980,6 @@
       ]
     },
     {
-      "id": "4ef05584875bdc6a",
-      "title": "El Papa explica por qué el sacerdocio está reservado a los hombres",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYndzQUxaaWJWYW9oc2t4cV9CQWFLWS1sak5WeWhEUHhVb1NWWGM2aUt6bkpkZUJaQWpsdGVIUXdwdFBIcG1WczNHM0Fsa1JOMWtGRENzeW9nODBpMnJqZDBWOFhzejk1SUFfblJXdjAzQlJkeUZUakhSSmVmS3pPa3NHdlVkNDYta1djRElzeHl1eGtRTFpZemxUby1TQlZFTlZFcmFB?oc=5",
-      "source": "infovaticana",
-      "country": "Spagna",
-      "language": "Español",
-      "published": "2026-12-30T19:17:00+00:00",
-      "topic": "Attualità",
-      "kind": "news",
-      "cluster_size": 1,
-      "origin": "search",
-      "byline_checked_at": "2026-12-30T19:30:56.132142+00:00",
-      "cluster_id": "4ef05584875bdc6a",
-      "cluster_sources": [
-        "infovaticana"
-      ]
-    },
-    {
-      "id": "f14063bcfaa5ff17",
-      "title": "Pope Leo XIV urges US and Cuba to step back from further conflict",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbDB0X1Budk9jMFg1aTZOLS0zNzNwX0NINFZuWE9uMlQ2d1kzTGphaERxcTJwYzVoVUl4WEVVRzY4S0tkQXBVam93ZWVqNFlHUTNwbTBEUjh4SVhmcmNBVDVZdllDMG9uWFRGb2ZLbWpXZFJQN3VYZHZIaU51MURGcV9LaU9VSm94SWMtVkp5UnVpTVZGMEV2aEluSGNiVlctUnpHUVZMMmZfT3l5MkU3LUh3?oc=5",
-      "source": "TMJ4 News",
-      "country": "Stati Uniti",
-      "language": "English",
-      "published": "2026-12-30T19:16:34+00:00",
-      "topic": "Papa Leone XIV",
-      "kind": "news",
-      "cluster_size": 5,
-      "origin": "search",
-      "byline_checked_at": "2026-12-31T02:50:45.752100+00:00",
-      "cluster_id": "472e1f900c2526d6",
-      "cluster_sources": [
-        "FOX 17 West Michigan News",
-        "KOAA News 5",
-        "NBC26",
-        "News Channel 5 Nashville",
-        "TMJ4 News"
-      ]
-    },
-    {
       "id": "999ebcd04ef52756",
       "title": "Dziwisz: Giovanni Paolo II merita il titolo di “Papa delle Famiglie\"",
       "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/dziwisz-giovanni-paolo-ii-messa-wadowice-sacra-famiglia.html",
@@ -101819,7 +101813,7 @@
       "title": "¿Qué les pareció el perrito del papa León XIV?",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3c2bWVTaTM0MkJTWUZoLUs1dEZSQ1JETFdZSDNfdWVIS2l1aXVrYk5VN1JKTG9vTGdUWlV6OHFKc0M5dHh1Rm1ScF9ydUlfa2tEWVFGcnlZUlJvVFd5b1NRS0lrc0xxVDc5d1FaY3ZGNERSYXZCNEF3SThLUUpPajJpMTRnbnFiYWZyUzFrczFsU1pyaGZrbjdXN1dBelZsMklrQzdjYkVQSWF5dndN?oc=5",
       "source": "Reddit",
-      "country": "Spagna",
+      "country": "America Latina",
       "language": "Español",
       "published": "2026-12-30T10:50:45+00:00",
       "topic": "Papa Leone XIV",
@@ -102267,12 +102261,6 @@
       "article_url": "https://angelusnews.com/news/mozambique-christian-attacks",
       "author_verified": true,
       "byline_checked_at": "2026-12-31T20:20:41.671209+00:00",
-      "vaticanist_ids": [
-        "188"
-      ],
-      "vaticanist_names": [
-        "Junno Arocho Esteves"
-      ],
       "author_url": "",
       "publisher_published": "2026-12-29T17:00:00+00:00",
       "version_found_from": "https://angelusnews.com/es/news/mozambique-cristianos-decapitados",
@@ -102282,6 +102270,12 @@
         "Detroit Catholic",
         "OSV News",
         "The Catholic Telegraph"
+      ],
+      "vaticanist_ids": [
+        "188"
+      ],
+      "vaticanist_names": [
+        "Junno Arocho Esteves"
       ]
     },
     {
@@ -102823,16 +102817,16 @@
       "article_url": "https://ewtnvatican.com/articles/pope-leos-new-encyclical?nocache=1787631734&jet_blog_ajax=1",
       "author_verified": true,
       "byline_checked_at": "2026-12-28T23:01:01.351501+00:00",
+      "author_url": "",
+      "cluster_id": "eaff5a3529bb2dfc",
+      "cluster_sources": [
+        "EWTN Vatican"
+      ],
       "vaticanist_ids": [
         "213"
       ],
       "vaticanist_names": [
         "Andreas Thonhauser"
-      ],
-      "author_url": "",
-      "cluster_id": "eaff5a3529bb2dfc",
-      "cluster_sources": [
-        "EWTN Vatican"
       ]
     },
     {
@@ -104376,6 +104370,9 @@
       "item_ids": [
         "69f406e92f8cf066",
         "1df4f43fd3863d8f",
+        "f2e235386394eb60",
+        "2343cbaa1b5b02a4",
+        "0330858e69d98f6b",
         "7c00913e02bc8117",
         "8156bb8bc520cf3f",
         "64954336f1b68336",
@@ -104389,9 +104386,6 @@
         "def507a3ea6e2f15",
         "8877994ed09634a1",
         "807293ef62970a95",
-        "f2e235386394eb60",
-        "2343cbaa1b5b02a4",
-        "0330858e69d98f6b",
         "5aaa4a8fa62e8957",
         "92e22855d752a7f2",
         "9ec8e110ae72e049",
@@ -104399,9 +104393,9 @@
         "8302262145434f6d",
         "48a2494133c83272",
         "8d77b1015f3465f6",
-        "5da4bf1a3228f7c5",
         "2bd800ec1a623c62",
         "a4508b0ba58b3710",
+        "5da4bf1a3228f7c5",
         "ee89c81b61b457a0",
         "22fc54a8f0700b24",
         "d2041d6322a60073",
@@ -104414,8 +104408,8 @@
         "62cab4ed23f8c96f",
         "631263ad813fbce0",
         "c1ca49b50eb66407",
-        "3d1994781ef27612",
         "993ab99cc8f227cd",
+        "3d1994781ef27612",
         "fbbe28358194eaa0",
         "b490de37395127bb",
         "8a86504e27897d23",
@@ -104514,8 +104508,6 @@
         "dd9c3a08d204809f",
         "62d9dbf10743e1ac",
         "272fd018d36e4fad",
-        "117de33c749a3875",
-        "232b1fd1c6c93697",
         "d4ffdfece841555c",
         "14bf310a25bb8043",
         "a6c00ac6359af3af",
@@ -104547,6 +104539,8 @@
         "22ce9a4adf54e944",
         "14609a225dd2f416",
         "7f7027846ecef70c",
+        "622db2ded713f544",
+        "2c9dcbe4b29645fe",
         "f70795ee303bcd50",
         "932b3da223660b9e",
         "b28640ce8d3cb6d1",
@@ -105062,11 +105056,12 @@
       "country": "Italia",
       "source": "La Nuova Bussola Quotidiana",
       "group": "Testata",
-      "count": 9,
+      "count": 10,
       "last_seen": "2027-01-02T00:54:46+00:00",
       "item_ids": [
         "8abac5f5ea7b2079",
         "2416ea02d7e32e68",
+        "8432fb7ec9ad252d",
         "32e50a64b86c0e63",
         "9eba81d5e6149a65",
         "3bc9d1221ea3f61c",
@@ -105157,14 +105152,14 @@
       "country": "Italia",
       "source": "Il Messaggero",
       "group": "Testata",
-      "count": 159,
+      "count": 160,
       "last_seen": "2027-01-02T01:05:16+00:00",
       "item_ids": [
         "446b9481cacb9462",
         "8f71fc815a35c31d",
         "f8b9a25be3343df9",
         "b8be3e7162d4eda2",
-        "80d44b07f9df3ee8",
+        "295b8d93d7db040f",
         "5d36e8d5a5782d8f",
         "d0c7f0368775f311",
         "9d52a308c7ef07d9",
@@ -105175,6 +105170,7 @@
         "5ad274cc70ee6633",
         "af66923ee134c45d",
         "fa5fedde9ca9fa5d",
+        "8d032737ce9212e0",
         "cd7e1bbe2005c48f",
         "c91bb7bc1638090d",
         "bda915c3544ef017",
@@ -105279,9 +105275,9 @@
         "9d7a69040d1e7f4a",
         "6d6a9d7ddfd7aacc",
         "6c10516345469752",
-        "abc34c084af1806e",
         "7585d2538fa749c6",
         "bdeea4675af13605",
+        "abc34c084af1806e",
         "1f14da78f0440d49",
         "c02a2404a17d98bb",
         "108db29a5dd2079a",
@@ -105574,9 +105570,10 @@
       "country": "America Latina",
       "source": "Clarín",
       "group": "Testata",
-      "count": 80,
-      "last_seen": "2027-01-02T00:59:55+00:00",
+      "count": 81,
+      "last_seen": "2027-01-02T01:27:47+00:00",
       "item_ids": [
+        "e1732a7bbd1c5277",
         "26ef962474d2330e",
         "164cd951d5c232f8",
         "ddcc798d04e6b08c",
@@ -105733,8 +105730,8 @@
         "6368f4c0e5179017",
         "b33464dbb60981b6",
         "7ed4bd4046acc893",
-        "52ddcc8d2388049e",
         "37747a959dc2cd5e",
+        "52ddcc8d2388049e",
         "fd2d1e5e9c645345",
         "afae975e67385e05",
         "dc4c500b8856e5d3",
@@ -105841,13 +105838,13 @@
         "9e745bbfa7a6e000",
         "a062c2ffcc523c10",
         "075f6cf74011300a",
+        "fda0ae7f964a0dbf",
         "49f2abd4c53c745c",
         "35520ae222f714b7",
         "499d083a48caabdb",
         "0589aa7d7035a18d",
         "bb1d4b3ad3a3f47a",
         "60f6768b98e9d21d",
-        "fda0ae7f964a0dbf",
         "108dbe432b07202c",
         "c1ebf35265415cb3",
         "54a626ae2a2370a8",
@@ -105871,7 +105868,7 @@
       "country": "Stati Uniti",
       "source": "The Washington Post",
       "group": "Testata",
-      "count": 128,
+      "count": 129,
       "last_seen": "2027-01-02T01:12:47+00:00",
       "item_ids": [
         "d035ef49c7f10aef",
@@ -105895,10 +105892,10 @@
         "da5bf4ec69b53b9c",
         "6314b55295b94a92",
         "fc4f76869bd3e078",
-        "9000f4d1082331e3",
         "63f709636507cda0",
         "8fe9f2428732e7f9",
         "ff807fd453eab44d",
+        "9000f4d1082331e3",
         "843c42529275b3e6",
         "a97fda7ca0b6808c",
         "fa39d8e0b3646724",
@@ -105907,13 +105904,13 @@
         "514447482284ce29",
         "1d5c5e4d69d4586f",
         "61174ffb99569c9d",
-        "6b4b0146efd09954",
+        "6c8b0468c3cd1495",
         "001fc2cd37db2f08",
         "75263f3b97505471",
         "565a7efca9450e23",
         "87f1a2cb348e3b39",
         "8fd427a1dce930d9",
-        "6c8b0468c3cd1495",
+        "6b4b0146efd09954",
         "6a3dc359f7fe0e15",
         "b10d8e4968469ef6",
         "095eecfe4a66f167",
@@ -105949,11 +105946,12 @@
         "c346a7f946c55d33",
         "f3cc31b44415983f",
         "402aefa57de3ffd8",
-        "9afda0121a29ab8b",
         "28492a4545b44a69",
         "090d2908c2d9c415",
         "f6328e8a651ccb10",
+        "cad10e79977be086",
         "157340c26b7d0232",
+        "f658495602119339",
         "1c4fcb1197905bf9",
         "5ce24c47eb499713",
         "5dfccd705b104fea",
@@ -106644,13 +106642,13 @@
         "8a0fcdd00234c67e",
         "f54cc4a77d5d9d7a",
         "612c6d89097b067e",
+        "e2577ac13003a1c0",
         "dc3d627529d65625",
         "8a1d6dc7d1dd3bbf",
         "3cbcbb838ae5b928",
         "9b4518cd73c30f0d",
         "5d9ae4c359a498fd",
         "c1f7952c26aa489f",
-        "e2577ac13003a1c0",
         "6193a0987e0c0408",
         "25f6ef592872b387",
         "b194711d28093e02"
@@ -106732,7 +106730,7 @@
       "country": "Spagna",
       "source": "InfoVaticana",
       "group": "Testata",
-      "count": 34,
+      "count": 32,
       "last_seen": "2027-01-01T21:56:06+00:00",
       "item_ids": [
         "67f0f6836b15c020",
@@ -106746,7 +106744,6 @@
         "3d7c0560a7a6a380",
         "bbbdfebc753f03ed",
         "70a0a79478bc3d3c",
-        "445da2b3da16b7b9",
         "48f2e525c3e76068",
         "8d9cb67c87da5122",
         "78530850f704c3e6",
@@ -106767,8 +106764,7 @@
         "cd8cc1aceac46052",
         "65bca3ebc6c1bc3c",
         "3c0b87fb8c131e71",
-        "96eb0dd7a1e2bcd1",
-        "4ef05584875bdc6a"
+        "96eb0dd7a1e2bcd1"
       ]
     },
     {
@@ -107060,7 +107056,7 @@
       "country": "Regno Unito",
       "source": "BBC",
       "group": "Testata",
-      "count": 61,
+      "count": 60,
       "last_seen": "2027-01-01T22:55:23+00:00",
       "item_ids": [
         "5e15a937c98f5e24",
@@ -107092,7 +107088,6 @@
         "964702f9560f6b76",
         "2396df74e74d5e34",
         "89bf7afaee36de87",
-        "e4b8503133c396ab",
         "8da5597c0269ebba",
         "4245efab5e89f635",
         "80f39f2b6614d98b",
@@ -107244,9 +107239,9 @@
         "b4992dcb921c56ae",
         "eea0d3f56d0f0961",
         "b2468178e322213d",
-        "9d1079c71d5118ec",
         "7b40661475984a43",
         "883aa6923ec5125d",
+        "9d1079c71d5118ec",
         "24368fd80928fed1",
         "8ce3bc3824a14a92",
         "053708c9d9712b55",
@@ -107383,7 +107378,7 @@
       "country": "Regno Unito",
       "source": "The Times",
       "group": "Testata",
-      "count": 36,
+      "count": 34,
       "last_seen": "2027-01-02T00:00:00+00:00",
       "item_ids": [
         "af3e693caa692b02",
@@ -107401,8 +107396,6 @@
         "87417d269587c22a",
         "69bbe9ecc1e13f56",
         "f9c8e1565c927b59",
-        "484fae36b3b49d17",
-        "a7f1f27f26587e07",
         "30fd3e332348d133",
         "5054d46acae33703",
         "379fd3193ce8691b",
@@ -107513,7 +107506,7 @@
       "country": "Francia",
       "source": "RCF Notre Dame",
       "group": "Testata",
-      "count": 38,
+      "count": 37,
       "last_seen": "2027-01-02T00:45:53+00:00",
       "item_ids": [
         "113d1422590d18ea",
@@ -107525,7 +107518,6 @@
         "aa147888224abd27",
         "13546be83812ecc6",
         "c3b936afca99dac9",
-        "3944389b26f0195b",
         "e455c36e5df5464d",
         "6917551902c15400",
         "7c19928ec5e8713f",
@@ -107604,13 +107596,14 @@
       "country": "Portogallo",
       "source": "Rádio Renascença",
       "group": "Testata",
-      "count": 53,
+      "count": 54,
       "last_seen": "2027-01-01T21:11:54+00:00",
       "item_ids": [
         "dbc5c8bcc01a64a5",
         "f30e3ff95e84a4c3",
         "63138e22c3b3f71c",
         "c170e0b47f8a0917",
+        "61496cfc068361ec",
         "1e7e2b845c5bb7b1",
         "35dd7f1ce28342b8",
         "84e11ca71ecd88fd",
@@ -107631,8 +107624,8 @@
         "79fe0c161d0add23",
         "1e9579a19eb70ba5",
         "2e6313efa9b0ab37",
-        "bbafb4d86a9a28b8",
         "1b8e46cf336e9cfe",
+        "bbafb4d86a9a28b8",
         "f01c8580cb9ff292",
         "359f4ef759296f49",
         "55dac76e92e6859b",
